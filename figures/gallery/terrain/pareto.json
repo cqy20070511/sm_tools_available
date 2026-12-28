@@ -1,0 +1,84 @@
+{
+  "file": "pareto.csv",
+  "sha256": "548a5c4d4048c9878f2d9f7f8b9ed1758feacfa9ef9f9627f1adebb26336046e",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 280,
+  "mapping": {
+    "x": "cost",
+    "y": "delay"
+  },
+  "columns": [
+    "cost",
+    "delay"
+  ],
+  "ranges": {
+    "x": [
+      301.0197396,
+      1299.285389
+    ],
+    "y": [
+      8.967725159,
+      49.20831202
+    ]
+  },
+  "chart": "pareto",
+  "style": "terrain",
+  "title": "Trade-off between cost and delivery time",
+  "xlabel": "Operating cost (USD per shift)",
+  "ylabel": "Mean delay (min)",
+  "note": "Simulated feasible plans • Both objectives minimized • Sample frontier only",
+  "dpi": 155,
+  "source_type": "模拟实验",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "pareto": {
+    "minimize": [
+      "x",
+      "y"
+    ],
+    "frontier_unique": 31,
+    "non_dominated_rows": 31,
+    "zero_based_rows": [
+      1,
+      4,
+      7,
+      19,
+      38,
+      41,
+      49,
+      86,
+      89,
+      93,
+      98,
+      99,
+      105,
+      109,
+      113,
+      119,
+      133,
+      150,
+      158,
+      166,
+      183,
+      185,
+      188,
+      212,
+      234,
+      235,
+      250,
+      255,
+      257,
+      258,
+      270
+    ]
+  },
+  "artifacts": {
+    "png": "5928f3f2daef889ca9e2cf7a88471393a0a5186afa51a8afb2dafabe278eeee7"
+  }
+}

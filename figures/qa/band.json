@@ -1,0 +1,67 @@
+{
+  "file": "band.csv",
+  "sha256": "bb18007eb9b9e9598e0dff5a8fdcbab3e87495ce11c445e470f6b44749dcc067",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 12,
+  "mapping": {
+    "x": "year",
+    "y": "median",
+    "low": "p10",
+    "high": "p90",
+    "group": "region"
+  },
+  "columns": [
+    "year",
+    "median",
+    "p10",
+    "p90",
+    "region"
+  ],
+  "ranges": {
+    "x": [
+      1952.0,
+      2007.0
+    ],
+    "y": [
+      45.1355,
+      71.9355
+    ],
+    "low": [
+      35.5095,
+      48.1734
+    ],
+    "high": [
+      66.906,
+      79.8223
+    ]
+  },
+  "chart": "band",
+  "style": "terrain",
+  "title": "The middle 80% of countries shifted upward",
+  "xlabel": "Year",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "Median and 10th–90th percentiles across 142 countries • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据统计",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "band": "Bounds supplied by user. No distribution assumed.",
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.678926,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "a3289bfc53b58045c2a963dd088bf72c409924530f269f511d141755b9d5af01",
+    "svg": "c22fae8742b6a1e0b97e1fa57b6ac30a89a915be058d141895ee6a418610748c",
+    "pdf": "e571a1f44a995529cbeeb7b1096a7e8c1392be5e76d3bfc9e4927f751808f176"
+  }
+}

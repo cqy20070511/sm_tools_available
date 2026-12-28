@@ -1,0 +1,61 @@
+{
+  "file": "parity.csv",
+  "sha256": "95bece4de0c37d234d769b3cbd3932d0dd59b45696de0e54fe3e0be09b6075d4",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "actual": "observed",
+    "pred": "predicted",
+    "group": "continent"
+  },
+  "columns": [
+    "country",
+    "continent",
+    "observed",
+    "predicted"
+  ],
+  "ranges": {
+    "actual": [
+      39.613,
+      82.603
+    ],
+    "pred": [
+      39.193,
+      82.0
+    ]
+  },
+  "chart": "parity",
+  "style": "accessible",
+  "title": "Five-year forecasts versus observed values",
+  "xlabel": "Observed life expectancy (years)",
+  "ylabel": "Predicted life expectancy (years)",
+  "note": "Holdout year 2007 • Forecast equals the 2002 value • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据回测",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 131.6 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "metrics": {
+    "MAE": 1.4850774647887321,
+    "RMSE": 1.6888298661799563,
+    "mean_observed_minus_predicted": 1.3124999999999996,
+    "n": 142
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 388.668127,
+    "min_width_mm_for_12pt": 131.63
+  },
+  "artifacts": {
+    "png": "20c412254385d28a477cc3c20b26d6a4ae811621ed7c6fb806017dd651416c0c",
+    "svg": "f76eaa274f0e1f8aeb7c50c5ab57ea3285bb1b5a7f3ee130298552799b291010",
+    "pdf": "1c004682d379d6cc266d8d284b57af72fde62f303016c6a2a11c31868600d601"
+  }
+}

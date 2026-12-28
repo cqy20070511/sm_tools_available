@@ -1,0 +1,36 @@
+{
+  "X": {
+    "$csv": "energy.csv",
+    "columns": [
+      "load_w",
+      "hours"
+    ],
+    "where": {
+      "split": "train"
+    }
+  },
+  "y": {
+    "$csv": "energy.csv",
+    "column": "consumed_wh",
+    "where": {
+      "split": "train"
+    }
+  },
+  "X_test": {
+    "$csv": "energy.csv",
+    "columns": [
+      "load_w",
+      "hours"
+    ],
+    "where": {
+      "split": "test"
+    }
+  },
+  "y_test": {
+    "$csv": "energy.csv",
+    "column": "consumed_wh",
+    "where": {
+      "split": "test"
+    }
+  }
+}

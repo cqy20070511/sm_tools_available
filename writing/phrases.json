@@ -1,0 +1,242 @@
+[
+  {
+    "id": "en-01",
+    "group": "摘要",
+    "before": "Our team built a comprehensive and effective model for second-hand boats.",
+    "after": "We tested the pricing model on sailboat variants it had never seen. Its mean absolute error was USD 50,294 per listing.",
+    "reason": "开头直接交代外推对象、评价指标与单位。判断是否足够准确还需结合经纪人的容忍范围。",
+    "source": "methods/studies/2023Y/results.json"
+  },
+  {
+    "id": "en-02",
+    "group": "摘要",
+    "before": "The proposed framework successfully captures the essence of momentum.",
+    "after": "Across 15 held-out matches, adding recent form reduced the mean Brier score from 0.219112 to 0.218705. The paired interval for the change included zero.",
+    "reason": "同时报告改善量和证据强度。预测增益很小，摘要不应扩写成已经证实心理势头。",
+    "source": "methods/studies/2024C/results.json"
+  },
+  {
+    "id": "en-03",
+    "group": "摘要",
+    "before": "Our novel approach accurately recovers the hidden votes.",
+    "after": "For the contestant eliminated in season 5, week 9, any fan share from 0% to 25.21% could explain the result under the assumed rule.",
+    "reason": "逆问题先说明能识别到什么程度。下界和上界描述一组可能值，没有给真实票数赋予概率。",
+    "source": "methods/studies/2026C/results.json"
+  },
+  {
+    "id": "en-04",
+    "group": "假设",
+    "before": "For simplicity, we make some reasonable assumptions.",
+    "after": "We treated the judge and audience shares as equally weighted in seasons 3–27 and allowed ties at the elimination threshold.",
+    "reason": "指出适用赛季、合并规则和并列处理。若改变这些条件，必须重新计算边界。",
+    "source": "methods/studies/2026C/README.md"
+  },
+  {
+    "id": "en-05",
+    "group": "假设",
+    "before": "We assume that every country participates in the Games.",
+    "after": "We assigned zero medals to an eligible label when it was absent from an edition’s medal table. This convention combines nonparticipation with participation without a medal.",
+    "reason": "把无法从数据中分离的两种情况明确写出。这里对奖牌数量作编码，没有假设全部参赛。",
+    "source": "methods/studies/2025C/README.md"
+  },
+  {
+    "id": "en-06",
+    "group": "假设",
+    "before": "All samples are independent, which ensures the validity of our results.",
+    "after": "We resampled whole matches to keep points from the same match together. Returning players may still link outcomes across rounds.",
+    "reason": "说明独立性近似发生在哪一层，以及剩余相关性来自哪里。避免把重抽样方法当成独立性的证明。",
+    "source": "methods/studies/2024C/README.md"
+  },
+  {
+    "id": "en-07",
+    "group": "方法",
+    "before": "A regression analysis was conducted to obtain the corresponding results.",
+    "after": "We fitted ridge regression to log asking prices using length, age, hull type, make and region. We also allowed age and log length to have different slopes for the two hull types.",
+    "reason": "给出目标尺度、核心变量和交互。正文公式中还需列年龄平方项及惩罚强度，方便复算。",
+    "source": "methods/studies/2023Y/run.py"
+  },
+  {
+    "id": "en-08",
+    "group": "方法",
+    "before": "First of all, the historical data were fully utilized.",
+    "after": "For each edition, we weighted the three preceding medal counts by 0.50, 0.30 and 0.20, starting with the most recent Games.",
+    "reason": "直接交代时间方向和权重顺序。读者可以用任意一行数据手算，加权依据可另写为待检验的假设。",
+    "source": "methods/studies/2025C/run.py"
+  },
+  {
+    "id": "en-09",
+    "group": "方法",
+    "before": "An advanced algorithm was employed to calculate the votes.",
+    "after": "We minimized and maximized the eliminated contestant’s share subject to two requirements. Shares had to sum to one, and the eliminated contestant could not outrank a survivor on the combined score.",
+    "reason": "用优化动作和约束解释算法实际做了什么。公式再补上每个份额非负的条件。",
+    "source": "methods/studies/2026C/run.py"
+  },
+  {
+    "id": "en-10",
+    "group": "数据",
+    "before": "After careful cleaning, we obtained high-quality data.",
+    "after": "The workbook contained 3,491 listings. Normalizing names and whitespace raised the number of duplicate rows from 72 to 82.",
+    "reason": "用可核对的计数代替质量评价。缺少唯一船只编号时，重复行不一定代表同一条广告。",
+    "source": "methods/studies/2023Y/results.json"
+  },
+  {
+    "id": "en-11",
+    "group": "数据",
+    "before": "The whole data set was randomly divided into training and test sets.",
+    "after": "We trained on earlier rounds and evaluated rounds 4–7 in sequence. The held-out matches contained 3,496 points.",
+    "reason": "写清哪些记录在预测时可见。按历史轮次向前推，比逐分随机拆分更贴近实战预测。",
+    "source": "methods/studies/2024C/README.md"
+  },
+  {
+    "id": "en-12",
+    "group": "数据",
+    "before": "We removed irrelevant records and outliers.",
+    "after": "Of 248 scored weeks, we excluded 50 with no recorded elimination, 24 with multiple eliminations and 13 with an active contestant marked as withdrawn. That left 161 weeks.",
+    "reason": "按互斥原因列清每类排除数量，读者可以直接核对总数。还要交代赛季区间和回顾性筛选。",
+    "source": "methods/studies/2026C/README.md"
+  },
+  {
+    "id": "en-13",
+    "group": "图表",
+    "before": "As can be clearly seen from the figure, the results are very good.",
+    "after": "The left panel gives each boat variant equal weight. On that basis, ridge regression reduced mean absolute error from USD 156,234 for the hull-type median to USD 65,425.",
+    "reason": "先交代图中权重，再挑与结论有关的一组比较。这样不会把船型等权和挂牌等权的误差混读。",
+    "source": "methods/studies/2023Y/results.json"
+  },
+  {
+    "id": "en-14",
+    "group": "图表",
+    "before": "Figure 1 shows a fluctuating trend in the predictions.",
+    "after": "The two lines cross several times. The three-edition forecast had a higher total-medal error in 2012 and 2016, then a lower error in 2020 and 2024.",
+    "reason": "让读者看到方法优劣在哪些届次发生变化。图中比较的是误差，不能把曲线说成实际奖牌数。",
+    "source": "methods/studies/2025C/backtest.csv"
+  },
+  {
+    "id": "en-15",
+    "group": "图表",
+    "before": "The dots represent the true voting percentages for each contestant.",
+    "after": "Each line spans the feasible fan shares for one contestant. The dots mark a single allocation that satisfies all constraints at once.",
+    "reason": "区分单人边界与联合可行方案。图注要说明点的生成方式，避免暗示观测到了真实票数。",
+    "source": "methods/studies/2026C/README.md"
+  },
+  {
+    "id": "en-16",
+    "group": "结果",
+    "before": "There was a significant improvement in prediction accuracy.",
+    "after": "Across five editions, the mean error in total medals fell from 2.900 to 2.872 medals per eligible delegation.",
+    "reason": "写清比较对象、评价范围和误差单位。没有显著性检验时避免使用 statistically significant。",
+    "source": "methods/studies/2025C/results.json"
+  },
+  {
+    "id": "en-17",
+    "group": "结果",
+    "before": "The model performs well regardless of the market.",
+    "after": "When we withheld one market at a time, listing-level MAE ranged from USD 61,611 in Europe to USD 68,205 in the United States.",
+    "reason": "给出按市场外推的误差上下界。不同市场的船型重叠率仍需在正文讨论。",
+    "source": "methods/studies/2023Y/results.json"
+  },
+  {
+    "id": "en-18",
+    "group": "结果",
+    "before": "Winning streaks were obviously caused by momentum.",
+    "after": "The same player won adjacent points 53.54% of the time on average across matches. The corresponding mean under the conditional shuffle was 54.29%.",
+    "reason": "把相邻两分的统计事实与心理解释分开。检验保留发球位置与各条件下的得分总量。",
+    "source": "methods/studies/2024C/results.json"
+  },
+  {
+    "id": "en-19",
+    "group": "验证",
+    "before": "Cross-validation proves that the proposed model is robust.",
+    "after": "We assigned every listing for a given variant to the same fold. The resulting test measured how well the model priced unfamiliar variants.",
+    "reason": "说明防止泄漏的分组键，以及该实验能支持哪种外推。另一个市场仍需独立验证。",
+    "source": "methods/studies/2023Y/run.py"
+  },
+  {
+    "id": "en-20",
+    "group": "验证",
+    "before": "Sensitivity analysis demonstrated outstanding stability.",
+    "after": "Changing the smoothing span from 6 to 24 points shifted the mean Brier difference from −0.000309 to −0.000643. Both estimates favored the added feature.",
+    "reason": "说明扰动范围、原始数值与方向。方向一致不代表效果量完全不变，也不能据此认定统计显著。",
+    "source": "methods/studies/2024C/results.json"
+  },
+  {
+    "id": "en-21",
+    "group": "验证",
+    "before": "The software gave the correct answer.",
+    "after": "We checked the elimination bounds in all 161 weeks by solving a separate one-dimensional equation for the upper endpoint. Each result agreed with the linear program to within 0.0000001.",
+    "reason": "用独立推导说明核验对象、覆盖范围和误差容许值。数值一致与真实世界预测准确是两项不同主张。",
+    "source": "methods/studies/2026C/run.py"
+  },
+  {
+    "id": "en-22",
+    "group": "不确定性",
+    "before": "The confidence level of our tennis model is 95%.",
+    "after": "The 95% paired bootstrap interval for the match-level Brier difference ran from −0.001177 to +0.000275. It includes both a small gain and a small loss.",
+    "reason": "置信区间修饰的是指定估计量。注明差值方向、配对单位与是否跨零。",
+    "source": "methods/studies/2024C/results.json"
+  },
+  {
+    "id": "en-23",
+    "group": "不确定性",
+    "before": "The interval estimates guarantee reliable predictions for all boats.",
+    "after": "The bands covered every listing for 91.74% of held-out catamaran variants. Their median width was USD 526,272 per listing.",
+    "reason": "同时报告覆盖率和宽度。整组覆盖与单条覆盖不是同一指标，区间过宽也可能难以指导报价。",
+    "source": "methods/studies/2023Y/results.json"
+  },
+  {
+    "id": "en-24",
+    "group": "不确定性",
+    "before": "The prediction interval applies equally well to all countries.",
+    "after": "In 2024 the empirical total-medal bands covered 95.45% of eligible labels. Coverage fell to 88.46% among labels forecast to win at least ten medals.",
+    "reason": "总体覆盖与高预测量组的覆盖应分别报告。基于历史误差的经验范围不提供跨届保证。",
+    "source": "methods/studies/2025C/results.json"
+  },
+  {
+    "id": "en-25",
+    "group": "局限",
+    "before": "Due to limited time, our model still needs improvement.",
+    "after": "The eligibility rule omitted ten medal-winning labels in 2024. Together they accounted for thirteen medals outside our evaluation.",
+    "reason": "指出边界如何改变误差分母。遗漏标签可能来自队名变化，尚不能直接解读为首次获奖。",
+    "source": "methods/studies/2025C/results.json"
+  },
+  {
+    "id": "en-26",
+    "group": "局限",
+    "before": "Our model can be applied to any country or region.",
+    "after": "The workbook contains no Hong Kong listings. Estimating a local premium would require comparable boats listed there over the same period.",
+    "reason": "把外推边界与需要新增的数据配对。不同时间、装备、船况仍可能使价格不可比。",
+    "source": "methods/studies/2023Y/README.md"
+  },
+  {
+    "id": "en-27",
+    "group": "局限",
+    "before": "Although there are some limitations, the model is still excellent.",
+    "after": "Multiplying every vote count by the same positive constant leaves the shares unchanged. The elimination record therefore cannot identify the total vote count.",
+    "reason": "用一个可验证的数学不变性解释为什么信息不足。它比笼统承认存在不足更有说服力。",
+    "source": "methods/studies/2026C/README.md"
+  },
+  {
+    "id": "en-28",
+    "group": "建议",
+    "before": "We suggest that relevant departments should take effective measures.",
+    "after": "Before quoting a Hong Kong price, the broker should match local listings by hull type, make, variant and build year, then check equipment and condition.",
+    "reason": "建议要有执行主体、时间、操作和复核点。把香港市场的资料缺口落实为采样任务。",
+    "source": "methods/studies/2023Y/README.md"
+  },
+  {
+    "id": "en-29",
+    "group": "建议",
+    "before": "Coaches should pay more attention to momentum.",
+    "after": "A coach could use the running score to flag passages for video review. The small change in prediction error gives little basis for changing tactics on that signal alone.",
+    "reason": "把证据强度与行动成本匹配。视频回看是一项低成本建议，尚未检验它是否改进胜率。",
+    "source": "methods/studies/2024C/README.md"
+  },
+  {
+    "id": "en-30",
+    "group": "建议",
+    "before": "In conclusion, we recommend a more scientific prediction system.",
+    "after": "Before forecasting first medals, reconcile delegation names across editions and identify entrants with prior appearances but no medals. Evaluate this group separately.",
+    "reason": "用可执行的数据核对和评估任务收尾。新标签、历史首次获牌和新参赛者需要区分。",
+    "source": "methods/studies/2025C/README.md"
+  }
+]

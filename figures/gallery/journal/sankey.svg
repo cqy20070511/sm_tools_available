@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="500.87952pt" height="324.47952pt" viewBox="0 0 500.87952 324.47952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324.47952 
+L 500.87952 324.47952 
+L 500.87952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 129.53988 41.388054 
+C 230.822044 41.388054 270.057476 41.388054 371.33964 41.388054 
+L 371.33964 80.292687 
+C 270.057476 80.292687 230.822044 80.292687 129.53988 80.292687 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #126587; opacity: 0.43; stroke: #126587; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 129.53988 80.292687 
+C 230.822044 80.292687 270.057476 98.803763 371.33964 98.803763 
+L 371.33964 124.740185 
+C 270.057476 124.740185 230.822044 106.229109 129.53988 106.229109 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #126587; opacity: 0.43; stroke: #126587; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 129.53988 106.229109 
+C 230.822044 106.229109 270.057476 165.94563 371.33964 165.94563 
+L 371.33964 175.671788 
+C 270.057476 175.671788 230.822044 115.955268 129.53988 115.955268 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #126587; opacity: 0.43; stroke: #126587; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 129.53988 143.721881 
+C 230.822044 143.721881 270.057476 124.740185 371.33964 124.740185 
+L 371.33964 147.434554 
+C 270.057476 147.434554 230.822044 166.416251 129.53988 166.416251 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #bc501b; opacity: 0.43; stroke: #bc501b; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 129.53988 166.416251 
+C 230.822044 166.416251 270.057476 175.671788 371.33964 175.671788 
+L 371.33964 208.092316 
+C 270.057476 208.092316 230.822044 198.836778 129.53988 198.836778 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #bc501b; opacity: 0.43; stroke: #bc501b; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 129.53988 198.836778 
+C 230.822044 198.836778 270.057476 239.571603 371.33964 239.571603 
+L 371.33964 249.297761 
+C 270.057476 249.297761 230.822044 208.562937 129.53988 208.562937 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #bc501b; opacity: 0.43; stroke: #bc501b; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 129.53988 236.32955 
+C 230.822044 236.32955 270.057476 208.092316 371.33964 208.092316 
+L 371.33964 221.060527 
+C 270.057476 221.060527 230.822044 249.297761 129.53988 249.297761 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #007f72; opacity: 0.43; stroke: #007f72; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 129.53988 249.297761 
+C 230.822044 249.297761 270.057476 249.297761 371.33964 249.297761 
+L 371.33964 288.202395 
+C 270.057476 288.202395 230.822044 288.202395 129.53988 288.202395 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #007f72; opacity: 0.43; stroke: #007f72; stroke-width: 0.28; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(84.841116 76.287848)">Hub A</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(94.419366 87.391926)">230</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(84.823647 173.758596)">Hub B</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(94.419366 184.862675)">200</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(84.718834 259.88216)">Hub C</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(94.419366 270.986238)">160</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 58.456558)">North</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 69.560636)">120</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 120.602987)">West</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 131.839424)">150</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 191.119266)">Central</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 202.223344)">170</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 261.503186)">South</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; fill: #182b38" transform="translate(390.044904 272.607264)">150</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 120.415361 115.955268 
+L 129.53988 115.955268 
+L 129.53988 41.388054 
+L 120.415361 41.388054 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #126587"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 120.415361 208.562937 
+L 129.53988 208.562937 
+L 129.53988 143.721881 
+L 120.415361 143.721881 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #bc501b"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 120.415361 288.202395 
+L 129.53988 288.202395 
+L 129.53988 236.32955 
+L 120.415361 236.32955 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #007f72"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 371.33964 80.292687 
+L 380.464159 80.292687 
+L 380.464159 41.388054 
+L 371.33964 41.388054 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #546875"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 371.33964 147.434554 
+L 380.464159 147.434554 
+L 380.464159 98.803763 
+L 371.33964 98.803763 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #546875"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 371.33964 221.060527 
+L 380.464159 221.060527 
+L 380.464159 165.94563 
+L 371.33964 165.94563 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #546875"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 371.33964 288.202395 
+L 380.464159 288.202395 
+L 380.464159 239.571603 
+L 371.33964 239.571603 
+z
+" clip-path="url(#p5cb4b31c5b)" style="fill: #546875"/>
+   </g>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; text-anchor: start; fill: #182b38" x="11.02536" y="20.802656" transform="rotate(-0 11.02536 20.802656)">How parcels move from hubs to districts</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 8.1px; font-family: 'DejaVu Sans', 'Microsoft YaHei'; text-anchor: start; fill: #546875" x="11.02536" y="312.809614" transform="rotate(-0 11.02536 312.809614)">Simulated parcel counts for one shift • Band width is proportional to volume</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5cb4b31c5b">
+   <rect x="8.64" y="31.51548" width="483.59952" height="267.79356"/>
+  </clipPath>
+ </defs>
+</svg>

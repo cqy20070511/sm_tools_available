@@ -1,0 +1,53 @@
+{
+  "file": "illustrative-energy.csv",
+  "sha256": "65a39f58e18ca521d8c76cbf4a7f63cd87b458c77aa08a03758867525149f19b",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 303,
+  "mapping": {
+    "x": "hour",
+    "y": "energy",
+    "group": "load"
+  },
+  "columns": [
+    "hour",
+    "energy",
+    "load"
+  ],
+  "ranges": {
+    "x": [
+      0.0,
+      8.820534369378707
+    ],
+    "y": [
+      2.0,
+      24.0
+    ]
+  },
+  "chart": "line",
+  "style": "engineering",
+  "title": "",
+  "xlabel": "Time (h)",
+  "ylabel": "Remaining energy (Wh)",
+  "note": "Illustrative model output under constant loads",
+  "dpi": 300,
+  "source_type": "provided CSV",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "c85926aa463f8641b1bc2d194a0e984b5acba4c23c263072ceab726fef11058d",
+    "svg": "00fbc5fc05503b77c84b8846178b8034397e62c113f0dbbb2fa38487bf184ba4",
+    "pdf": "9437d067902ac4b587d891b6d0f74f016d45986c4a9c3f10574a78c03f6e5d9b"
+  }
+}

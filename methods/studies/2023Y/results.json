@@ -1,0 +1,265 @@
+{
+  "sources": [
+    {
+      "path": "corpus/raw/2023_2023_MCM_Problem_Y_Boats.xlsx",
+      "sha256": "4467e6a9b0cc430f051ec207b32df6490395bb2bcc601f10731042b3828ef2e1"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "seed": 2027,
+  "audit": {
+    "rows": 3491,
+    "raw_duplicate_rows": 72,
+    "missing_state": 3,
+    "normalized_duplicates": 82,
+    "rows_by_hull": {
+      "monohull": 2346,
+      "catamaran": 1145
+    },
+    "variants_by_hull": {
+      "catamaran": 109,
+      "monohull": 462
+    },
+    "variants": 571,
+    "singleton_variants": 222
+  },
+  "variant_holdout": {
+    "median": {
+      "listing_mae_usd": 108223.6049842452,
+      "variant_macro_mae_usd": 156234.46995130504,
+      "median_ape_pct": 29.629719972680263
+    },
+    "geometry": {
+      "listing_mae_usd": 69651.76078047292,
+      "variant_macro_mae_usd": 115239.02900370816,
+      "median_ape_pct": 18.42706824434454
+    },
+    "ridge": {
+      "listing_mae_usd": 50294.40544173775,
+      "variant_macro_mae_usd": 65425.033328497695,
+      "median_ape_pct": 14.126998139010494
+    },
+    "forest": {
+      "listing_mae_usd": 75221.3520718386,
+      "variant_macro_mae_usd": 102609.80880270433,
+      "median_ape_pct": 18.91839296402606
+    }
+  },
+  "deduplicated_ridge": {
+    "listing_mae_usd": 50035.1202351955,
+    "variant_macro_mae_usd": 65456.7279865682,
+    "median_ape_pct": 14.265766883659786
+  },
+  "market_holdout": {
+    "caribbean": {
+      "n": 480,
+      "seen_variant_fraction": 0.8729166666666667,
+      "listing_mae_usd": 62323.15940884962,
+      "variant_macro_mae_usd": 55415.287407799835,
+      "median_ape_pct": 16.255933618945157,
+      "median_baseline": {
+        "listing_mae_usd": 113303.75,
+        "variant_macro_mae_usd": 115824.92677174156,
+        "median_ape_pct": 29.360860885512185
+      },
+      "unseen_variant_n": 61,
+      "unseen_variant": {
+        "listing_mae_usd": 71027.90642308793,
+        "variant_macro_mae_usd": 66266.19097501125,
+        "median_ape_pct": 18.53266440797504
+      }
+    },
+    "europe": {
+      "n": 2518,
+      "seen_variant_fraction": 0.6457505957108817,
+      "listing_mae_usd": 61610.5095459287,
+      "variant_macro_mae_usd": 84420.63209170803,
+      "median_ape_pct": 17.119424316914976,
+      "median_baseline": {
+        "listing_mae_usd": 105816.61596505163,
+        "variant_macro_mae_usd": 150976.41936753909,
+        "median_ape_pct": 28.561631778030904
+      },
+      "unseen_variant_n": 892,
+      "unseen_variant": {
+        "listing_mae_usd": 82427.56176307255,
+        "variant_macro_mae_usd": 99638.00998793394,
+        "median_ape_pct": 23.924121289890437
+      }
+    },
+    "usa": {
+      "n": 493,
+      "seen_variant_fraction": 0.6957403651115619,
+      "listing_mae_usd": 68204.51944196207,
+      "variant_macro_mae_usd": 82203.563672773,
+      "median_ape_pct": 19.559396942736484,
+      "median_baseline": {
+        "listing_mae_usd": 120152.89452332657,
+        "variant_macro_mae_usd": 150853.17675992064,
+        "median_ape_pct": 30.24962962962963
+      },
+      "unseen_variant_n": 150,
+      "unseen_variant": {
+        "listing_mae_usd": 78620.74677106692,
+        "variant_macro_mae_usd": 100182.06794553081,
+        "median_ape_pct": 15.987781849330297
+      }
+    }
+  },
+  "interval_calibration": {
+    "target": 0.9,
+    "hulls": {
+      "catamaran": {
+        "all_listings_covered_variant_rate": 0.9174311926605505,
+        "listing_coverage": 0.9903930131004367,
+        "median_width_usd": 526271.7866277157
+      },
+      "monohull": {
+        "all_listings_covered_variant_rate": 0.9177489177489178,
+        "listing_coverage": 0.9803921568627451,
+        "median_width_usd": 233413.45658830839
+      }
+    },
+    "folds": [
+      {
+        "test_fold": 0,
+        "hull": "monohull",
+        "calibration_variants": 92,
+        "order_statistic": 84,
+        "multiplicative_factor": 1.7426671681637507
+      },
+      {
+        "test_fold": 0,
+        "hull": "catamaran",
+        "calibration_variants": 22,
+        "order_statistic": 21,
+        "multiplicative_factor": 1.6335317721683853
+      },
+      {
+        "test_fold": 1,
+        "hull": "monohull",
+        "calibration_variants": 92,
+        "order_statistic": 84,
+        "multiplicative_factor": 1.794522404858645
+      },
+      {
+        "test_fold": 1,
+        "hull": "catamaran",
+        "calibration_variants": 22,
+        "order_statistic": 21,
+        "multiplicative_factor": 1.9604771039600417
+      },
+      {
+        "test_fold": 2,
+        "hull": "monohull",
+        "calibration_variants": 92,
+        "order_statistic": 84,
+        "multiplicative_factor": 1.8602582398613594
+      },
+      {
+        "test_fold": 2,
+        "hull": "catamaran",
+        "calibration_variants": 22,
+        "order_statistic": 21,
+        "multiplicative_factor": 2.9863064285827003
+      },
+      {
+        "test_fold": 3,
+        "hull": "monohull",
+        "calibration_variants": 93,
+        "order_statistic": 85,
+        "multiplicative_factor": 1.6647361786765433
+      },
+      {
+        "test_fold": 3,
+        "hull": "catamaran",
+        "calibration_variants": 21,
+        "order_statistic": 20,
+        "multiplicative_factor": 1.6104007352168201
+      },
+      {
+        "test_fold": 4,
+        "hull": "monohull",
+        "calibration_variants": 93,
+        "order_statistic": 85,
+        "multiplicative_factor": 1.709284225392179
+      },
+      {
+        "test_fold": 4,
+        "hull": "catamaran",
+        "calibration_variants": 22,
+        "order_statistic": 21,
+        "multiplicative_factor": 1.965762180393505
+      }
+    ]
+  },
+  "matched_comparisons": [
+    {
+      "hull": "monohull",
+      "relative_to_europe": "usa",
+      "matched_cells": 111,
+      "matched_variants": 65,
+      "positive": 54,
+      "negative": 11,
+      "median_log_ratio_as_pct": 26.12040470513427,
+      "percentile_ci95_pct": [
+        17.95793954659153,
+        33.761594069203795
+      ],
+      "sign_test_p": 6.027539034309403e-08,
+      "sign_test_holm_p": 2.411015613723761e-07
+    },
+    {
+      "hull": "monohull",
+      "relative_to_europe": "caribbean",
+      "matched_cells": 76,
+      "matched_variants": 48,
+      "positive": 28,
+      "negative": 20,
+      "median_log_ratio_as_pct": 3.0018443681273035,
+      "percentile_ci95_pct": [
+        -4.37888161160277,
+        9.935867134441812
+      ],
+      "sign_test_p": 0.31232680747326935,
+      "sign_test_holm_p": 0.6246536149465387
+    },
+    {
+      "hull": "catamaran",
+      "relative_to_europe": "usa",
+      "matched_cells": 31,
+      "matched_variants": 20,
+      "positive": 11,
+      "negative": 9,
+      "median_log_ratio_as_pct": 8.28739337535001,
+      "percentile_ci95_pct": [
+        -7.968749803826966,
+        15.144060071466875
+      ],
+      "sign_test_p": 0.8238029479980469,
+      "sign_test_holm_p": 0.8238029479980469
+    },
+    {
+      "hull": "catamaran",
+      "relative_to_europe": "caribbean",
+      "matched_cells": 66,
+      "matched_variants": 30,
+      "positive": 9,
+      "negative": 21,
+      "median_log_ratio_as_pct": -5.619467069789938,
+      "percentile_ci95_pct": [
+        -12.04522949465926,
+        -0.8997340273529466
+      ],
+      "sign_test_p": 0.042773945257067694,
+      "sign_test_holm_p": 0.1283218357712031
+    }
+  ]
+}

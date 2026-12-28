@@ -1,0 +1,45 @@
+{
+  "file": "heatmap.csv",
+  "sha256": "6152ab4589135bee490878d47c6d3693bf5b50453245a07991ad6b8505600e3a",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 35,
+  "mapping": {
+    "x": "year",
+    "y": "continent",
+    "z": "median"
+  },
+  "columns": [
+    "continent",
+    "year",
+    "median"
+  ],
+  "ranges": {
+    "z": [
+      38.833,
+      80.7195
+    ]
+  },
+  "chart": "heatmap",
+  "style": "engineering",
+  "title": "Median life expectancy by year and continent",
+  "xlabel": "Year",
+  "ylabel": "",
+  "note": "Unweighted country medians in years • Selected dates • Gapminder",
+  "dpi": 240,
+  "source_type": "历史数据统计",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "scale": "sequential",
+  "missing_cells": 0,
+  "artifacts": {
+    "png": "1805acd3954b0ea8c695a5d217b31378e42ca4ef7ecd5c23a02c4fb25bc036ca",
+    "svg": "ea42d3b7759ef07638eec1bc36f6ee4f15aa10e3d40d36164b5e000d92dd75d0",
+    "pdf": "ca3ad34fdd6e6ef1a06460305bce5f2595b43bd3b02b18c871e584e7b5a1471f"
+  }
+}

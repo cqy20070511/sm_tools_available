@@ -1,0 +1,64 @@
+{
+  "file": "hist.csv",
+  "sha256": "abc706060166f488ff05a129df47c8623ea0d140f2c37793d401ff72e0793ce6",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "y": "change"
+  },
+  "columns": [
+    "country",
+    "change"
+  ],
+  "ranges": {
+    "y": [
+      -4.964,
+      38.062
+    ]
+  },
+  "chart": "hist",
+  "style": "night",
+  "title": "Changes in life expectancy from 1952 to 2007",
+  "xlabel": "Change in life expectancy (years)",
+  "ylabel": "Number of countries",
+  "note": "2007 value minus 1952 value • 142 matched countries • Gapminder",
+  "dpi": 155,
+  "source_type": "历史数据统计",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "histogram": {
+    "edges": [
+      -4.964,
+      -0.18333333333333446,
+      4.5973333333333315,
+      9.377999999999998,
+      14.158666666666663,
+      18.93933333333333,
+      23.72,
+      28.50066666666666,
+      33.28133333333333,
+      38.062
+    ],
+    "counts": [
+      2,
+      4,
+      12,
+      36,
+      21,
+      29,
+      23,
+      13,
+      2
+    ],
+    "rule": "Sturges"
+  },
+  "artifacts": {
+    "png": "b00a02ef8e8c9dafec39bbc94a027c17029e91e8234d8af998cfda42e6fbff2c"
+  }
+}

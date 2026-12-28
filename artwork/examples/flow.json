@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "kind": "flow",
+  "style": "ocean",
+  "title": "从原始观测到稳健预测",
+  "subtitle": "",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "观测数据",
+      "detail": "统一时区与量纲",
+      "icon": "auto"
+    },
+    {
+      "id": "n2",
+      "label": "质量控制",
+      "detail": "仅用训练期估计缺失值",
+      "icon": "auto"
+    },
+    {
+      "id": "n3",
+      "label": "模型拟合",
+      "detail": "季节基线与候选模型",
+      "icon": "auto"
+    },
+    {
+      "id": "n4",
+      "label": "滚动验证",
+      "detail": "按时间划分测试窗口",
+      "icon": "auto"
+    },
+    {
+      "id": "n5",
+      "label": "区间预测",
+      "detail": "汇报覆盖率与区间宽度",
+      "icon": "auto"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n2",
+      "label": ""
+    },
+    {
+      "source": "n2",
+      "target": "n3",
+      "label": ""
+    },
+    {
+      "source": "n3",
+      "target": "n4",
+      "label": ""
+    },
+    {
+      "source": "n4",
+      "target": "n5",
+      "label": ""
+    }
+  ]
+}

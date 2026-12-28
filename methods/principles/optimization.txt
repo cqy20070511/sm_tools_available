@@ -1,0 +1,459 @@
+@simulated_annealing
+? 为什么有时要接受更差的解，温度又控制什么？
+> 设一项决策只能逐步修改。即使所有小改动都会让成本上升，稍远处仍可能有更好的方案。只肯下降的搜索会停在这里。模拟退火允许搜索暂时走上坡路，把“愿意多付多少代价”交给一个逐渐下降的参数控制。同时另存一路上见过的最好可行方案，防止最后一次尝试把它覆盖。
+: 以最小化为例，$x\in\mathbb R^d$ 是一组决策，$f(x)$ 是代价。$g_i(x)\le0$ 与 $h_j(x)=0$ 表示约束，$\ell,u$ 给出逐分量边界。$k$ 表示温度层，$T_k>0$ 与搜索所用的代价同量纲。求最大收益时可将收益取负。
+# 先明确比较哪一种代价
+从可行解出发且能始终保持可行时，直接比较 $f$。若允许短暂越界，可先把每条约束的违反量除以相应尺度 $s_i,r_j>0$，用正罚系数 $\lambda$ 换成代价。
+= \begin{aligned} [a]_+&=\max\{a,0\}\\ V(x)&=\sum_i([g_i(x)]_+/s_i)^2+\sum_j(h_j(x)/r_j)^2\\ E(x)&=f(x)+\lambda V(x) \end{aligned}
+不等式只惩罚越过上限的部分，等式两个方向的偏离都应计入。罚项改变了搜索中的偏好，有限惩罚仍可能留下不可行解。最终评比要回到原约束和原目标。
+# 使候选解从当前解附近产生
+为连续变量选各自的扰动尺度 $\delta_j$。可以先提出一个对称的随机步，越界就拒绝该步并保留原位置。
+= y_j=x_j+\delta_j z_j,\qquad z_j\sim U[-1,1]
+另一种常见做法是把 $y_j$ 截断到 $\max\{\ell_j,\min(u_j,y_j)\}$。截断只管上下界，还可能使边界处的提议不再对称。排列问题则可交换两个位置。邻域必须允许通过有限次修改到达关心的方案。
+# 由相对权重得到接受概率
+在固定温度下，给低代价解较大的相对权重。两解权重相除，未知的归一化常数恰好消掉。下面采用对称提议。
+= \pi_T(x)\propto e^{-E(x)/T},\qquad \frac{\pi_T(y)}{\pi_T(x)}=e^{-(E(y)-E(x))/T}
+= \Delta=E(y)-E(x),\qquad A(x,y)=\min\{1,e^{-\Delta/T}\}
+若 $\Delta\le0$，直接移到 $y$。否则独立抽取 $U\sim U(0,1)$，只有 $U<A$ 才移动。相同的上坡代价在高温时容易通过，在低温时很难通过。若提议不对称且要求维持上述分布，权重比还须乘反向与正向提议概率之比。
+# 用代价差设定温度，逐层收紧搜索
+先试探若干邻居，取有代表性的正代价差 $d_+$。希望起初以概率 $p_0\in(0,1)$ 接受这种上升，把 $e^{-d_+/T_0}=p_0$ 反解即可。
+= T_0=-\frac{d_+}{\log p_0},\qquad T_{k+1}=\alpha T_k,\quad 0<\alpha<1
+每层做约定次数的提议和接受，再降温。每遇到更好的可行解就单独更新记录。达到温度下限或评价预算时返回这份记录。若改了目标单位或惩罚尺度，应重新标定温度。
+! 固定函数评价预算，用多个随机种子比较最好可行目标的分布，并检查每层上坡接受率。起步几乎全拒绝可能是温度偏低或步幅太大。常用的几何降温在有限次搜索中不保证全局最优。
++ 我们用模拟退火搜索决策向量 $x$。在对称邻域中按代价差 $\Delta=E(y)-E(x)$ 比较候选方案与当前方案，以 $\min\{1,\exp(-\Delta/T_k)\}$ 的概率接受移动。每层完成规定次数的试探后按 $T_{k+1}=\alpha T_k$ 降温，并以原目标值最小的可行方案作为搜索结果。
+~ We applied simulated annealing to the decision vector $x$. For a symmetric proposal, we accepted a move with probability $\min\{1,\exp(-\Delta/T_k)\}$, where $\Delta$ is the change in search cost. We reduced the temperature geometrically after each batch of proposals and retained the feasible solution with the lowest original objective value.
+% 怎样定义邻域，越界或违反其他约束时怎样处理？ | 初温、降温系数、每层步数和停止条件各是什么？ | 各次独立运行得到的可行目标值和评价次数能否提供？
+
+@ga
+? 如何让一群候选解在保留差异的同时逐代改进？
+> 遗传算法把求解过程看成反复产生、筛选和重组方案。一次只改一个方案，很难同时利用分散在不同位置的优点。保留一群方案后，可以让代价低的方案有更多机会提供部分决策，再由随机变异补入种群中已经消失的取值。关键在于重组后的决策是否仍有实际含义。
+: 以 $\min_{x\in\Omega} f(x)$ 为例。把 $d$ 个决策按固定顺序组成染色体 $x$。第 $t$ 代种群 $P_t=(x^{(1)},\ldots,x^{(N)})$ 有 $N$ 个个体，允许重复。下面给出一种实数编码、按名次选择、算术交叉的完整做法。
+# 让每条染色体都能还原为一项决策
+连续变量可从各自允许区间独立抽样。随后检查变量之间的联动限制。若 $g_j(x)\le0$ 是资源上限，可用标准化超额衡量违反程度。
+= x_k=\ell_k+U_k(u_k-\ell_k),\qquad U_k\sim U(0,1)
+= V(x)=\sum_j\frac{\max\{0,g_j(x)\}}{s_j},\qquad s_j>0
+将可行个体排在前面，按 $f$ 从小到大排序。不可行个体再按 $V$ 从小到大排。这样即使目标为负或量纲不同，也能明确判断谁更有资格留下。
+# 把优先顺序变成被选中的机会
+令 $r_i$ 为个体名次，最优的名次为一。给它分配线性递减的权重，平局可取平均名次。用全部权重的和作分母，得到有放回抽取亲本的概率。
+= p_i=\frac{N+1-r_i}{\sum_{j=1}^N(N+1-r_j)}=\frac{2(N+1-r_i)}{N(N+1)}
+排名靠后者仍有机会留下有用的局部取值。若总是复制当前第一名，后续交叉将很快失去差异可供组合。
+# 交叉传递已有信息，变异产生新的取值
+按 $p_i$ 抽得亲本 $a,b$ 后，以概率 $p_c$ 交叉，否则直接复制亲本。交叉时在两者连线上生成子代。再对各分量以概率 $p_m$ 加入随机扰动。
+= y=\gamma a+(1-\gamma)b,\qquad \gamma\sim U(0,1)
+= z_k=\operatorname{clip}(y_k+B_k\sigma_k Z_k,\ell_k,u_k)
+这里 $B_k$ 是成功概率为 $p_m$ 的伯努利变量，$Z_k$ 为标准正态变量，$\sigma_k$ 控制变异幅度。截断只保证区间合法，仍须修复或重新评价联动约束。排列编码不能直接取平均，应选择保持排列的交叉和交换变异。
+# 决定谁进入下一代
+取排名最高的 $e$ 个精英直接保留，生成并评价 $N-e$ 个子代 $C_t$。用保留重复个体的合并操作组成下一代。
+= P_{t+1}=\operatorname{Elite}_e(P_t)\uplus C_t,\qquad |C_t|=N-e
+在确定性评价下，只要保留至少一个最好的可行个体，该代最好可行值就不会恶化。但群体平均值仍可能波动。达到评价预算或连续多代改进过小后，解码并复核最好的可行个体。
+! 同时查看最好值、群体中位数、可行率和不同个体数。若多样性很早消失，曲线变平可能只是近亲重复。对照同预算随机搜索和可精确求解的小规模实例，报告多次运行的分散程度。
++ 我们将决策变量编码为实数向量，按可行性和目标值确定个体名次，并据此抽取亲本。算术交叉组合亲本的决策，逐分量随机变异扩大搜索范围。每代保留精英个体并重新检查子代约束，最终按原目标函数比较历代可行解。
+~ We encoded each candidate as a real-valued decision vector and sampled parents according to their ranks, giving feasible candidates priority. Arithmetic crossover combined parental decisions, and coordinatewise mutation introduced new values. We retained elite individuals, rechecked the constraints for each offspring, and ranked feasible solutions by the original objective.
+% 每个基因对应什么，怎样解码和修复不可行方案？ | 实际选择、交叉、变异和精英保留规则分别是什么？ | 种群大小、评价次数、独立重复结果和多样性记录能否提供？
+@lp
+? 线性的目标与限制，为什么可以沿边界找最优解？
+> 当每多选一单位活动，收益和资源占用都按固定比例增加，不同活动的贡献可以直接相加，便可用线性规划表示取舍。先由约束圈出全部允许的决策，再沿提高收益的方向移动等收益面。它最后接触到的点或整个面给出最优解。以下用单纯形法解释这种移动怎样落实为矩阵运算。
+: $x_j\ge0$ 是第 $j$ 项活动的连续水平，$j=1,\ldots,n$。$a_{ij}$ 为每单位活动占用的第 $i$ 种资源，$b_i$ 是可用量，$i=1,\ldots,m$。$c_j$ 为单位净收益。$A=(a_{ij})$，$b,c,x$ 均为列向量。
+# 把每种限制写成一行
+逐项相加得到总收益和资源使用量。每行都在自己的物理单位下比较，只有目标中的贡献必须能合并成同一个指标。
+= \max_x\ c^\top x,\qquad Ax\le b,\quad x\ge0
+两点都可行时，连线上各点仍满足每个线性限制，收益也是两端收益的加权平均。故线段内部无法严格胜过两个端点。对这里的非负变量模型，只要存在有限最优值，就可以找到一个最优顶点，最优点也可能有无穷多个。
+# 用一组基变量表示当前顶点
+引入松弛量 $s=b-Ax$ 表示剩余资源。把原变量和松弛量合写成 $z$，对应的目标系数为 $d$。
+= M=[A\ I],\quad z=\binom{x}{s},\quad d=\binom{c}{0},\qquad Mz=b
+从 $M$ 选出 $m$ 个线性无关列组成基矩阵 $B$，其余列记为 $N$。把非基变量暂时置零，解 $Bz_B=b$。若 $z_B\ge0$ 即得到一个可行顶点。$b\ge0$ 时可直接以松弛列起步，否则需要先寻找可行基。
+# 判断增加哪个变量可以提高收益
+让非基列 $M_j$ 对应的变量从零增加 $\theta$。为保持等式成立，基变量必须沿相反方向调整。代入目标便得到每增加一单位带来的净收益，即检验数。
+= z_B(\theta)=B^{-1}b-\theta B^{-1}M_j,\qquad \bar d_j=d_j-d_B^\top B^{-1}M_j
+选取 $\bar d_j>0$ 的列入基。记 $v=B^{-1}M_j$，只有 $v_i>0$ 的分量会下降。最先碰到零的基变量决定可走的最大步长。
+= \theta_{\max}=\min_{i:v_i>0}\frac{(B^{-1}b)_i}{v_i}
+将对应列换出并重复。若正检验数对应的方向没有任何分量限制步长，收益无上界。退化顶点可能出现零步长，可用固定的防循环选列规则。
+# 用另一个界确认何时已经足够好
+当所有非基检验数都不为正时，取资源价格向量 $\pi=B^{-\top}d_B$。松弛列与原列的检验数分别给出 $\pi\ge0$ 和 $A^\top\pi\ge c$。
+= c^\top x\le\pi^\top Ax\le\pi^\top b=d_B^\top B^{-1}b
+当前基解恰好达到所有可行收益共有的上界，因而最优。若最优基在小幅扰动下保持可行，$\pi_i$ 给出放宽第 $i$ 项资源一单位的局部边际价值。
+! 报告原约束残差、求解状态、目标值与对偶界。投产门槛、固定启动成本或不可分割数量会破坏连续线性假设。影子价格只在相应有效范围内解释，整数量不能简单四舍五入。
++ 以连续决策向量 $x$ 表示各项活动水平。根据单位贡献 $c$ 和单位资源消耗矩阵 $A$，在 $Ax\le b$、$x\ge0$ 下最大化 $c^\top x$。我们以各项松弛量核查资源限制，并将可行目标值与对偶上界比较以判定最优性。
+~ We represented activity levels by a nonnegative continuous vector $x$ and maximized $c^\top x$ subject to $Ax\le b$. Each row of $A$ records the use of one resource per unit of activity. We checked resource slacks and compared the feasible objective value with the dual upper bound to assess optimality.
+% 哪些量允许连续取值，贡献和消耗的单位如何统一？ | 能否给出约束矩阵、右端项和变量边界？ | 求解状态、松弛量、对偶界和允许变动范围分别是什么？
+
+@milp
+? 连续数量和必须整选的决策怎样放进同一个模型？
+> 有些数量可以细分，有些决定本身只有选与不选。若允许一个开关只打开一小部分，求得的成本可能低于任何真实可执行的方案。混合整数线性规划保留这些离散要求，同时利用暂时放松要求得到的乐观界，排除大量不值得继续尝试的组合。
+: 设 $x\in\mathbb R_+^n$ 表示连续数量，$y\in\mathbb Z_+^p$ 表示计数或取值受限的开关，$c,d$ 是相应单位成本。$A,B$ 把两类变量映到同一组限制，$b$ 为右端项。以下统一以最小化成本为例。
+# 把决策逻辑变成线性约束
+两组变量通过公共资源或条件限制相互影响。若第 $j$ 项只有启用后才允许分配数量，就将相应的 $y_j$ 限为二元变量。
+= \min_{x,y}\ c^\top x+d^\top y,\qquad Ax+By\le b
+= L_j y_j\le x_j\le U_j y_j,\qquad y_j\in\{0,1\}
+关闭时上下界同为零，开启时恢复实际允许区间。目标中的 $d_jy_j$ 只在开启时计入固定成本。$U_j$ 应由容量或其他约束推出，过大的常数会使后面的界过于宽松。
+# 用连续松弛得到可证明的下界
+在某个搜索节点 $v$，已有一部分取值范围被收紧。记其整数可行域为 $F_v$，把整数要求去掉、保留全部上下界后得到 $R_v$。目标记为 $F(x,y)$。
+= F_v\subseteq R_v,\qquad L_v=\min_{R_v}F(x,y)\le\min_{F_v}F(x,y)
+扩大选择范围后最小成本只会降低或不变。因此松弛解即使带有分数，也能告诉我们这个节点最多能把成本降到哪里。若松弛问题无可行解，该节点可以直接排除。
+# 沿分数变量分枝，保留所有整数可能
+若松弛最优解中某个整数变量取了非整数值 $y_j^*$，把这个节点分为两个互斥子问题。
+= y_j\le \lfloor y_j^*\rfloor \qquad\text{或}\qquad y_j\ge\lceil y_j^*\rceil
+所有整数都属于其中一边，当前分数解却被两边排除。对子节点分别重解松弛。若松弛最优解已满足整数要求，就用它更新最好可行成本 $U$ 并结束该节点。若 $L_v\ge U$，即使继续细分也不能改进现有结果。
+# 用全局界说明还可能改善多少
+对尚待搜索的节点集合 $\mathcal A$，将其下界与当前最好成本一起取最小值。已有可行解且各界有限时，可以报告如下差距。
+= L=\min\big(\{U\}\cup\{L_v:v\in\mathcal A\}\big),\qquad L\le F^*\le U
+= G_{\rm abs}=U-L,\qquad G_{\rm rel}=\frac{U-L}{|U|}\quad(U\ne0)
+当搜索完毕，上下界重合。因时间限制停止时仍能给出保守的改进空间。若 $U$ 接近零，绝对差距更易解释。实际软件的相对差距分母定义需要核对。
+! 逐项检查整数性、开关联动和原始资源约束。时间耗尽且没有找到可行解，不能据此判断模型无解。写明终止原因、最好可行值、全局界与容差，避免把限时可行方案写成精确最优。
++ 我们以连续变量 $x$ 表示分配量，以整数变量 $y$ 表示不可分割的决策。联动约束限定启用状态下的可用范围。求解时利用节点线性松弛构造成本下界，以当前最好可行解提供上界，并用两界之差衡量尚未排除的改进空间。
+~ We formulated a mixed-integer linear program with continuous allocation variables $x$ and discrete decisions $y$. Linking constraints restricted allocations to the admissible range of each active option. Node relaxations supplied lower bounds on cost, while the best feasible solution supplied an upper bound. We used their global gap to quantify the remaining uncertainty in optimality.
+% 哪些变量是整数或二元变量，联动上界怎样得到？ | 求解器、运行时限、可行性和整数容差怎么设？ | 能否给出最好可行解、全局界、差距口径和终止原因？
+
+@lagrange
+? 有约束时，最优点的梯度为什么可以不为零？
+> 在内部极小点，沿任何方向的一阶变化都不能为负，因此梯度必须消失。有约束时，有些下降方向会立刻走出允许区域。此时应检查仍能走的方向。拉格朗日乘子把目标的变化与各条边界的阻挡作用联系起来，加入不等式后便得到 KKT 条件。
+: 设 $x\in\mathbb R^n$，目标及约束函数连续可微。最小化 $f(x)$，满足 $h_j(x)=0$ 和 $g_i(x)\le0$。等式乘子为 $\nu_j$，不等式乘子为 $\lambda_i$。以下必要性讨论假定候选点满足约束资格条件，例如等式与活跃不等式的梯度线性无关。
+# 等式限制了允许移动的切线方向
+沿可行曲线 $x(t)$ 求导，因为 $h_j(x(t))$ 始终为零，在候选点 $x^*$ 处的切向量 $d$ 必须使每条等式的一阶变化为零。
+= \nabla h_j(x^*)^\top d=0,\qquad \nabla f(x^*)^\top d=0
+第二式针对只有等式约束的局部极值点。切线两个方向都可尝试，若目标一阶变化不为零，总有一侧更小。因此目标梯度落在约束法向量张成的空间里。
+= \nabla f(x^*)+\sum_j\nu_j\nabla h_j(x^*)=0
+等式法向量可以取任一朝向，所以 $\nu_j$ 没有符号限制。
+# 不等式只有碰到边界时才会阻挡下降
+当 $g_i(x^*)<0$ 时，足够小的移动不会违反该条限制，它的乘子应为零。当 $g_i(x^*)=0$ 时，$\nabla g_i$ 指向违反上限的一侧，只允许非负倍数来抵消目标梯度。
+= \lambda_i\ge0,\qquad \lambda_i g_i(x^*)=0
+这叫互补松弛。乘子严格为正意味着碰到了边界。反过来，恰好取等的约束也可能没有边际价值。
+# 联立求候选点
+将目标和约束按乘子加权合成拉格朗日函数。求导时先将乘子视为常数，再同时检查原始约束与乘子条件。
+= \mathcal L(x,\lambda,\nu)=f(x)+\sum_i\lambda_i g_i(x)+\sum_j\nu_j h_j(x)
+= \begin{aligned}\nabla_x\mathcal L&=0,\quad h_j(x)=0,\quad g_i(x)\le0\\ \lambda_i&\ge0,\quad\lambda_i g_i(x)=0\end{aligned}
+小规模问题可假定一组不等式取等，把其余乘子置零，再解驻点与等式方程。剔除违反原约束或乘子符号的解。若 $f,g_i$ 凸且 $h_j$ 仿射，满足整组条件就能保证全局最优。非凸时还须比较候选值、考察可行方向的曲率。
+# 把乘子还原为约束的边际价值
+若 $g_i(x)=a_i(x)-b_i$，记最优值为 $v(b)$。在最优解随右端项平稳变化、最优值可微的局部范围内，最优拉格朗日函数对 $b_i$ 的偏导给出灵敏度。
+= \frac{\partial v}{\partial b_i}=-\lambda_i^*,\qquad v(b+\Delta b)\approx v(b)-(\lambda^*)^\top\Delta b
+放宽上限使最小成本下降，负号来自把右端项移到左边的写法。乘子的单位是目标单位除以该项资源单位。
+! 复核等式残差、最大正违反量、驻点残差与互补乘积。边界退化时乘子可能不唯一，约束资格条件失效时甚至可能找不到乘子。对资源上限作小幅扰动并重算，才能判断局部边际解释是否合适。
++ 我们将不等式统一写为 $g_i(x)\le0$，并构造拉格朗日函数 $\mathcal L$。通过驻点条件、原始可行性、乘子非负性和互补松弛确定候选解。对于写作 $a_i(x)\le b_i$ 的限制，在最优值可微的局部范围内，以 $-\lambda_i^*$ 解释最小目标值对上限的敏感度。
+~ We expressed each inequality as $g_i(x)\le0$ and formed the Lagrangian. We identified candidate solutions by imposing stationarity, primal feasibility, dual feasibility and complementary slackness. For a bound of the form $a_i(x)\le b_i$, we interpreted $-\lambda_i^*$ as the local derivative of the minimum value with respect to $b_i$ wherever that derivative exists.
+% 目标方向和各个约束的符号约定是什么？ | 哪些约束取等，乘子和四组条件的残差是多少？ | 凸性或局部最优的依据是什么，是否做过右端项扰动复核？
+@nonlinear
+? 当每一步的收益都在变，怎样确定方向和步长？
+> 如果单位投入的效果取决于当前水平，或两个决策相乘才会产生作用，目标或约束就可能带有曲率。把整个问题当作直线处理容易越界。序列二次规划在当前位置附近用二次函数近似目标变化，用切平面近似约束，算出值得试探的方向，再回到原问题检验。
+: 令 $x\in\mathbb R^n$，最小化光滑函数 $f(x)$，满足 $g(x)\le0$、$h(x)=0$。$J_g,J_h$ 的各行是对应约束的梯度转置。$x_k$ 是当前点，$p$ 是待求的改变量。下文用带罚函数线搜索的 SQP 说明一种具体求法。
+# 把函数变化拆成斜率和曲率
+对可微目标，沿 $p$ 的一阶变化为 $\nabla f^\top p$。若只保留这一项，模型可能建议一直朝下降方向走。二阶项能体现继续走下去何时会开始变得不划算。
+= f(x_k+p)\approx f(x_k)+\nabla f(x_k)^\top p+\tfrac12p^\top\nabla^2 f(x_k)p
+约束本身也可能弯曲。考虑拉格朗日函数 $\mathcal L=f+\lambda^\top g+\nu^\top h$ 的曲率，用 $B_k$ 近似它对 $x$ 的海森矩阵。可用梯度差更新近似并作正定修正，使局部子问题更稳定。
+# 在局部近似中求方向
+删掉与 $p$ 无关的常数项，把约束在 $x_k$ 处作一阶展开。记 $g_k=g(x_k)$，其他下标同理。
+= \begin{aligned}\min_p\quad &\nabla f_k^\top p+\tfrac12 p^\top B_k p\\ \text{s.t.}\quad &g_k+J_{g,k}p\le0,\qquad h_k+J_{h,k}p=0\end{aligned}
+解这个二次规划得到 $p_k$ 和局部乘子估计。若线性化限制互相冲突，应引入受罚的松弛量或先恢复可行性，不能立即断定原问题无解。
+# 用原函数决定实际走多远
+切平面只在附近可靠。为权衡降低目标和恢复可行性，将违反量按统一尺度处理后纳入评价函数，$\rho>0$ 为罚系数。
+= \Phi_\rho(x)=f(x)+\rho\big(\|[g(x)]_+\|_1+\|h(x)\|_1\big)
+从整步开始，若实际下降不足，就按比例 $\eta\in(0,1)$ 缩短步长。可取第一个满足充分下降条件的 $\alpha=\eta^m$，其中 $m$ 从零递增，$c\in(0,1)$。
+= \Phi_\rho(x_k+\alpha p_k)\le\Phi_\rho(x_k)+c\alpha\,\Phi_\rho'(x_k;p_k)
+右端用方向导数衡量预期下降。若该导数非负，先重新检查罚系数和方向，再考虑缩短步长。
+# 回到原约束判断是否可以停止
+按接受步长更新 $x_{k+1}=x_k+\alpha p_k$，重新计算梯度和曲率。用以下量同时检查可行性和一阶最优性，$\odot$ 表示逐项相乘。
+= \begin{aligned}r_p&=\max\{\|[g]_+\|_\infty,\|h\|_\infty\}\\ r_d&=\max\{\|\nabla_x\mathcal L\|_\infty,\|[-\lambda]_+\|_\infty,\|\lambda\odot g\|_\infty\}\end{aligned}
+若只观察目标值变化，很小的步长也会造成“已经收敛”的假象。应在原问题上同时检查两组残差及退出状态。
+! 用不同的合法初值重复优化，并统一变量尺度。对非凸模型，小残差通常只能支持一阶驻点的结论。若函数含断点、分段开关或噪声，需重新评估可微假设和导数计算。
++ 我们采用序列二次规划求解光滑约束优化问题。每轮用拉格朗日函数的曲率近似构造二次子问题，并对约束作一阶展开。根据原目标与约束违反量的联合变化确定步长，在原模型上检查可行性与一阶最优性残差。
+~ We used sequential quadratic programming for the smooth constrained problem. At each iteration we approximated the curvature of the Lagrangian and linearized the constraints. A line search balanced the original objective against constraint violations. We assessed termination using feasibility and first-order optimality residuals evaluated on the original model.
+% 哪些项引入非线性，导数如何计算？ | 实际求解器是否用 SQP，初值、尺度和容差怎么选？ | 各起点的可行性残差、最优性残差和最终目标值是否一致？
+
+@multiobjective
+? 当目标彼此冲突，怎样找出值得选择的折中方案？
+> 多个目标常常对应不同单位和不同利益。若一项方案在所有目标上都不差，且至少一项更好，就可以排除被它压过的方案。剩下的点之间才真正需要权衡。帕累托分析先找出这种无法同时改善的边界，再把取舍留给可以说明理由的偏好。
+: 设 $x\in\Omega$ 为满足硬约束的决策，$F(x)=(f_1(x),\ldots,f_m(x))$ 为目标向量。统一采用越小越好的方向，收益型目标可取相反数。必须达到的最低标准放入 $\Omega$，防止其他目标的改善抵消硬性要求。
+# 用逐项目标比较定义有效性
+记 $a\prec b$ 表示决策 $a$ 支配 $b$。这个关系只要求同一目标在方案间口径一致，不需要把不同单位直接相加。
+= a\prec b\iff\big[\forall j,\ f_j(a)\le f_j(b)\big]\ \land\ \big[\exists j,\ f_j(a)<f_j(b)\big]
+= P=\{x\in\Omega:\nexists\,y\in\Omega,\ y\prec x\}
+$P$ 是决策空间中的有效解集，其在目标空间中的像 $F(P)$ 才是前沿。不同决策可能落在同一个目标点上。有限样本中互不支配，只能说明它们在这批候选中有效。
+# 用有依据的尺度表示偏好
+选固定参考下限 $a_j$ 与上限 $b_j>a_j$，把各目标改写为相对差距。下限可以取单独优化该目标得到的最好值，上限可取有实际含义的容忍位置。
+= z_j(x)=\frac{f_j(x)-a_j}{b_j-a_j},\qquad \min_{x\in\Omega}\sum_{j=1}^m w_j z_j(x)
+当 $w_j>0$ 且权重和为一时，这个问题的全局最优解必然有效。否则支配它的点会有更低的加权和，产生矛盾。改变尺度也会改变隐含偏好，因此必须同时报告权重和尺度。
+# 让次要目标改作上限，逐步扫描前沿
+加权和相当于让一个平面从外部接触目标集合。若边界向内凹，某些有效点没有对应的支撑平面。可把第一个目标作为主目标，把其他目标的容忍上限记为 $\epsilon_j$。
+= \min_{x\in\Omega} f_1(x),\qquad f_j(x)\le\epsilon_j,\quad j=2,\ldots,m
+在有意义的区间内改变上限并重复求解。主目标并列时先保持其最优值，再最小化其余目标的正权和，去掉被支配的并列解。记录无解区间和每次求解的精度。
+# 把前沿翻译为取舍代价
+对双目标前沿，按第一项目标递增排列相邻的两项决策 $a,b$。若 $b$ 的第二项目标改善，单位改善要求在第一项上牺牲多少可直接求得。
+= R_{ab}=\frac{f_1(b)-f_1(a)}{f_2(a)-f_2(b)},\qquad f_2(a)>f_2(b)
+用原单位解释这个比值。若每多改善一点就需要付出明显更大的代价，可以把斜率变化大的区域作为讨论对象。最终选择还需有预算、偏好或最低要求作为依据。
+! 在原尺度上复算全部目标和硬约束并再次检查支配关系。加密上限网格，观察前沿空白和推荐点是否稳定。有限网格、启发式求解和单一权重都不足以证明找全前沿。
++ 我们将各目标统一为最小化方向，采用 $\epsilon$ 约束法求取折中方案。以 $f_1$ 为主目标，通过改变其余目标的允许上限生成候选解。剔除受支配方案后，在原始单位下比较相邻有效方案的边际取舍，并依据可接受的限制选择决策。
+~ We expressed all objectives in minimization form and used the $\epsilon$-constraint method. We minimized $f_1$ while varying bounds on the remaining objectives. After removing dominated candidates, we compared trade-offs between adjacent solutions in the original units and used the admissible bounds to guide the final choice.
+% 目标各自的方向、单位和不可放宽的限制是什么？ | 如何取权重或上限，怎样处理并列和无解情况？ | 能否提供未归一化的目标表、对应决策和最终选择依据？
+
+@robust
+? 在无法给出可靠概率时，怎样保护最坏情形下的表现？
+> 若决策必须先作出，实际需求或成本随后才揭晓，每种情况分别求最优通常会得到互不兼容的决定。有限情景鲁棒优化把同一个决策放进所有考虑的情景检验，要求它在每种情况下都能执行，再压低其中最大的损失。它适合更在意损失上限且缺少可靠情景概率的问题。
+: 令 $\mathcal S$ 为给定的有限情景集合，$x\in X$ 为事前决策。情景 $s$ 下成本为 $f_s(x)$，限制为 $g_s(x)\le0$，不受情景影响的变量范围写在 $X$ 中。所有成本必须对应同一单位和时间范围。
+# 区分先决定的量和事后才能看到的量
+对每个情景分别列出可行域，再求交集。这样同一 $x$ 同时接受所有限制的检查。
+= X_s=\{x\in X:g_s(x)\le0\},\qquad X_R=\bigcap_{s\in\mathcal S}X_s
+若交集为空，应指出哪些限制互相冲突。若确实允许事后调整，可为各情景引入独立的补救决策 $y_s$，但不能让事前决策偷偷随未知情景变化。
+# 用共同的损失上限消去最大值
+给定 $x$，所有情景成本中最大的那个决定保护水平。引入辅助变量 $t$，让每个情景成本都不超过它。
+= \min_{x\in X_R}\max_{s\in\mathcal S} f_s(x)=\min_{x\in X_R,\,t}\{t:f_s(x)\le t,\ \forall s\}
+对固定的 $x$，再把 $t$ 往下压就会碰到至少一项成本，因此最小可行的 $t$ 恰好等于最大成本。若情景成本和约束均为线性，这种写法仍能交给线性或混合整数线性求解器。
+# 用少数情景起步并寻找最有力的反例
+情景少时可一次加入全部限制。情景多时先取子集 $\mathcal S_k$ 求得 $(x_k,t_k)$，再把当前方案代回所有未纳入的情景。
+= v_s=\max_i g_{s,i}(x_k),\qquad e_s=f_s(x_k)-t_k
+先找有无 $v_s>0$ 的不可行情景，再找 $e_s>0$ 的成本超限情景。把造成违反的情景加入并重解。若各限制单位不同，筛选最大违反项之前先统一尺度。每次至少新增一个情景，有限集合最终可以查完。
+# 分清最坏成本和相对于事后最优的损失
+若某些情景天生成本极高，总成本上限可能只由这些情景决定。若真正担心的是“当时若已知道情景，原本可以少付多少”，应考虑另一种目标。
+= b_s=\min_{x\in X_s} f_s(x),\qquad \min_{x\in X_R}\max_s\big(f_s(x)-b_s\big)
+$b_s$ 允许事先知道情景，只作比较基准。第二式是最小化最大遗憾值。两种问题所保护的对象不同，不能把各自算出的最优值直接相比。
+! 将鲁棒方案与基准方案放到同一张情景表中，分别列成本、违反量和最坏情景。用未参与优化的压力情景检查脆弱点。保护范围限于选定集合，不自动代表某个置信水平或所有可能事件。
++ 我们对所有给定情景施加共同的决策向量 $x$，并要求其逐情景满足资源约束。引入成本上界 $t$，在 $f_s(x)\le t$ 对每个情景均成立的条件下最小化 $t$。由此可在相同情景集合上比较不同方案的最坏成本。
+~ We required a common decision vector $x$ to satisfy the constraints in every specified scenario. We introduced an upper bound $t$ on scenario costs and minimized it subject to $f_s(x)\le t$ for all scenarios. This formulation permits a direct comparison of worst-case costs over the same scenario set.
+% 情景如何构造，哪些不确定量会同时变化？ | 哪些决定必须事先固定，哪些可以事后调整？ | 各情景的成本、约束余量以及未参与求解的压力测试结果如何？
+@dynamic_programming
+? 为什么只记当前状态，就能比较一整串未来的决策？
+> 多阶段问题的困难在于今天的选择会改变明天还能做什么。如果两段不同的历史已经留下完全相同的条件，而且未来可选动作、转移规律和代价都相同，后半段就只需计算一次。动态规划把这部分尚未发生的最小总代价记成函数，用它比较眼前的行动。
+: 决策期为 $t=0,\ldots,T-1$。$s$ 是行动前的状态，$a\in A_t(s)$ 是可选动作，$c_t(s,a)$ 是本期成本。确定性转移记为 $F_t(s,a)$，$H(s)$ 是终点的结算成本。各期成本应能按同一口径相加。
+# 确定哪些信息必须存入状态
+从初态 $s_0$ 出发，一串动作通过转移生成状态序列。写出总目标，再检查每一项是否都能从对应时刻的状态与动作计算。
+= s_{t+1}=F_t(s_t,a_t),\qquad J=\sum_{t=0}^{T-1}c_t(s_t,a_t)+H(s_T)
+若以后还要遵守累计上限，就应将剩余额度作为状态分量。若调整代价取决于前一项动作，前一动作也要保留。反之，无法影响未来的历史细节可以删除。这一步决定了是否能够安全地合并子问题。
+# 先写最后一期，再拆出第一步
+定义 $V_t(s)$ 为从第 $t$ 期的状态 $s$ 出发，直到终点的最低剩余成本。终点不再行动，只需结算。硬性终点条件可对不合格的状态赋正无穷。
+= V_T(s)=H(s),\qquad V_t(s)=\min_{a\in A_t(s)}\big\{c_t(s,a)+V_{t+1}(F_t(s,a))\big\}
+任意可行方案都可以拆成当前动作和一段后续策略。若后续策略比对应状态的最优策略更贵，把它替换掉就能降低总代价。这一替换论证给出了贝尔曼递推成立的理由。
+# 随机结果要按信息出现的时点求期望
+若选完动作才看到随机结果，记 $p_t(s'|s,a)$ 为下一状态的条件概率。风险中性、即时成本已知时，把未来最小代价按该概率求平均。
+= V_t(s)=\min_{a\in A_t(s)}\left[c_t(s,a)+\sum_{s'}p_t(s'|s,a)V_{t+1}(s')\right]
+最小值放在期望外，因为同一动作必须应对所有可能结果。把动作选择移进求和会给决策者本来没有的预知能力。
+# 从后往前算值，从前往后恢复动作
+按 $T-1$ 到零的顺序填表。记 $Q_t(s,a)$ 为递推方括号中的总成本，每次保留达到最小值的一个动作。
+= \pi_t^*(s)\in\arg\min_{a\in A_t(s)}Q_t(s,a),\qquad a_t^*=\pi_t^*(s_t)
+从给定初态顺次执行并更新状态。确定性问题得到完整路径，随机问题得到一张状态到动作的策略表，需要用实现出来的状态选择动作。只有 $V_0(s_0)$ 无法还原全部安排。
+! 用短时域穷举核对递推值与恢复出的路径成本。检查不可达状态、无动作状态及终点约束。连续状态离散化后应逐步细化网格并比较策略，离散表上的最优性不能直接推广到连续空间。
++ 我们将影响后续可行性与成本的历史信息压缩为状态 $s_t$，以 $V_t(s_t)$ 表示剩余阶段的最低成本。由终端成本 $H$ 出发，按贝尔曼方程逆序计算各状态的价值并保存最优动作，再从初态正向恢复决策。
+~ We summarized the history relevant to future feasibility and cost in a state $s_t$. The value function $V_t(s_t)$ represents the minimum remaining cost. Starting from the terminal cost $H$, we evaluated the Bellman equations backward, stored the minimizing actions and recovered decisions forward from the initial state.
+% 状态里保留了哪些历史量，动作前能观察到什么？ | 转移、即时成本、终点条件和不可行状态怎么定义？ | 能否提供策略表、初态回放和网格或穷举对照？
+
+@simulation_optimization
+? 当一次模拟只能给出一个随机结果，怎样公平地筛选策略？
+> 真实目标往往是策略在多种可能环境中的平均表现，一次仿真只观察其中一条路径。若两个策略遇到的随机条件不同，眼前的优势可能全来自运气。仿真优化需要同时处理两件事，即在候选中寻找低成本方案，以及估计观察到的差距有多可靠。
+: 以有限候选集 $\mathcal X$ 为例，$x$ 为策略参数，$\xi$ 为一条完整的外部随机输入路径，$C(x,\xi)$ 为一次运行的总成本。设各重复路径独立同分布，成本具有有限方差。以下以最小化期望成本为目标。
+# 明确一次重复到底在测量什么
+将初始状态、观察期、预热期、终止规则和成本单位固定，使不同策略可比。真实期望通常不能直接积分，故先用 $R$ 条独立路径的平均值近似。
+= J(x)=\mathbb E_\xi[C(x,\xi)],\qquad \widehat J_R(x)=\frac1R\sum_{r=1}^R C(x,\xi_r)
+一条路径内相邻时刻通常相关。先汇总为一次运行的绩效，再跨独立重复估计精度。把一条长轨迹中的每个时刻都当作独立重复会低估不确定性。
+# 在相同外部条件下比较两项策略
+固定基准 $b$，让 $x$ 与 $b$ 面对相同的外部路径，按路径相减。
+= D_r=C(x,\xi_r)-C(b,\xi_r),\qquad \bar D=R^{-1}\sum_r D_r
+= \operatorname{Var}(D_r)=\operatorname{Var}(C_x)+\operatorname{Var}(C_b)-2\operatorname{Cov}(C_x,C_b)
+若两项策略在困难环境下都会变差，正协方差会使差值更稳定。应按事件来源对齐随机量，仅设置同一初始种子未必能确保两次运行经历相同的外部事件。
+# 控制筛选预算并留出独立确认数据
+先为每项可行策略分配相同次数的重复。对差距仍小于模拟噪声的候选增加成对重复，并记录整个搜索消耗。最终在相同的一批筛选路径上确定入选者。
+= \hat x\in\arg\min_{x\in\mathcal X_{\rm kept}}\widehat J_R(x)
+从许多带噪声的均值里挑最小值，很容易同时挑中一次向下的随机波动。选定 $\hat x$ 后冻结参数，换一批未参与筛选的路径，与预先指定的基准重新比较。
+# 把观察到的差异和估计精度一同交付
+在独立确认阶段用 $M$ 个成对差值重新计算 $\bar D$ 及样本方差。独立正态差值下可用双侧 $t$ 区间，样本充分大时也可作近似。
+= s_D^2=\frac{\sum_{r=1}^M(D_r-\bar D)^2}{M-1},\qquad \bar D\ \pm\ t_{1-\alpha/2,M-1}\frac{s_D}{\sqrt M}
+差值定义为候选减基准，负值表示节约。若区间仍跨过零，当前精度不足以确定方向。还应比较差异与实际值得改变策略的最低收益。
+! 先用已知边界情形检查仿真是否合理。若在确认集上反复改策略，独立验证便失效。约束违反概率和尾部风险需单独统计，低平均成本不能保证极端情形可接受。
++ 我们用独立重复的平均成本近似目标期望，并在共同随机输入下比较候选策略。筛选完成后固定所选参数，在独立路径上重新计算候选与基准的成对成本差。以差值均值及其置信区间描述改进方向和模拟误差。
+~ We approximated expected cost by averaging independent replications and compared candidate policies under common random inputs. After screening, we fixed the selected policy and evaluated it against a prespecified baseline on fresh paths. We quantified the difference using the mean paired cost difference and its confidence interval.
+% 一次运行的输入分布、预热长度和绩效口径是什么？ | 各候选怎样共享外部随机路径，评价预算怎样分配？ | 确认集是否独立，能否提供每次配对差值及风险指标？
+
+@shortest_path
+? 路线数量极多，为什么只需反复比较到各点的已知代价？
+> 当一条路线的总代价可以沿边相加，而且从某点继续走的选择与到达它的历史无关，绕道到达同一点的更贵前缀就没有保留价值。最短路径算法利用这一点压缩信息。这里用限制边数的递推推导 Bellman–Ford，它还可以识别让最小成本失去意义的负环。
+: $G=(V,E)$ 为有向图，$n=|V|$，$s$ 是起点，$w_{uv}$ 是从 $u$ 到 $v$ 的边代价，允许负值。不可通行的边应删除。路径 $P$ 的成本记作 $c(P)$，不可达用 $+\infty$ 表示。
+# 先说明一条路线的成本如何累积
+若一条路经由 $u$ 的最后一条边到达 $v$，把这条边剥离，前面就是到 $u$ 的一段路线。
+= c(P)=\sum_{(i,j)\in P}w_{ij},\qquad c(P_{s\to v})=c(P_{s\to u})+w_{uv}
+如果存在更便宜的前缀，替换它就能降低整条路的成本。这一性质要求替换后仍允许走原来的后续路线。若转向限制或资源余量会影响选择，应扩充节点状态。
+# 按允许使用的边数逐层扩大范围
+令 $D_k(v)$ 表示至多用 $k$ 条边从 $s$ 到 $v$ 的最低代价。零条边只能留在原地。增加一条边的机会后，可以沿用旧方案，也可以检查全部可能的最后一条边。
+= D_0(s)=0,\qquad D_0(v)=+\infty\quad(v\ne s)
+= D_k(v)=\min\left\{D_{k-1}(v),\ \min_{(u,v)\in E}\big[D_{k-1}(u)+w_{uv}\big]\right\}
+每次发现更便宜的代价就更新记录，这一比较叫作松弛。按上式计算时用两份数组保存新旧两层，保证本轮只扩展一条边。
+# 为什么通常只需扫描有限轮
+若从起点到终点的路线上没有可利用的负环，重复经过同一点会形成非负成本的环，删掉它不会变贵。因此总能找到一条不重复节点的最短路。
+= d(s,v)=D_{n-1}(v),\qquad \text{若 }D_n(v)<D_{n-1}(v)\text{，则需检查负环}
+每轮扫描全部边，常规复杂度为 $O(n|E|)$。若整轮没有改进即可提前停止。额外一轮仍被改进的节点及其下游受到可达负环影响，允许重复通行时成本可以不断降低。
+# 恢复路线并区分可达性
+在有限距离的节点之间只保留满足下式的边。从 $s$ 沿这些边搜索，记录首次到达的前驱，再从终点回溯。
+= d(s,u)+w_{uv}=d(s,v),\qquad \mathcal R_B=\{v:d(s,v)\text{ 有限且 }d(s,v)\le B\}
+这些边沿路相加时中间距离会抵消，剩下的就是终点距离。给定非负出行预算 $B$ 时，$\mathcal R_B$ 列出预算内可达的节点。未连接节点和受负环影响的节点应单列。
+! 复算路径各边之和、方向及禁止通行规则。浮点比较应带容差。若成本全部非负可用 Dijkstra 加速。若目标是总时间加换乘罚时，就要记录上一种通行方式，避免遗漏历史依赖。
++ 我们把可通行关系写成有向边，并以沿路边权之和衡量路径成本。以允许的最大边数为递推层次，比较保留原路径与从各前驱延伸一步的代价。经负环检查后，根据最短距离和预算条件确定可达集合。
+~ We modeled admissible movements as directed edges and defined path cost as the sum of edge weights. At each edge budget we compared the previous cost with the cost of extending each predecessor path by one edge. After checking for reachable negative cycles, we identified destinations within the specified cost budget.
+% 节点需要记录哪些状态，边权能否直接相加？ | 有无负边、负环或单向限制，具体用了哪种求解法？ | 路径清单、逐边成本和预算内可达集合能否复核？
+@dijkstra
+? 为什么当前距离最小的节点可以先确定下来？
+> 搜索最短路时，早早发现一条通往终点的路径，只说明有路可走。Dijkstra 算法不断比较所有还没确定的节点，每次选出暂定距离最小的一个。由于继续走的代价不会为负，任何尚未探索的绕行都不能让这个节点更早到达。由此可以逐个确定最短距离。
+: 设 $G=(V,E)$ 为有向图，起点为 $s$，每条可通行边 $(u,v)$ 的代价 $w_{uv}\ge0$，沿途可相加。记 $d(v)$ 为已发现路径的最小代价，$\delta(v)$ 为真实最短距离，$S$ 为已确定的节点集，$\pi(v)$ 记录前驱。
+# 从一条已知路径开始维护上界
+起点到自身可取空路径，其他点尚未找到可行路线，先设为无穷大。优先队列只放入起点和它的距离。
+= S=\varnothing,\quad d(s)=0,\quad d(v)=+\infty\ (v\ne s),\quad\pi(v)=\bot
+之后每个有限的 $d(v)$ 都来自一条实际发现的路线，所以始终有 $\delta(v)\le d(v)$。目标是判断这个上界何时无法再降低。
+# 证明最小的暂定距离已经准确
+从未确定节点中取 $d$ 最小且有限的 $u$。假设 $S$ 中的节点都已准确，并且它们的出边均已检查。考察一条通往 $u$ 的最短路，其上第一个尚未确定的节点为 $y$。
+= u\in\arg\min_{v\notin S}d(v),\qquad \delta(u)\le d(u)\le d(y)\le\delta(u)
+若 $y$ 是起点，它的距离为零。否则其前驱已在 $S$ 中，因此到 $y$ 的这段前缀已被考虑。后续边权非负，前缀不会比整条路径贵，所以最后一个不等号成立。两端相同就迫使 $d(u)=\delta(u)$，可放心将 $u$ 加入 $S$。
+# 用新确定的点改进相邻路线
+对每条由 $u$ 指向未确定节点 $v$ 的边，比较已有方案与经 $u$ 中转的方案。
+= \tilde d=d(u)+w_{uv},\qquad d_{\rm new}(v)=\min\{d(v),\tilde d\}
+只有严格改进时才令 $\pi(v)=u$ 并把新距离放入最小堆。若堆中保留了旧记录，弹出时跳过距离过期或已确定的项。严格更新还能避免等长零权环反复改写前驱。
+# 按所需结果选择停止位置
+只求终点 $t$ 时，等到 $t$ 被正式确定即可停止。求所有距离时继续到队列为空。若 $d(t)$ 有限，从 $t$ 依次回到前驱，把顺序翻转。
+= v_k=t,\quad v_{j-1}=\pi(v_j),\quad v_0=s,\qquad d(t)=\sum_{j=1}^k w_{v_{j-1},v_j}
+使用邻接表和可更新键值的二叉堆时，每个节点确定一次，每条边至多触发一次改进，总时间为 $O((|V|+|E|)\log |V|)$。不可达节点不应进入回溯。
+! 先检查负边。存在负边时“前缀不比整路贵”的论证会失效。若已求全图距离，可逐边核对 $d(v)\le d(u)+w_{uv}$，并确认选中路径的每条边取等。一份前驱记录只给出一条最短路。
++ 我们用非负边权描述各段通行代价，采用 Dijkstra 算法从源点逐步扩展。每次确定暂定距离最小的未处理节点，并用其出边更新相邻节点的距离与前驱。终点距离确定后，反向追踪前驱得到路线并核对总成本。
+~ We assigned nonnegative costs to directed edges and ran Dijkstra’s algorithm from the source. At each step we settled the vertex with the smallest tentative distance and relaxed its outgoing edges. Once the target was settled, we reconstructed the route from predecessor pointers and verified its total cost.
+% 边权的单位与方向是什么，是否存在负值？ | 如何处理并列、不可达和提前停止？ | 是否能提供距离表、前驱及逐段复算的路径成本？
+
+@flow
+? 供需都要满足时，怎样判断一份调运方案还能不能省钱？
+> 单独看每条边的费用，往往会把最便宜的通道过早用满。最小费用流既要保证每个节点的收支，又要服从通道容量。理解它的关键是允许撤回已经安排的流量。重新分配时在一处增加、另一处撤回，只要整体收支不变且总费用降低，就找到了改进方向。
+: $G=(V,E)$ 为有向网络。边 $(i,j)$ 的流量、容量和单位费用分别为 $x_{ij},u_{ij},c_{ij}$。节点 $i$ 的净供给 $b_i$ 以流出减流入为正，需求点取负，中转点取零。以下讨论线性费用、单一同质流及有限容量。
+# 将总费用和每处平衡同时写出
+每单位流量在边上付一次费用。将各节点的平衡式相加，内部流量会成对抵消，所以供需总和必须为零。
+= \begin{aligned}\min_x\quad &\sum_{(i,j)\in E}c_{ij}x_{ij}\\ \text{s.t.}\quad &\sum_{j:(i,j)\in E}x_{ij}-\sum_{j:(j,i)\in E}x_{ji}=b_i\\ &0\le x_{ij}\le u_{ij}\end{aligned}
+$\sum_i b_i=0$ 只保证总量匹配。要验证通道能否承载供需，可增加一个总源点接入各供给点、一个总汇点接收各需求点，分别按供给量和需求量设容量。若最大流送满全部供给，去掉附加边即得初始可行流。
+# 把可以增加和可以撤回的量都标出来
+对当前可行流 $x$，为每条原边建立两种调整方向，分别标出剩余容量 $r$ 与每调一单位产生的费用变化 $\tilde c$。
+= \begin{aligned}r_{ij}^{+}&=u_{ij}-x_{ij},&\quad \tilde c_{ij}^{+}&=c_{ij}\\r_{ji}^{-}&=x_{ij},&\quad \tilde c_{ji}^{-}&=-c_{ij}\end{aligned}
+只保留正剩余容量的调整边。反向边表示撤销原先已付费的流量，所以费用取负。若原网络本就同时存在双向边，应分别记录调整边的来源。
+# 沿负费用回路调整
+在这个剩余网络中寻找总费用为负的有向环 $C$。可以从连接所有点的临时源点运行负环检测。沿环调整同样多的流量，每个节点增加的流入和流出恰好抵消。
+= \Delta=\min_{e\in C}r_e,\qquad \Delta Z=\Delta\sum_{e\in C}\tilde c_e<0
+遇正向边就在原流量上加 $\Delta$，遇反向边就减 $\Delta$。环中最窄的调整边决定了这次最多能够移动多少。更新剩余网络，继续找负费用环。
+# 没有负环时为什么足够
+假如另有更便宜的可行流 $y$，把两份方案逐边相减。两者满足同样的净供给，差额在每个节点上的净流出均为零。
+= \sum_j(y_{ij}-x_{ij})-\sum_j(y_{ji}-x_{ji})=0
+正差额沿正向调整边走，负差额沿反向调整边走。这股平衡流可以拆成若干有向环。如果总费用下降，其中至少一个环的费用必为负。这与已无负环矛盾，从而得到最优性判据。
+! 输出逐边流量、剩余容量、节点平衡残差和费用分项。整数供需与容量下纯网络模型存在整数最优解。固定启用费用、多种货物共用容量等附加条件会改变结构，需另建约束。
++ 在满足节点净供给及边容量的条件下，我们最小化各边流量与单位费用乘积之和。以可行流为起点，利用剩余网络的正向边和反向边表示增加与撤回。沿负费用环调整流量，直至剩余网络中不存在可降低费用的环。
+~ We minimized total flow cost subject to node balances and arc capacities. Starting from a feasible flow, we represented possible increases and cancellations by forward and reverse residual arcs. We augmented along negative-cost cycles until no such cycle remained in the residual network.
+% 供需符号、容量区间和费用单位怎样定义？ | 初始可行流怎样获得，实际用了哪一种最小费用流求解法？ | 能否提供逐边流量、成本分解和最优性依据？
+
+@max_flow
+? 怎样同时给出能通过的最大流量和限制它的瓶颈？
+> 一条通道有余量，未必意味着还能从源点一直送到终点。最大流考虑全部路径的配合。每找到一条可以贯通的调整路线，就增加总流量。再也找不到时，可以从剩余的可达范围中读出一道容量上限。若已送达的量等于这道上限，便同时证明了可行与最优。
+: 有向图 $G=(V,E)$ 中的源点和汇点为 $s,t$。$u_{ij}\ge0$ 是边容量，$f_{ij}$ 是沿原边的非负流量，单位均为同一时间口径下的数量。内部节点不生产、不消耗，也不储存流量。$F$ 为源点的净流出量。
+# 写出流量守恒与目标
+最大化净送达量。对中间节点，允许流量分开再合并，但流入总量必须等于流出总量。
+= \begin{aligned}\max\quad F&=\sum_j f_{sj}-\sum_j f_{js}\\ \sum_j f_{ij}&=\sum_j f_{ji}\quad(i\ne s,t),\qquad 0\le f_{ij}\le u_{ij}\end{aligned}
+求和时只计算存在的边。对所有中间节点求和，内部各项抵消，所以源点的净流出正好等于汇点的净流入。没有最低流量要求时，零流就是可行起点。
+# 给已经使用的边保留反悔机会
+由每条原边建立两条调整边，一条表示尚可增加多少，另一条表示原来的流量最多能撤销多少。
+= r_{ij}^{+}=u_{ij}-f_{ij},\qquad r_{ji}^{-}=f_{ij}
+只沿剩余量大于零的边寻找从 $s$ 到 $t$ 的路。反向调整可以把原有流量改道，为后来的路线腾出容量。若只检查原边未用的部分，早期的路径选择可能错误地堵死后续搜索。
+# 每次沿一条路送入相同增量
+用广度优先搜索按边数找到一条增广路 $P$，这是 Edmonds–Karp 的选路规则。每通过一条边都必须承受同样大的增量，因此最大增量由最小剩余量决定。
+= \Delta=\min_{e\in P} r_e,\qquad F_{\rm new}=F+\Delta
+对经过的原边正向加、反向减 $\Delta$，然后重建剩余量。内部节点得到一次流入调整和一次流出调整，收支平衡不变。重复搜索直至无法到达 $t$。
+# 从剩余网络读出最小割
+设 $S$ 是最后从 $s$ 仍能到达的点集，$\bar S=V\setminus S$ 包含汇点。把 $S$ 内所有节点的收支式相加，集合内部的流量抵消。
+= F=\sum_{i\in S,j\in\bar S} f_{ij}-\sum_{i\in\bar S,j\in S}f_{ij}\le\sum_{i\in S,j\in\bar S}u_{ij}
+任何分隔源汇的割都给出一个上界。最后这个割上向外的边必已饱和，向内的边必为零流，否则仍有残余边可以越过边界。因此不等式取等，当前流最大，这个割最小。
+! 同时交付可行流与割容量，检查二者差距及各节点收支。最小割可能不唯一，单独扩建其中一条边未必提高总量。若有运输时间或跨期库存，应在时间维度上扩展网络。
++ 我们在容量与中间节点流量守恒约束下最大化源点净流出。每轮沿剩余网络中边数最少的增广路增加流量。搜索结束后，用源点可达集合构造割，并通过比较割容量与可行流值核验最优性。
+~ We maximized net outflow from the source subject to arc capacities and flow conservation at intermediate nodes. We augmented flow along a path with the fewest residual arcs at each iteration. At termination, we constructed a cut from the vertices still reachable from the source and compared its capacity with the feasible flow value.
+% 容量采用哪个时间单位，源汇和中转节点如何划定？ | 实际的增广规则和反向调整怎样实现？ | 能否提供可行流、终止时的可达集合和跨割边容量？
+@facility
+? 固定选址数量时，如何把选哪里和服务谁一起求解？
+> 一个位置是否值得保留，取决于其他地点能覆盖哪些需求。把单个地点按平均距离排序，可能让被选中的地点重复服务同一片需求。$p$ 中位模型把选址与分配放入同一次优化，使每处需求都计入总成本，并且只向真正开放的地点分配。
+: $I$ 是需求点集，$J$ 是候选地点集。$w_i\ge0$ 表示同一时期的需求量，$d_{ij}$ 是从需求点 $i$ 接受地点 $j$ 服务的单位代价。规定开放 $p$ 处。$y_j$ 表示地点是否启用，$x_{ij}$ 表示需求点是否分给它，两者都取二元值。
+# 从需求贡献写出比较标准
+先计算所有可达配对的实际代价。若出行方向有影响，应按真实服务方向计算。不可达配对直接禁止分配。每处需求的单位代价乘以需求量，再跨需求点合计。
+= \min_{x,y}\ Z=\sum_{i\in I}\sum_{j\in J} w_i d_{ij}x_{ij}
+若 $d_{ij}$ 的单位是每次服务所需时间，$Z$ 就是总服务时间。总需求量固定且为正时，最小化 $Z$ 也最小化加权平均代价 $Z/\sum_i w_i$，却未必照顾最偏远的需求。
+# 用联动限制排除虚假的低成本
+每个需求点必须有且只有一个去处。只有启用的地点可以接受分配。把这两句话与选址数量同时写入约束。
+= \sum_{j\in J}x_{ij}=1,\qquad x_{ij}\le y_j,\qquad \sum_{j\in J}y_j=p
+第一个条件阻止模型把难以服务的需求悄悄丢掉。第二个条件把两组变量联结起来，否则优化器可能安排服务却没有开设相应地点。最后一个条件规定恰好开放的数量。
+# 先固定选址，理解分配为什么可以简化
+若没有容量或其他跨需求限制，固定启用集合 $S=\{j:y_j=1\}$ 后，各个需求点可以独立选择代价最小的可达地点。
+= j_i^*\in\arg\min_{j\in S}d_{ij},\qquad Z(S)=\sum_{i\in I}w_i\min_{j\in S}d_{ij}
+把集合里一个地点换成外面的一个，再算 $Z$，就能比较换址是否有利。重复接受使 $Z$ 降低的交换可得到局部改进。规模允许时直接对上述整数模型分枝定界，从求解器读取全局差距。
+# 加入容量后重新决定谁服务谁
+若地点 $j$ 每期最多处理 $C_j$ 单位需求，就要将全部分配给它的需求加总。新限制为
+= \sum_{i\in I}w_i x_{ij}\le C_j y_j\qquad(j\in J)
+多个点会争用同一份容量，此时不能直接使用最近地点公式。即使固定了 $S$，仍须解受容量约束的分配子问题。若业务允许拆分，才可把 $x_{ij}$ 改为区间 $[0,1]$ 内的服务份额。
+! 除总成本外，核对每个地点的负载、最远服务代价和高分位数。改变 $p$ 与需求权重，比较新增地点带来的改善。若首要目标是控制最远代价，应直接给它设限或改用中心选址模型。
++ 我们采用 $p$ 中位模型联合确定启用地点与需求分配，以需求加权的服务总代价为目标。通过唯一分配、启用联动和地点数量约束限定可行方案。将各需求点的实际服务代价分别汇总为加权平均值和最大值，以评价总体效率及覆盖差异。
+~ We used a $p$-median formulation to select facilities and assign demand jointly. The objective minimizes demand-weighted service cost. Each demand point is assigned to one open facility, and exactly $p$ facilities are selected. We used both the weighted mean and the maximum assignment cost to describe service performance.
+% 需求权重和距离矩阵的来源、方向及时间单位是什么？ | 是固定选址数还是预算限制，允许拆分吗，有无容量上限？ | 能否提供选址集合、分配矩阵、各点负载及最远服务代价？
+
+@network
+? 连接多、到达快、控制要道，分别怎样从网络中算出来？
+> 节点的重要性取决于网络用来完成什么。直接接触的范围、到达其他节点的便利性、替别人中转的程度是三种不同的作用。先按机制选择中心性，再通过移除节点重算整体表现，才能检验结构上的中心位置是否也意味着功能上的关键位置。
+: 以无自环的无向简单图 $G=(V,E)$ 为基准，$n=|V|>2$，邻接矩阵 $A$ 记录是否相连，边长取正值。$d_{ij}$ 为最短距离，不可达记为无穷大，并令 $1/\infty=0$。有向网络要另分入向和出向。
+# 直接关系看度，远距离联系看路径
+度 $k_i$ 数出与节点 $i$ 直接相连的邻居个数。除以可能达到的最大值，得到便于比较的度中心性。
+= k_i=\sum_{j\ne i} A_{ij},\qquad C_D(i)=\frac{k_i}{n-1}
+若关注关系强度，可另算边权之和。强度越大可能意味着联系越紧，而最短路把越小的权重理解为越近。只有在机制允许时才能把强度转为距离，必须交代转换依据。
+# 把到其他节点的难易程度合并
+对连通图，可将平均最短距离取倒数，得到接近中心性。若存在断开的点对，可改用各距离倒数的平均，即归一化调和中心性。
+= C_C(i)=\frac{n-1}{\sum_{j\ne i}d_{ij}},\qquad C_H(i)=\frac1{n-1}\sum_{j\ne i}\frac1{d_{ij}}
+调和形式让不可达点贡献零，其余点仍有贡献。两式的取倒数顺序不同，调和形式对很短的距离更敏感。文章中应指明所用形式。
+# 中转作用要把并列路径分摊
+记 $\sigma_{st}$ 为 $s$ 与 $t$ 之间的最短路径数，$\sigma_{st}(i)$ 为其中内部经过 $i$ 的条数。对每一对可达端点，按经过比例分配贡献。
+= C_B(i)=\frac{2}{(n-1)(n-2)}\sum_{\substack{s<t,\ s,t\ne i\\\sigma_{st}>0}}\frac{\sigma_{st}(i)}{\sigma_{st}}
+分母对应不含 $i$ 的无序端点对数。若只随意挑一条并列路径，某些中转点会被高估。这个量描述沿最短路传递时的依赖程度，实际流量还会受容量和行为选择影响。
+# 让候选关键点退出，再量化功能损失
+用全体有序点对的平均距离倒数表示效率。移除集合 $S$ 后重新计算距离，仍用原始节点数作分母，并把已移除端点和不可达点对的贡献记为零。
+= E_S=\frac{\sum_{i\ne j,\ i,j\notin S}1/d_{ij}^{\,G-S}}{n(n-1)},\qquad L_S=1-\frac{E_S}{E_{\varnothing}}
+上式中 $d_{ij}^{\,G-S}$ 表示删点后图上的距离。要求初始效率为正。用固定分母可同时计入端点消失和绕路的代价。若只关注幸存节点之间的通行，就应使用幸存节点数重新归一化，并明确更换了评价对象。
+! 将按中心性移除与相同规模的多次随机移除比较。连续删点时说明排名是固定还是每步更新。测试距离定义和断连处理的影响，不能用单个中心性排名代替实际失效试验。
++ 我们将关系表示为无向网络，分别以度、调和中心性和介数衡量直接连接、全网可达性及最短路径中转作用。移除候选节点后重算最短距离，并以原始点对数归一化网络效率，从而度量端点损失与路径延长的共同影响。
+~ We modeled the system as an undirected graph. Degree, harmonic centrality and betweenness describe direct connectivity, accessibility and mediation of shortest paths, respectively. After removing selected vertices, we recomputed shortest paths and normalized efficiency by the original number of ordered pairs to account for both lost endpoints and longer routes.
+% 节点、边、方向和权重各有什么含义，权重如何转距离？ | 并列路径、不可达点对和删点后的分母怎样处理？ | 能否提供移除顺序、效率曲线及同规模随机移除的对照？
+@heuristic
+? 只改两条边，怎样判断一整条路线是否变短？
+> 对一条访问次序已经确定的路线，重新排列全部节点的代价很高。局部搜索只考察某一类允许的改动。2-opt 选择两条互不相邻的边，将它们切开后以另一种保持整条路线连通的方式接回。对称距离下，中段虽然反向，内部长度却不变，所以判断一次改动只需要比较边界。
+: 设 $v_0,v_1,\ldots,v_{n-1}$ 是一条含 $n$ 个不同节点的回路顺序，$v_n=v_0$，$d(a,b)$ 为从 $a$ 到 $b$ 的代价。先假定 $d(a,b)=d(b,a)$，每个节点恰好访问一次。$L$ 为总长度。
+# 先构造一条合法的初始路线
+可以从指定节点出发，每次把当前点到未访问节点中代价最小的一个接到末端，直到访问完毕并返回起点。记尚未访问的节点集合为 $U$。
+= v_{k+1}\in\arg\min_{v\in U}d(v_k,v),\qquad L=\sum_{k=0}^{n-1}d(v_k,v_{k+1})
+这种最近邻构造只负责提供起点。它假设必要连接存在，若有禁行边或时间限制，还要检查最终能否闭合。有现成可行路线时可以直接用它开始。
+# 确定切口与需要翻转的区间
+取边 $(a,b)=(v_i,v_{i+1})$ 与 $(c,d)=(v_j,v_{j+1})$，令 $j\ge i+2$，排除首尾共用节点的组合。删除这两条边，改接 $(a,c)$ 和 $(b,d)$。
+= (\ldots,a,b,\ldots,c,d,\ldots)\longrightarrow(\ldots,a,c,\ldots,b,d,\ldots)
+为使中间每个节点仍恰好访问一次，把 $v_{i+1}$ 到 $v_j$ 的顺序整体翻转。若改成把两段各自封闭的接法，就会得到两个独立的小回路，失去原来的连通性。
+# 从总长度中消去没有变化的项
+切口外的边没有改变，中段内部每条边改变方向但对称距离相同。将新旧总长度相减，余下新接的两边减去被切的两边。
+= \Delta L=d(a,c)+d(b,d)-d(a,b)-d(c,d)
+若 $\Delta L<0$ 且新路线可行，接受翻转并令 $L\leftarrow L+\Delta L$。对非对称代价还需加上内部所有反向边造成的差值，不能照搬四项公式。
+= \Delta_{\rm inner}=\sum_{k=i+1}^{j-1}\big[d(v_{k+1},v_k)-d(v_k,v_{k+1})\big]
+# 明确搜索范围和停止依据
+可找到首个改善就执行并重新扫描，也可扫完全部候选再选下降最多的一次。设 $\mathcal N_2(P)$ 为回路 $P$ 经过一次合法翻转所能到达的集合。
+= L(P)\le L(Q)\qquad \forall Q\in\mathcal N_2(P)
+完整扫描且没有严格改善时才得到这个局部条件。对称距离下，每对切口的长度比较只需常数次运算，一轮有 $O(n^2)$ 个候选。真正翻转、检查时间窗或其他限制还会增加开销。
+! 从不同初始排列重复搜索并重算整条路线。若只在有限候选边上搜索或中途因预算停止，应明确缩小了检验范围。局部最优只能排除单次合法翻转的改善机会，不能等同于全局最短。
++ 我们采用 2-opt 对初始可行路线进行局部改进。利用边代价的对称性，以两条新增边与两条被删边的成本差评价区段反转。只有满足原约束且严格降低总成本的改动才被接受，直至完整邻域扫描不再产生改善。
+~ We refined an initially feasible tour using 2-opt. Under symmetric edge costs, we evaluated each reversal from the difference between the costs of the two added and two removed edges. We accepted only feasible, strictly improving moves and stopped when a full neighborhood scan produced no improvement.
+% 初始路线怎样生成，边权是否对称？ | 每次翻转后如何验证可行性，采用首次改善还是最佳改善？ | 最后一轮是否覆盖完整邻域，不同起点的总长度如何？
+
+@route
+? 每个点都有车去，为什么还要防止出现独立的小回路？
+> 容量约束车辆路径问题需要同时决定哪些需求由同一辆车承担，以及每辆车按何种次序服务。只限制每个客户有一条进边和一条出边，优化器仍可能让一组客户在远离车场的地方自行成环。可以引入沿路线不断增加的累计配送量，把容量限制和连通性一起写入模型。
+: 设 $C$ 为客户集，$V=\{0\}\cup C$，节点 $0$ 为唯一车场。客户需求 $0<q_i\le Q$，车辆同质，容量为 $Q$，至多使用 $K$ 辆，每车一条闭合路线。$c_{ij}$ 是从 $i$ 到 $j$ 的代价，二元变量 $x_{ij}$ 表示是否直接走这条弧，省略自环。
+# 从每次移动累加总费用
+若一条路线从车场出发，按次序访问若干客户再返回，沿路每次移动恰好计费一次。用所有被选弧的成本之和作为优化目标。
+= \min_x\ \sum_{i\in V}\sum_{j\in V\setminus\{i\}}c_{ij}x_{ij}
+出发与返回的成本都计入。若目标另含每车固定费用 $F$，可额外加上 $F\sum_{j\in C}x_{0j}$，因为每辆启用车辆对应一次从车场出发。
+# 让客户得到唯一服务并限制车辆数
+所有客户都要求恰好一次到达和一次离开。车场的出发次数与返回次数相同，且不得超过可用车辆数。
+= \begin{aligned}\sum_{j\ne i}x_{ij}&=\sum_{j\ne i}x_{ji}=1\qquad(i\in C)\\ \sum_{j\in C}x_{0j}&=\sum_{i\in C}x_{i0}\le K\end{aligned}
+这些条件能连接局部进出关系，还没有说明每一圈都与车场相连，也没有检查一辆车承担的总需求。
+# 用累计量传递一辆车已经承担的需求
+令 $u_i$ 为到达并服务完客户 $i$ 后累计配送量的上界变量。它至少覆盖该客户的需求，不能超过整车容量。相邻客户之间用开关联动。
+= q_i\le u_i\le Q,\qquad u_j\ge u_i+q_j-Q(1-x_{ij})\quad(i,j\in C,\ i\ne j)
+若选择弧 $(i,j)$，则 $u_j$ 至少比 $u_i$ 多 $q_j$。若不选择，右边至多是 $q_j$，原有下界已满足。这说明为什么用 $Q$ 就足以关闭该限制。该递推只用于客户之间，在车场重新开始累计。
+# 从正需求推出连通性，再恢复路线
+假设存在一个只含客户的有向环 $H$。将环上所有选中弧的不等式相加，每个 $u_i$ 在两边各出现一次并相消。
+= 0=\sum_{(i,j)\in H}(u_j-u_i)\ge\sum_{j\in H}q_j>0
+矛盾排除了独立客户环。沿每条出车弧逐点跟随唯一的下一条弧，便能回到车场。将弧选择与累计量约束交给整数规划求解器，解出后按真实访问顺序重新累加需求，不能把可能含松弛的 $u_i$ 直接当作实测载重。
+! 检查所有路线的首尾、客户覆盖次数、载重、车辆数和总里程。若允许零需求客户，正增量证明对全零环无效，需增加次序或割约束。若允许拆分配送、多次出车、时间窗或同时取送货，应修改对应变量与递推。
++ 我们采用容量约束车辆路径模型，以二元弧变量表示相邻访问关系。通过客户进出度和车场出入次数限定服务与车辆使用。借助客户间递增的累计配送量约束，同时限制单车需求总量并消除不经过车场的正需求回路。
+~ We formulated a capacitated vehicle routing problem with binary arc variables. Customer degree constraints enforce a single visit, and depot departures limit fleet use. Cumulative delivery bounds propagate along selected customer arcs, enforcing vehicle capacity and ruling out customer-only cycles under strictly positive demands.
+% 是否单车场、单趟、同容量且所有客户需求为正？ | 用了哪种消环和载重约束，实际采用何种求解器或启发式？ | 逐车路线、累计需求、里程、未服务记录和求解差距如何？

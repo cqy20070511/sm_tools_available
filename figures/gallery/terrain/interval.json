@@ -1,0 +1,51 @@
+{
+  "file": "interval.csv",
+  "sha256": "1a19f7fd680be4fc27fc37d11aa2380f874fa0b86d91ae2fafc5d316bb323c68",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 5,
+  "mapping": {
+    "label": "continent",
+    "y": "median",
+    "low": "p25",
+    "high": "p75"
+  },
+  "columns": [
+    "continent",
+    "median",
+    "p25",
+    "p75"
+  ],
+  "ranges": {
+    "y": [
+      52.9265,
+      80.7195
+    ],
+    "low": [
+      47.834,
+      80.46175
+    ],
+    "high": [
+      59.44425,
+      80.97725
+    ]
+  },
+  "chart": "interval",
+  "style": "terrain",
+  "title": "Country distributions differ by continent",
+  "xlabel": "Life expectancy at birth (years)",
+  "ylabel": "",
+  "note": "Median and interquartile range in 2007 • 142 countries • Gapminder",
+  "dpi": 155,
+  "source_type": "历史数据统计",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "artifacts": {
+    "png": "f7ef349e46a3caafbd5888a7b2aa1339f207cfebeecd3265c2b2a88361b4ea96"
+  }
+}

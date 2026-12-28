@@ -1,0 +1,174 @@
+# 短语按功能归类。左侧匹配英语原句中的连续成分，右侧解释该成分在论文里的功能。
+@摘要与任务
+in this (?:paper|study|work|report)|在本文中，指出接下来要解决的问题
+this (?:study|paper|work) (?:aims|seeks) to|本文旨在，后接研究动作
+our (?:main |primary |overall )?(?:goal|objective|aim|task) is to|我们的目标是，后接可执行的任务
+(?:the )?(?:goal|objective|purpose|aim) of (?:this|our) (?:model|study|paper|task|research) is to|本项研究或模型的目的在于
+we (?:aim|seek|intend|attempt|want|need|are asked|are required) to|我们希望或需要完成某项工作
+we are tasked with|我们承担的任务是，后接名词或动名词
+the (?:main |primary |key )?(?:objective|goal|aim) is to|说明首要目标
+the (?:key|primary|main) (?:issue|challenge|difficulty|question|problem)|最关键的问题或难点
+(?:of great|of practical|of vital|of particular) (?:significance|importance)|具有重要意义，后文应说明具体影响
+plays? (?:a|an) (?:important|key|crucial|significant|essential|vital|pivotal) role in|在某一过程中起重要作用
+(?:in order |so as )?to (?:address|tackle|solve|answer) (?:this|the|these|such) (?:issue|problem|question|challenge)s?|为了解决前面提出的问题
+to (?:better |further )?(?:understand|explore|investigate|assess|examine|analyze|analyse|quantify|evaluate|determine|capture|identify|estimate|predict|describe|characterize)|先说做这一步的目的，再给出做法
+(?:we |this paper )(?:propose|proposes|present|presents|introduce|introduces|develop|develops|developed) (?:a|an)|引出本文提出或构建的方法
+we (?:focus|concentrate)(?:d)? on|我们重点考察
+with (?:the )?(?:aim|goal|objective) of|以某事为目标，后接名词或动名词
+(?:is|are|was|were) designed to|该方法的设计用途是
+(?:is|are) intended to|说明预期用途
+(?:can|may) be divided into|可以分成若干部分
+(?:is|are|was|were) divided into|被划分为若干部分
+(?:consist|consists|consisted) of|由若干部分组成
+(?:is|are) composed of|由若干部分构成
+provide(?:s|d)? (?:a|an) (?:basis|framework|foundation) for|为后续工作提供依据或框架
+(?:the )?trade-?offs? between|两个目标之间的取舍
+from the perspective of|从某一角度考察问题
+in the context of|放在特定背景下讨论
+in response to|针对某个要求或变化
+@假设与定义
+(?:we|they) (?:first |further |also )?assume(?:d)? that|提出明确的模型假设，后接完整从句
+(?:it is |it was )?assumed that|假定某个条件成立
+(?:we )?(?:assume|suppose|assuming|supposing) that|假定某个条件成立
+under (?:the |this |these |our )?(?:following |above |same )?assumptions?|在给定假设下
+on the assumption that|以某个前提成立为条件
+(?:for simplicity|for the sake of simplicity|to simplify (?:the|our) (?:model|analysis|problem|calculation)s?)|为了简化处理，说明为何忽略某项因素
+(?:we )?(?:neglect|ignore|disregard) the (?:effect|impact|influence) of|暂不考虑某个因素的影响
+(?:is|are|can be) (?:considered |assumed to be )?negligible|在给定尺度下可以忽略
+(?:remains?|is held|is kept|are held|are kept) constant|保持不变
+all (?:other )?(?:things|factors|variables|parameters) (?:being |are |remain )?(?:equal|constant|fixed|unchanged)|在其余条件不变时
+(?:we )?(?:define|defined|denote|denoted|represent|represented) .{1,38}? (?:as|by)|把前面的概念定义为或记为后面的量
+(?:is|are|was|were|can be) (?:defined|denoted|represented|expressed|described|characterized) (?:as|by)|用后面的定义、符号或公式刻画
+(?:let|letting) [a-z]\w{0,6} (?:be|denote|represent)|令某个符号表示一个量
+(?:where|here)[, ]+.{1,22}? (?:denotes?|represents?|stands? for|refers? to|indicates?)|接在公式之后解释符号含义
+(?:refers? to|stands? for|is referred to as|is called|is known as)|说明术语所指或约定名称
+(?:is|are) measured in|说明量的计量单位
+(?:is|are) proportional to|与另一量成正比
+(?:is|are) inversely proportional to|与另一量成反比
+(?:is|are) independent of|与另一量无关或相互独立，需交代依据
+(?:is|are) (?:assumed to be )?normally distributed|服从正态分布
+follows? (?:a|an|the) .{1,22}? distribution|说明采用的概率分布
+(?:is|are|can be) regarded as|将某个对象视作另一种对象
+(?:is|are|can be) treated as|把一个量按指定方式处理
+(?:can be |is |are )?classified into|将对象分为若干类
+in (?:this|our|the) (?:setting|framework|model)|限定该说法仅针对当前设定
+@数据处理
+(?:we )?(?:collected|obtained|gathered|extracted|retrieved|downloaded) (?:the )?data (?:from|on|for)|交代数据来源或记录对象
+(?:data|information|values?) (?:is|are|was|were) (?:collected|obtained|extracted|taken|derived|gathered|sourced|retrieved) from|指出原始记录的来源
+(?:according to|based on|using) (?:the )?(?:historical |available |given |provided |original |existing |collected )?data|依据所用数据，后面说明推断或操作
+(?:data|dataset) (?:provided|given) (?:in|by|for)|指明数据在哪份材料中给出
+(?:the )?(?:available |raw |historical |observed |original |provided )?data (?:set )?(?:for|from|on|of)|限定数据对应的时间、来源或对象
+(?:is|are|was|were|can be) (?:normalized|standardized|scaled|transformed|converted|mapped) (?:to|into|by|using)|交代变换方法或变换后的表示
+(?:normalize|standardize|rescale|process|clean|filter|preprocess) (?:the |our )?data|说明数据预处理动作，后面应有具体规则
+(?:missing|invalid|incomplete|inconsistent) (?:values|entries|records|observations|data)|缺失或不完整的记录
+(?:remove|exclude|discard|drop|omit|eliminate)(?:d)? (?:the |all |any )?(?:outliers|observations|samples|data|records)|说明剔除哪些数据，需补筛选标准
+(?:training|test|validation|testing) (?:set|sample|data|dataset)|明确这批数据在训练或检验中的角色
+(?:is|are|was|were) (?:split|partitioned|grouped|aggregated|sampled) (?:into|by|according to|at)|说明分组、切分、汇总或抽样规则
+(?:the )?(?:arithmetic |weighted |moving |sample )?(?:average|mean|median|sum|proportion|percentage|number|total amount|total cost|total time|fraction|ratio) of|引出统计量及其计算对象
+(?:is|are) calculated as (?:the )?(?:ratio|sum|product|average|mean|difference)|把计算方法写成比值、和、积、均值或差值
+over (?:the |a |an )?(?:entire |past |next |previous |same |given |whole )?(?:time |observation |study |sample )?(?:period|horizon|interval|window)|说明观测或计算的时间范围
+(?:for each|for every|for all) (?:individual |possible |different |single )?[a-z]+|指定逐个处理或遍历的对象
+(?:at each|at every|for each) (?:time step|time point|iteration|stage|year)|说明按哪个时间或迭代单位更新
+@建模与求解
+(?:we|this paper) (?:first |then |also |further |finally )?(?:use|used|uses|utilize|utilized|employ|employed|apply|applied|adopt|adopted|choose|chose|select|selected) (?:a |an |the )?|主动说明采用的工具或方法
+(?:we )?(?:establish|established|build|built|construct|constructed|develop|developed|formulate|formulated|create|created|design|designed) (?:the |a |an |our )?.{0,32}?(?:model|framework|algorithm|equation|system|function)|指出建立了什么形式的模型或规则
+(?:is|are|was|were|can be) (?:used|employed|applied|adopted|selected|introduced) to|说明某种方法的用途
+(?:is|are|was|were|can be) (?:used|chosen|selected|taken|employed) as|说明某个量在模型中充当的角色
+(?:we )?(?:take|took|taking|takes) .{1,36}? into (?:account|consideration)|把某项因素纳入分析
+(?:taking into account|taking into consideration|in light of|in view of|given that|considering that)|先交代纳入考虑的条件或依据
+(?:we |the model )?(?:consider|considers|considered|account for|accounts for|incorporate|incorporates|include|includes) (?:the )?(?:effect|impact|influence|role) of|说明模型如何考虑某一影响
+(?:the )?(?:relationship|association|correlation|connection|difference|interaction|link|distance) between|引出两个量之间的关系、差异或距离
+(?:the )?(?:effect|impact|influence|role) of .{1,42}? on|先说影响因素，再说受影响的对象
+as a function of|把某个量写成其他变量的函数
+(?:depends?|depended) (?:largely |mainly |primarily |directly )?on|指出一个量依赖哪些条件
+(?:can be|is|are|was|were) (?:calculated|estimated|determined|obtained|derived|computed|found|solved|predicted|approximated|simulated|fitted|modeled|modelled|evaluated) (?:by|using|from|as|with|through|based on)|交代计算、推导或估计所依据的步骤
+(?:can be|is|are) (?:written|represented|expressed|formulated|rewritten) (?:as|in (?:the )?form)|引出数学表达式或等价改写
+(?:we )?(?:obtain|obtained|get|got|derive|derived|calculate|calculated|compute|computed|estimate|estimated|determine|determined|find|found) (?:the )?(?:following|corresponding|optimal|final)|承接计算结果，说明得到的量
+(?:by |after )?(?:substituting|plugging) .{1,28}? into|将前一项结果代入另一关系式
+(?:by |after )?(?:solving|integrating|differentiating|simplifying|combining|rearranging|applying|fitting) (?:the|these|this|our)|说明通过何种运算得到下一步
+(?:subject to|under the constraints? of|under the condition that|provided that|as long as)|给出约束或成立条件
+(?:in order )?to (?:minimize|maximize|reduce|increase|optimize|improve|avoid|prevent|ensure|eliminate|simplify)|说明优化、控制或避免的对象
+(?:objective function|decision variables?|boundary conditions?|initial conditions?|optimal solution|optimal strategy)|明确模型中的目标、变量、边界或求解结果
+(?:the )?(?:minimum|maximum|optimal|expected|predicted|estimated|observed|actual|initial|average) (?:value|number|cost|time|amount|distance|probability|score|weight|rate|level) of|说明某一指标及其取值口径
+(?:is|are|can be) (?:updated|iterated|repeated|performed|carried out) (?:until|for|at|by|in)|说明迭代或执行的方式与终止条件
+(?:in each iteration|at each step|once .{1,28}? has been)|交代先后顺序或迭代步骤
+@结果与图表
+(?:as |which is |it is )?(?:can be |is |are )?(?:seen|shown|illustrated|presented|displayed|depicted|summarized|reported|listed|demonstrated) (?:in|by|from|on) (?:the )?(?:following |above |below )?(?:fig(?:ure)?s?\.?|tables?|graphs?|charts?|plots?|maps?)|如图表所示，主句应点明读者需要注意的现象
+(?:from|in|according to|as (?:shown|seen) in|see) (?:the )?(?:above |following )?(?:fig(?:ure)?s?\.?|tables?|charts?|graphs?) ?\d+(?:\.\d+)?|指向某一幅图或表，说明结论的证据在哪
+(?:fig(?:ure)?s?\.?|tables?|graphs?|charts?) ?\d+(?:\.\d+)? (?:shows?|illustrates?|presents?|describes?|depicts?|provides?|displays?|gives?|summarizes?|indicates?|demonstrates?)|让图表作主语，引出图中展示的关系或结论
+(?:the |our |these |simulation |experimental )*(?:results?|findings?|analysis|data|observations?|experiments?|calculations?|model|figure|table) (?:clearly |also |further )?(?:shows?|suggests?|indicates?|implies|demonstrates?|reveals?|predicts?|confirms?) that|从证据引出结论，suggest 的肯定程度较低
+(?:we (?:can |could )?(?:clearly |also |easily |further )?(?:see|find|found|observe|observed|note|notice|conclude|infer|deduce|discover|determine|learn)|it (?:can|could) be (?:seen|found|observed|concluded|inferred)|it is (?:clear|evident|apparent|obvious)) that|据此观察到或推断出，后面跟完整判断
+(?:this|which|these|that|it) (?:also |further )?(?:shows?|suggests?|means?|indicates?|implies|imply|demonstrates?|reveals?|confirms?|ensures?|explains?) that|接着解释上一个结果意味着什么
+(?:we )?(?:obtain|obtained|get|got|have|yield|yields|produce|produces) (?:the |our )?(?:final |following |simulation |numerical )?results?|承接前面的计算，准备报告结果
+(?:there is|there are|we observe|we find) (?:a |an )?(?:significant |clear |strong |positive |negative |obvious |linear |close |large |slight |little |no )*(?:correlation|relationship|association|difference|increase|decrease|trend|gap|change)|说明观察到的关系、变化或差距
+(?:has|have|shows?|exhibits?|follows?|presents?) (?:a |an )?(?:positive |negative |significant |strong |clear |linear |upward |downward |increasing |decreasing |similar )+(?:correlation|relationship|association|trend|impact|effect|influence)|描述趋势、关联或影响的方向
+(?:is|are|was|were) (?:positively|negatively|strongly|highly|significantly|weakly|closely|linearly) (?:associated|related|correlated) (?:to|with)|说明关联的方向或强弱，单凭相关不能推断因果
+(?:is|are)? ?(?:associated|correlated|related|connected|linked) (?:to|with)|说明与某个因素有关
+(?:increase|decrease|grow|rise|fall|drop|decline|reduce|improve|change|expand|vary|range|fluctuate)(?:s|ed|d)? (?:gradually |steadily |significantly |approximately |sharply )?(?:from|by|to|with|over|between)|说明变化幅度、范围或参照量，by 表变化量，to 表终值
+(?:was|were|is|are|can be) (?:increased|decreased|reduced|improved|lowered|raised) (?:by|to|from)|报告相对变化或最终取值，注意区分 by 和 to
+(?:an? |the )?(?:increase|decrease|decline|rise|reduction|improvement|difference|change|growth|variation|shift) (?:in|of)|用名词表示变化，in 常接指标，of 常接幅度
+(?:as|when|with) (?:the )?(?:increase|decrease|growth|development|change|passage) of|交代另一个量随哪个条件而变
+(?:as|when) (?:the )?[a-z ]{1,38} (?:increases?|decreases?|grows?|rises?|changes?|varies|approaches)|说明一个量变化时另一个量如何响应
+(?:tends?|tended|is likely|are likely|is expected|are expected|is projected|are projected) to|描述倾向或预期，后接动词原形
+(?:reaches?|reached|attains?|attained|achieves?|achieved) (?:its |a |the )?(?:maximum|minimum|peak|highest|lowest|optimal)|指出达到峰值、谷值或最优值的条件
+(?:remains?|remained|stays?|stayed) (?:relatively |almost |largely |approximately |fairly |essentially )?(?:unchanged|stable|constant|the same|low|high)|说明在给定区间内基本没有变化
+(?:accounts?|accounted) for|在总量中占一定比例，或解释某项差异
+(?:is|are|was|were) (?:approximately |about |roughly )?equal to|交代相等或近似相等的数值关系
+(?:is|are|was|were) (?:much |significantly |substantially |slightly |considerably |far )?(?:higher|lower|greater|smaller|larger|less|more|better|worse|faster|slower|shorter|longer) than|比较两组量的大小，后接明确的比较对象
+(?:more than|less than|greater than|at least|at most|no more than|no less than|up to) \d+(?:\.\d+)?%?|限定数值上下界，注意临界值是否包含在内
+(?:increases?|decreases?|changes?|varies|evolves?) (?:over|with) time|说明随时间的变化
+(?:over time|in the long run|in the short term|in the long term|in the future|in recent years)|限定变化发生的时间尺度
+@验证与比较
+(?:in comparison (?:to|with)|when compared (?:to|with)|compared (?:to|with)|in contrast (?:to|with)|relative to|in relation to|as opposed to|as compared (?:to|with))|与某个基准对照，后接可比的对象
+(?:we |by |after )?(?:compare|comparing|compared) .{1,46}? (?:with|to|against)|说明拿什么与什么做比较
+(?:is|are|was|were) (?:in (?:good |close )?agreement|consistent|in line|compatible) with|说明与已有结果或观测一致
+(?:is|are|was|were) (?:very |quite |relatively |roughly )?(?:close|similar) to|与参照结果接近，需补充差距大小
+(?:is|are) (?:quite |very |significantly )?different from|与参照对象不同
+(?:the )?(?:actual|observed|predicted|real|theoretical|fitted|estimated|simulated|measured|experimental) (?:data|values?|results?|observations?|outcomes?)|区分实际观测、估计与模拟输出
+(?:to |we |can |could |further )?(?:test|verify|validate|evaluate|assess|check|measure|compare|examine) (?:the |our |this )?(?:accuracy|performance|validity|effectiveness|feasibility|reliability|fit|rationality|quality|model)|交代检验哪方面的表现
+(?:absolute|relative|mean absolute|standard|prediction|root mean square|mean squared|percentage) errors?|指出使用的误差口径
+(?:the )?(?:accuracy|performance|reliability|validity|effectiveness|goodness of fit|predictive power) of|指明评价的是哪个对象的表现
+(?:within (?:an? |the )?(?:acceptable|reasonable|allowable) (?:range|limit|error)|outperforms? the|performs? better than)|说明是否达到预设标准或优于基准，需要指标支撑
+(?:is|are|was|were) (?:tested|validated|evaluated|verified|compared|measured) (?:using|by|on|with|against)|交代用何数据或基准完成验证
+@敏感性与不确定性
+(?:perform|conduct|carry out|do|undertake|performing|performed|conducted|conducting) (?:a |the )?sensitivity analysis|说明做了敏感性分析，需要说明扰动谁、观察谁
+(?:sensitivity analysis|robustness (?:analysis|test|check)|uncertainty analysis|confidence intervals?|prediction intervals?)|给出稳定性或不确定性的分析方式
+(?:sensitivity|robustness|stability|uncertainty|variability|resilience) of|明确要考察哪个量或模型的稳定程度
+(?:is|are|was|were|remains?|be) (?:not |relatively |highly |very |more |less |most |particularly )*(?:sensitive|insensitive|robust|resistant) to|说明输出对哪些扰动敏感或稳定
+(?:by |after |when )?(?:varying|adjusting|perturbing|changing|increasing|decreasing) (?:the |one |each )?(?:value|parameter|weight|input|initial condition)s?|说明人为调整的量
+(?:within|over|in) (?:the |a )?(?:reasonable |certain |specified |given |wide |small )?(?:range|interval) of|限定结论适用的取值范围
+(?:under|in|for) (?:different|various|all|both|the same|these|the two|alternative|extreme) (?:conditions?|situations?|scenarios?|cases?|circumstances?|settings?)|说明在什么情景下成立
+(?:small|slight|large|significant|random) (?:changes?|variations?|perturbations?|fluctuations?|deviations?) in|指出扰动来源及其程度
+@局限与建议
+(?:due to|owing to|because of|given) (?:the |a |our )?(?:lack|absence|scarcity|limitations?|unavailability|insufficiency|shortage|complexity|limited availability) of|说明数据不足、条件受限等具体原因
+(?:the |a )?(?:lack|absence|availability|limitation|shortage) of|指出缺少什么条件或受什么限制
+(?:is|are|was|were|may be|can be) (?:limited|restricted|constrained|affected|influenced|determined) by|说明主要限制或影响因素
+(?:does|do|did|can|could) not (?:take into account|consider|account for|include|capture|reflect|fully)|指出模型未能涵盖的内容
+(?:we |our model |the model )?(?:cannot|can not|could not|are unable to|is unable to|fail to|fails to) (?:fully |accurately |directly )?[a-z]+|说明当前方法做不到什么
+(?:is|are|may be|can be) (?:difficult|impossible|necessary|important|essential|possible|reasonable|unreasonable) to|交代难点、可行性或必要性
+(?:one of the|the main|the biggest|a major|another|the most important) (?:advantage|strength|limitation|weakness|drawback|disadvantage|benefit)s?|引出一个具体优点或局限
+(?:can|could|should|may|might) (?:also |still |further |easily |potentially )?be (?:improved|extended|applied|adapted|generalized|used|modified|incorporated|added|considered|introduced|included|reduced|avoided|obtained)|提出可行改进、应用或处理方式，注意情态动词强弱
+(?:we )?(?:recommend|suggest|advise|propose|believe|argue)(?:d)? (?:that|using|the)|提出建议或判断，后文给出适用条件与理由
+(?:should|need to|needs to|must|ought to) (?:be |also |further )?[a-z]+|提出需要采取的行动，must 表示更强的要求
+(?:in future work|in further research|in future studies|for future research|in practice|in reality|in real life)|交代未来可改进方向或实际应用环境
+(?:may|might|could) (?:also |potentially |be )?(?:lead to|result in|cause|affect|influence|reduce|increase|explain|overestimate|underestimate)|给出可能的后果，不把推测写成已证实的结果
+(?:can|could|may|will) help (?:us |to )?[a-z]+|交代对后续判断或行动的帮助
+@衔接与总结
+^(?:first(?:ly)?|second(?:ly)?|third(?:ly)?|finally|lastly|then|next|subsequently|afterwards|initially|first of all|to begin with|in the first place)(?=[, ])|标记步骤先后，下一句接具体动作
+^(?:however|nevertheless|nonetheless|in contrast|by contrast|on the contrary|instead|conversely|on the other hand|despite this)(?=[, ])|引出与上文不同或相反的情况
+^(?:moreover|furthermore|additionally|besides|also|in addition|at the same time|meanwhile|similarly|likewise|in particular|specifically|notably)(?=[, ])|补充、并列或具体说明上文
+^(?:therefore|thus|hence|consequently|accordingly|as a result|for this reason|in this way|in this case|in such cases|as such)(?=[, ])|承接上文给出推论，需说明推论所依据的事实
+^(?:in conclusion|to sum up|in summary|overall|in general|generally speaking|in short|in brief|all in all|in other words|that is|in fact)(?=[, ])|概括已有结果或换一种方式解释
+(?:based on|according to|on the basis of|in accordance with|in line with|building on|following|using) (?:the |our )?(?:above |previous |preceding |earlier |aforementioned )?(?:results?|model|analysis|conclusions?|observations?|calculations?|assumptions?|discussion|method)|说明后续论述建立在哪一步结果上
+(?:according to|based on|on the basis of|in accordance with|in terms of|with respect to|with regard to|as for|as to|in the case of|in the presence of|regardless of|in addition to|apart from|instead of|in spite of|as well as|in comparison with|prior to|in conjunction with)|衔接依据、讨论对象或补充条件，后接名词短语
+(?:due to|because of|owing to|as a consequence of|as a result of|thanks to)|后接造成这一结果的具体原因
+(?:leads?|led|contributes?|contributed|gives? rise|gave rise) to|指出可能带来的后果，因果措辞需有依据
+(?:results? in|resulted in|results? from|resulted from)|in 后接结果，from 后接原因
+(?:so that|such that|in order to|so as to|in order for|in an effort to)|衔接目的或所需满足的条件
+(?:for example|for instance|such as|including but not limited to|in particular|especially when)|举例或明确一个特殊情形
+(?:not only|but also|on the one hand|on the other hand|rather than|in turn|or vice versa)|组织并列、对照或递进关系
+(?:this is because|the reason (?:for|why|is)|can be attributed to|is mainly due to|may be due to|this is mainly because)|解释前面现象出现的原因
+(?:it (?:is|should be) (?:worth (?:noting|mentioning)|noted|pointed out)|note|we (?:should |must )?note) that|提醒读者留意重要条件或例外
+(?:in (?:the )?(?:previous|next|following|last|first|second|third) (?:section|part|problem|question|step)|as (?:mentioned|described|discussed|stated|noted) (?:above|earlier|before|previously))|回指上一步或预告接下来的内容
+(?:we |which )?(?:then|also|further|first|finally|subsequently|next) (?:use|introduce|consider|analyze|calculate|apply|determine|establish|build|obtain|discuss|explore|study|solve|examine|need|develop|find|construct|compute|derive|compare|define)|说明如何从前一步推进到下一步
+(?:in (?:this|the following|our) (?:section|part|step|case)|at this point|to this end)|定位当前论证步骤或承接目的

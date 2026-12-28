@@ -1,0 +1,54 @@
+{
+  "file": "residual.csv",
+  "sha256": "95bece4de0c37d234d769b3cbd3932d0dd59b45696de0e54fe3e0be09b6075d4",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "actual": "observed",
+    "pred": "predicted",
+    "group": "continent"
+  },
+  "columns": [
+    "country",
+    "continent",
+    "observed",
+    "predicted"
+  ],
+  "ranges": {
+    "actual": [
+      39.613,
+      82.603
+    ],
+    "pred": [
+      39.193,
+      82.0
+    ]
+  },
+  "chart": "residual",
+  "style": "journal",
+  "title": "Where the persistence forecast misses",
+  "xlabel": "Predicted life expectancy (years)",
+  "ylabel": "Observed − predicted (years)",
+  "note": "Holdout year 2007 • Forecast equals the 2002 value • Gapminder",
+  "dpi": 240,
+  "source_type": "历史数据回测",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "metrics": {
+    "MAE": 1.4850774647887321,
+    "RMSE": 1.6888298661799563,
+    "mean_observed_minus_predicted": 1.3124999999999996,
+    "n": 142
+  },
+  "artifacts": {
+    "png": "bb34975a723645581eeec49ffbaa49fae3b51fb2d005bfe95d6e650981f54a62",
+    "svg": "4ef30674e5d0308ba8a5c644de1c408b89b0b548ea2a10e6f001f3223af0b43f",
+    "pdf": "08a6b2abe63de6af786186e10f7f91fbdc61849dac1a9b44e6164ac7491a7334"
+  }
+}

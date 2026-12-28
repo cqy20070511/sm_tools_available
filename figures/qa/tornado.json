@@ -1,0 +1,63 @@
+{
+  "file": "tornado.csv",
+  "sha256": "698a0cfb1b676bc6b45972b67b920969e2ecb7c39959f28ec150033848cc6f63",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 7,
+  "mapping": {
+    "label": "parameter",
+    "low": "low_delta",
+    "high": "high_delta"
+  },
+  "columns": [
+    "parameter",
+    "low_delta",
+    "high_delta"
+  ],
+  "ranges": {
+    "low": [
+      -39.2,
+      8.75
+    ],
+    "high": [
+      -7.159090909,
+      39.2
+    ]
+  },
+  "chart": "tornado",
+  "style": "terrain",
+  "title": "Response of daily cost to one-at-a-time changes",
+  "xlabel": "Change from baseline (USD per day)",
+  "ylabel": "",
+  "note": "Each input varied by ±10% • Other inputs fixed • Simulated cost model",
+  "dpi": 160,
+  "source_type": "模拟实验",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "differences": {
+    "Tolls": 9.2,
+    "Distance": 15.75,
+    "Fuel price": 15.75,
+    "Fuel economy": -15.909090909,
+    "Lease": 19.0,
+    "Labor hours": 78.4,
+    "Hourly wage": 78.4
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "f0ff606e3f316876552c54f0482f62a9c556684939242aa84c627a243abe46f0",
+    "svg": "b49329e0d92aed779517e5e719fe25acc2297c13cf7542a93f96b5a534c8594a",
+    "pdf": "d9e07371c147f705c9c53b2f248e49dfc2f0853f48f08b475e3982429953b21e"
+  }
+}

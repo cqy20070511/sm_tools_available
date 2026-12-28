@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "kind": "mechanism",
+  "style": "forest",
+  "title": "城市雨洪的作用路径",
+  "subtitle": "实线表示假设的影响方向，正负号表示同向或反向变化",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "降雨强度",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n2",
+      "label": "地表径流",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n3",
+      "label": "不透水面积",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n4",
+      "label": "植被覆盖",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n5",
+      "label": "积水风险",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n6",
+      "label": "排水能力",
+      "detail": "",
+      "icon": "auto"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n2",
+      "label": "+"
+    },
+    {
+      "source": "n3",
+      "target": "n2",
+      "label": "+"
+    },
+    {
+      "source": "n4",
+      "target": "n2",
+      "label": "−"
+    },
+    {
+      "source": "n2",
+      "target": "n5",
+      "label": "+"
+    },
+    {
+      "source": "n6",
+      "target": "n5",
+      "label": "−"
+    }
+  ]
+}

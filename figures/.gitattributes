@@ -1,0 +1,6 @@
+# Preserve the bytes compared by figures.audit and the archived-source check.
+*.csv -text
+*.tsv -text
+*.svg -text
+*.pdf binary
+*.png binary

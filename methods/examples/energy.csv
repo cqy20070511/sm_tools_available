@@ -1,0 +1,13 @@
+period,split,load_w,hours,consumed_wh
+1,train,1.4,2,3.42
+2,train,1.8,3,6.25
+3,train,2.3,2,5.35
+4,train,2.6,4,11.49
+5,train,3.2,3,10.41
+6,train,3.4,2,7.51
+7,train,1.6,4,7.49
+8,train,2.8,3,9.33
+9,test,2.5,4,11.06
+10,test,3.6,3,11.71
+11,test,2.1,2,4.82
+12,test,1.9,3,6.59

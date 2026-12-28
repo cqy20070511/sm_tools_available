@@ -1,0 +1,51 @@
+use utilize employ|用某种方法完成任务。use [方法] to [动作] 交代用途，use [量] as [角色] 说明充当什么
+analyze examine investigate study explore|分析某个对象。用 examine how [条件] affects [结果] 可进一步说明所研究的关系
+consider incorporate|将某个因素纳入分析。写完考虑了谁，再交代它进入哪条方程或约束
+represent denote|用一个符号或指标表示某个量。A represents B 中，A 是表示手段，B 是被表示的概念
+obtain|得到某项结果。可用 obtain [结果] by [动名词短语] 说明这一步是怎样算出来的
+calculate compute|计算具体量。calculate [指标] from [数据] 指出数据来源，using 后可接算法或公式
+predict forecast|预测某个量。说明预测对象后，补上时间跨度或预测所依据的信息
+provide offer|提供信息或依据。provide [内容] for [用途] 可以接到下一步分析
+determine|确定某个量，或说明哪些条件决定它。要根据主语是研究者还是影响因素判断
+affect influence|对某个量产生影响。证据只能支持关联时，可以改用 be associated with
+reflect|反映某种现象。A reflects B 把可观测的指标 A 与它反映的概念 B 联系起来
+reduce decrease|使某个量下降。by 后接降幅，to 后接降到的值。若仅是目标，使用 aim to reduce
+improve enhance|改善某项表现。说明比较基准和观察到的改善程度，区分研究目的与实测结果
+measure|衡量某一属性。measure [属性] using [指标] 把抽象概念与可复算的指标对应起来
+find|发现或求得。find [对象] 可写求解目标，find that [完整句] 可引出实际发现
+achieve|达到某个目标。把指标、数值和评估条件一起写清楚，避免只说效果好
+establish build construct develop create|建立模型或关系。可在对象后加 to [动作] 说明它解决哪一步的问题
+select choose|选定一个对象。可用 from [候选集合] 和 based on [标准] 交代备选范围和选择理由
+identify|识别关键因素或目标。可补充 by [筛选步骤] 让读者知道判断准则
+evaluate assess|评估某个对象。用 on [检验数据] 或 against [参照标准] 交代如何判断表现
+increase|提高某个量。by 后接增加的幅度，to 后接最终的值
+introduce add|引入一个变量或步骤。说明它对应前文指出的哪项缺失或局限
+simulate|模拟某个过程。用 under [条件] 说明在哪种情景下运行模型
+propose|提出新的方法或建议。说明该方法针对哪个问题，实测效果另写
+maintain keep|保持某项状态。交代在什么条件或时间范围内维持该状态
+indicate suggest|提示某一关系或结论。后接名词或 that 从句，措辞强度应与证据相称
+ensure|确保某一要求得到满足。可接 that 从句写清要满足的条件，需有对应的保证机制
+quantify|把抽象影响量化。写清如何将其转成数值以及单位是什么
+change vary adjust modify|改变一个设定。指出变化范围、步长和保持固定的其他条件
+apply|应用某一方法。apply [方法] to [对象]，to 后接接受处理的数据或问题
+estimate|估计未知量。用 from [样本] 交代依据，必要时补充区间和不确定性
+include|包含某一项。在列出组成时，include 后接实际纳入的对象，列举不必穷尽
+require|需要某类输入或条件。可用 require [对象] to [动作] 说明谁需要做什么
+assume suppose|设定模型前提。后文交代这一假设为什么合理，或说明如何测试其影响
+define|明确一个概念。define [术语] as [含义] 将术语与定义放在同一句中
+combine integrate|整合多个量或步骤。指出输入如何合并、是否设置权重
+compare|比较两个对象。用 compare [对象甲] with [对象乙]，确保比较口径一致
+conduct perform|开展一项分析或检验。动词后接具体的测试名，再补充针对哪个模型或假设
+solve|求解给定问题。用 solve [问题] using [方法]，若仅求出近似解则注明
+maximize minimize optimize|说明优化目标。用 subject to [约束] 限定可行范围，区分目标和已取得的结果
+fit|拟合模型。fit [模型] to [数据]，说明哪些观测用于估计参数
+describe characterize|描述某一规律或特性。可补充采用了哪些量来表征该特性
+validate verify test|检验模型、假设或结果。补充检验样本和判断是否通过的标准
+derive|由已有条件推导新关系。可用 derive [结论] from [已知条件] 指出推导起点
+avoid prevent|避免某种情况。avoid 后直接用名词或动名词，不能写 avoid to do
+ignore omit exclude remove|说明忽略或排除的对象。给出排除标准及其对结论可能造成的影响
+observe|观察到某一现象。把实际观察与对现象成因的推测分开叙述
+reach attain|达到具体水平。后接峰值或目标，并注明何时或在哪种条件下达到
+divide classify|对对象作划分。用 into [类别] 说明分成哪些组，按什么标准划分
+recommend|建议采取行动。可用 recommend [动名词] 或 recommend that [执行方] [动词原形]
+interpret explain|解释观察结果。若成因尚未验证，保留 may 或 could 的语气

@@ -1,0 +1,873 @@
+{
+  "train": 2222,
+  "test": 958,
+  "source": "2016–2023 → 2024–2026",
+  "confusion": [
+    [
+      599,
+      26,
+      7,
+      1
+    ],
+    [
+      24,
+      185,
+      5,
+      1
+    ],
+    [
+      12,
+      49,
+      20,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      27
+    ]
+  ],
+  "scores": {
+    "context": {
+      "precision": 0.9418238993710691,
+      "recall": 0.9462875197472354,
+      "f1-score": 0.9440504334121356,
+      "support": 633.0
+    },
+    "task": {
+      "precision": 0.7115384615384616,
+      "recall": 0.8604651162790697,
+      "f1-score": 0.7789473684210526,
+      "support": 215.0
+    },
+    "optional": {
+      "precision": 0.625,
+      "recall": 0.24390243902439024,
+      "f1-score": 0.3508771929824561,
+      "support": 82.0
+    },
+    "deliverable": {
+      "precision": 0.9,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.9310344827586207,
+      "support": 28.0
+    },
+    "accuracy": 0.8674321503131524,
+    "macro avg": {
+      "precision": 0.7945905902273827,
+      "recall": 0.7537351973341024,
+      "f1-score": 0.7512273693935662,
+      "support": 958.0
+    },
+    "weighted avg": {
+      "precision": 0.8618009368816869,
+      "recall": 0.8674321503131524,
+      "f1-score": 0.8558439497935397,
+      "support": 958.0
+    }
+  },
+  "rule_reference": {
+    "context": {
+      "precision": 0.9588550983899821,
+      "recall": 0.8467614533965245,
+      "f1-score": 0.8993288590604027,
+      "support": 633.0
+    },
+    "task": {
+      "precision": 0.6160990712074303,
+      "recall": 0.9255813953488372,
+      "f1-score": 0.7397769516728625,
+      "support": 215.0
+    },
+    "optional": {
+      "precision": 0.5918367346938775,
+      "recall": 0.35365853658536583,
+      "f1-score": 0.44274809160305345,
+      "support": 82.0
+    },
+    "deliverable": {
+      "precision": 1.0,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.9818181818181818,
+      "support": 28.0
+    },
+    "accuracy": 0.8256784968684759,
+    "macro avg": {
+      "precision": 0.7916977260728225,
+      "recall": 0.7725717749041104,
+      "f1-score": 0.7659180210386252,
+      "support": 958.0
+    },
+    "weighted avg": {
+      "precision": 0.8517194048385742,
+      "recall": 0.8256784968684759,
+      "f1-score": 0.8268512160722963,
+      "support": 958.0
+    }
+  },
+  "errors": [
+    {
+      "id": "2024B",
+      "row": "R16",
+      "label": "task",
+      "prediction": "optional"
+    },
+    {
+      "id": "2024B",
+      "row": "R22",
+      "label": "context",
+      "prediction": "deliverable"
+    },
+    {
+      "id": "2024C",
+      "row": "R6",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024C",
+      "row": "R11",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024C",
+      "row": "R13",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024C",
+      "row": "R14",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024C",
+      "row": "R15",
+      "label": "task",
+      "prediction": "optional"
+    },
+    {
+      "id": "2024C",
+      "row": "R23",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024C",
+      "row": "R25",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R8",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R20",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2024D",
+      "row": "R23",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2024D",
+      "row": "R24",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R25",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R26",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R27",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R28",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R29",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2024D",
+      "row": "R90",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024E",
+      "row": "R13",
+      "label": "task",
+      "prediction": "deliverable"
+    },
+    {
+      "id": "2024E",
+      "row": "R18",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2024E",
+      "row": "R23",
+      "label": "task",
+      "prediction": "optional"
+    },
+    {
+      "id": "2024F",
+      "row": "R5",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2024F",
+      "row": "R8",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2024F",
+      "row": "R23",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2024F",
+      "row": "R24",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025A",
+      "row": "R17",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2025A",
+      "row": "R18",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2025A",
+      "row": "R19",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2025A",
+      "row": "R23",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2025A",
+      "row": "R26",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025A",
+      "row": "R30",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2025C",
+      "row": "R28",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2025D",
+      "row": "R22",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2025D",
+      "row": "R27",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2025D",
+      "row": "R33",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R12",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2025E",
+      "row": "R13",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2025E",
+      "row": "R16",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R17",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2025E",
+      "row": "R19",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R20",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R21",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R22",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R23",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R26",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R28",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2025E",
+      "row": "R30",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2025E",
+      "row": "R31",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R32",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R33",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R34",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R35",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2025E",
+      "row": "R36",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R37",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R38",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R39",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025E",
+      "row": "R43",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2025F",
+      "row": "R14",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2025F",
+      "row": "R15",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R16",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R17",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R18",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R19",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R20",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R21",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R25",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2025F",
+      "row": "R26",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026A",
+      "row": "R14",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026A",
+      "row": "R17",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026A",
+      "row": "R34",
+      "label": "deliverable",
+      "prediction": "context"
+    },
+    {
+      "id": "2026B",
+      "row": "R10",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026B",
+      "row": "R24",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026B",
+      "row": "R27",
+      "label": "task",
+      "prediction": "optional"
+    },
+    {
+      "id": "2026C",
+      "row": "R25",
+      "label": "task",
+      "prediction": "optional"
+    },
+    {
+      "id": "2026C",
+      "row": "R38",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2026C",
+      "row": "R39",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026C",
+      "row": "R40",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026C",
+      "row": "R41",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026C",
+      "row": "R42",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026D",
+      "row": "R13",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R18",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R20",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R23",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R28",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R31",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R33",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R48",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026D",
+      "row": "R51",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R57",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026D",
+      "row": "R59",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R60",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R61",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R62",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R63",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R64",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R65",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026D",
+      "row": "R66",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R67",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R68",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R69",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026D",
+      "row": "R70",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026E",
+      "row": "R15",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R25",
+      "label": "optional",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R29",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R30",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R31",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R32",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R33",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R34",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R35",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R37",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026E",
+      "row": "R44",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R2",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R6",
+      "label": "context",
+      "prediction": "optional"
+    },
+    {
+      "id": "2026F",
+      "row": "R7",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026F",
+      "row": "R9",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026F",
+      "row": "R10",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026F",
+      "row": "R11",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026F",
+      "row": "R12",
+      "label": "task",
+      "prediction": "context"
+    },
+    {
+      "id": "2026F",
+      "row": "R18",
+      "label": "context",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R19",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R20",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R21",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R27",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R29",
+      "label": "optional",
+      "prediction": "task"
+    },
+    {
+      "id": "2026F",
+      "row": "R30",
+      "label": "optional",
+      "prediction": "deliverable"
+    }
+  ]
+}

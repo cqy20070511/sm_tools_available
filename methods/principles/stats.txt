@@ -1,0 +1,611 @@
+@regression
+? 几个解释变量共同变化时，怎样分清各自的作用？
+> 对一个连续响应量，我们希望在其他已观测条件相同的意义下，描述某一特征改变时均值怎样变化。单独画两列数据的散点图，会把二者与第三个变量的共同变化也画进去。多元线性回归把这些条件同时放进一个均值函数，利用它们之间尚未重复的信息估计各自的斜率。它适合需要解释条件关联、预测均值并量化估计误差的问题。线性约束针对待估系数，特征本身允许经过有依据的变换。
+: 设有 $n$ 条观测、$p$ 个解释列，令 $q=p+1$。第 $i$ 行写作 $x_i^\top=(1,x_{i1},\ldots,x_{ip})$，首项对应截距。按行叠成 $n\times q$ 的设计矩阵 $X$，响应列向量记为 $y$，系数为 $\beta$，误差为 $\varepsilon$。经典推断要求 $n>q$ 且 $X$ 列满秩。
+# 先确定哪些数据能参与估计
+把一行定义为同一观测单位在同一时点的记录。先按任务划分训练集和验证集，再在训练集内估计缺失填补值与尺度。若缺测本身与响应有关，单纯用均值填补会掩盖差异。极端值应先核对单位、来源和影响，不能只因离均值较远就删除。
+对第 $j$ 个连续特征，记训练均值和样本标准差为 $\mu_j,s_j$。需要比较不同量纲下的系数时，可在 $s_j>0$ 的列上做标准化。验证集和未来记录沿用训练参数。
+= \mu_j=\frac1n\sum_i x_{ij},\qquad s_j^2=\frac{\sum_i(x_{ij}-\mu_j)^2}{n-1},\qquad z_{ij}=\frac{x_{ij}-\mu_j}{s_j}
+也可以先用皮尔逊相关系数查看单列与响应的线性关联。下式中 $\bar y$ 是训练响应均值，两个变量都必须有变动。
+= r_j=\frac{\sum_i(x_{ij}-\mu_j)(y_i-\bar y)}{\sqrt{\sum_i(x_{ij}-\mu_j)^2}\sqrt{\sum_i(y_i-\bar y)^2}}
+这里没有控制其他列。一个变量与响应的单独相关很弱，也可能在控制另一个变量后显示明显作用。因此应结合机理、共线性和留出误差决定是否保留。
+# 从单条观测写到整个矩阵
+建立模型前统一观测单位，确定作出预测时哪些信息已经可用。含截距时，有多个水平的分类变量要留出一个参照水平，否则全部指示列之和会与截距列重复。
+= y_i=\beta_0+\sum_{j=1}^p\beta_jx_{ij}+\varepsilon_i,\qquad \mathbb E(\varepsilon\mid X)=0
+= \underbrace{\begin{pmatrix}y_1\\\vdots\\y_n\end{pmatrix}}_y=\underbrace{\begin{pmatrix}1&x_{11}&\cdots&x_{1p}\\\vdots&\vdots&\ddots&\vdots\\1&x_{n1}&\cdots&x_{np}\end{pmatrix}}_X\underbrace{\begin{pmatrix}\beta_0\\\vdots\\\beta_p\end{pmatrix}}_\beta+\underbrace{\begin{pmatrix}\varepsilon_1\\\vdots\\\varepsilon_n\end{pmatrix}}_\varepsilon
+同一个系数向量乘每一行得到该行的条件均值 $\mathbb E(y_i\mid X)=x_i^\top\beta$。不可直接观测的误差 $\varepsilon_i$ 表示实际响应偏离这个均值的部分。拟合后能算出的是残差，它还受系数估计影响。
+若某变量只以一次项出现，其他解释列保持不变时，其增加一个原始单位对应的条件均值变化就是该项系数。若还含交互项，斜率要把相关项一起求导。截距表示所有非截距列取零时的均值，零点离开数据范围时通常只作计算参数。
+# 用全部观测确定拟合平面
+对任意候选系数 $b$，每个偏差都沿响应轴计算。平方可避免正负误差抵消。将平方和对每个系数求偏导并同时置零，可得正规方程。
+= \begin{aligned}S(b)&=\sum_i(y_i-x_i^\top b)^2=(y-Xb)^\top(y-Xb)\\&=y^\top y-2b^\top X^\top y+b^\top X^\top Xb\end{aligned}
+= \nabla S(b)=-2X^\top y+2X^\top Xb,\qquad X^\top X\hat\beta=X^\top y
+对任意方向 $v$，二阶变化由 $2v^\top X^\top Xv=2\|Xv\|_2^2\ge0$ 控制，所以驻点确实使平方和最小。若各列线性独立，$X^\top X$ 可逆，得到闭式解。
+= \hat\beta=(X^\top X)^{-1}X^\top y,\qquad \hat y=X\hat\beta,\qquad e=y-\hat y
+残差 $e$ 与每一列解释变量正交，说明再沿这些方向调整都无法进一步降低平方和。矩阵列满秩时解唯一，计算宜用 QR 分解或奇异值分解，避免显式求逆放大舍入误差。
+# 看清其他变量怎样被控制
+要理解第 $j$ 列的系数，可先用其余列分别解释第 $j$ 列和响应。设 $Z$ 为去掉该列后的矩阵，$P_Z$ 是到其列空间的正交投影。
+= u=(I-P_Z)X_{\cdot j},\qquad v=(I-P_Z)y,\qquad \hat\beta_j=\frac{u^\top v}{u^\top u}
+投影消去了其余列能表示的部分。对剩余两列做过原点回归，得到的正是全模型中的同一个系数。若 $u$ 很小，斜率几乎靠极少的独立变动决定，预测仍可能稳定，单个系数却很难解释。
+将第 $j$ 个解释列对含截距的其余列回归，记这次辅助回归的决定系数为 $R_j^2$。剩余变动占原变动的比例正是 $1-R_j^2$。在同方差且误差不相关时，斜率方差与这部分剩余变动成反比。
+= \mathrm{VIF}_j=\frac{1}{1-R_j^2},\qquad \operatorname{Var}(\hat\beta_j\mid X)=\frac{\sigma^2\,\mathrm{VIF}_j}{\sum_i(x_{ij}-\mu_j)^2}
+这里 $\sigma^2$ 是误差方差。若辅助回归几乎能重建整列，能单独识别该系数的信息就很少。方差膨胀因子说明的是精度损失，不直接判断该变量是否有用。
+# 把标准化系数还原到原来的单位
+若只对解释列做了标准化，记拟合的截距和斜率为 $\hat a_0,\hat a_j$。展开分子里的减法，将不随输入改变的部分合并为截距。
+= \hat y=\hat a_0+\sum_j\hat a_j\frac{x_j-\mu_j}{s_j}=\left(\hat a_0-\sum_j\frac{\hat a_j\mu_j}{s_j}\right)+\sum_j\frac{\hat a_j}{s_j}x_j
+= \hat\beta_j=\frac{\hat a_j}{s_j},\qquad \hat\beta_0=\hat a_0-\sum_j\mu_j\hat\beta_j
+未缩放的列在这一步可取平移量为零、缩放因子为一。若响应也做过标准化，先将整个预测式乘回响应标准差并加回响应均值。用同一批原始输入分别代入两套公式，回到原单位后的预测应当一致。
+# 区分样本内解释度和未见数据的误差
+含截距并且响应有变动时，直接用训练均值预测的平方误差和就是总离差平方和。与它比较可以看出拟合在训练样本内减少了多少平方偏差。
+= R^2=1-\frac{\sum_i e_i^2}{\sum_i(y_i-\bar y)^2},\qquad \bar R^2=1-(1-R^2)\frac{n-1}{n-q}
+增加解释列不会降低训练 $R^2$，调整后的 $\bar R^2$ 以自由度计入变量数量。判断预测能力时，另取从未参与训练或选参的测试集合 $\mathcal H$，在原始单位上计算均方根误差。
+= \mathrm{RMSE}_{\mathcal H}=\sqrt{\frac{1}{|\mathcal H|}\sum_{i\in\mathcal H}(y_i-\hat y_i)^2}
+平方会放大少数大误差的影响，开方使结果回到响应的量纲。应当与同一测试集上的简单基线比较。再看残差对拟合值和观测顺序的图，检查平均误差是否掩盖了某些范围内的系统偏差。
+# 按误差来源给出区间
+若条件误差独立且方差相同，每估一个独立系数就消耗一个残差自由度。给定新解释向量 $x_*$，先算噪声方差和新位置对估计误差的放大程度。
+= s^2=\frac{e^\top e}{n-q},\qquad h_*=x_*^\top(X^\top X)^{-1}x_*
+= \hat y_*=x_*^\top\hat\beta,\qquad \operatorname{SE}_{\rm mean}=s\sqrt{h_*},\qquad \operatorname{SE}_{\rm pred}=s\sqrt{1+h_*}
+新观测还带有一次独立噪声，所以预测方差多一项 $s^2$。若误差服从正态分布，取相应标准误乘自由度 $n-q$ 的双侧 $t$ 临界值，加减于点估计即可得到所需区间。
+! 检查残差随拟合值是否弯曲或扩散，逐个删除高影响观测并重估，按真实预测顺序或独立组留出验证。共线性要结合系数区间和扰动判断，避免凭固定阈值机械删列。异方差或组内相关时须调整推断。遗漏混杂变量会使条件关联偏离因果效应。
++ 我们以含截距的多元线性模型描述响应的条件均值，通过最小化残差平方和估计系数。结合设计矩阵的秩、残差结构与单点影响评估参数的可解释性，并在与应用条件一致的留出样本上检验预测误差。均值估计与单次观测预测分别报告不确定性。
+~ We modeled the conditional mean of the response using multiple linear regression with an intercept. We estimated the coefficients by minimizing the residual sum of squares and examined matrix rank, residual patterns, and the influence of individual observations. We assessed prediction errors on held-out observations chosen to reflect the intended application and quantified uncertainty separately for the mean response and for individual predictions.
+% 每个解释列的单位、参照水平与变换规则是什么？ | 能否给出系数区间、残差图和删去高影响点后的重估结果？ | 验证数据怎样划分，均值区间与单次预测区间各如何计算？
+
+@glm
+? 当均值受到范围限制，怎样保留线性模型的解释力？
+> 有些响应只能取非负整数，有些记录的是有限次试验中的成功数。此时均值的可取范围以及随机波动常常彼此相关。广义线性模型将问题拆成两层，先选与观测机制相符的条件分布，再把均值通过一个可逆函数接到线性预测量上。这样既能利用多个变量共同解释变化，又能让预测值遵守响应本身的边界。分布决定怎样衡量一次偏差，连接函数决定怎样解释一个系数。
+: 设第 $i$ 条响应为 $Y_i$，观测值为 $y_i$，条件均值为 $\mu_i$。$x_i$ 是含截距的 $q$ 维列向量，$X$ 将各 $x_i^\top$ 按行叠放。$\beta$ 是待估系数，$o_i$ 是系数固定为一的已知偏置项，$\phi$ 为离散参数。先按给定解释变量后各行独立处理。
+# 从数据生成方式确定方差
+将分布写成指数分散族的形式。$\theta_i$ 是自然参数，$a$ 是只依赖自然参数的累积函数，$c$ 收纳其余只与观测和离散参数相关的项。
+= \log f(y_i\mid\theta_i,\phi)=\frac{y_i\theta_i-a(\theta_i)}{\phi}+c(y_i,\phi)
+= \mu_i=a'(\theta_i),\qquad \operatorname{Var}(Y_i\mid x_i)=\phi\,a''(\theta_i)=\phi V(\mu_i)
+概率密度或概率质量总和恒为一，对自然参数求导可得第一条矩关系，再求导得到方差关系。泊松计数取 $V(\mu)=\mu$，伯努利响应取 $V(\mu)=\mu(1-\mu)$，两者的标准形式均有 $\phi=1$。
+# 把线性预测量映回允许的均值
+选择单调可微的连接函数 $g$。在连接尺度上写加法关系，再用反函数回到观测尺度。
+= \eta_i=o_i+x_i^\top\beta,\qquad g(\mu_i)=\eta_i,\qquad \mu_i=g^{-1}(\eta_i)
+计数常用对数连接。若各行观测机会不同，且期望计数与正暴露量 $E_i$ 成正比，令 $o_i=\log E_i$，即可直接建模单位暴露的发生率。二元响应可用对数几率连接。两种模型的系数取指数后分别解释为率比和几率比。
+# 根据均值和方差修正拟合方向
+将各行对数似然相加。记 $d_i=\partial\mu_i/\partial\eta_i$，将自然参数对均值的导数、均值对线性预测量的导数依次相乘，得到总分数向量。
+= U(\beta)=\sum_{i=1}^n x_i\,\frac{(y_i-\mu_i)d_i}{\phi V(\mu_i)}
+观测减去当前均值决定修正方向，方差越大，同样大小的偏差提供的精确信息越少。由于 $d_i$ 和方差都随参数变化，需要逐轮更新。
+# 将每轮更新化成加权最小二乘
+从有效的初始均值出发，在当前预测量附近对反连接函数作一阶展开，把观测偏差换算到线性尺度。相应的工作响应和权重为
+= z_i=\eta_i+\frac{y_i-\mu_i}{d_i},\qquad w_i=\frac{d_i^2}{\phi V(\mu_i)}
+= (X^\top W X)\beta_{\rm new}=X^\top W(z-o),\qquad W=\operatorname{diag}(w_1,\ldots,w_n)
+展开上式可得到按期望信息矩阵修正分数的更新。重新计算均值和权重，直到似然及系数变化均足够小。若更新后似然下降，缩短步长并检查均值是否仍合法。
+! 核查暴露量定义与零暴露记录，比较皮尔逊残差的平方和与残差自由度。显著过度离散时要检查漏掉的异质性、聚集和额外零值。二元数据可因完全分离而没有有限估计。留出检验须同时看响应尺度的偏差、校准和区间覆盖。
++ 我们根据响应的取值及均值与方差的关系选定条件分布，通过连接函数将条件均值与线性预测量关联。采用迭代加权最小二乘估计参数，检查收敛性与残差离散程度，并在原响应尺度上评估留出预测。
+~ We selected the response distribution from the support of the observations and the assumed mean–variance relationship. A link function related the conditional mean to the linear predictor. We estimated the coefficients by iteratively reweighted least squares, checked convergence and residual dispersion, and evaluated held-out predictions on the original response scale.
+% 响应的条件分布和连接函数分别怎样选定？ | 暴露量、试验次数和偏置项如何编码？ | 能否提供迭代记录、离散诊断和留出校准图？
+
+@mixed_effects
+? 组内观测彼此相关时，怎样共享信息又保留组间差异？
+> 数据按组采集时，同组记录常共享某些没有逐项测量的条件。将所有记录当成独立信息，往往高估估计精度。每组各自拟合，又会让小组的估计随少量观测剧烈波动。线性混合效应模型用固定效应描述各组共同的均值结构，用随机效应表示组别相对总体的偏离。它适合连续响应、组间可以视为来自共同总体、组内相关可以由共享随机项和残差结构描述的情形。
+: 设有 $m$ 个相互独立的组。第 $g$ 组有 $n_g$ 条观测，响应向量为 $y_g$。固定效应设计矩阵 $X_g$ 有 $p$ 列，随机效应设计矩阵 $Z_g$ 有 $q$ 列，二者均有 $n_g$ 行。$\beta$ 为总体系数，$b_g$ 为组偏离，$\varepsilon_g$ 为组内剩余误差。
+# 将共同规律和组偏离分开
+先确定哪些系数在各组间共享，哪些确有理由随组变化。只让截距变化时，$Z_g$ 是一列全一向量。允许斜率变化时，把相应解释列也放入 $Z_g$。
+= y_g=X_g\beta+Z_gb_g+\varepsilon_g,\qquad b_g\sim N(0,G),\quad\varepsilon_g\sim N(0,R_g)
+给定设计矩阵，假定随机效应与剩余误差独立且均值为零。$G$ 描述组间偏离的方差及协方差，$R_g$ 描述给定组效应后仍然存在的误差结构。随机截距与响应同单位，随机斜率与相应固定斜率同单位。
+# 从共享随机项推出组内相关
+将组偏离积分掉，总体均值只留下固定部分。由于同一组每条记录都使用同一个 $b_g$，两条记录的协方差会包含同一份组间变异。
+= \mathbb E(y_g\mid X_g,Z_g)=X_g\beta,\qquad V_g=Z_gGZ_g^\top+R_g
+= G=(\tau^2),\quad R_g=\sigma^2 I\quad\Longrightarrow\quad \rho=\frac{\tau^2}{\tau^2+\sigma^2}
+最后一式适用于只有随机截距且剩余误差独立同方差的模型。$\rho$ 是同组两次观测的相关系数，显示再增加一条组内记录与增加一个独立组所带来的信息量有何差异。
+# 先估计方差结构，再求总体系数
+按组堆叠 $X$ 和 $y$，令 $V$ 为以各 $V_g$ 为对角块的协方差矩阵。给定方差参数，按逆协方差衡量偏差，令加权平方和的导数为零。
+= \hat\beta(V)=(X^\top V^{-1}X)^{-1}X^\top V^{-1}y
+= -2\ell_R=\log|V|+\log|X^\top V^{-1}X|+r^\top V^{-1}r+C
+其中 $r=y-X\hat\beta(V)$，$C$ 与方差参数无关。限制最大似然通过最小化第二式估计方差分量，额外的行列式项计入拟合固定效应所消耗的信息。迭代中保持协方差合法，收敛后再代回第一式。
+# 让组偏离按可靠程度收缩
+组偏离与响应的协方差为 $GZ_g^\top$。利用联合正态分布的条件均值，用组内残差校正总体预测。
+= \hat b_g=\hat G Z_g^\top\hat V_g^{-1}(y_g-X_g\hat\beta)
+= \hat b_g=\frac{n_g\hat\tau^2}{n_g\hat\tau^2+\hat\sigma^2}\,\bar r_g\quad\text{(random intercept)}
+在上述随机截距结构下，$\bar r_g$ 是扣除固定部分后的组均残差。组越小或组内噪声越大，偏离越向零收缩。新组尚无记录时，预测均值只用固定部分，预测区间仍须计入组间变异。
+! 预测新组时按整组留出，预测已知组的后续观测时按时间留出。检查方差分量贴近零和随机斜率相关接近边界的情况。若组效应与解释变量相关，需区分组内和组间关联。比较不同固定效应结构的似然时改用最大似然。
++ 我们用线性混合效应模型表示总体均值和组别偏离，以共享随机效应刻画组内相关。采用限制最大似然估计方差分量，并按拟合协方差估计固定效应。对已有观测的组使用条件预测，对新组采用总体均值预测，并分别评估相应的不确定性。
+~ We used a linear mixed-effects model to represent the population mean and group-specific deviations. Shared random effects accounted for within-group dependence. We estimated variance components by restricted maximum likelihood and used the fitted covariance structure to estimate fixed effects. We formed conditional predictions for observed groups and population-level predictions for new groups, allowing for different sources of uncertainty.
+% 哪些变量进入固定部分，哪些系数允许随组变化？ | 能否给出各组样本量、方差分量和奇异拟合诊断？ | 新组和已知组分别如何划分验证集、计算预测区间？
+
+@ols
+? 最小二乘法为什么能从偏离直线的观测中确定一条线？
+> 直线模型用两个系数概括连续响应随解释变量变化的平均规律。不同观测往往无法同时落在一条线上，因此必须先规定怎样衡量整条线与数据的差距。普通最小二乘将每个响应方向的偏差平方后相加，让所有观测按同样的规则参与拟合。它适合解释变量测量误差可忽略、条件均值近似线性的问题。理解一元情形的几何与代数关系，也能说明一般线性模型为何可以通过解方程求得。
+: 记 $n$ 对观测为 $(x_i,y_i)$，$i=1,\ldots,n$。$\bar x$ 和 $\bar y$ 为样本均值，$\beta_0$ 为截距，$\beta_1$ 为斜率。截距与响应同单位，斜率的单位是响应单位除以解释变量单位。设 $n>2$，且至少有两个不同的 $x_i$。
+# 规定误差沿哪个方向计算
+对每个已知的 $x_i$，模型给出相应的平均响应。先把解释变量固定，再比较预测和观测的纵向距离。条件均值假设写成
+= y_i=\beta_0+\beta_1x_i+\varepsilon_i,\qquad\mathbb E(\varepsilon_i\mid x_1,\ldots,x_n)=0
+= S(a,b)=\sum_{i=1}^n(y_i-a-bx_i)^2
+$a,b$ 是可调整的截距和斜率。平方让大偏差的代价增长得更快，因此少量异常值也可能显著改变答案。交换横纵轴会改变优化目标，不能把反向拟合简单当作原直线的逆。
+# 先确定给定斜率下的截距
+暂时固定斜率 $b$。整条直线上下平移时，每个残差都会改变相同的量。沿这个方向求导，就能找到再平移也无法降低平方和的位置。
+= \frac{\partial S}{\partial a}=-2\sum_{i=1}^n(y_i-a-bx_i)=0\quad\Longrightarrow\quad a=\bar y-b\bar x
+所以最优直线穿过样本中心 $(\bar x,\bar y)$。把截距代回原目标，相当于先把两个变量分别减去自己的均值，只保留相对中心的起伏。
+# 由共同变化量求出斜率
+令 $u_i=x_i-\bar x$，$v_i=y_i-\bar y$。用 $S_{xx}$、$S_{xy}$ 和 $S_{yy}$ 分别记 $\sum_i u_i^2$、$\sum_i u_iv_i$ 和 $\sum_i v_i^2$。将中心化后的平方展开。
+= S(\bar y-b\bar x,b)=S_{yy}-2bS_{xy}+b^2S_{xx}
+= \hat\beta_1=\frac{S_{xy}}{S_{xx}},\qquad \hat\beta_0=\bar y-\hat\beta_1\bar x
+由于 $S_{xx}>0$，这个二次函数开口向上，一阶导数为零的点就是唯一最小值。分子衡量两列同向起伏的程度，分母校正横轴本身的变化尺度。横轴几乎不变时，斜率会很不稳定。
+# 用残差核账并估计斜率精度
+将系数代回每一行，得到拟合值 $\hat y_i$ 与残差 $e_i=y_i-\hat y_i$。两条一阶条件意味着残差和及残差与横轴的内积都应在数值误差内为零。
+= \sum_i e_i=0,\qquad \sum_i x_ie_i=0,\qquad S_{yy}=\sum_i(\hat y_i-\bar y)^2+\sum_i e_i^2
+= s^2=\frac{\sum_i e_i^2}{n-2},\qquad \operatorname{SE}(\hat\beta_1)=\frac{s}{\sqrt{S_{xx}}}
+平方和分解来自交叉项为零。若误差独立同方差，末式给出斜率标准误。噪声越小、横轴有效跨度越大，通常越容易分辨平均趋势。正态误差下可再用 $n-2$ 个自由度的 $t$ 分布构造斜率区间。
+! 观察残差是否出现曲线、漏斗或连续同号，核查横轴极端位置对斜率的影响。横轴也有明显测量误差时应考虑测量误差模型。响应恒定时通常的决定系数没有定义。样本内平方和较小也无法保证跨区间外推可靠。
++ 我们在给定解释变量的条件下采用线性均值函数，通过最小化响应方向的残差平方和估计截距与斜率。利用中心化交叉乘积计算系数，并通过残差正交条件核验数值解。结合残差诊断和留出误差评价线性近似在观测范围内的适用性。
+~ We specified a linear conditional mean and estimated the intercept and slope by minimizing squared residuals along the response axis. We computed the estimates from centered cross-products and checked the numerical solution against the residual orthogonality conditions. Residual diagnostics and held-out prediction errors informed our assessment of the linear approximation within the observed range.
+% 横轴和响应的单位、取值范围与测量误差分别是什么？ | 能否提供系数、残差平方和及斜率标准误的计算依据？ | 去掉横轴极端观测后斜率和留出误差怎样变化？
+
+@wls
+? 各条观测的精度不同时，应怎样分配拟合权重？
+> 当响应的波动随观测条件而变，所有残差即使具有相同的原始大小，也可能代表完全不同的异常程度。在条件均值模型正确且误差均值为零时，普通最小二乘仍可估计系数，但会让噪声大的记录承担过多影响。加权最小二乘按照每条记录的误差尺度重新量度偏差，让可重复性更好的信息在拟合中占较大比重。关键在于有依据地估计条件方差，并区分测量精度、样本代表性和决策偏好。
+: 设 $n$ 条记录的响应向量为 $y$，$X$ 为列满秩的 $n\times q$ 设计矩阵，行向量为 $x_i^\top$。假定 $y_i=x_i^\top\beta+\varepsilon_i$，给定 $X$ 后误差均值为零、彼此不相关，方差为 $\sigma^2v_i$。$\sigma^2$ 是共同尺度，$v_i>0$ 描述相对方差。
+# 让相同大小的标准化偏差付出相同代价
+若一条记录的误差标准差更大，它在原始尺度上自然更容易离开均值。把残差除以相对标准差 $\sqrt{v_i}$ 再平方，使各行的预期噪声贡献处于相同尺度。
+= w_i=\frac{1}{v_i},\qquad Q(b)=\sum_{i=1}^n w_i(y_i-x_i^\top b)^2
+因此权重与方差成反比。若手中记录的是标准差，先平方再取倒数。所有权重同时乘同一正常数只会缩放目标函数，最小值所在的位置保持不变。
+# 将加权问题改写为普通最小二乘
+令 $W$ 为以各权重作对角元的矩阵。将响应与设计矩阵的每一行同时乘相应权重的平方根，截距列也参与变换。
+= y^*=W^{1/2}y,\qquad X^*=W^{1/2}X,\qquad \operatorname{Cov}(W^{1/2}\varepsilon\mid X)=\sigma^2 I
+= Q(b)=\|y^*-X^*b\|_2^2,\qquad X^\top WX\hat\beta=X^\top Wy
+变换后的误差具有相同方差。直接对变换后的矩阵作 QR 分解即可求解。若软件已经接收原始权重，就不再手动缩放输入，否则等于重复加权。
+# 从可用信息确定相对方差
+优先使用独立的误差估计或重复测量结果。若第 $i$ 行存的是 $m_i$ 次同条件独立测量的均值，每次测量的条件方差为 $\tau_i^2$，应按均值自身的方差赋权。
+= \operatorname{Var}(\bar Y_i\mid X)=\frac{\tau_i^2}{m_i},\qquad w_i\propto\frac{m_i}{\tau_i^2}
+没有独立精度信息时，可先拟合均值模型，用训练集残差平方估计随条件平滑变化的正方差函数，再以拟合方差的倒数重估均值。逐行对单个残差平方取倒数会使偶然拟合得很准的点获得过大权重。
+# 在两个尺度上核验结果
+记原尺度残差为 $e_i=y_i-x_i^\top\hat\beta$。当相对方差已知且设定正确时，可用加权残差平方和估计共同尺度。
+= \hat\sigma^2=\frac{\sum_i w_ie_i^2}{n-q},\qquad \widehat{\operatorname{Cov}}(\hat\beta\mid X)=\hat\sigma^2(X^\top WX)^{-1}
+若绝对方差已知并直接取其倒数为权重，共同尺度已固定为一。检查 $\sqrt{w_i}e_i$ 的散布是否趋于稳定，再回到响应原单位报告预测误差，以免加权后的改善掩盖某些条件下的大偏差。
+! 方差由同一数据估计时，按固定权重计算的区间可能低估不确定性，可在重抽样中重新拟合均值与方差。比较原权重、限制极端权重和等权结果。存在组内相关时，仅用对角权重无法消除相关结构。
++ 我们以条件误差方差的倒数确定相对权重，对响应和设计矩阵作一致的行缩放后求解加权最小二乘问题。通过加权残差检查方差设定，并在原响应尺度上将预测误差与等权拟合比较，以评估结果对权重选择的敏感性。
+~ We weighted observations in inverse proportion to their conditional error variances and applied the same row scaling to the response and design matrix. We examined weighted residuals to assess the variance specification and compared prediction errors with those from an unweighted fit on the original response scale. This comparison assessed sensitivity to the weighting scheme.
+% 权重源自单次观测的方差还是汇总均值的方差？ | 方差估计、极端权重处理和训练折内重估怎样实施？ | 能否提供加权残差图及等权与加权模型在相同留出集上的误差？
+
+@curve_fit
+? 参数以非线性方式进入曲线时，怎样从数据估出参数？
+> 很多关系具有单调性、饱和水平、转折位置或特定边界。把这些结构写入曲线，可以让少量参数具有清楚的含义。若参数处在指数、分母或其他非线性组合中，一次线性方程求解通常无法直接确定它们。非线性最小二乘在当前曲线附近建立局部线性近似，计算参数该往哪个方向移动，再回到真实曲线上检查这一步是否有效。它要求观测覆盖足以辨别曲线形状的区间。
+: 第 $i$ 条记录包括给定输入 $x_i$ 和连续响应 $y_i$，$i=1,\ldots,n$。候选函数为 $f(x;\theta)$，参数向量 $\theta$ 有 $p$ 个分量，允许范围为 $\Theta$。设误差沿响应方向相加、条件均值为零，先考虑独立同方差情形。各参数的单位由函数形式和输入输出单位共同确定。
+# 确定曲线的含义和拟合尺度
+先写出输入取边界值或趋向极限时曲线应有的行为。检查加减项单位一致，指数与对数的自变量无量纲，将有理论根据的上下界写入可行域。
+= r_i(\theta)=y_i-f(x_i;\theta),\qquad \hat\theta=\arg\min_{\theta\in\Theta}\frac12\sum_{i=1}^n r_i(\theta)^2
+在原尺度最小化平方和意味着重视绝对偏差。对响应先取对数会改变误差模型和损失尺度，只有在相对偏差更有解释力且定义域允许时才适合这样变换。
+# 用导数把参数变化换成曲线位移
+在可行域内选择初值 $\theta_k$。将每个拟合值对参数的偏导排成 $n\times p$ 的雅可比矩阵 $J_k$，令 $d$ 表示试探步长向量。
+= (J_k)_{ij}=\left.\frac{\partial f(x_i;\theta)}{\partial\theta_j}\right|_{\theta=\theta_k},\qquad r(\theta_k+d)\approx r(\theta_k)-J_kd
+每一列说明相应参数略有改变时整条曲线怎样移动。把右侧近似残差的平方和最小化，就能用一次线性最小二乘找到局部修正量。若两列几乎成比例，数据很难区分两种参数变化。
+# 控制局部近似允许走多远
+普通高斯牛顿步在曲率大或初值较远时可能跨得过大。引入正对角尺度矩阵 $D$ 和非负阻尼系数 $\lambda_k$，对过大的参数变化增加代价。
+= d_k=\arg\min_d\left\{\|r_k-J_kd\|_2^2+\lambda_k\|Dd\|_2^2\right\}
+= (J_k^\top J_k+\lambda_kD^\top D)d_k=J_k^\top r_k
+这里 $r_k=r(\theta_k)$，第二式适用于无活跃边界的局部求解。不同量纲的参数通过 $D$ 统一步长尺度。有硬边界时应求满足 $\theta_k+d\in\Theta$ 的局部步，核对边界处允许移动的方向。
+# 回到真实函数检验并量化精度
+记 $S(\theta)=\|r(\theta)\|_2^2$。计算实际下降量相对局部近似所预测下降量的比例。
+= \rho_k=\frac{S(\theta_k)-S(\theta_k+d_k)}{\|r_k\|_2^2-\|r_k-J_kd_k\|_2^2}
+分母为正且实际下降充分时接受更新，近似可靠时减小阻尼。下降不足时增大阻尼并重算。结合步长、目标变化和可行梯度判断收敛。若解在内部、局部近似可靠且雅可比满秩，可用下式近似参数协方差。
+= \widehat{\operatorname{Cov}}(\hat\theta)\approx\frac{S(\hat\theta)}{n-p}\,(J_{\hat\theta}^\top J_{\hat\theta})^{-1}
+! 从多组初值复算，比较参数和拟合曲线能否同时重现。若不同参数给出近乎相同的曲线，应检查可辨识性并报告可行范围。边界解、明显非对称区间和远距离外推宜通过剖面分析或重抽样复核。
++ 我们依据响应的边界行为选择参数化均值函数，在原响应尺度上进行非线性最小二乘拟合。利用雅可比矩阵构造局部近似，根据实际下降量调整阻尼，并检查多组初值下的收敛结果和参数可辨识性。
+~ We selected a parametric mean function consistent with the boundary behavior of the response and fitted it by nonlinear least squares on the original scale. We used the Jacobian to construct local approximations and adjusted damping according to the reduction in the residual sum of squares. We examined convergence across starting values and assessed parameter identifiability.
+% 曲线形式、参数单位及取值边界分别依据什么？ | 初值、参数尺度、求解器和停止条件怎样设置？ | 多组初值能否得到相近参数，雅可比的秩和参数区间怎样核验？
+
+@ridge
+? 解释变量高度相关时，怎样让回归系数更稳定？
+> 当若干列几乎重复，沿某些方向大幅改变系数也只能轻微改变拟合值。普通最小二乘此时很难在这些相近的答案之间稳定选择，数据稍有变化就可能带来很大的系数波动。岭回归在残差平方和之外惩罚系数的平方长度，使拟合相近的解中系数较小者更受偏好。它允许引入一定估计偏差来减小抽样波动，适合许多变量都可能带有部分信息且需要稳定预测的情形。
+: 记原始特征为 $x_{ij}$，$i=1,\ldots,n$，$j=1,\ldots,p$。$X$ 为按训练集统计量标准化后的 $n\times p$ 矩阵，$z=y-\bar y\mathbf 1$ 为中心化响应。$b$ 是标准化尺度下的系数，$\lambda\ge 0$ 控制收缩程度。以下约定损失使用残差平方和，不除以样本量。
+# 先让各项惩罚具有可比性
+若某一特征只因更换计量单位而扩大，保持预测相同所需的系数就会缩小。直接惩罚原始系数会把计量单位误当成选取依据。先在训练数据上计算均值 $\bar x_j$ 与正标准差 $s_j$。
+= X_{ij}=\frac{x_{ij}-\bar x_j}{s_j},\qquad z_i=y_i-\bar y
+常数列不提供可辨别的斜率，应单独处理。中心化后截距由响应均值确定，惩罚只施加于斜率。验证集和新输入必须继续沿用训练集的变换。
+# 给系数长度设定代价
+降低残差与减小系数长度常常互相牵制。将两者用同一目标连接，求梯度时，平方惩罚提供了与系数大小成正比的修正项。
+= J(b)=\|z-Xb\|_2^2+\lambda b^\top b
+= \nabla J(b)=2(X^\top X+\lambda I_p)b-2X^\top z
+= (X^\top X+\lambda I_p)\hat b_\lambda=X^\top z
+只要 $\lambda>0$，系数矩阵沿任何非零方向的二次型都为正，哪怕特征多于观测也能得到唯一系数解。实际求解使用分解法解线性方程，无需显式求逆。
+# 看清哪些信息受到更强的收缩
+对秩为 $r$ 的矩阵作紧奇异值分解 $X=U\operatorname{diag}(d_1,\ldots,d_r)V^\top$。$d_k>0$ 是各独立方向上的变化尺度，$u_k,v_k$ 分别为两侧的正交单位向量。
+= \hat b_\lambda=\sum_{k=1}^r\frac{d_k}{d_k^2+\lambda}\,(u_k^\top z)v_k
+= \hat z_\lambda=\sum_{k=1}^r\frac{d_k^2}{d_k^2+\lambda}\,(u_k^\top z)u_k
+若不惩罚，系数中的放大倍数为 $1/d_k$，很小的奇异值会放大观测噪声。加入惩罚后，拟合值在弱方向上缩得更多，在强方向上保留得更多。收缩发生在这些组合方向上，单个原始系数未必随惩罚单调减小。
+# 用独立预测误差选取惩罚
+在训练集内部划分验证折 $I_f$。每个候选强度都要在不含该折的数据上重新标准化和拟合，记相应预测为 $\hat y_i^{(-f)}(\lambda)$。
+= \operatorname{CV}(\lambda)=\frac{1}{n}\sum_f\sum_{i\in I_f}\bigl(y_i-\hat y_i^{(-f)}(\lambda)\bigr)^2
+按预定准则选定强度，再用全部训练数据重估。若需还原原单位下的系数和截距，可把标准化公式展开。
+= \hat\beta_j=\hat b_{\lambda,j}/s_j,\qquad \hat\beta_0=\bar y-\sum_j\bar x_j\hat\beta_j
+! 最终误差应由独立测试或外层验证估计。记录软件对平方和的归一化约定，避免直接比较不同定义下的惩罚参数。检查系数路径和不同批次的预测偏差。岭回归通常保留全部特征，系数小不能直接解释为没有作用。
++ 我们在训练折内中心化响应并标准化解释变量，对截距以外的系数施加平方惩罚。依据交叉验证误差确定惩罚强度，使用全部训练数据重新拟合，并将系数换算至原始度量尺度。通过独立预测误差评价收缩对模型稳定性的影响。
+~ We centered the response and standardized the predictors within each training fold. We applied a squared penalty to the slopes, leaving the intercept unpenalized. After selecting the penalty by cross-validation, we refitted the model on the full training set and expressed the coefficients in the original units. We evaluated predictive stability using independent test errors.
+% 特征如何标准化，截距和常数列怎样处理？ | 软件目标函数使用平方和还是平均平方误差，惩罚网格如何确定？ | 能否提供各折误差、系数路径及与无惩罚模型的独立比较？
+
+@lasso
+? 为什么对系数的绝对值加罚能自动筛掉部分特征？
+> 当候选变量多、预期只有一部分有助于预测时，我们既希望拟合可靠，也希望减少需要保留的变量数。直接遍历所有子集的代价随特征数迅速增长。Lasso 对回归系数的绝对值之和施加惩罚，保留了凸优化结构，同时让许多系数在最优解中恰好等于零。理解这种稀疏性，需要看一个特征在现有模型之外还能解释多少剩余变化，以及新增系数要付出怎样的代价。
+: 令 $X$ 为训练集内中心化并按均方根标准化的 $n\times p$ 设计矩阵，$x_j$ 表示第 $j$ 列，$x_j^\top x_j/n=1$。响应向量 $z=y-\bar y\mathbf1$ 已中心化，截距不惩罚。$b$ 表示斜率向量，$\lambda\ge0$ 是绝对值惩罚强度。
+# 从系数为零处的折角入手
+按样本数缩放平方损失并保留二分之一，便于比较不同训练折的梯度。绝对值在正半轴的斜率为一，在负半轴为负一，在零点允许用二者之间的任意次梯度描述最优条件。
+= J(b)=\frac{1}{2n}\|z-Xb\|_2^2+\lambda\sum_{j=1}^p |b_j|
+= \partial |t|=\begin{cases}\{1\},&t>0\\[-2pt] [-1,1],&t=0\\[-2pt]\{-1\},&t<0\end{cases}
+若平方损失希望推动某一系数离开零，但这种推动还不足以抵消任一方向的惩罚增量，那么保持为零就是最优选择。
+# 固定其他系数，计算一个变量的独立贡献
+先把其余列已有的拟合部分从响应扣除，得到第 $j$ 列面对的部分残差 $r_j$。令 $c_j$ 表示它与该列的平均内积。
+= r_j=z-\sum_{k\ne j}x_k b_k,\qquad c_j=\frac{x_j^\top r_j}{n}
+= \frac{\|r_j-x_jt\|_2^2}{2n}+\lambda|t|=\frac12(t-c_j)^2+\lambda|t|+C
+因列的均方为一，平方项展开后恰好可以配成右边的形式。常数 $C$ 与试探系数 $t$ 无关。无惩罚时直接取 $c_j$，有惩罚时还需判断从零出发是否值得。
+# 用软阈值逐列更新
+分别在正负半轴求导，并把落在错误半轴的解退回零点。定义 $(a)_+=\max(a,0)$，得到逐列的更新式。
+= b_j\leftarrow\operatorname{sign}(c_j)(|c_j|-\lambda)_+
+每更新一列，就同步改变当前残差，再处理下一列。若某列未按上述规则归一，更新式还要除以 $x_j^\top x_j/n$。循环全部特征，直到目标变化足够小且各坐标都满足最优性条件。
+# 用剩余相关性核验全局最优
+令 $e=z-X\hat b$。由于目标函数为凸函数，检查所有特征的次梯度条件即可核验最优性。非零项的损失梯度恰好抵消惩罚，零项的剩余相关性不能超过阈值。
+= \frac{x_j^\top e}{n}\begin{cases}=\lambda\operatorname{sign}(\hat b_j),&\hat b_j\ne0\\ \in[-\lambda,\lambda],&\hat b_j=0\end{cases}
+= \lambda_{\max}=\max_j\frac{|x_j^\top z|}{n}
+全零斜率将残差留为 $z$，故最后一式给出全零解成立的最小惩罚强度。从这里逐步减小惩罚，沿用前一次解作初值，并在训练折内完成变量筛选和参数选择。
+! 高度相关的列可能互相替代，最优系数也可能不唯一。重复划分报告入选频率，同时保留独立测试误差。筛选后直接套用普通回归显著性检验会忽略选择过程。系数为零只反映当前数据、特征集和惩罚下的选择。
++ 我们对标准化解释变量拟合带绝对值惩罚的线性模型，采用坐标下降法逐列更新系数，并依据次梯度条件核验收敛性。惩罚强度在训练集内部选择，变量筛选在各折重新执行。我们结合入选频率与留出误差评价模型的稳定性。
+~ We fitted a linear model with an absolute-value penalty to standardized predictors. Coordinate descent updated one coefficient at a time, and we checked convergence using the subgradient conditions. We selected the penalty within the training data, repeating feature selection in every fold. We assessed stability through selection frequencies and held-out prediction errors.
+% 特征的缩放及损失归一化采用哪种约定？ | 惩罚路径、坐标更新停止准则和最优性残差分别是什么？ | 重复验证中各变量的入选频率、相互替代关系和外层误差怎样？
+
+@tree
+? 决策树怎样逐次切分样本，得到可读的预测规则？
+> 整体线性关系很弱时，局部区间内仍可能具有稳定规律，而且一个变量的作用可能随另一个变量所处的范围而改变。分类与回归树通过一系列二元条件把特征空间分成互不重叠的区域，在每个区域内给出简单预测。路径上的条件天然表达变量之间的交互。算法从当前最能降低损失的切分开始递归生长，再控制树的规模，让每个末端区域保留足够证据。
+: 样本为 $(x_i,y_i)$，其中 $x_i$ 含 $p$ 个特征。节点 $A$ 代表到达该处的样本索引集合，大小为 $n_A$。回归时 $y_i$ 为连续量，分类时 $y_i\in\{1,\ldots,K\}$。以下用等权样本说明二叉树，特征阈值沿用相应原始单位。
+# 给尚未切分的节点指定预测
+若当前节点直接停止生长，就要用一个常量概括其内部所有响应。平方损失对常量求导后，最优预测是节点均值，相应的不纯度取平均平方偏差。
+= \hat y_A=\frac{1}{n_A}\sum_{i\in A}y_i,\qquad I_{\rm reg}(A)=\frac{1}{n_A}\sum_{i\in A}(y_i-\hat y_A)^2
+分类时先计算各类的观测频率 $\hat p_{Ak}$。从节点的经验分布独立抽取两次标签，两次不同的概率就是基尼不纯度。
+= \hat p_{Ak}=\frac{1}{n_A}\sum_{i\in A}\mathbf1\{y_i=k\},\qquad I_{\rm cls}(A)=1-\sum_{k=1}^K\hat p_{Ak}^2
+类别越集中，基尼不纯度越小。叶节点可以输出完整频率向量，误判代价相同时取频率最大的类别。
+# 让候选切分在同一尺度上比较
+选择特征 $j$ 与阈值 $s$，把节点分为左侧 $L$ 和右侧 $R$。对数值型特征，只有越过一个不同的取值才会改变分组，因而可以按相邻不同取值的中点枚举。
+= L=\{i\in A:x_{ij}\le s\},\qquad R=A\setminus L
+= \Delta(A,j,s)=I(A)-\frac{n_L}{n_A}I(L)-\frac{n_R}{n_A}I(R)
+两边必须满足最小叶样本量。用人数占比加权，可避免把只含极少样本的纯净分支看得过重。选择下降量最大的可行切分，再分别在两个子节点重复搜索。
+# 判断继续细分能带来什么
+在平方损失下，将子节点中每条记录相对父节点的偏差拆成组内偏差和组均值偏差。组内残差之和为零，展开平方后的交叉项消失。
+= \Delta_{\rm reg}(A,j,s)=\frac{n_Ln_R}{n_A^2}(\hat y_L-\hat y_R)^2
+这个等式说明，分支平均响应差得越远、同时两侧样本量越充足，切分带来的收益越明显。若没有可行切分或已达停止条件，就保留当前节点预测。逐层的最优选择不保证整棵树达到全局最优。
+# 用新数据决定保留多少分支
+令 $\mathcal L(T)$ 表示树 $T$ 的叶节点集合，$n$ 为总样本量。将各叶节点的训练损失汇总，再对叶子数量加入复杂度代价。
+= R_\alpha(T)=\sum_{A\in\mathcal L(T)}\frac{n_A}{n}I(A)+\alpha|\mathcal L(T)|
+逐次收回单位叶数所换来损失改善最少的子树，得到从大到小的候选树。用验证误差选择复杂度，并保留每个分支的判断规则。新样本从根节点依条件向下走，到达的叶节点决定最终预测。
+! 重复抽样检查上层阈值是否稳定，避免把一次拟合的分界解释为客观断点。连续变量或候选切分多的变量容易获得较高的节点重要性。分类叶样本过少时频率不稳定，回归树也无法沿已有趋势向样本范围之外延伸。
++ 我们采用二叉决策树递归划分特征空间，以子节点按样本量加权后的不纯度下降选择切分。通过叶节点样本量约束与代价复杂度剪枝控制树的规模，依验证误差确定保留的分支，并检查主要判断规则对样本扰动的稳定性。
+~ We partitioned the feature space recursively using a binary decision tree. At each node, we selected the split that maximized the sample-weighted reduction in impurity. We controlled model size through a minimum leaf size and cost-complexity pruning, selected the retained branches by validation error, and examined how the main decision rules varied across resamples.
+% 节点不纯度、缺失值去向和候选切分如何定义？ | 最小叶样本量、最大深度和剪枝系数如何选定？ | 能否提供最终树的叶样本数、留出损失及关键阈值的重复抽样分布？
+
+@random_forest
+? 许多彼此不同的树合在一起，为什么能让预测更稳？
+> 单棵深树能够捕捉复杂的条件关系，但训练样本略有改变，上层切分就可能改变，随后整条路径也会跟着变化。随机森林通过对样本重抽样、在每个节点随机限制可用特征，构造一组错误不完全同步的树。平均多棵树的输出可以抵消一部分由抽样引起的波动。效果取决于单棵树能否学到有效关系，以及各棵树的错误有多少是共同的。
+: 训练集有 $n$ 行、$p$ 个特征。共训练 $B$ 棵树，第 $b$ 棵使用带放回抽得的 $n$ 个索引，组成可重复的集合 $I_b$。每次切分抽取 $m$ 个候选特征。新输入记为 $x$，$L_b(x)$ 表示该输入在第 $b$ 棵树上到达的叶节点。
+# 先让每棵树看到不同的训练集
+每次从原样本等概率独立抽取一行，抽完放回，重复到样本量与原来相同。一条给定记录在一次抽取中没有出现的概率为 $1-1/n$，整棵树都没抽到它的概率为
+= \Pr(i\notin I_b)=\left(1-\frac1n\right)^n\longrightarrow e^{-1}
+所以每棵树都留下相当一部分没有参与该树拟合的记录，称为袋外样本。其余记录中有些出现多次，拟合时按相应次数计入切分和叶节点统计。
+# 在每个节点重新抽取特征
+若某个强特征总被优先选中，即使重抽样，许多树也可能从同一条规则开始。为降低这种同步性，在节点 $A$ 从全部特征中随机选取子集 $M_{bA}$，只在其中搜索候选切分。
+= |M_{bA}|=m,\qquad (j^*,s^*)=\arg\max_{j\in M_{bA},\,s}\Delta(A,j,s)
+这里 $\Delta$ 是父节点不纯度减去按人数加权的子节点不纯度。不同节点独立重抽候选特征。$m$ 太小可能频繁漏掉关键信息，太大又会让不同树过于接近，需要与叶节点规模一起验证。
+# 合并树的输出并明确所报的量
+回归树先取叶内响应均值 $T_b(x)$。若分类采用概率平均，令 $p_{bk}(x)$ 为叶内类别 $k$ 的比例，先保留每棵树的整组概率。
+= \hat f(x)=\frac1B\sum_{b=1}^B T_b(x),\qquad \hat p_k(x)=\frac1B\sum_{b=1}^B p_{bk}(x)
+= \hat c(x)=\arg\max_k\hat p_k(x)
+最后一式对应等误判代价。先取每棵树的最大概率类别再统计票数，会丢掉叶内比例差距，两种汇总规则可能得出不同判断，论文须写清采用哪一种。
+# 解释平均的收益并检查袋外表现
+对固定输入，若各树输出方差均为 $\sigma_T^2$，任意两树的平均相关系数为 $\rho$，将总和方差展开为方差项与成对协方差项可得
+= \operatorname{Var}(\hat f)=\sigma_T^2\left(\rho+\frac{1-\rho}{B}\right)
+增加树的数量能削弱第二部分，共同波动仍然存在。令 $\mathcal B_i=\{b:i\notin I_b\}$，只使用没见过第 $i$ 行的树预测该行。
+= \hat f_i^{\rm OOB}=\frac{1}{|\mathcal B_i|}\sum_{b\in\mathcal B_i}T_b(x_i)
+只在集合非空时计算该值。分类同理汇总袋外概率。记录随着树数增加袋外误差是否稳定，再按实际部署的样本划分作独立检验。
+! 同一对象反复出现或具有时间依赖时，逐行袋外误差可能过于乐观，应整组或按时间留出。概率输出要单独检查校准。相关特征可能互相替代，置换单列带来的误差变化不能直接解释为独立作用或因果贡献。
++ 我们通过带放回抽样训练多棵决策树，并在各节点从随机抽取的特征子集中选择切分。对各树的叶节点输出取平均，以袋外误差监测树数增加后的稳定性，并使用独立留出数据评估最终模型的泛化表现。
+~ We trained decision trees on bootstrap samples and restricted each split to a randomly drawn subset of predictors. We averaged the leaf-level outputs across trees and monitored out-of-bag error as the forest grew. An independent holdout set provided the final assessment of predictive performance.
+% 每棵树如何抽样，每个节点尝试多少特征，最小叶样本量是多少？ | 分类输出采用叶概率平均还是类别投票，最终阈值怎样选？ | 能否提供袋外误差随树数变化的曲线和独立验证结果？
+
+@clustering
+? 没有已知标签，怎样判断数据里是否存在稳定的分组？
+> 聚类尝试把相似对象归到一起，困难在于相似性取决于所选变量、测量尺度和分组目的。即使数据只是连续变化，算法仍然可以切出若干组。要让分组具有解释价值，必须先说明距离代表什么，再考察组内有多紧、组间能否区分以及换一批数据能否复现。以下用凝聚型层次聚类串起从定义距离、构造候选划分到验证组数的完整过程。
+: 共有 $n$ 个对象，每个对象用 $p$ 维数值向量 $x_i$ 描述。预处理后的向量记为 $z_i$，距离记为 $d_{ij}$。划分 $\mathcal C=\{C_1,\ldots,C_K\}$ 由互不重叠的非空组组成。记组 $C$ 的样本量为 $n_C$，质心 $\mu_C$ 为组内向量的算术平均。
+# 把相似性的定义写进距离
+对不同单位的连续特征，可用均值 $\bar x_j$ 和标准差 $s_j$ 标准化，去掉没有变动的列。若需要表达特征的重要程度，可给出有依据的正权重 $w_j$。
+= z_{ij}=\sqrt{w_j}\frac{x_{ij}-\bar x_j}{s_j},\qquad d_{i\ell}=\left(\sum_{j=1}^p(z_{ij}-z_{\ell j})^2\right)^{1/2}
+乘权重的平方根使平方距离中该项恰好乘 $w_j$。高度重复的特征即使都已标准化，也会重复贡献距离。若资料包含无序类别，需另选与数据相容的相异度和链接方法。
+# 用合并后的额外离散程度建树
+从每个对象单独成组开始。用组内平方和 $W$ 衡量一个划分的紧凑程度，考察把两组 $A,B$ 合并时它会增加多少。
+= W(\mathcal C)=\sum_{C\in\mathcal C}\sum_{i\in C}\|z_i-\mu_C\|_2^2
+= \Delta(A,B)=\frac{n_A n_B}{n_A+n_B}\|\mu_A-\mu_B\|_2^2
+第二式来自将合并后的质心写成两个原质心的加权平均。组内偏差之和为零，展开时只剩质心移动带来的额外平方和。每轮选择增量最小的一对并更新组量和质心，得到 Ward 法的合并序列。已经合并的组后续不会再被拆开。
+# 从单个对象检查分组边界
+沿层次树的不同高度截取候选划分。对属于 $C$ 的对象 $i$，分别计算它到本组其他成员的平均距离，以及它到其余每组的平均距离中的最小者。
+= a_i=\frac{\sum_{\ell\in C,\ell\ne i}d_{i\ell}}{n_C-1},\qquad b_i=\min_{D\ne C}\frac{\sum_{\ell\in D}d_{i\ell}}{n_D}
+= s_i=\frac{b_i-a_i}{\max(a_i,b_i)}
+轮廓系数接近一表示本组更近，接近零表示处在边界，负值提示另一组更近。单成员组或分母为零时约定该值为零。检查平均轮廓和各组分布，防止大组的表现掩盖小组的不稳定。
+# 重复划分，检验哪些对象总在一起
+多次抽取对象子集，并重新完成预处理和聚类。记 $I_{ij}^{(b)}$ 表示第 $b$ 次抽样是否同时包含两个对象，$H_{ij}^{(b)}$ 表示它们是否同时出现且分在同组。
+= P_{ij}=\frac{\sum_b H_{ij}^{(b)}}{\sum_b I_{ij}^{(b)}}
+仅在共同出现次数足够时解释这个比例。比较同组频率可以避开不同轮次中组号任意交换的问题。结合合并代价、轮廓分布和稳定性，选择能够用原始特征清楚描述的划分。
+! Ward 合并增量依赖平方欧氏结构，不能随意代入其他距离。组数增加会自然降低组内平方和。若不同尺度或抽样下分组频繁变化，应保留连续变化的解释，避免把人为切分说成天然类别。
++ 我们在统一尺度上定义对象间距离，按合并导致的组内平方和增量实施层次聚类。通过不同截断层次的轮廓系数及重复抽样下的共同分组频率比较候选划分，最终使用原始变量分布解释各组差异。
+~ We defined distances on a common feature scale and performed agglomerative clustering using the increase in within-cluster sum of squares as the merge criterion. We compared cuts of the hierarchy using silhouette widths and pairwise co-clustering frequencies across subsamples. We characterized the resulting groups using the original feature distributions.
+% 特征选择、距离定义、标准化与重复指标处理依据什么？ | 能否提供层次树、不同组数的合并代价和各组轮廓分布？ | 重抽样后哪些对象频繁换组，原始特征能否解释组间差异？
+
+@kmeans
+? 反复分配样本和移动中心，为什么能让组内更紧凑？
+> K 均值用少量中心代表一批数值对象，让每个对象由离它最近的中心近似。若用平方欧氏距离评价这种近似，分组与中心位置虽然彼此依赖，固定其中一方时另一方却能直接求解。交替执行这两个步骤即可逐步减小近似误差。它适用于度量尺度明确、组形状大致紧凑、一个平均位置足以代表组内对象的情形。
+: 有 $n$ 个预处理后的向量 $x_i\in\mathbb R^p$。预先指定组数 $K$，组中心记为 $\mu_k\in\mathbb R^p$，指示量 $r_{ik}$ 表示样本 $i$ 是否属于第 $k$ 组。每行指示量恰有一项取一。各特征的单位与缩放方式必须在初始化前确定。
+# 把代表性写成可以最小化的量
+对每条记录，只计算它到所属中心的平方距离，再将所有贡献相加。把分组和中心同时写成未知量，可得到目标函数。
+= J(R,\mu)=\sum_{i=1}^n\sum_{k=1}^K r_{ik}\|x_i-\mu_k\|_2^2,\qquad \sum_{k=1}^K r_{ik}=1,\quad r_{ik}\in\{0,1\}
+离中心很远的样本受到平方放大，因而对结果影响较强。不同特征按各自平方差贡献误差，若量纲不同，可先标准化，或在距离中使用预先说明的尺度。
+# 选择起点，避免中心挤在一起
+采用 K 均值加加初始化时，先从样本中均匀随机选择第一个中心。设已选中心集合为 $M$，对各点计算它到最近已选中心的距离 $D_i$。
+= D_i^2=\min_{\mu\in M}\|x_i-\mu\|_2^2,\qquad \Pr(i\text{ selected})=\frac{D_i^2}{\sum_{\ell=1}^nD_\ell^2}
+距离现有中心越远的对象越可能成为新中心，但仍保留随机性。每选一个就更新最近距离，直至选满 $K$ 个。若分母提前为零，说明已没有新的不同位置可选，要核对组数和重复记录。
+# 固定中心，逐点重新归组
+当中心位置已知时，一条记录的分组不会改变其他记录在当前中心下的代价。分别选择距离最小的中心，就能使目标函数对分组变量达到最小。
+= c_i=\arg\min_{1\le k\le K}\|x_i-\mu_k\|_2^2,\qquad r_{ik}=\mathbf1\{c_i=k\}
+距离相同的情况按固定规则处理。任意两个中心之间的等距面是垂直平分面，因而这种规则偏好由平面边界分开的区域，弯曲或包围式的组形状可能被切散。
+# 固定分组，将中心移到组均值
+设 $n_k=\sum_i r_{ik}$。对组中心求偏导并令其为零，可求出非空组的最优位置。
+= \frac{\partial J}{\partial \mu_k}=2\sum_i r_{ik}(\mu_k-x_i),\qquad \mu_k=\frac{1}{n_k}\sum_i r_{ik}x_i
+若出现空组，可将其中心重新放到当前近似误差较大的样本处，再执行分配。两个常规步骤都不会增大目标。不断重复至分组不变、中心位移低于容差或达到迭代上限。
+# 区分算法停止和分组可靠
+将不同初始条件下得到的目标值放在一起，同一组数下选择目标较低的解。还可利用总平方和分解核对计算。
+= \sum_i\|x_i-\bar x\|_2^2=J+\sum_k n_k\|\mu_k-\bar x\|_2^2
+其中 $\bar x$ 是全体均值。已解释的组间差异会随可用中心增多而倾向于增大，不能只按最小组内误差确定组数。应同时看组规模、轮廓、重复抽样稳定性和中心的实际含义。
+! 不同初始中心可能收敛至不同局部解。检查异常点、特征缩放和随机种子的敏感性。质心未必对应真实对象，若必须选择现有代表，要另行定义可行代表和替换代价。新样本沿用原缩放后才能按最近中心分类。
++ 我们以组内平方欧氏距离之和为目标，采用 K-means++ 初始化，并交替执行最近中心分配和组均值更新。在相同组数下比较多次初始化结果，再依据组规模、分离程度与重抽样稳定性评估不同组数的划分。
+~ We minimized the within-cluster sum of squared Euclidean distances using K-means++ initialization followed by alternating nearest-centroid assignment and centroid updates. We compared multiple initializations for each candidate cluster count and assessed the resulting partitions using cluster sizes, separation, and stability across subsamples.
+% 各特征的变换与候选组数如何确定？ | 初始化次数、随机种子、空组处理和收敛容差是什么？ | 能否提供各组中心的原单位数值、组规模、目标值和重复抽样稳定性？
+
+@dbscan
+? 怎样沿着稠密邻域连成一组，同时把孤立点留下来？
+> 若一组对象沿弯曲区域延伸，组内两端可能相距很远，单个中心很难描述整组。密度聚类改为观察每个点附近是否有足够多的邻居，以及这些局部稠密区域能否连续相接。DBSCAN 允许把稀疏区域的样本暂标为噪声，无需先指定组数。它适合距离有明确意义、目标群体内部密度在相近尺度上可以辨别、不同群体之间存在相对稀疏带的数据。
+: 记样本为 $x_1,\ldots,x_n$，距离函数为 $d$，邻域半径为 $\epsilon>0$，最少邻域样本数为正整数 $m$。以下约定邻域计入样本自身，并把恰好在半径上的对象计入。$\epsilon$ 与距离使用同一单位，$m$ 表示记录条数。
+# 先定义局部稠密的判据
+对每个对象找出距离不超过半径的全部样本。把索引保留下来，同时记录邻居数量。即使两个对象坐标完全相同，也要区分它们是否确为独立记录。
+= N_\epsilon(i)=\{j:d(x_i,x_j)\le\epsilon\},\qquad H=\{i:|N_\epsilon(i)|\ge m\}
+集合 $H$ 中的对象称为核心点。能够成为核心只要求本地有足够邻居，这些邻居无需全部也是核心。半径增大或最低数量减小，达到核心要求的点会增多。
+# 只让核心点承担连通作用
+建立一张以核心点为顶点的无向图。两核心点间的距离若不超过半径，就用一条边连接。
+= G=(H,E),\qquad E=\{\{i,j\}:i,j\in H,\ i\ne j,\ d(x_i,x_j)\le\epsilon\}
+从尚未访问的核心点出发，把相连的核心点依次放入待访问队列，直到无法再扩展。每次得到一个连通分量 $C_k$。同组两端无需彼此接近，只要其间存在一条连续的核心点路径即可。
+# 再处理边界点和噪声
+对不在 $H$ 中的点，检查它的邻域接触到哪些核心分量。记这些分量编号组成的集合为 $B_i$。
+= B_i=\{k:N_\epsilon(i)\cap C_k\ne\varnothing\},\qquad i\notin H
+= \mathcal N=\{i:i\notin H,\ B_i=\varnothing\}
+$\mathcal N$ 中的点为噪声。只接触一个分量的非核心点归入该组。若同时接触多个分量，标准扩展顺序可能改变归属，需固定遍历顺序或声明额外的平局处理规则。边界点不能继续把相邻分量连成一组。
+# 以近邻距离选择可解释的半径区间
+给定 $m$，将每个点到其他对象的距离排序，并按计入自身的相同口径，取第 $m$ 小的距离。也可以写成达到最低邻居数所需的最小半径。
+= d_i^{(m)}=\inf\{r\ge0:|N_r(i)|\ge m\},\qquad i\in H\iff d_i^{(m)}\le\epsilon
+观察这些距离按大小排列后的变化，集中上升的区间可作候选半径参考。再联合改变 $\epsilon$ 和 $m$，比较分量数量、核心成员和噪声占比。拐点不清楚时，应报告多个尺度的结果。
+= \eta_{\rm noise}=\frac{|\mathcal N|}{n}
+计算轮廓系数等组间指标时，需交代是否排除了噪声，并同时给出保留样本比例。只比较被保留的稠密部分，容易偏好舍弃大量困难样本的参数。
+! 单一半径可能合并稠密组又拆散稀疏组。核对距离量纲、重复采样、观测边界和数据覆盖差异。噪声标记只表示当前尺度下邻域证据不足，不能单凭此判定记录错误。高维数据还须检查近邻距离是否已失去区分度。
++ 我们根据指定距离下的邻域半径与最低样本数识别核心点，通过核心点连通分量确定簇，并将其余记录区分为边界点和噪声。依据近邻距离分布选择候选半径，联合改变两项参数以评估核心成员及噪声比例的稳定性。
+~ We identified core points using a neighborhood radius and a minimum sample count under the chosen distance metric. Connected components of core points defined clusters, and the remaining observations were assigned to cluster boundaries or marked as noise. We used nearest-neighbor distances to identify candidate radii and varied both parameters to assess the stability of core membership and the noise fraction.
+% 距离如何定义，邻域是否计入自身和半径边界？ | 半径、最低邻居数与多重归属的边界点如何确定？ | 参数变化时核心成员、各簇规模和噪声占比分别怎样变化？
+
+@pca
+? 怎样用更少的线性组合保留数据中主要的共同变化？
+> 多个指标同步起伏时，各列可能重复记录了部分信息。主成分分析重新选择一组彼此正交的坐标轴，让第一条轴上的投影方差最大，在剩余方向中依次寻找下一条。保留前几条轴，相当于用一个低维线性空间近似原始数据。它适合压缩相关的连续特征、展示主要变化方向或缓解线性冗余。方法只使用解释变量自身的变化，因此还需单独检验压缩后是否保留了任务所需的信息。
+: 原始数据有 $n$ 行、$p$ 列，$n>1$。预处理后矩阵 $X$ 的第 $i$ 行为 $x_i^\top$，各列均值为零。第 $k$ 个方向用单位列向量 $v_k$ 表示，样本在该方向上的坐标称为得分。保留的维数记为 $r$，不超过矩阵的秩。
+# 先确定怎样比较不同指标的变化
+若各列原始单位可以比较，且绝对波动大小有意义，减去各列均值即可。若量纲不同且希望各列按相对变化参与，则再除以各自样本标准差。所有变换参数只在训练数据上估计。
+= S=\frac{1}{n-1}X^\top X,\qquad S_{j\ell}=\frac{1}{n-1}\sum_i X_{ij}X_{i\ell}
+$S$ 是预处理后各列的样本协方差矩阵。主对角线给出各列方差，非对角元素记录共同起伏。标准化后形成原变量的相关矩阵。原始方差为零的列无法标准化，应先移除。
+# 从最大投影方差推出特征方程
+沿任意方向 $v$ 投影得到得分列 $Xv$。若允许任意放大 $v$，得分方差可以任意增大，因此约束方向长度为一。
+= \max_{v^\top v=1}\operatorname{Var}(Xv)=\max_{v^\top v=1} v^\top Sv
+= \nabla_v\{v^\top Sv-\lambda(v^\top v-1)\}=0\quad\Longrightarrow\quad Sv=\lambda v
+将方程左乘 $v^\top$，可见特征值 $\lambda$ 正是该单位方向的投影方差。将特征值由大到小排序，取最大值对应方向。下一方向要求与已有方向正交，因此依次选取后续特征向量。
+# 计算得分并解释方向
+将保留的方向按列叠成 $V_r$，得到新坐标矩阵 $T$。这些坐标的样本协方差可直接由正交性求出。
+= T=XV_r,\qquad \frac{T^\top T}{n-1}=V_r^\top SV_r=\operatorname{diag}(\lambda_1,\ldots,\lambda_r)
+主成分得分之间样本相关为零，但仍可能存在非线性依赖。方向系数表示各原始列怎样线性组合。若原始列已经标准化，且特征值为正，原指标与第 $k$ 个得分的相关系数为 $\sqrt{\lambda_k}v_{jk}$，与单纯的方向系数需明确区分。
+# 从重构损失决定保留维数
+把低维坐标沿对应方向投回原空间，得到原数据在保留子空间上的正交投影。因为被舍弃的方向彼此正交，它们的平方误差可以直接相加。
+= \hat X=TV_r^\top,\qquad \|X-\hat X\|_F^2=(n-1)\sum_{k=r+1}^p\lambda_k
+= \operatorname{EVR}(r)=\frac{\sum_{k=1}^{r}\lambda_k}{\sum_{k=1}^{p}\lambda_k}
+总方差为正时，累计解释比例给出保留的变化份额。结合留出重构误差和下游预测表现选择维数。实际计算可直接对 $X$ 作奇异值分解，右奇异向量给出主方向，奇异值平方除以 $n-1$ 给出特征值。
+! 主方向及其反向表示相同坐标轴。相邻特征值接近时，单条方向可能随样本旋转，应比较整体子空间。异常值会改变协方差结构。解释方差比例无法直接解释为预测准确率，也不能自动转化为指标的价值权重。
++ 我们在训练样本内确定中心化与尺度变换参数，按协方差矩阵的特征值顺序提取正交主方向。综合累计解释方差比例与留出重构误差确定保留维数，并使用相同变换和方向将新观测投影至低维空间。
+~ We estimated centering and scaling parameters on the training data and ordered orthogonal principal directions by the eigenvalues of the covariance matrix. We chose the retained dimension using cumulative explained variance and held-out reconstruction error. New observations were transformed and projected using the training estimates.
+% 哪些列参与分析，采用协方差矩阵还是相关矩阵，为什么？ | 能否提供特征值、方向系数、变量与得分的相关系数及其口径？ | 保留维数改变时，样本外重构误差与后续任务表现怎样变化？
+
+@logistic
+? 怎样把多个变量的线性组合变成可解释的事件概率？
+> 当响应只有两类时，我们往往关心事件发生的概率以及作出判断需要多大的证据。直接用直线拟合事件比例可能产生越过零或一的预测。逻辑回归先把概率换成几率，再在对数几率尺度上表示多个变量的加法作用。逆变换会自动将预测限制在合法区间，并允许同一系数在不同起点产生不同的概率变化。估计概率和选定判断门槛是两个可以分开验证的步骤。
+: 将关心的事件编码为 $y_i=1$，其余为 $y_i=0$。$x_i$ 是含截距的 $q$ 维特征向量，$X$ 为对应设计矩阵，$p_i=\Pr(Y_i=1\mid x_i)$。观测按给定特征后的独立伯努利试验处理，$\beta$ 为待估系数，$\eta_i=x_i^\top\beta$。
+# 在几率尺度上建立线性关系
+几率是发生概率与不发生概率之比，能取任意正数。取对数后范围扩展到整条实轴，可以用不受上下界限制的线性预测量表示。
+= \log\frac{p_i}{1-p_i}=\eta_i,\qquad p_i=\frac{1}{1+\exp(-\eta_i)}
+= \frac{\partial p_i}{\partial x_{ij}}=\beta_jp_i(1-p_i)
+若某特征仅以一次项进入，其他列固定时增加一个单位，几率乘 $\exp(\beta_j)$。连续特征的局部概率变化还要乘 $p_i(1-p_i)$，接近概率边界时变化更小。分类特征的概率差可将两个取值分别代回计算。
+# 用标签出现的概率拟合系数
+一条正类记录对似然的贡献为 $p_i$，负类记录的贡献为 $1-p_i$。将所有独立记录的贡献相乘，再取对数，得到便于求导的目标。
+= L(\beta)=\prod_i p_i^{y_i}(1-p_i)^{1-y_i}
+= \ell(\beta)=\sum_i\{y_i\eta_i-\log(1+\exp\eta_i)\}
+最大化对数似然等价于最小化二元交叉熵。对真实标签给出接近零的概率会付出很高代价。计算时使用稳定的对数求和函数，避免很大的线性预测量使指数溢出。
+# 按拟合概率反复更新参数
+将各行预测堆叠为 $p$。对数似然对线性预测量求导得到观测减预测，再乘各特征列求和，得到梯度。曲率由当前伯努利方差给出。
+= \nabla\ell=X^\top(y-p),\qquad -\nabla^2\ell=X^\top W X,\qquad W_{ii}=p_i(1-p_i)
+= (X^\top W X)d=X^\top(y-p),\qquad \beta_{\rm new}=\beta+d
+$W$ 是对角矩阵。每轮用当前参数计算它，解出牛顿步 $d$ 后重新评价目标。若整步使似然下降，可缩短步长。比较梯度和似然变化，防止把系数不断增大但概率接近极限的状态误判为正常收敛。
+# 按错误代价将概率转为决定
+假设预测正确的额外代价为零，误报代价为 $C_{\rm FP}>0$，漏报代价为 $C_{\rm FN}>0$。给定校准概率 $p$，报正类和报负类的期望代价分别为
+= R_+=(1-p)C_{\rm FP},\qquad R_-=pC_{\rm FN}
+= R_+\le R_-\iff p\ge\frac{C_{\rm FP}}{C_{\rm FP}+C_{\rm FN}}
+门槛由两种损失共同决定。若决策还受总处理能力限制，需联合考虑排序和可用名额。未经校准或经过类别重采样的概率要先在代表实际分布的样本中核验。
+! 检查分离、共线性和连续变量在对数几率尺度上的非线性。对完全分离的数据考虑惩罚估计。留出评估应区分排序能力、概率校准与固定门槛的误报漏报。几率比、风险比和概率差不可互换。
++ 我们将二元事件的条件概率通过对数几率连接至线性预测量，并采用伯努利最大似然估计系数。我们分别检验概率校准和类别区分能力，再依据误判代价确定决策门槛，在留出数据上统计对应的误报和漏报。
+~ We related the conditional event probability to a linear predictor through the logit link and estimated the coefficients by maximizing the Bernoulli likelihood. We assessed calibration and discrimination separately. We then selected a decision threshold based on misclassification costs and measured false positives and false negatives on held-out data.
+% 正类、参照水平、交互项与样本权重是怎样定义的？ | 参数是否出现分离，系数、几率比和概率差分别怎样计算？ | 门槛依据什么代价或资源约束，能否提供留出校准图和混淆矩阵？
+
+@knn
+? 怎样用附近的已知样本为一个新对象作出预测？
+> 如果特征相近的对象往往具有相似响应，就可以在新输入附近直接利用历史记录，估计局部平均水平或类别概率。K 近邻法把模型假设集中在距离度量和邻域大小上，训练阶段主要保存已处理的样本，预测阶段再寻找相邻对象。它适合局部关系有意义、特征维度适中且样本能够覆盖待预测区域的情形。衡量相似性的方法会直接决定哪些观测对当前预测有发言权。
+: 训练集为 $(x_i,y_i)$，其中 $x_i\in\mathbb R^p$，共 $n$ 行。新输入为 $x$，$k$ 为取用的邻居数，满足 $1\le k\le n$。回归时 $y_i$ 为连续量，分类时 $y_i$ 取离散标签。预处理参数、距离和邻居选择规则在训练资料上确定。
+# 规定相近意味着什么
+各列的单位和分布尺度可能相差很大。先用训练集均值和标准差得到变换后的向量 $z_i$ 与 $z$。再根据特征差异的几何意义确定距离。
+= d_i=\left(\sum_{j=1}^p a_j|z_j-z_{ij}|^r\right)^{1/r},\qquad r\ge1,\quad a_j>0
+若权重相等，$r=1$ 衡量各维绝对差之和，$r=2$ 对较大单维偏差更敏感。特征权重 $a_j$ 用于表达各维在距离中的相对贡献。重复指标会使相关方向被多次累计，需要在选择距离前处理。
+# 确定局部邻域和观测权重
+将距离从小到大排列，记第 $\ell$ 近的训练行索引为 $i_{(\ell)}$。前 $k$ 个索引构成邻域 $\mathcal N_k(x)$，最后一个入选距离就是本次估计的有效半径。
+= \mathcal N_k(x)=\{i_{(1)},\ldots,i_{(k)}\},\qquad h(x)=d_{i_{(k)}}
+= w_i(x)=\frac{K(d_i)}{\sum_{\ell\in\mathcal N_k(x)}K(d_\ell)},\qquad i\in\mathcal N_k(x)
+函数 $K$ 可取常数以实现等权，也可随距离递减。若取距离倒数，遇到零距离时只在完全匹配的记录间分配权重。对于边界同距并列，需约定固定排序或全部纳入，并按实际入选集合重新归一。
+# 从局部损失推出预测公式
+在新点附近先用常数 $a$ 近似条件均值。对邻域内的加权平方误差求导，利用权重和为一可得最优常数。
+= \hat f(x)=\arg\min_a\sum_{i\in\mathcal N_k(x)}w_i(x)(y_i-a)^2=\sum_{i\in\mathcal N_k(x)}w_i(x)y_i
+= \hat p_c(x)=\sum_{i\in\mathcal N_k(x)}w_i(x)\mathbf1\{y_i=c\}
+分类只需将响应换成每个类别对应的指示量。这样得到的局部比例可作类别概率估计，等误判代价下选择比例最大的类别。邻居很少时概率取值粗糙，仍需检查校准。
+# 在邻域宽度和预测波动之间选择
+若近邻响应误差相互独立、方差相同且权重仅由特征决定，局部加权均值的条件方差只与权重集中程度有关。
+= \operatorname{Var}(\hat f(x)\mid X)=\sigma^2\sum_i w_i(x)^2,\qquad n_{\rm eff}=\frac{1}{\sum_i w_i(x)^2}
+这里对邻域外的权重按零处理。等权时有效样本量为 $k$。增加邻居通常减小方差，却可能把更远、均值不同的对象混入。用训练折内的验证误差联合选择 $k$、距离和权重规则，最后在独立样本上核验。
+! 检查最近距离和第 $k$ 近距离的分布。即使新输入远离所有训练对象，算法仍会返回邻居。高维下远近距离可能趋同，缺乏可解释的局部性。留一验证必须移除查询对象本身，并隔离近重复样本或同组记录。
++ 我们在训练数据上估计特征缩放参数，并依据选定的距离度量构建局部邻域。对邻域响应进行归一化加权以获得预测。通过交叉验证联合选择邻居数与距离权重规则，并检查留出样本的预测误差及邻域半径。
+~ We estimated feature scaling parameters from the training data and constructed local neighborhoods under the selected distance metric. We predicted responses by taking a normalized weighted average over neighboring observations. Cross-validation guided the joint selection of neighborhood size and distance weighting. We examined prediction errors and neighborhood radii on held-out observations.
+% 使用哪些特征和距离，各列如何缩放与赋权？ | 邻居数量如何选定，零距离、同距和重复记录如何处理？ | 能否提供留出误差随邻居数的变化及远离训练区域的样本清单？
+
+@svm
+? 怎样选择一条既有较宽间隔又允许少量错分的边界？
+> 若多条分界面都能将两类训练对象分开，只统计分对多少无法判定哪一条更可靠。支持向量机考察离边界最近的样本，倾向于在两类之间留下较宽的缓冲区。遇到重叠和噪声时，它允许个别观测进入间隔甚至落到错误一侧，同时为这些违反付出代价。借助核函数，还可以在更丰富的特征空间中建立线性边界，从而在原空间得到弯曲的分类区域。
+: 训练样本为 $(x_i,y_i)$，$i=1,\ldots,n$，类别编码 $y_i\in\{-1,1\}$。$\phi(x)$ 为特征映射，线性情形直接使用经训练集标准化的特征。法向量记为 $w$，截距为 $b$，判别分数 $f(x)=w^\top\phi(x)+b$，正负号决定类别。
+# 从函数分数换算为几何距离
+同时将 $w,b$ 乘正数不会改变分界面，却会改变分数大小。以法向量长度归一化，才能在同一特征空间内比较不同边界。
+= d_i=\frac{y_i f(x_i)}{\|w\|_2},\qquad \operatorname{width}=\frac{2}{\|w\|_2}
+$d_i$ 为带类别符号的距离。规定两侧间隔面分别满足 $f(x)=1$ 与 $f(x)=-1$，二者间距就是上式的宽度。因此在满足分类约束的前提下，减小法向量长度能扩大间隔。
+# 用松弛量容纳重叠样本
+为每个样本引入非负松弛量 $\xi_i$，令 $C>0$ 控制间隔违反的总代价。最小化时，每个松弛量只需取满足约束的最小值。
+= \min_{w,b,\xi}\ \frac12\|w\|_2^2+C\sum_i\xi_i,\qquad y_if(x_i)\ge1-\xi_i,\quad \xi_i\ge0
+= \xi_i=\max\{0,1-y_if(x_i)\}
+第二式即合页损失。分类正确但离边界太近也会产生损失。若 $0<\xi_i<1$，样本位于正确一侧的间隔内。若 $\xi_i=1$，样本落在分界面上。若 $\xi_i>1$，它已越过分界面。增大 $C$ 会更重视训练集上的间隔违反，较小的 $C$ 则允许用更多违反换取较小的法向量长度。
+# 消去法向量，保留样本之间的内积
+对间隔约束引入非负乘子 $\alpha_i$。拉格朗日函数对 $w,b$ 的驻点条件，以及非负松弛量的约束，给出
+= w=\sum_i\alpha_i y_i\phi(x_i),\qquad \sum_i\alpha_i y_i=0,\qquad 0\le\alpha_i\le C
+= \max_{\alpha}\left\{\sum_i\alpha_i-\frac12\sum_{i,j}\alpha_i\alpha_jy_iy_jK(x_i,x_j)\right\}
+其中 $K(u,v)=\phi(u)^\top\phi(v)$。在上述约束下求解对偶二次规划，乘子非零的样本就是支持向量。合法核的任意有限样本核矩阵应为半正定，因而对偶目标为凹函数。
+# 恢复截距并计算新样本分数
+由互补条件，任何满足 $0<\alpha_s<C$ 的训练点都恰在对应间隔面上。将它代回判别函数可求截距，多点可取平均。
+= b=y_s-\sum_i\alpha_i y_i K(x_i,x_s),\qquad f(x)=\sum_i\alpha_i y_i K(x_i,x)+b
+= K(u,v)=\exp(-\gamma\|u-v\|_2^2),\qquad \gamma>0
+若没有这样的自由支持向量，需用最优性不等式确定可行截距。末式给出径向基核，$\gamma$ 越大，相似度随距离衰减越快。联合验证核参数与 $C$，再按分数符号分类。
+! 核尺度依赖特征单位，预处理必须在训练折内完成。核分类分数没有直接的概率含义，需要概率时应另作样本外校准。类别不均衡时核对类别惩罚、召回率和误报率。检查支持向量比例及参数变化对边界的影响。
++ 我们使用软间隔支持向量机进行二分类，以合页损失和法向量平方范数共同约束训练误差与模型复杂度。通过训练集内部验证选择核函数及惩罚参数，并在独立数据上评估分界面的分类表现。
+~ We fitted a soft-margin support vector machine for binary classification. The objective combined hinge loss with a squared norm penalty on the separating hyperplane's normal vector. We selected the kernel and penalty parameters through validation within the training data and evaluated classification performance on independent observations.
+% 正负类、特征缩放方式及类别惩罚如何设置？ | 核函数、核参数和惩罚系数怎样联合选择？ | 能否提供支持向量数量、留出分类指标以及概率校准方式？
+
+@xgboost
+? 前一轮预测有偏差，下一棵树怎样决定往哪里修正？
+> 提升树把复杂预测函数写成多棵小树输出的和。每一轮保留已有模型，用新的树修正当前损失最值得改善的部分。XGBoost 使用损失的一阶导数表示调整方向，用二阶导数反映局部曲率，再为新增叶节点和过大的叶分数设置代价。这样，是否切分一个节点与叶子应该输出多大的修正量，都能放在同一套目标下比较。它适合特征交互复杂、可以通过独立验证控制模型规模的表格数据。
+: 第 $i$ 个样本为 $(x_i,y_i)$。第 $t$ 轮前的原始预测分数为 $s_i^{(t-1)}$。新树 $f_t(x)=w_{q(x)}$ 有 $T$ 个叶子，$q(x)$ 返回叶编号，$w_j$ 为第 $j$ 叶的输出。以下采用二阶可微的凸损失 $\ell(y,s)$ 与平方权重惩罚。
+# 将新增一棵树的代价单独写出
+固定已有树后，与本轮选择无关的项可以从目标中删去。先计算未缩小的树更新，令 $\gamma$ 控制每增加一片叶子的代价，$\lambda$ 控制叶分数的收缩。
+= \mathcal J_t=\sum_i\ell(y_i,s_i^{(t-1)}+f_t(x_i))+\gamma T+\frac{\lambda}{2}\sum_{j=1}^{T}w_j^2
+在已有分数处，令 $g_i$ 和 $h_i$ 分别为损失对分数的一、二阶导数。用二阶泰勒展开替换新增分数后的损失，略去常数项。
+= \widetilde{\mathcal J}_t=\sum_i\left(g_i f_t(x_i)+\frac12 h_i f_t(x_i)^2\right)+\gamma T+\frac{\lambda}{2}\sum_jw_j^2
+平方损失取一半时，梯度是当前预测减真实值，曲率为一。二元对数损失下，先将原始分数变为概率 $p_i$，对应梯度为 $p_i-y_i$，曲率为 $p_i(1-p_i)$。
+# 汇总落入同一叶子的修正信息
+固定树结构，令 $I_j$ 为进入第 $j$ 叶的样本集合。它们共享同一个输出，因此只需分别汇总梯度和曲率。
+= G_j=\sum_{i\in I_j}g_i,\qquad H_j=\sum_{i\in I_j}h_i
+= \widetilde{\mathcal J}_t=\sum_j\left[G_jw_j+\frac12(H_j+\lambda)w_j^2\right]+\gamma T
+= w_j^*=-\frac{G_j}{H_j+\lambda},\qquad \widetilde{\mathcal J}_t^*=-\frac12\sum_j\frac{G_j^2}{H_j+\lambda}+\gamma T
+在分母为正时，对各叶分数求导即可得到唯一极小值。负号表明沿损失下降方向修正。较大的惩罚使估计信息较少的叶子也不会轻易作出过大调整。
+# 计算分裂的净收益
+候选切分把一个节点分为左右两侧，分别汇总成 $(G_L,H_L)$ 和 $(G_R,H_R)$。用切分前的最小目标减去切分后的最小目标，新增一个叶子要多扣一次复杂度代价。
+= \operatorname{Gain}=\frac12\left[\frac{G_L^2}{H_L+\lambda}+\frac{G_R^2}{H_R+\lambda}-\frac{(G_L+G_R)^2}{H_L+H_R+\lambda}\right]-\gamma
+对允许的特征和候选阈值比较净收益，保留满足深度、子节点曲率总量等限制的有利切分。采用直方图搜索时，阈值只在预定分箱边界上比较。
+# 缩小每轮更新并选择停止位置
+树结构和叶分数确定后，乘学习率 $\eta$ 加回原始分数，再重新计算下一轮的梯度与曲率。
+= s_i^{(t)}=s_i^{(t-1)}+\eta f_t(x_i),\qquad 0<\eta\le1
+学习率较小时，模型有更多轮机会纠正早期偏差。记录独立验证损失，达到设定的无改善轮数就停止，并恢复验证表现最佳的轮次。分类输出在所有树的原始分数相加后统一映射为概率。
+! 早停数据参与了模型选择，最终误差应另用测试集报告。核对每个特征在预测时是否已知，时间和分组数据须防止相邻记录泄漏。切分收益描述训练目标改善，不能直接解释为特征的因果作用。
++ 我们采用带正则化的梯度提升树，以当前损失的二阶展开确定叶节点修正量，并依据扣除复杂度代价后的目标下降量选择切分。每轮按学习率缩小更新，使用独立验证数据选择迭代轮次，再以保留测试集评估最终预测。
+~ We fitted regularized gradient-boosted trees using a second-order expansion of the loss to determine leaf updates. We selected splits by their reduction in the objective after accounting for tree complexity. We scaled each update by the learning rate, selected the boosting iteration on validation data, and evaluated the final predictor on a separate test set.
+% 使用什么损失、初始分数、学习率及叶节点正则化参数？ | 深度、最小子节点权重、分箱和采样比例如何设定？ | 早停监控哪个指标，最佳轮次和最终测试误差分别是多少？
+
+@naive_bayes
+? 怎样把各个特征分别提供的证据合成类别概率？
+> 分类时，可以先描述各类对象中不同特征通常怎样分布，再用观测到的特征反推对象属于哪一类。直接估计高维联合分布需要大量数据。朴素贝叶斯假设给定类别后各特征相互独立，从而只需分别估计各类的一维条件分布。它训练和预测开销较小，适合特征较多、希望明确先验与观测各自如何影响分类的场合。其可靠性取决于条件分布选择和证据是否被重复计入。
+: 令类别变量为 $Y\in\{1,\ldots,K\}$，输入向量为 $x=(x_1,\ldots,x_p)$。$\pi_k$ 表示类别 $k$ 的先验概率，$f_{jk}$ 为特征 $j$ 在该类下的概率质量函数或概率密度。训练集共 $n$ 行，类别 $k$ 有 $n_k$ 行。各列采用与自身类型相符的概率模型。
+# 从贝叶斯公式确定哪些量需要估计
+对输入已经给定的对象，后验概率由先验与类别条件似然的乘积决定。分母在所有候选类别间相同，作用是使概率总和为一。
+= \Pr(Y=k\mid x)=\frac{\pi_k f(x\mid Y=k)}{\sum_{c=1}^K\pi_c f(x\mid Y=c)}
+= f(x\mid Y=k)=\prod_{j=1}^p f_{jk}(x_j)
+第二式是模型施加的条件独立假设。即便各列在全部样本中相关，只要按类别分开后近似独立，这种分解仍可能合理。若训练样本能代表使用时的类别构成，可用 $\hat\pi_k=n_k/n$ 估计先验。
+# 按特征类型分别估计条件分布
+对有 $M_j$ 个可能水平的分类特征，记 $N_{jkv}$ 为类别 $k$ 中第 $j$ 列取水平 $v$ 的次数。在各水平上加入相同的正平滑量 $\alpha$，减少偶然未出现导致的零概率。
+= \hat f_{jk}(v)=\frac{N_{jkv}+\alpha}{n_k+\alpha M_j}
+连续特征若按类别分组后近似钟形，可采用高斯密度。分别用该组样本均值和除以 $n_k$ 的组内平方偏差和估计均值与方差。
+= f_{jk}(u)=\frac{1}{\sqrt{2\pi\sigma_{jk}^2}}\exp\left(-\frac{(u-\mu_{jk})^2}{2\sigma_{jk}^2}\right)
+连续值代入的是密度，量纲为该特征单位的倒数。同一列在不同类别之间必须使用一致的度量。类内方差过小时要设置有依据的方差下限，以免单列支配全部证据。
+# 在对数尺度上累加证据
+很多小概率连续相乘容易造成数值下溢。对每类未归一化的后验分数取对数，乘法变成加法。比较任意两类时，各特征贡献可以逐项检查。
+= s_k=\log\pi_k+\sum_j\log f_{jk}(x_j)
+= s_k-s_c=\log\frac{\pi_k}{\pi_c}+\sum_j\log\frac{f_{jk}(x_j)}{f_{jc}(x_j)}
+对数似然比为正说明该列在当前取值上更支持类别 $k$。若几列其实重复表达同一条信息，它们会多次推动同一个方向，使模型给出过于极端的概率。
+# 将分数恢复成可比较的概率
+从各类分数统一减去最大分数，可使指数运算稳定。由于分子和分母同时乘了相同常数，这一步不改变归一化结果。
+= a=\max_k s_k,\qquad \hat p_k=\frac{\exp(s_k-a)}{\sum_c\exp(s_c-a)}
+误判损失相同时选择后验概率最大的类别。若判断为 $d$ 而真实类别为 $k$ 的代价是 $L(d,k)$，则选择使后验平均损失最小的决定。
+= \hat d=\arg\min_d\sum_k L(d,k)\hat p_k
+! 检查类内相关、稀有类别、未知水平和接近零的方差。区分训练类别比例与真实使用比例。用留出样本同时评估对数损失、概率校准和各类召回率。分类准确并不保证后验数值适合直接用于决策。
++ 我们使用朴素贝叶斯分类器，按特征类型估计各类别下的条件分布。在给定类别后特征条件独立的假设下，将先验与各列条件似然在对数尺度上相加，归一化得到后验概率，并在留出样本上检验分类表现与概率校准。
+~ We fitted a naive Bayes classifier with class-conditional distributions chosen for each feature type. Assuming conditional independence given the class, we added log prior probabilities and feature-specific log likelihoods. We normalized the resulting scores to obtain posterior probabilities and assessed both classification performance and calibration on held-out observations.
+% 类别先验来自哪里，训练样本的类别比例是否经过调整？ | 各列使用哪种条件分布，平滑量和方差下限如何设置？ | 类内相关、未知取值、留出对数损失与校准结果分别怎样？
+
+@mlp
+? 多层神经网络怎样学出非线性关系并逐层修正参数？
+> 多层感知机把一系列简单的加权求和与非线性变换连接起来，让较浅层学习输入中的组合关系，让较深层继续组合这些中间表示。它可以表示复杂的弯曲关系和变量交互，适合固定长度特征能够描述对象、且有足够样本支持参数估计的监督学习任务。训练的关键是把最终预测误差对各层参数的影响分开计算，再按梯度调整整张网络。
+: 设网络含 $L$ 个带参数的层，输入列向量为 $a^{(0)}=x\in\mathbb R^{d_0}$。第 $\ell$ 层宽度为 $d_\ell$，权重矩阵 $W^{(\ell)}$ 的形状为 $d_\ell\times d_{\ell-1}$，偏置 $b^{(\ell)}$ 有 $d_\ell$ 个分量。$z^{(\ell)}$ 为激活前向量，$a^{(\ell)}$ 为层输出。先以单条样本说明计算。
+# 逐层构造新的特征表示
+每个单元先对上一层输出加权求和，再加偏置并施加激活函数。矩阵的一行对应一个单元的全部输入权重。
+= z^{(\ell)}=W^{(\ell)}a^{(\ell-1)}+b^{(\ell)},\qquad a^{(\ell)}=\phi_\ell(z^{(\ell)})
+若所有层都只做仿射变换，层层代入后仍能合并成一次仿射变换。隐藏层可逐元素使用 $\phi(u)=\max(0,u)$，使不同输入激活不同单元，从而在不同区域形成不同的局部线性关系。
+# 让输出与目标的统计含义相符
+连续响应可直接采用线性输出并最小化平方误差。互斥多分类时，将最后一层各类别分数转换成总和为一的概率。令 $y_k$ 表示真实类别的指示量。
+= \hat p_k=\frac{\exp(z_k^{(L)})}{\sum_c\exp(z_c^{(L)})},\qquad \mathcal L=-\sum_k y_k\log\hat p_k
+= \delta^{(L)}=\frac{\partial\mathcal L}{\partial z^{(L)}}=\hat p-y
+将概率表达式代入交叉熵后，损失等于所有分数的指数和的对数减去真实类别分数。对各分数求导，正好得到预测概率与标签指示量的差。这个向量就是反向计算的起点。
+# 把损失梯度传到每一层
+定义 $\delta^{(\ell)}$ 为损失对该层激活前向量的梯度。某个隐藏单元同时影响多个后续单元，因此先按连接权重累加后续影响，再乘本单元的激活导数。
+= \delta^{(\ell)}=\left((W^{(\ell+1)})^\top\delta^{(\ell+1)}\right)\odot\phi_\ell'(z^{(\ell)})
+= \frac{\partial\mathcal L}{\partial W^{(\ell)}}=\delta^{(\ell)}(a^{(\ell-1)})^\top,\qquad \frac{\partial\mathcal L}{\partial b^{(\ell)}}=\delta^{(\ell)}
+符号 $\odot$ 表示对应分量相乘。对一个权重而言，输入越大、后续损失对该单元越敏感，它的梯度幅度就越大。使用分段线性激活时，要明确零点采用的导数约定。
+# 汇总小批量梯度并更新参数
+用随机且尺度适当的权重打破相同单元之间的对称性。每轮从训练数据中取小批量 $\mathcal B$，先用同一组参数完成整批前向和反向计算，再对样本损失取平均。
+= J_{\mathcal B}=\frac{1}{|\mathcal B|}\sum_{i\in\mathcal B}\mathcal L_i+\frac{\lambda}{2}\sum_{\ell=1}^L\|W^{(\ell)}\|_F^2
+= \theta\leftarrow\theta-\eta\nabla_\theta J_{\mathcal B}
+$\theta$ 汇总所有权重和偏置，$\eta$ 为学习率，$\lambda$ 控制平方惩罚。上式为基本梯度更新。逐轮记录训练和验证损失，选择验证损失较低的参数状态，再用此前未参与选择的数据检验。
+! 特征缩放应在训练数据内完成。检查梯度是否长期接近零或突然放大，比较不同随机初值和更简单的基线。训练损失持续下降而验证损失上升提示过拟合。隐藏单元可互换位置，单个权重不宜直接解释为变量的独立效应。
++ 我们采用多层感知机拟合输入与响应的非线性关系。各隐藏层依次进行仿射变换和非线性激活，输出层及损失函数依据响应类型设定。通过反向传播计算小批量梯度，结合权重惩罚与验证集早停控制过拟合，并用独立测试数据评估泛化误差。
+~ We used a multilayer perceptron to model nonlinear relationships between the predictors and the response. Each hidden layer applied an affine transformation followed by a nonlinear activation. We matched the output layer and loss to the response type, computed mini-batch gradients by backpropagation, and controlled overfitting through weight regularization and validation-based early stopping. We assessed generalization on independent test data.
+% 各层宽度、激活函数、输入缩放和输出损失怎样确定？ | 初值、优化器、学习率、批量大小与权重惩罚怎样设置？ | 验证损失在哪一轮最低，多次初始化和简单基线的测试误差分别是多少？
+
+@lstm
+? 序列模型怎样决定保留哪些历史信息，又在何时更新？
+> 序列中的当前响应可能同时依赖刚到达的输入和更早形成的状态。普通循环网络在每一步都对状态进行整体变换，较早的信息及其梯度经过多步相乘后容易衰减。长短期记忆网络设置单独的记忆向量，让信息沿时间以加法形式更新，并用可学习的门控制旧信息保留多少、新信息写入多少以及哪些内容参与当前输出。它适合顺序本身具有意义、历史依赖可能跨越多个时间步的资料。
+: 令 $x_t\in\mathbb R^p$ 为时刻 $t$ 已知输入，$h_t,c_t\in\mathbb R^d$ 分别为隐藏输出和记忆状态。拼接向量 $u_t=[h_{t-1};x_t]$ 有 $d+p$ 个分量。每个门的矩阵为 $d\times(d+p)$，偏置长度为 $d$，全部时刻共享参数。$\odot$ 表示对应分量相乘。
+# 先明确预测时刻能看到哪些资料
+设历史窗口长度为 $L$，提前期为 $H>0$。以 $t$ 为预测起点，将截至该时刻的输入按时间排列，与未来目标配对。
+= X_t=(x_{t-L+1},\ldots,x_t),\qquad Y_t=y_{t+H}
+先按时间确定训练与验证边界，确保用于训练的目标在当时已经可见。不同独立序列之间重置状态。每个独立窗口可从零状态开始，若连续传递状态则要保持时间顺序，避免把后段信息送回前段。
+# 根据当前输入和上一输出计算三个门
+遗忘门 $f_t$ 控制旧记忆保留的比例，输入门 $i_t$ 控制候选内容写入的比例，输出门 $o_t$ 控制更新后向外暴露的部分。各门使用各自的参数。
+= \begin{aligned}f_t&=\sigma(W_fu_t+b_f)\\i_t&=\sigma(W_iu_t+b_i)\\o_t&=\sigma(W_ou_t+b_o)\end{aligned}
+= \sigma(a)=\frac{1}{1+e^{-a}},\qquad \tilde c_t=\tanh(W_cu_t+b_c)
+门值逐分量落在零与一之间，候选记忆 $\tilde c_t$ 则可正可负。遗忘门和输入门独立计算，它们的和不必等于一，因此旧内容保留和新内容写入可以同时发生。
+# 更新内部记忆并生成隐藏输出
+先将旧记忆按遗忘门缩放，再加上输入门筛过的候选内容。为限制传到下一层的幅度，记忆经过双曲正切后再由输出门筛选。
+= c_t=f_t\odot c_{t-1}+i_t\odot\tilde c_t,\qquad h_t=o_t\odot\tanh(c_t)
+= \left.\frac{\partial c_t}{\partial c_{t-k}}\right|_{\rm direct}=\operatorname{diag}\left(\bigodot_{j=t-k+1}^{t}f_j\right)
+末式只计算沿记忆加法通路直接传递的梯度，暂时固定各门和候选值。若许多步的遗忘门都接近一，早期信息沿该路径可以保留较久。完整梯度还包含经隐藏输出返回各门的分支。
+# 从输出误差学习整段历史的参数
+对连续目标，可由窗口末端的隐藏向量作线性读出。设训练窗口末端的预测时点集合为 $\mathcal T$，以平方损失为例。
+= \hat y_{t+H}=w^\top h_t+b,\qquad J=\frac{1}{|\mathcal T|}\sum_{t\in\mathcal T}(y_{t+H}-\hat y_{t+H})^2
+将循环沿时间展开，由输出向较早时刻反向传播。共享参数在不同时间步的梯度贡献要相加。若总梯度 $g$ 的长度超过限值 $a>0$，可按比例缩短，保持方向不变。
+= g_{\rm clip}=g\,\min\left(1,\frac{a}{\|g\|_2}\right)\quad(g\ne0)
+零梯度直接保留。用调整后的梯度更新参数，在后续完整时间段上选择窗口长度、隐藏维数和训练轮次，按各提前期分别报告误差。
+! 相邻滑窗共享大量数据，随机拆分可能高估泛化能力。检查变量真实发布时间、缺测处理和状态重置。若采用截断反向传播，应报告截断长度并验证更长历史是否有用。门值反映训练出的状态更新规则，不能单独证明某段历史造成了当前结果。
++ 我们按预测时点构造仅含当时可用信息的历史窗口，使用长短期记忆网络递推隐藏状态和记忆状态，并由窗口末端的隐藏表示产生预测。模型通过时间反向传播训练，以后续时间段选择超参数，并按预测提前期与基线方法比较样本外误差。
+~ We constructed historical windows using only information available at each forecast origin. A long short-term memory network updated the hidden and cell states sequentially, and the final hidden representation generated each forecast. We trained the network by backpropagation through time, selected hyperparameters on later validation periods, and compared out-of-sample errors with baseline forecasts at each horizon.
+% 预测起点、输入可用时间、窗口长度及提前期如何定义？ | 隐藏维数、状态重置、梯度截断和裁剪规则是什么？ | 能否提供按时间划分的验证区间及不同提前期相对基线的误差？

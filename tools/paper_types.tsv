@@ -1,0 +1,26 @@
+line	折线与时序	line graph with multiple time series curves on x and y axes	time series,trend,line graph,line chart,line plot,fluctuation,over time	按顺序记录的连续指标，适合比较变化轨迹。	先确定主线和参照线的粗细差。连续曲线保持原有折点，交叉处用虚实或小型点标区分；文字贴近对应线条，避开峰谷。
+band	预测带与误差区间	forecast time series line chart with a translucent shaded confidence interval	confidence band,prediction interval,confidence interval	同一时刻有中心值及上下界。	填色带置于轨迹下层，边缘不加厚轮廓，主线保持高对比；重合带使用透明叠印，区间图例用同色浅面。
+scatter	散点与拟合	scatter plot of data points on a graph with axes and a regression line	scatter plot,scatterplot,scatter diagram,regression fit	每个对象有一对数值，可附分组或拟合结果。	点群优先保留疏密层次，半透明小点轻叠；若有拟合线，线宽略大于散点描边，注解放在点群较疏的一侧。
+bar	柱形与条形	bar chart of grouped colored vertical or horizontal bars	bar graph,bar chart,histogram of categories,bar plot	按类别或阶段汇总的可比数值。	柱身采用平直边缘，组内窄缝、组间宽缝，文字与柱端等距。保留零基线，避免辅助网格压过填色。
+hist	直方与密度	histogram distribution of numerical data and a smooth probability density curve	histogram,probability density,density plot,distribution curve	同一指标的样本值、分箱频数或分布曲线。	频数柱紧密排列，用极细浅边分隔。已有曲线以深线压在浅填色上，峰顶和尾端预留文字空间。
+box	箱线与小提琴	box and whisker plot or violin plot distributions	box plot,boxplot,box-plot,violin plot	不同组的重复观测、分位数或密度。	中位线和须端清晰，箱体或分布轮廓用浅色面。点层与统计线保持对比，按组中心对齐。
+heatmap	热图与相关矩阵	heatmap correlation matrix, grid of colored squares with colorbar	heatmap,heat map,correlation matrix,correlation coefficient matrix,confusion matrix	两个维度交叉形成矩阵，每个格子对应一个值。	按统一格距排布，弱化格缝，轴名靠近对应行列；格内字色随底色反差切换，色标与矩阵边缘齐平。
+surface	三维曲面与立体坐标	three dimensional 3D surface plot mesh graph with x y z axes and color scale	surface plot,3d plot,3-d graph,three-dimensional plot,3d surface	两个输入坐标对应一个响应高度，或三维空间中的观测点。	保留斜俯视透视，网线与背板降到次层，轴名沿轴向外排，避免前缘遮挡刻度。色带在高低部位保持可辨。
+contour	等值线与场分布	filled contour plot with isolines and color bar, scientific spatial field	contour,isolines,velocity field,temperature field	空间网格上的连续标量、响应值或向量场。	色阶沿局部梯度连贯变化。等值线用窄笔触，线内标签随切线转动，已有色标贴近外边缘。
+geo	地理分布地图	geographic map of countries or states with thematic colored regions, choropleth map	choropleth,world map,map of,geographic distribution,spatial distribution,geographical distribution	行政区、地理边界、点位和与其对应的指标。	保持地图比例、边界与方向，底图降低对比，主区域保留层次。注记避开密集边界，图例放在地图空白处，不遮盖小区域。
+route	线路与空间点位	city street map with routes and colored paths and locations, road network map	route map,routes,road network,paths of,trajectory,location of	有位置和访问顺序，或可达区域、设施坐标。	保留坐标纵横比，底图线弱于路径线，节点置于连线上层，起终点符号要有区别。相邻点标签错开。
+network	节点网络	network graph diagram with many vertices and edges, network visualization	network graph,network diagram,network structure,network topology,relationship network	节点、连接关系、社群以及可选的方向和权重。	边先画、点后画，细边以较低透明度穿过背景。节点留轮廓间隔，重点标签向群外排列，尽量不跨过连边。
+flow	技术路线与流程	flowchart with rectangular boxes connected by arrows showing workflow	flow chart,flowchart,flow diagram,workflow,framework,our work,our approach,our model,modeling process,structure of	已有方法步骤、阶段、条件和依赖关系。	主阅读方向保持一致，框内边距和同级框高统一，支路连接到框边。阶段标题与节点文字区分字重，线条绕开文字。
+mechanism	机制与系统示意	scientific schematic illustration with labeled objects and arrows explaining a process or mechanism	schematic,illustration,mechanism,schematics,sketch,schematic diagram	对象、构成、相互作用或变化过程。	主体轮廓与辅助引线分层，保持箭头方向和接口位置。名称贴近相应对象，长标签外移并以短引线回指。
+geometry	几何与物理建模	mathematical geometry drawing of lines angles vectors and geometric shapes labeled with letters	geometric,geometry,coordinates,coordinate system,force analysis,free body,cross section	位置、形状、角度、尺度与力学关系。	实线表示已有实体边缘，构造线用浅色或虚线。符号与几何对象保持固定距离，角标绕开顶点，等比例图不拉伸。
+pie	饼图与环图	pie chart or donut chart with colored slices	pie chart,pie graph,donut chart	同一总量下互斥的组成部分。	保留扇区顺序、角度和圆形比例，分界用窄白线。小扇区文字移到外圈，左右两侧引线分组对齐。
+radar	雷达与极坐标	radar spider chart polygon on a polar grid	radar chart,radar plot,spider chart,polar plot	同一组指标下的可比得分，或按方向记录的数据。	极轴和同心网细而淡，轮廓线与顶点分明，重叠填充降低透明度。轴名沿外圈留出均匀间隙。
+sankey	桑基与流向	Sankey diagram alluvial ribbons between columns	sankey,alluvial	起点、终点和同口径流量。	节点条窄而清晰，流带曲率平顺，半透明叠印；保留真实带宽，文字放在流带外。
+panel	多面板组合	multi-panel scientific figure made of several small subplots graphs and charts	subplots,comparison of models	同一主题的多个指标、情景或不同类型的图形。	建立统一对齐线，子图标题和编号处于相同相对位置。相邻轴共享区域压缩冗余留白，图例统一靠外放置。
+tree	层次树与分支	a dendrogram or hierarchical branching decision tree diagram	dendrogram,decision tree,tree diagram,hierarchical clustering	层次聚类或父子关系。	同级节点同高，直角连接线保持细窄，叶端按标签基线对齐，长分支留够转折空间。
+timeline	时间线与排程	Gantt chart of schedule or a horizontal timeline of events	gantt,timeline	任务起止、阶段依赖或事件发生时点。	对齐公共时间轴，阶段块高度统一，任务之间留窄空行，文字与时间标记分层，短区间标签外置。
+other	图解与综合信息图	academic infographic or conceptual diagram with text and visual elements		题目背景、模型输入输出或多种视觉素材的组合。	保留主要图形与说明区的面积比例。先建立主体阅读顺序，再处理辅助图标与注释，线条避免压字。
+photo	实景与照片	a real life photograph or collage of photographs		用于说明场景的实物或现场照片。	参考取景比例、主体偏移与留白，分组图片保持边界对齐，已有标注避免遮挡主体。
+table	表格	a screenshot of a table of numbers with text in rows and columns		表格。	数字按小数点对齐，分组边界用轻线。
+equation	公式与文字	page of mathematical formulas and equations with black text on white background		公式。	保持公式间距。
+text	正文片段	a scanned page of a text document containing paragraphs of text, no chart		文字。	保持字距。

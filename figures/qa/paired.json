@@ -1,0 +1,64 @@
+{
+  "file": "paired.csv",
+  "sha256": "1843ae7cdde170a51e8a7897a326833d714bc869be6404e2bf3316e586b293c3",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 8,
+  "mapping": {
+    "label": "country",
+    "a": "1952",
+    "b": "2007"
+  },
+  "columns": [
+    "country",
+    "1952",
+    "2007"
+  ],
+  "ranges": {
+    "a": [
+      36.324,
+      68.44
+    ],
+    "b": [
+      46.859,
+      78.242
+    ]
+  },
+  "chart": "paired",
+  "style": "mono",
+  "title": "Life expectancy in two benchmark years",
+  "xlabel": "Life expectancy at birth (years)",
+  "ylabel": "",
+  "note": "Countries selected by 2007 population • Top 8 in sample • Gapminder",
+  "dpi": 160,
+  "source_type": "历史观测",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "differences": {
+    "United States": 9.802000000000007,
+    "Nigeria": 10.535000000000004,
+    "Brazil": 21.473,
+    "Pakistan": 22.047000000000004,
+    "Bangladesh": 26.577999999999996,
+    "India": 27.324999999999996,
+    "China": 28.961,
+    "Indonesia": 33.182
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "d77c9cc4c44c6a9e22621d9d13dbbe025e501aabe688f97fdbfd68cec470715a",
+    "svg": "b75f9570941badfe446d6fe1d7f94f547c6abf3d28c11a84050e19f11e427d9c",
+    "pdf": "015f2d933a1b6d2777bc0c328f5f0aae5ecc5f2569a218c2e696c56f877ce732"
+  }
+}

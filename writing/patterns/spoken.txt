@@ -1,0 +1,19 @@
+敏感性与不确定性|在测试范围内，调整参数没有改变排序。|The ranking remained unchanged across the parameter values tested.|参数 调整 排名 排序 顺序 名次 没变 还是一样|适合排序完全一致时使用。若只有第一名没变，请只说首选方案未变。|remained unchanged;ranking;parameter values
+敏感性与不确定性|在我们测试的范围内，参数变化对结果影响很小。|The results varied little over the range of parameter values tested.|调参数 改了 没啥影响 差不多 影响不大 稳定 敏感|数值可以有小幅波动。下一句最好给出最大偏差或相对变化范围。|sensitive to;the range of;the results
+敏感性与不确定性|我们每次只改变一个参数，其他参数保持不变。|We varied one parameter at a time while holding the others fixed.|单因素 控制变量 只改一个 不动 固定 改动 参数|这种检验可以检视单个参数的影响，单靠它无法判断多参数之间的交互作用。|one at a time;other parameters;keeping the
+验证与比较|模型预测值与实测值较为接近。|The model’s predictions were close to the observed values.|预测 真实 实测 实际 观测 对得上 差不多 吻合 误差小|用于概述吻合程度。紧接着报告测试数据、误差和单位，避免泛称模型准确。|actual values;observed values;predicted values
+局限与建议|由于样本量较小，应谨慎解读这些结果。|Given the small sample size, these findings should be interpreted with caution.|样本太少 数据不够 数据少 不能下结论 谨慎 不好说|用于说明样本量的限制。如果主要问题是代表性不足，还应交代抽样方式。|sample size;limited data;the lack of
+验证与比较|我们先用一个简单模型作为比较基准。|We first established a simple baseline model for comparison.|基线 参照 对照 简单模型 基准 先做|用于引出比较设计。说明简单模型如何预测、后续方法按什么指标比较。|baseline model;for comparison;baseline
+验证与比较|两者通常同向变化，但这不足以证明因果关系。|The two variables tended to move together, but this pattern alone does not establish causality.|正相关 一起涨 同涨 同向 同时 不能证明 因果 带着|只描述同向变化。除非做过因果识别，不能据此判断谁影响谁。|positive correlation;positively correlated;relationship between
+衔接与总结|我们把上一问的结果作为这一问的输入。|We use the results from the previous part as inputs to the current model.|承上启下 上一问 上一题 前面算的 接着算 代入 输入|上下文要能明确是哪一个输出量。多项输出时，补上变量名和单位。|as inputs;previous part;as input;previous model
+数据处理|我们用缺口两端的观测值做线性插值，补齐中间的缺失值。|We filled each gap by linear interpolation between the observations on either side.|插值 缺数据 缺测 两边 前后 连起来 中间 补齐|仅适用于缺口两侧均有观测且区间内变化可近似为线性的情形。|interpolation;missing data;missing values
+建模与求解|我们在满足所有约束的前提下，使总成本尽可能低。|We seek to minimize total cost subject to all constraints.|省钱 总成本 最少 成本最低 花钱 条件 约束|表述优化目标。只有证明求得全局最优解时才能直接宣称已达到最低成本。|minimize the total cost;total cost;subject to
+数据处理|为了使不同单位的指标可以比较，我们对它们进行了标准化。|We standardized the indicators to make them comparable across units of measurement.|量纲 统一 单位 不一样 没法比 标准化|适用于确实使用标准化的情形。需要接着写清变换公式和参照样本。|standardization;different units;standardized
+局限与建议|现有数据不足以区分这两种解释。|The available data do not allow us to distinguish between the two explanations.|分不清 哪种解释 证据不足 难以判断 两种可能|适合已经给出两种解释且都能解释当前结果的情形。可补充需要哪些观测才能区分它们。|the available data;distinguish between
+结果与图表|随着时间推移，两组之间的差距逐渐缩小。|The gap between the two groups narrowed over time.|越来越近 逐渐缩小 差距 趋同 两组|只说明组间差距变小。差距变小并不保证最终相等。|difference between;over time;gap between
+结果与图表|随着输入继续增加，输出增幅逐渐变小。|Further increases in the input yielded progressively smaller gains in the output.|边际递减 收益 越来越慢 变平 增幅 越来越小|适用于输出仍在增加、等量投入带来的增量逐渐缩小的情况。若输出已下降，请改用下降表达。|increase in;increases;growth rate
+局限与建议|该模型在训练数据上表现良好，但在新数据上表现较差。|The model performed well on the training data but poorly on unseen data.|过拟合 新数据 泛化 训练集 测试集 差|表现差异提示可能存在过拟合，也应检查训练集和测试集的分布差异。|training data;test set;training set
+假设与定义|为简化分析，我们暂时忽略这一因素。|To simplify the analysis, we omit this factor from the model.|简化 太复杂 先不考虑 省略 忽略|上一句明确指的是哪个因素，下一句说明忽略它的依据及可能的影响。|for simplicity;to simplify;we ignore
+敏感性与不确定性|改变权重后，排名第一的方案发生了变化。|Changing the weights changed which option ranked first.|第一名 变化 最优方案 权重 首选 变了 不一样|仅说明首选方案改变，正文应给出两组权重以及各自选出的方案。|different weights;ranking;weights
+敏感性与不确定性|每次检验中排名第一的都是同一个方案。|The same option ranked first in every test.|第一名 冠军 稳定 没变 始终 首选|这里只说第一名稳定，其他方案的相对名次仍可能改变。|ranked first;first place;ranking
+敏感性与不确定性|调整参数后，方案的排序发生了变化。|The ranking of the options changed when we varied the parameter.|次序 顺序 排名 变化 不一样 换了 名次|须指出哪一个参数发生了变化。如果只是部分名次交换，请明确涉及哪些方案。|the ranking;change in;parameter values

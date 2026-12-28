@@ -1,0 +1,77 @@
+{
+  "file": "route.csv",
+  "sha256": "d52eb244347c61b3797d4a78c1d737e0e54dba50cf34ce73d888353d3b09d81d",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 21,
+  "mapping": {
+    "x": "east_km",
+    "y": "north_km",
+    "step": "stop",
+    "group": "route"
+  },
+  "columns": [
+    "route",
+    "stop",
+    "east_km",
+    "north_km"
+  ],
+  "ranges": {
+    "x": [
+      -5.7,
+      5.2
+    ],
+    "y": [
+      -2.7,
+      4.1
+    ],
+    "step": [
+      0.0,
+      6.0
+    ]
+  },
+  "chart": "route",
+  "style": "night",
+  "title": "Three routes from a common depot",
+  "xlabel": "Easting (km)",
+  "ylabel": "Northing (km)",
+  "note": "Synthetic stop coordinates • Open routes • Segments show visit order",
+  "dpi": 160,
+  "source_type": "模拟实验",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "route": {
+    "North": {
+      "ordered_rows": 7,
+      "polyline_length": 12.661044038770344,
+      "closed": false
+    },
+    "East": {
+      "ordered_rows": 7,
+      "polyline_length": 11.535696291225646,
+      "closed": false
+    },
+    "West": {
+      "ordered_rows": 7,
+      "polyline_length": 12.31819189805012,
+      "closed": false
+    }
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "17360690bb94cfb499e59ad3a3f23413b6a8363fdfcc1be8cb2198a8de733463",
+    "svg": "536e809ba19ac15ec24eb614a21c6751f5786ee106083921904450677210934d",
+    "pdf": "c9a58f589706404f5951371b216676a5f6ee830da8bf0bd3e90b7d5a2f185ad8"
+  }
+}

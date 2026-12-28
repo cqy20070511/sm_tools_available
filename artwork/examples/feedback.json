@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "kind": "feedback",
+  "style": "iris",
+  "title": "闭环调度",
+  "subtitle": "在线决策流程",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "监测需求",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n2",
+      "label": "更新预测",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n3",
+      "label": "生成方案",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n4",
+      "label": "执行调度",
+      "detail": "",
+      "icon": "auto"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n2",
+      "label": "观测"
+    },
+    {
+      "source": "n2",
+      "target": "n3",
+      "label": "估计"
+    },
+    {
+      "source": "n3",
+      "target": "n4",
+      "label": "约束"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "label": "反馈"
+    }
+  ]
+}

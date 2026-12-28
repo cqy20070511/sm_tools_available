@@ -1,0 +1,54 @@
+We used [方法] to forecast [对象].|以后会怎样是用啥算的;拿这个办法做预测怎么说;我是想写拿啥推以后走势|先交代预测对象|To forecast [对象], we used [方法].|让预测结果作主语|Our forecast for [对象] was based on [方法].
+We estimated [参数] using [方法].|这个参数怎么算出来的;想说用啥估了这个数;手里有个办法能拿来估参数|从估计方法写起|We used [方法] to estimate [参数].|突出待估参数|The estimate of [参数] was obtained using [方法].
+We used [方法] to examine the relationship between [变量甲] and [变量乙].|用这个法子看两样东西有没有联系;我拿啥研究它俩的关系啊;想知道两边是怎么连起来的|先写想考察的关系|To examine the relationship between [变量甲] and [变量乙], we used [方法].|突出两个变量的联系|Using [方法], we investigated how [变量甲] and [变量乙] were related.
+We developed [模型] to predict [对象].|搭了个模型拿来预测;为了猜以后会怎样专门建了个模型;预测这件事我们建模了怎么写|先写预测目的|To predict [对象], we developed [模型].|突出建成的模型|[模型] was developed to predict [对象].
+We minimized [目标] subject to [约束].|这些规矩都得守还要尽量少;带着限制把它压到最低;条件摆在那儿怎么做到最小|先说明限制|Subject to [约束], we minimized [目标].|突出被最小化的量|[目标] was minimized subject to [约束].
+We maximized [目标] subject to [约束].|规矩不变能做到多大;在这些条件下尽量把它做高;有上限下限还想让它最大|先说明限制|Subject to [约束], we maximized [目标].|突出被最大化的量|[目标] was maximized subject to [约束].
+We solved the model using [方法].|模型搭完用啥算的;这道模型怎么解出来的;想写靠哪个算法求出了解|先点明求解工具|We used [方法] to solve the model.|先接上文的模型|The model was solved with [方法].
+Our objective is to minimize [目标] subject to [约束].|目的就是守住条件再尽量省;想在限制下让它最小;怎么写有条件的最小化目标|把约束放在开头|Subject to [约束], our aim is to minimize [目标].|从可行的最低值切入|We seek the lowest value of [目标] consistent with [约束].
+We examine the relationship between [变量甲] and [变量乙].|我想看看这俩有啥关系;研究两件事之间的联系怎么说;想问它俩是怎么关联的|把关系写成问题|We investigate how [变量甲] and [变量乙] are related.|让研究本身作主语|This study examines the relationship between [变量甲] and [变量乙].
+We propose a method for estimating [对象].|本文想了个估算的法子;我们提出一种办法来估这个量;这东西怎么估我们有个方法|把待估量提前|For [对象], we propose an estimation method.|从论文贡献说起|This paper proposes an approach to estimating [对象].
+We assume that [变量] remains constant.|先当它一直不变吧;假定这个数固定着;模型里就按常数算怎么说|把变量放在开头|[变量] is assumed to stay constant.|强调这是前提|Our analysis rests on the assumption that [变量] remains constant.
+Holding all other factors constant, we examined the effect of varying [变量].|别的都不动只改它看看;想看看就调一个数有什么影响;其他一样光变这个会怎样|先写调整哪一项|We varied [变量] and examined the effect while keeping all other factors fixed.|从单项变化的影响写起|We examined the effect of changes in [变量] with all other factors held constant.
+Let [符号] denote [变量].|拿这个字母代指它;这个符号什么意思怎么写;下面用什么记它好|直接说明符号含义|[符号] denotes [变量].|说明作者的记号约定|We write [符号] for [变量].
+We imputed missing values using [方法].|空的地方用啥补的;漏掉的数我们怎么填回去;有些没记拿这个办法估了一下|先写填补方法|We used [方法] to impute missing values.|让缺失值承接上文|Missing values were imputed with [方法].
+We standardized [变量].|这列做了标准化;我把它转成标准化的数了;给数据做标准化这句怎么写|突出处理的变量|[变量] was standardized.|强调完成这一步|We applied standardization to [变量].
+We divided the data into a training set and a test set.|数据一部分训练一部分测试;拿一份学一份考;数据拆成两拨怎么写|从两种用途说起|We split the data into separate sets for training and testing.|让数据作主语|The data were partitioned into a training set and a test set.
+We excluded observations with [剔除条件].|碰到这种情况的记录就删了;满足这个条件的行不要;哪些数据被筛掉了怎么说|先交代剔除对象|Observations with [剔除条件] were excluded.|说明退出分析的条件|We left observations with [剔除条件] out of the analysis.
+We evaluated the model using [方法].|怎么检验模型做得好不好;拿这个法子评了下模型;我就想交代用啥测的效果|先交代评价工具|We used [方法] to assess the model.|让模型承接上文|The model was evaluated using [方法].
+We measured prediction error using [指标].|猜得差多少拿什么算;预测错了多少用啥衡量;报预测误差用的是哪个指标|先交代所用指标|We used [指标] as our measure of prediction error.|让误差作主语|Prediction error was quantified using [指标].
+We compared [模型甲] with [模型乙] on the same test set.|两个模型拿同一套题考;在一模一样的测试数据上比;想说这俩用的测试集一样|先说明测试集相同|Using the same test set, we compared [模型甲] and [模型乙].|突出两种模型|[模型甲] and [模型乙] were compared on a common test set.
+Relative to [基准], [指标] decreased by [幅度].|跟原来那个比少了多少;想写比基准低了这么多;和参照的一比掉了多少|先写降幅再报基准|[指标] fell by [幅度] relative to [基准].|从对比中提取变化量|Comparison with [基准] showed a decrease of [幅度] in [指标].
+Relative to [基准], [指标] increased by [幅度].|比参照的高出来多少;跟原先比涨了这么多;比基准多了多少怎么说|把增长量放在前半句|[指标] rose by [幅度] relative to [基准].|先写对比再报增幅|Comparison with [基准] showed an increase of [幅度] in [指标].
+[指标] fell from [初值] to [终值].|原来这么高后来跌到这儿;从多少掉到多少;我想把下降前后两个数都写上|先报指标和起点|[指标] declined from [初值] to [终值].|以降幅走势为主线|There was a decline in [指标] from [初值] to [终值].
+[指标] rose from [初值] to [终值].|一开始多少后来涨到多少;从这个数升到了那个数;想把上涨前后都报出来|直报两端数值|[指标] increased from [初值] to [终值].|从上升过程写起|There was a rise in [指标] from [初值] to [终值].
+[指标] decreased by [幅度].|这回掉了多少;少了这么多怎么写;我要说的是降了多少|用动词突出下降|[指标] fell by [幅度].|以变化量为中心|The decrease in [指标] was [幅度].
+[指标] decreased to [终值].|最后降到几了;跌完只剩这个数;想说降到了多少|直接写降低后的数值|[指标] fell to [终值].|从下降结果写起|After the decline, [指标] stood at [终值].
+[指标] increased by [幅度].|我想说涨了多少;这次多出来多少;增加的那截有多少|用动词突出上升|[指标] rose by [幅度].|以变化量为中心|The increase in [指标] was [幅度].
+[指标] increased to [终值].|涨完是多少了;最后升到这么高;想说到哪个数了|直接写升高后的数值|[指标] rose to [终值].|从上升结果写起|After the increase, [指标] stood at [终值].
+[变量甲] was positively correlated with [变量乙].|这两个数通常一块儿涨;想写两边是正相关;一个高另一个往往也高|同时引出两个变量|[变量甲] and [变量乙] were positively correlated.|先写相关方向|There was a positive correlation between [变量甲] and [变量乙].
+[变量甲] was negatively correlated with [变量乙].|一个高另一个往往低;两个数是反着走的;想说算出来是负相关|同时引出两个变量|[变量甲] and [变量乙] were negatively correlated.|先写相关方向|There was a negative correlation between [变量甲] and [变量乙].
+Figure [图号] shows how [对象] changed over time.|这张图画的是它怎么随时间变;想让人看图里这些年怎么走的;变化趋势在这张图上怎么写|先写图的用途|Figure [图号] traces changes in [对象] over time.|把图号留在句末|Changes in [对象] over time are shown in Figure [图号].
+Table [表号] summarizes [对象].|表里把这些都放一起了;想说汇总结果见表;这张表整理的是啥|从读者要找的内容写起|A summary of [对象] appears in Table [表号].|从作者的整理动作写起|We summarize [对象] in Table [表号].
+The results indicate that [结论].|看这些结果能说明啥;算出来的东西表明;从结果里能看出这么回事|从整体分析切入|Our analysis indicates that [结论].|先交代推断依据|From these results, we infer that [结论].
+[指标] was [数值].|这个指标是多少;数值就是这么多;算下来这个数怎么报|先写指标的取值|The value of [指标] was [数值].|把结果放在句末|[指标] had a value of [数值].
+We assessed the sensitivity of the model output to [参数].|参数动一下结果会变多少;想看这数对输出影响大不大;做了敏感性分析怎么写|用间接问句表达敏感性|We examined how sensitive the model output was to [参数].|先写参数变动|We assessed how changes in [参数] affected the model output.
+We varied [参数] by ±[幅度] while holding the other parameters fixed.|其他数全不动就把它上下调;光这项加一点再减一点;想写往两边调同样多|先交代其他参数固定|With all other parameters fixed, we varied [参数] by ±[幅度].|突出双向调整|We adjusted [参数] up and down by [幅度], leaving all other parameters unchanged.
+The ranking remained unchanged as [参数] varied from [下界] to [上界].|从这么小调到这么大名次都没变;在这段范围里谁前谁后都一样;改了这个参数排序还是原来那样|从参数的变化范围写起|Varying [参数] from [下界] to [上界] left the ranking unchanged.|先写排序稳定|The ranking did not change as [参数] ranged from [下界] to [上界].
+Correlation alone does not establish causation.|有关系不代表谁引起谁;一起涨就能说是它造成的吗;想提醒别把相关说成因果|先写因果推断的限制|Causation cannot be inferred from correlation alone.|强调证据还不充分|A correlation by itself is insufficient to establish a causal link.
+Without [数据], we could not estimate [对象].|缺了这个数没法往下估;手上没有这些资料算不出来;想说为啥没法估这个量|先说无法完成的估计|We could not estimate [对象] because we lacked [数据].|突出缺失信息的后果|The lack of [数据] prevented us from estimating [对象].
+Building on these results, we examine [对象].|有了上面这些再往下看;接着这些结果再研究一个东西;上一段算完怎么引出下一个对象|先写接着分析什么|We draw on these results to investigate [对象].|以前文结果作主语|These results provide the basis for our analysis of [对象].
+We use these estimates as inputs to the next stage.|这一步算完交给下一步用;刚估的几个数往下传;这些估计值接下来当输入|让估计值作主语|These estimates serve as inputs to the next stage.|先引出下一个环节|The next stage takes these estimates as inputs.
+Taken together, these findings support [结论].|几条证据合起来支持啥;综合上面这些结果能支持这个说法;大家算出来的合在一起看|先强调合在一起看|Collectively, these findings lend support to [结论].|以整体证据作主语|The combined evidence from these findings supports [结论].
+[指标] fell from [初值] to [终值], a decrease of [点数] percentage points.|掉了几个百分点前后都要报;从百分之几降到百分之几相差几个点;想说少了几个点别写成百分之几|先报百分点差|[指标] dropped by [点数] percentage points, from [初值] to [终值].|先交代变化的两端|The fall in [指标] from [初值] to [终值] amounted to [点数] percentage points.
+[指标] initially rose and then declined.|一开始往上走后来又下来了;先涨后跌;这个数先升再降怎么说|突出先后转折|[指标] rose at first but later fell.|先写最初的上升|An initial rise in [指标] was followed by a decline.
+[指标] initially declined and then rose.|先往下掉然后又上去;先跌后涨;这个数一开始降后来升了|突出先后转折|[指标] fell at first but later rose.|先写最初的下降|An initial decline in [指标] was followed by an increase.
+We treated blank entries as missing and retained recorded zeros.|空着的算没记零还算数;怎么写没填跟填了零分开;空的记缺失真是零的照留|先交代保留的零值|We kept recorded zeros and coded blank entries as missing.|突出两种记录的对照|Blank entries were marked as missing, whereas recorded zeros were retained.
+We filled gaps by linear interpolation between adjacent valid observations.|中间断了用两头的数连直线补上;缺的那段按前后两个有效值直线填;用线性插值补中间的空怎么说|先写所用的插值方式|We interpolated linearly between adjacent valid observations to fill the gaps.|从缺口的处理写起|Gaps were filled by interpolating linearly between adjacent valid observations.
+We averaged the observations over the preceding [天数] days, excluding the current day.|往前数几天求平均不算今天;只用昨天和更早的数算均值;想说前几天平均把当天拿掉|先排除当天|Excluding the current day, we took the mean of the observations over the previous [天数] days.|强调窗口到昨天为止|We averaged the observations over the [天数] days ending the day before the current day.
+We compared predictive accuracy with and without [组件].|拿掉这个东西还准不准;装上和不装比一下预测效果;想看这块加不加预测准头差多少|先写保留组件的结果|We compared predictive accuracy with [组件] in place against that obtained without it.|用两个状态对照|We compared prediction accuracy when [组件] was included and when it was omitted.
+However, [限制] limits the scope of this conclusion.|可是这个说法不能到处套;有这个限制结论就只能说到这;不过这事卡住了结论能用的范围|从结论能否推广写起|However, the scope of this conclusion is restricted by [限制].|说明能用到什么程度|However, [限制] narrows the range of situations to which this conclusion applies.
+We therefore used [结果] to [用途].|所以上面算出来的拿去干这个了;于是我们用刚才的结果做这步;这才有了拿它来做后面那件事|先点出推理关系|For this reason, we used [结果] to [用途].|突出已有结果的用途|We therefore drew on [结果] to [用途].
+We assessed model performance using [折数]-fold cross-validation.|用几折交叉验证看看模型好不好;轮着留一份出来测评怎么写;模型效果是用几折交叉验证看的|先讲验证设计|We used [折数]-fold cross-validation to assess model performance.|先讲评估对象|Model performance was evaluated by [折数]-fold cross-validation.
+Our objective is to minimize [目标].|目的就是越小越好;我们想把这个数压到最低;求最小值这个目标怎么说|从研究团队的意图写起|We aim to minimize [目标].|从要找的最低值写起|We seek the minimum value of [目标].
+Our objective is to maximize [目标].|目标就是越大越好;我们想让这个数字尽量高;怎么说我们的目标是求最大值|从研究团队的意图写起|We aim to maximize [目标].|从要找的最高值写起|We seek the maximum value of [目标].

@@ -1,0 +1,898 @@
+{
+  "schema": 1,
+  "styles": [
+    {
+      "id": "journal",
+      "name": "留白学术",
+      "description": "白底蓝绿主色，适用于正文主结果和方法验证。",
+      "prompt": "白纸上用深墨色无衬线字和利落的短刻线。仅在需要对齐读数时保留浅灰水平参考线，主次线用实虚和点形区分。适配通栏图，正文已有图题时省略图内标题。",
+      "preview": "figures/gallery/journal/line.png",
+      "font": "DejaVu Sans",
+      "bg": "#FFFFFF",
+      "ink": "#182B38",
+      "mute": "#546875",
+      "grid": "#DCE5EA",
+      "palette": [
+        "#126587",
+        "#BC501B",
+        "#007F72",
+        "#875A98",
+        "#A27700",
+        "#455267"
+      ],
+      "seq": "Blues"
+    },
+    {
+      "id": "accessible",
+      "name": "辨色优先",
+      "description": "多情景比较、色觉差异检查，参考 Okabe–Ito 色系。",
+      "prompt": "在白底上优先蓝、朱红、蓝绿，再加紫、琥珀和深灰。色彩和点形、线型重复编码，确保用灰度复印仍能按图例区分。颜色名称不作唯一指代。",
+      "preview": "figures/gallery/accessible/line.png",
+      "font": "DejaVu Sans",
+      "bg": "#FFFFFF",
+      "ink": "#151A20",
+      "mute": "#404854",
+      "grid": "#DCE2E9",
+      "palette": [
+        "#0072B2",
+        "#D55E00",
+        "#008369",
+        "#A64C85",
+        "#946200",
+        "#222222"
+      ],
+      "seq": "cividis"
+    },
+    {
+      "id": "policy",
+      "name": "政策简报",
+      "description": "暖白底与靛蓝、砖红组合，适合给非专业读者的备忘录。",
+      "prompt": "用短句写出可核对的主要发现。暖白底、衬线标题、靛蓝主序列和砖红对照，淡化次要刻度，避免术语堆积。保留指标的绝对量、时间窗和适用范围。",
+      "preview": "figures/gallery/policy/line.png",
+      "font": "DejaVu Serif",
+      "bg": "#FFFCF5",
+      "ink": "#263449",
+      "mute": "#5A6273",
+      "grid": "#E5E0D5",
+      "palette": [
+        "#2C4A80",
+        "#B5402D",
+        "#14796D",
+        "#80538B",
+        "#906716",
+        "#435258"
+      ],
+      "seq": "YlGnBu"
+    },
+    {
+      "id": "terrain",
+      "name": "山林水系",
+      "description": "深绿、赭色与雾白配合，适合环境和资源问题。",
+      "prompt": "用雾白背景、松绿色主线和赭色对照。浓度、产量等非负指标用连续单向色阶，偏离基准用以零为中心的发散色阶。单位标清，情景差距同时用标记或端点编码。",
+      "preview": "figures/gallery/terrain/line.png",
+      "font": "DejaVu Sans",
+      "bg": "#FAFCF8",
+      "ink": "#1A352E",
+      "mute": "#4C695E",
+      "grid": "#DCE6DE",
+      "palette": [
+        "#086654",
+        "#AD581E",
+        "#336794",
+        "#935070",
+        "#746218",
+        "#435560"
+      ],
+      "seq": "BuGn"
+    },
+    {
+      "id": "engineering",
+      "name": "工程蓝图",
+      "description": "清冷蓝灰、橘色强调，适合路径、约束、算法流程。",
+      "prompt": "采用浅蓝灰底、深蓝数据线和橙色对照。等距坐标必须保留比例，方法图统一箭头与边距，板块按信息流对齐，去掉装饰性阴影和噪声纹理。",
+      "preview": "figures/gallery/engineering/line.png",
+      "font": "DejaVu Sans",
+      "bg": "#F7FAFF",
+      "ink": "#102D48",
+      "mute": "#445F78",
+      "grid": "#D6E2F0",
+      "palette": [
+        "#0054AB",
+        "#C24712",
+        "#057374",
+        "#74409A",
+        "#845F00",
+        "#414E5D"
+      ],
+      "seq": "PuBu"
+    },
+    {
+      "id": "mono",
+      "name": "黑白印刷",
+      "description": "用线型、标记与明度区分，便于检查打印可读性。",
+      "prompt": "全图只用黑白灰，主线加粗，其他组使用不同点形、线型或明确标签。区间用灰色填充，连续矩阵补数值或图例。避免让浅灰细线独自表达关键结论。",
+      "preview": "figures/gallery/mono/line.png",
+      "font": "DejaVu Serif",
+      "bg": "#FFFFFF",
+      "ink": "#151515",
+      "mute": "#444444",
+      "grid": "#DEDEDE",
+      "palette": [
+        "#171717",
+        "#666666",
+        "#383838",
+        "#818181",
+        "#4C4C4C",
+        "#272727"
+      ],
+      "seq": "Greys"
+    },
+    {
+      "id": "night",
+      "name": "深色演示",
+      "description": "深蓝背景、高明度点线，用于屏幕复盘和演示。",
+      "prompt": "用深蓝底与浅青、杏橙等高明度线条。降低辅助网格亮度，所有图注和轴标签改为浅色。用于演示，论文定稿时另存一份白底版核对内容。",
+      "preview": "figures/gallery/night/line.png",
+      "font": "DejaVu Sans",
+      "bg": "#0F1B2A",
+      "ink": "#F1F7FD",
+      "mute": "#B9CBE0",
+      "grid": "#2E4157",
+      "palette": [
+        "#59D7E8",
+        "#FFB879",
+        "#7DE3AD",
+        "#D8AEFF",
+        "#FFDF74",
+        "#FDA9B1"
+      ],
+      "seq": "viridis"
+    }
+  ],
+  "charts": [
+    {
+      "id": "line",
+      "name": "多系列折线",
+      "topic": "变化",
+      "description": "比较等口径指标的趋势。按组内横轴升序连接，支持数值或 ISO 日期。",
+      "prompt": "每个系列按时间顺序连接，保留观测点。说明是否有缺期，缺口若影响解读则分段，禁止擅自补点。跨组对比确认单位及分母一致。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "横轴数值或 ISO 日期",
+          "required": true,
+          "type": "date"
+        },
+        {
+          "key": "y",
+          "label": "纵轴指标",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "系列（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "x": "year",
+        "y": "median",
+        "group": "continent"
+      },
+      "sample": "figures/samples/line.csv",
+      "preview": "figures/gallery/journal/line.png",
+      "source": "历史数据统计",
+      "example": "journal",
+      "title": "Life expectancy rose across all five groups",
+      "xlabel": "Year",
+      "ylabel": "Median life expectancy at birth (years)",
+      "note": "Country medians by continent • 142 countries in the full sample • Gapminder",
+      "alt": "样本内五个洲别组在 2007 年的国家中位寿命均高于 1952 年。"
+    },
+    {
+      "id": "band",
+      "name": "区间带",
+      "topic": "变化",
+      "description": "展示趋势和上下限。区间由输入给定，须说明是分位区间、置信区间还是预测区间。",
+      "prompt": "中心线配半透明带，图注写清上下限的计算方法、覆盖范围、样本与时间窗。跨个体分位跨度不代表估计不确定性。区间若不包含中心线，先解释再决定是否改图。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "横轴数值或 ISO 日期",
+          "required": true,
+          "type": "date"
+        },
+        {
+          "key": "y",
+          "label": "中心值",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "low",
+          "label": "下界",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "high",
+          "label": "上界",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "系列（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "x": "year",
+        "y": "median",
+        "low": "p10",
+        "high": "p90",
+        "group": "region"
+      },
+      "sample": "figures/samples/band.csv",
+      "preview": "figures/gallery/terrain/band.png",
+      "source": "历史数据统计",
+      "example": "terrain",
+      "title": "The middle 80% of countries shifted upward",
+      "xlabel": "Year",
+      "ylabel": "Life expectancy at birth (years)",
+      "note": "Median and 10th–90th percentiles across 142 countries • Gapminder",
+      "alt": "各年 142 国寿命的中位数和第 10 至第 90 百分位数上升。"
+    },
+    {
+      "id": "scatter",
+      "name": "分组散点",
+      "topic": "关系",
+      "description": "检查变量关系、分组差异、异常点。每行对应一个观测。",
+      "prompt": "每个观测画一点，组别用色彩和点形区分，密集区调透明度。对数变换和删除样本必须说明。只描述方向、形态与离群，未经研究设计支持不推断因果。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "解释变量",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "y",
+          "label": "响应变量",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "系列（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "x": "log10_GDPpc",
+        "y": "lifeExp",
+        "group": "continent"
+      },
+      "sample": "figures/samples/scatter.csv",
+      "preview": "figures/gallery/accessible/scatter.png",
+      "source": "历史观测",
+      "example": "accessible",
+      "title": "Income and life expectancy in 2007",
+      "xlabel": "Log₁₀ GDP per capita (inflation-adjusted USD)",
+      "ylabel": "Life expectancy at birth (years)",
+      "note": "Each marker represents a country • 142 observations • Gapminder",
+      "alt": "2007 年样本中，人均 GDP 对数与预期寿命总体呈正关联，同一收入水平仍有差异。"
+    },
+    {
+      "id": "bar",
+      "name": "排序条形",
+      "topic": "比较",
+      "description": "类别间比大小。横条从零开始，按数值排序，保留负向效果。",
+      "prompt": "按值排序，一类一行，横条以 0 为基线，端点给数值。总量和比率不要混画。先说明聚合、样本筛选、并列和分母，避免只挑选有利类别。",
+      "fields": [
+        {
+          "key": "label",
+          "label": "类别",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "y",
+          "label": "比较指标",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "label": "country",
+        "y": "population_m"
+      },
+      "sample": "figures/samples/bar.csv",
+      "preview": "figures/gallery/policy/bar.png",
+      "source": "历史数据统计",
+      "example": "policy",
+      "title": "Ten largest populations in the 2007 sample",
+      "xlabel": "Population (millions)",
+      "ylabel": "",
+      "note": "Top 10 among 142 countries • Gapminder",
+      "alt": "样本中中国与印度的人口规模明显高于其余八国。"
+    },
+    {
+      "id": "interval",
+      "name": "点估计与区间",
+      "topic": "比较",
+      "description": "比较多组的中心与区间，适合模型评估、效应和基准差异。",
+      "prompt": "分组点估计和横向区间一起展示。差值可画零参考线，若是比值则在图注标明参照值并改用 1。注明点和区间的计算口径，不能仅据两区间相交断定显著性。",
+      "fields": [
+        {
+          "key": "label",
+          "label": "类别",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "y",
+          "label": "点估计",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "low",
+          "label": "下界",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "high",
+          "label": "上界",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "label": "continent",
+        "y": "median",
+        "low": "p25",
+        "high": "p75"
+      },
+      "sample": "figures/samples/interval.csv",
+      "preview": "figures/gallery/journal/interval.png",
+      "source": "历史数据统计",
+      "example": "journal",
+      "title": "Country distributions differ by continent",
+      "xlabel": "Life expectancy at birth (years)",
+      "ylabel": "",
+      "note": "Median and interquartile range in 2007 • 142 countries • Gapminder",
+      "alt": "水平线显示各洲组内 2007 年各国预期寿命的四分位间距，点是中位数。"
+    },
+    {
+      "id": "paired",
+      "name": "双端点比较",
+      "topic": "比较",
+      "description": "同一对象的前后测或两方案配对，圆点和菱形表示两列。",
+      "prompt": "把同一实体的两个可比值用细线相连，按差值排序。保持相同单位，列名要能说明先后或情景。交代配对筛选方法，避免把时间变化直接归因于政策。",
+      "fields": [
+        {
+          "key": "label",
+          "label": "配对对象",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "a",
+          "label": "第一种状态",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "b",
+          "label": "第二种状态",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "label": "country",
+        "a": "1952",
+        "b": "2007"
+      },
+      "sample": "figures/samples/paired.csv",
+      "preview": "figures/gallery/mono/paired.png",
+      "source": "历史观测",
+      "example": "mono",
+      "title": "Life expectancy in two benchmark years",
+      "xlabel": "Life expectancy at birth (years)",
+      "ylabel": "",
+      "note": "Countries selected by 2007 population • Top 8 in sample • Gapminder",
+      "alt": "2007 年人口居前八位的样本国家的寿命两端点均高于 1952 年。"
+    },
+    {
+      "id": "box",
+      "name": "箱线与观测点",
+      "topic": "分布",
+      "description": "比较不同组的分布、中位数和极端值，保留完整样本。",
+      "prompt": "画水平箱线并叠加原始点。注明箱体为四分位间距，须线到距箱体不超过 1.5 倍四分位间距的最远观测。点只在类别方向抖动，不删除离群点。",
+      "fields": [
+        {
+          "key": "group",
+          "label": "分组",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "y",
+          "label": "观测值",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "group": "continent",
+        "y": "lifeExp"
+      },
+      "sample": "figures/samples/box.csv",
+      "preview": "figures/gallery/terrain/box.png",
+      "source": "历史观测",
+      "example": "terrain",
+      "title": "Within-continent variation in 2007",
+      "xlabel": "Life expectancy at birth (years)",
+      "ylabel": "",
+      "note": "Boxes mark the middle 50% • Whiskers use the 1.5 × IQR rule • Gapminder",
+      "alt": "2007 年的洲别箱线图显示各组分布差异，大洋洲仅含两国，不能据此概括整个地区。"
+    },
+    {
+      "id": "ecdf",
+      "name": "经验累积分布",
+      "topic": "分布",
+      "description": "比较阈值通过率、尾部风险和整体分布，支持多组。",
+      "prompt": "画右连续的经验累积分布函数，每个阶梯表示不大于横轴值的样本比例，组内分母独立。标注阈值方向，避免把低于阈值概率写成超限率。",
+      "fields": [
+        {
+          "key": "y",
+          "label": "观测值",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "系列（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "y": "minutes",
+        "group": "dispatch"
+      },
+      "sample": "figures/samples/ecdf.csv",
+      "preview": "figures/gallery/engineering/ecdf.png",
+      "source": "模拟实验",
+      "example": "engineering",
+      "title": "Distribution of delivery times",
+      "xlabel": "Delivery time (min)",
+      "ylabel": "Share completed by time t",
+      "note": "Simulated deliveries • 600 per dispatch rule • Fixed random seed",
+      "alt": "不同派单规则的模拟送达时间分布，曲线越靠左代表同一完成比例所需时间越短。"
+    },
+    {
+      "id": "hist",
+      "name": "等宽直方图",
+      "topic": "分布",
+      "description": "观察单变量偏态、离散性与长尾，显示箱内频数。",
+      "prompt": "输出等宽频数直方图，说明分箱规则与样本量。检查对箱数敏感的双峰或尾部现象，必要时补经验累积分布函数。不要把箱高度解释成概率密度。",
+      "fields": [
+        {
+          "key": "y",
+          "label": "观测值",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "y": "change"
+      },
+      "sample": "figures/samples/hist.csv",
+      "preview": "figures/gallery/policy/hist.png",
+      "source": "历史数据统计",
+      "example": "policy",
+      "title": "Changes in life expectancy from 1952 to 2007",
+      "xlabel": "Change in life expectancy (years)",
+      "ylabel": "Number of countries",
+      "note": "2007 value minus 1952 value • 142 matched countries • Gapminder",
+      "alt": "样本内各国寿命变化量的频数分布，横轴用年表示两端点的差。"
+    },
+    {
+      "id": "heatmap",
+      "name": "矩阵热图",
+      "topic": "关系",
+      "description": "扫描二维组合、混淆矩阵、参数网格。列和行按 CSV 首次出现顺序排列。",
+      "prompt": "同一格仅允许一个输入值。连续单向量采用顺序色图，正负并存以零为中心并显示刻度。缺格明确标记，分类混淆矩阵需说明真实和预测的方向，比例标出分母。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "列类别",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "y",
+          "label": "行类别",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "z",
+          "label": "单元格值",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "x": "year",
+        "y": "continent",
+        "z": "median"
+      },
+      "sample": "figures/samples/heatmap.csv",
+      "preview": "figures/gallery/engineering/heatmap.png",
+      "source": "历史数据统计",
+      "example": "engineering",
+      "title": "Median life expectancy by year and continent",
+      "xlabel": "Year",
+      "ylabel": "",
+      "note": "Unweighted country medians in years • Selected dates • Gapminder",
+      "alt": "各洲组和年份的交叉表中，单元数值为该组国家寿命中位数，以年为单位。"
+    },
+    {
+      "id": "hexbin",
+      "name": "六边形密度",
+      "topic": "关系",
+      "description": "压缩大量重叠的二维观测，展示每格计数。",
+      "prompt": "用同尺寸的六边形编码观测数量，颜色条注明计数。横纵坐标保留原始量纲，说明重复观测和网格选择。不能按颜色强弱直接推断条件概率。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "解释变量",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "y",
+          "label": "响应变量",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "x": "log10_GDPpc",
+        "y": "lifeExp"
+      },
+      "sample": "figures/samples/hexbin.csv",
+      "preview": "figures/gallery/night/hexbin.png",
+      "source": "历史观测",
+      "example": "night",
+      "title": "Country-year observations across income levels",
+      "xlabel": "Log₁₀ GDP per capita (inflation-adjusted USD)",
+      "ylabel": "Life expectancy at birth (years)",
+      "note": "One observation per country and year • 1,704 records • Gapminder",
+      "alt": "1952 至 2007 年的 1704 个国家与年份组合产生密集区域，每个国家重复出现 12 次。"
+    },
+    {
+      "id": "parity",
+      "name": "观测与预测",
+      "topic": "验证",
+      "description": "检验点预测偏差。两轴同量纲、共享范围和等比例对角线。",
+      "prompt": "用真实值作横轴、预测值作纵轴，保持两轴等比例和相同范围。报告样本数、MAE 和 RMSE 的数据划分与单位，保留误差大的样本并调查其来源。",
+      "fields": [
+        {
+          "key": "actual",
+          "label": "真实值",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "pred",
+          "label": "预测值",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "系列（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "actual": "observed",
+        "pred": "predicted",
+        "group": "continent"
+      },
+      "sample": "figures/samples/parity.csv",
+      "preview": "figures/gallery/accessible/parity.png",
+      "source": "历史数据回测",
+      "example": "accessible",
+      "title": "Five-year forecasts versus observed values",
+      "xlabel": "Observed life expectancy (years)",
+      "ylabel": "Predicted life expectancy (years)",
+      "note": "Holdout year 2007 • Forecast equals the 2002 value • Gapminder",
+      "alt": "以 2002 年预期寿命作为 2007 年预测，许多点位于对角线下方。"
+    },
+    {
+      "id": "residual",
+      "name": "残差诊断",
+      "topic": "验证",
+      "description": "检查系统性高估或低估、异方差和异常样本。",
+      "prompt": "横轴放预测，纵轴放真实值减预测值，留出零线。说明评估集、误差单位和残差定义，检查漏斗形和曲线趋势，避免从一幅图断言统计假设成立。",
+      "fields": [
+        {
+          "key": "actual",
+          "label": "真实值",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "pred",
+          "label": "预测值",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "系列（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "actual": "observed",
+        "pred": "predicted",
+        "group": "continent"
+      },
+      "sample": "figures/samples/residual.csv",
+      "preview": "figures/gallery/journal/residual.png",
+      "source": "历史数据回测",
+      "example": "journal",
+      "title": "Where the persistence forecast misses",
+      "xlabel": "Predicted life expectancy (years)",
+      "ylabel": "Observed − predicted (years)",
+      "note": "Holdout year 2007 • Forecast equals the 2002 value • Gapminder",
+      "alt": "沿零线上下散布的是 2007 年真实值减 2002 年持平预测的误差。"
+    },
+    {
+      "id": "calibration",
+      "name": "概率校准",
+      "topic": "验证",
+      "description": "检验二分类事件预测概率与实际频率是否一致，输入逐样本概率和 0/1 结果。",
+      "prompt": "在 0 至 1 范围按 10 个等宽概率区间分箱，横坐标为箱内平均预测概率，纵坐标为事件频率。列出各箱样本数，跳过空箱，不用整体准确率替代校准评估。",
+      "fields": [
+        {
+          "key": "prob",
+          "label": "预测概率 0–1",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "actual",
+          "label": "实际结果 0 或 1",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "prob": "probability",
+        "actual": "late"
+      },
+      "sample": "figures/samples/calibration.csv",
+      "preview": "figures/gallery/policy/calibration.png",
+      "source": "模拟实验",
+      "example": "policy",
+      "title": "Calibration of delay probabilities",
+      "xlabel": "Mean predicted probability",
+      "ylabel": "Observed event frequency",
+      "note": "Simulated binary outcomes • 2,000 records • Ten equal-width bins",
+      "alt": "模拟数据中的各概率区间与理想校准线的偏离，点旁标注各箱样本量。"
+    },
+    {
+      "id": "pareto",
+      "name": "双目标前沿",
+      "topic": "决策",
+      "description": "找出同时最小化两个目标时样本内的非支配可行方案。",
+      "prompt": "先按硬约束筛出可行解。横纵两个目标都越小越好。标出未被其他样本同时追平或改进且至少一项严格改进的方案，记录并列解。只对给定候选集作结论。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "目标一，越小越好",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "y",
+          "label": "目标二，越小越好",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "x": "cost",
+        "y": "delay"
+      },
+      "sample": "figures/samples/pareto.csv",
+      "preview": "figures/gallery/engineering/pareto.png",
+      "source": "模拟实验",
+      "example": "engineering",
+      "title": "Trade-off between cost and delivery time",
+      "xlabel": "Operating cost (USD per shift)",
+      "ylabel": "Mean delay (min)",
+      "note": "Simulated feasible plans • Both objectives minimized • Sample frontier only",
+      "alt": "模拟可行集的非支配方案反映成本与延误的权衡。"
+    },
+    {
+      "id": "tornado",
+      "name": "单因素敏感性",
+      "topic": "决策",
+      "description": "一次只改变一个参数，比较两端输入下相对基准的有符号输出变化。",
+      "prompt": "低输入与高输入分别用圆点和菱形标出，横轴为输出相对同一基准的变化，按两端变化跨度排序。说明参数的扰动范围、固定项和输出单位。结果不代表全局贡献率或交互效应。",
+      "fields": [
+        {
+          "key": "label",
+          "label": "参数",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "low",
+          "label": "低输入时的输出变化",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "high",
+          "label": "高输入时的输出变化",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "label": "parameter",
+        "low": "low_delta",
+        "high": "high_delta"
+      },
+      "sample": "figures/samples/tornado.csv",
+      "preview": "figures/gallery/terrain/tornado.png",
+      "source": "模拟实验",
+      "example": "terrain",
+      "title": "Response of daily cost to one-at-a-time changes",
+      "xlabel": "Change from baseline (USD per day)",
+      "ylabel": "",
+      "note": "Each input varied by ±10% • Other inputs fixed • Simulated cost model",
+      "alt": "在模拟的运营成本模型中按两端结果跨度排序，效率提高使成本下降。"
+    },
+    {
+      "id": "route",
+      "name": "平面路线",
+      "topic": "决策",
+      "description": "按序连接平面坐标，比较配送路线或搜索轨迹，保持纵横比例。",
+      "prompt": "每条路线用唯一组名与有序停靠点表示，不自动闭合。平面轴必须同单位且等比例，起点和末点明确标记。经纬度先投影，直线连接只表访问顺序，无法据此宣称道路最短。",
+      "fields": [
+        {
+          "key": "x",
+          "label": "平面横坐标",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "y",
+          "label": "平面纵坐标",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "step",
+          "label": "访问顺序",
+          "required": true,
+          "type": "number"
+        },
+        {
+          "key": "group",
+          "label": "路线名（可选）",
+          "required": false,
+          "type": "category"
+        }
+      ],
+      "mapping": {
+        "x": "east_km",
+        "y": "north_km",
+        "step": "stop",
+        "group": "route"
+      },
+      "sample": "figures/samples/route.csv",
+      "preview": "figures/gallery/night/route.png",
+      "source": "模拟实验",
+      "example": "night",
+      "title": "Three routes from a common depot",
+      "xlabel": "Easting (km)",
+      "ylabel": "Northing (km)",
+      "note": "Synthetic stop coordinates • Open routes • Segments show visit order",
+      "alt": "三条模拟路线从同一中心出发，点按访问顺序连接。"
+    },
+    {
+      "id": "flow",
+      "name": "分支流程图",
+      "topic": "结构",
+      "description": "建模技术路线、数据预处理和验证逻辑。每行一条有向边，适合层次清晰的无环流程。",
+      "prompt": "先用节点表和有向边表核对方法。按依赖关系自上而下分层，输入、处理、输出有形状或层级差异，支路合并前给出必要的验证节点。存在反馈环时改用可标注回边的 Mermaid 或 Graphviz。",
+      "fields": [
+        {
+          "key": "source",
+          "label": "上游节点",
+          "required": true,
+          "type": "text"
+        },
+        {
+          "key": "target",
+          "label": "下游节点",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "mapping": {
+        "source": "source",
+        "target": "target"
+      },
+      "sample": "figures/samples/flow.csv",
+      "preview": "figures/gallery/engineering/flow.png",
+      "source": "示意流程",
+      "example": "engineering",
+      "title": "A validation-first modeling workflow",
+      "xlabel": "",
+      "ylabel": "",
+      "note": "Arrows indicate dependencies • All transformations use training data only",
+      "alt": "从固定数据划分开始，基线模型与候选模型分别拟合，在验证集比较后冻结模型，最后只在留出集评估一次。"
+    },
+    {
+      "id": "sankey",
+      "name": "两列流量图",
+      "topic": "结构",
+      "description": "展示同一单位下从来源到去向的非负流量，条带宽度与数量成正比。",
+      "prompt": "只比较同一口径、同一时间窗口的来源和去向，按流量总和归一带宽。显示两侧节点汇总并核对总量，明确流量单位，不把分类转移解释成因果关系。",
+      "fields": [
+        {
+          "key": "source",
+          "label": "来源",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "target",
+          "label": "去向",
+          "required": true,
+          "type": "category"
+        },
+        {
+          "key": "weight",
+          "label": "非负流量",
+          "required": true,
+          "type": "number"
+        }
+      ],
+      "mapping": {
+        "source": "origin",
+        "target": "destination",
+        "weight": "parcels"
+      },
+      "sample": "figures/samples/sankey.csv",
+      "preview": "figures/gallery/journal/sankey.png",
+      "source": "模拟实验",
+      "example": "journal",
+      "title": "How parcels move from hubs to districts",
+      "xlabel": "",
+      "ylabel": "",
+      "note": "Simulated parcel counts for one shift • Band width is proportional to volume",
+      "alt": "模拟包裹在三个中心和四个地区间的流向，带宽与每班次件数成正比。"
+    }
+  ]
+}

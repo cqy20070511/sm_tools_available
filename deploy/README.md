@@ -1,0 +1,1 @@
+Netlify 构建工作目录。配置 TEAM_API_URL 指向 Python 后端的 HTTPS 地址，仅发布 dist。

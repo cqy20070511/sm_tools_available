@@ -1,0 +1,84 @@
+{
+  "file": "box.csv",
+  "sha256": "5b649771a1f657435aa0c595045a9ffb8c2109ceffc4c8eb946acf94bf895811",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "group": "continent",
+    "y": "lifeExp"
+  },
+  "columns": [
+    "continent",
+    "country",
+    "lifeExp"
+  ],
+  "ranges": {
+    "y": [
+      39.613,
+      82.603
+    ]
+  },
+  "chart": "box",
+  "style": "engineering",
+  "title": "Within-continent variation in 2007",
+  "xlabel": "Life expectancy at birth (years)",
+  "ylabel": "",
+  "note": "Boxes mark the middle 50% • Whiskers use the 1.5 × IQR rule • Gapminder",
+  "dpi": 155,
+  "source_type": "历史观测",
+  "warnings": [
+    "至少一组少于 5 个观测，优先核对原始点。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "box": {
+    "Africa": {
+      "n": 52,
+      "q25_median_q75": [
+        47.834,
+        52.926500000000004,
+        59.44425
+      ]
+    },
+    "Americas": {
+      "n": 25,
+      "q25_median_q75": [
+        71.752,
+        72.899,
+        76.384
+      ]
+    },
+    "Asia": {
+      "n": 33,
+      "q25_median_q75": [
+        65.483,
+        72.396,
+        75.635
+      ]
+    },
+    "Europe": {
+      "n": 30,
+      "q25_median_q75": [
+        75.02975,
+        78.60849999999999,
+        79.81224999999999
+      ]
+    },
+    "Oceania": {
+      "n": 2,
+      "q25_median_q75": [
+        80.46175,
+        80.7195,
+        80.97725
+      ]
+    }
+  },
+  "artifacts": {
+    "png": "e8afc2537886ddf15de9626f70aa38f40f7f2a64a6ac01a19f82dee1dd84b1d2"
+  }
+}

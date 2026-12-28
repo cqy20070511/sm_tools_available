@@ -1,0 +1,28 @@
+{
+  "p2024-E-2413552-15-2": [
+    [
+      "considering both risk and economic factors",
+      "同时考虑风险与经济因素。用 considering both [因素甲] and [因素乙] 写出决策权衡的两个方面。"
+    ]
+  ],
+  "p2026-B-2600039-1-4": [
+    [
+      "as a multi-objective optimization problem",
+      "把实际任务写成多目标优化问题。可用 formulate [任务] as a multi-objective optimization problem。"
+    ],
+    [
+      "balancing cost, timeline, and environmental impact",
+      "在成本、工期和环境影响之间权衡。用 balancing [目标甲], [目标乙], and [目标丙] 说明目标之间的取舍。"
+    ]
+  ],
+  "p2026-B-2600039-1-5": [
+    [
+      "Unlike conventional analyses that",
+      "常规分析通常如何处理。后接从句限定已有方法，主句说明本研究在哪一点有所改进。"
+    ],
+    [
+      "in isolation",
+      "分开或孤立考察。可与 jointly 连用，比较分别建模和联合建模。"
+    ]
+  ]
+}

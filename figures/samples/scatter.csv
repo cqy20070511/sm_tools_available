@@ -1,0 +1,143 @@
+﻿country,continent,log10_GDPpc,lifeExp
+Algeria,Africa,3.794025445,72.301
+Angola,Africa,3.680990656,42.731
+Benin,Africa,3.158749829,56.728
+Botswana,Africa,4.099330156,50.728
+Burkina Faso,Africa,3.085302352,52.295
+Burundi,Africa,2.633539847,49.58
+Cameroon,Africa,3.310075993,50.43
+Central African Republic,Africa,2.848814874,44.741
+Chad,Africa,3.231485831,50.651
+Comoros,Africa,2.993942045,65.152
+"Congo, Dem. Rep.",Africa,2.44334414,46.462
+"Congo, Rep.",Africa,3.560212533,55.322
+Cote d'Ivoire,Africa,3.188858235,48.328
+Djibouti,Africa,3.318581166,54.791
+Egypt,Africa,3.746726107,71.338
+Equatorial Guinea,Africa,4.084722439,51.579
+Eritrea,Africa,2.807108319,58.04
+Ethiopia,Africa,2.839355834,52.947
+Gabon,Africa,4.120787227,56.735
+Gambia,Africa,2.876650606,59.448
+Ghana,Africa,3.123070158,60.022
+Guinea,Africa,2.974352412,56.007
+Guinea-Bissau,Africa,2.762852354,46.388
+Kenya,Africa,3.16531832,54.11
+Lesotho,Africa,3.195714676,42.592
+Liberia,Africa,2.617532227,45.678
+Libya,Africa,4.081257245,73.952
+Madagascar,Africa,3.019020746,59.443
+Malawi,Africa,2.880441946,48.303
+Mali,Africa,3.018110038,54.467
+Mauritania,Africa,3.256032217,64.164
+Mauritius,Africa,4.03969131,72.801
+Morocco,Africa,3.582083284,71.164
+Mozambique,Africa,2.915761484,42.082
+Namibia,Africa,3.682240812,52.906
+Niger,Africa,2.792165302,56.867
+Nigeria,Africa,3.304054572,46.859
+Reunion,Africa,3.884802303,76.442
+Rwanda,Africa,2.936055312,46.242
+Sao Tome and Principe,Africa,3.203695005,65.528
+Senegal,Africa,3.233623514,63.062
+Sierra Leone,Africa,2.935779625,42.568
+Somalia,Africa,2.966677143,48.159
+South Africa,Africa,3.967063702,49.339
+Sudan,Africa,3.415373215,58.556
+Swaziland,Africa,3.654511584,39.613
+Tanzania,Africa,3.044336748,52.517
+Togo,Africa,2.94594592,58.42
+Tunisia,Africa,3.850825247,73.923
+Uganda,Africa,3.02382022,51.542
+Zambia,Africa,3.104217845,42.384
+Zimbabwe,Africa,2.671829157,43.487
+Argentina,Americas,4.106509772,75.32
+Bolivia,Americas,3.582306259,65.554
+Brazil,Americas,3.957406173,72.39
+Canada,Americas,4.560136692,80.653
+Chile,Americas,4.119639814,78.553
+Colombia,Americas,3.845506111,72.889
+Costa Rica,Americas,3.984304998,78.782
+Cuba,Americas,3.951730971,78.273
+Dominican Republic,Americas,3.779984063,72.235
+Ecuador,Americas,3.83716292,74.994
+El Salvador,Americas,3.758029812,71.878
+Guatemala,Americas,3.7148367,70.259
+Haiti,Americas,3.079773348,60.916
+Honduras,Americas,3.550024107,70.198
+Jamaica,Americas,3.864563304,72.567
+Mexico,Americas,4.078368898,76.195
+Nicaragua,Americas,3.439225444,72.899
+Panama,Americas,3.991632954,75.537
+Paraguay,Americas,3.620431573,71.752
+Peru,Americas,3.869754059,71.421
+Puerto Rico,Americas,4.286202848,78.746
+Trinidad and Tobago,Americas,4.255477763,69.819
+United States,Americas,4.632979883,78.242
+Uruguay,Americas,4.025775264,76.384
+Venezuela,Americas,4.057506568,73.747
+Afghanistan,Asia,2.988817645,43.828
+Bahrain,Asia,4.47415867,75.635
+Bangladesh,Asia,3.143406361,64.062
+Cambodia,Asia,3.233954737,59.723
+China,Asia,3.695404167,72.961
+"Hong Kong, China",Asia,4.599063673,82.208
+India,Asia,3.389557731,64.698
+Indonesia,Asia,3.54908319,70.65
+Iran,Asia,4.064671882,70.964
+Iraq,Asia,3.650410683,59.545
+Israel,Asia,4.406936436,80.745
+Japan,Asia,4.500456971,82.603
+Jordan,Asia,3.655086659,72.535
+"Korea, Dem. Rep.",Asia,3.202233627,67.297
+"Korea, Rep.",Asia,4.368252284,78.623
+Kuwait,Asia,4.674925314,77.588
+Lebanon,Asia,4.019575638,71.993
+Malaysia,Asia,4.095227107,74.241
+Mongolia,Asia,3.490769006,66.803
+Myanmar,Asia,2.974971994,62.069
+Nepal,Asia,3.037967944,63.785
+Oman,Asia,4.348620106,75.64
+Pakistan,Asia,3.415965675,65.483
+Philippines,Asia,3.503856165,71.688
+Saudi Arabia,Asia,4.335554818,72.777
+Singapore,Asia,4.673418871,79.972
+Sri Lanka,Asia,3.598800944,72.396
+Syria,Asia,3.621648563,74.143
+Taiwan,Asia,4.458158378,78.4
+Thailand,Asia,3.872645457,70.616
+Vietnam,Asia,3.387670319,74.249
+West Bank and Gaza,Asia,3.480775596,73.422
+"Yemen, Rep.",Asia,3.358081474,62.698
+Albania,Europe,3.773569209,76.423
+Austria,Europe,4.557825801,79.829
+Belgium,Europe,4.527534592,79.441
+Bosnia and Herzegovina,Europe,3.871940459,74.852
+Bulgaria,Europe,4.028603491,73.005
+Croatia,Europe,4.164924283,75.748
+Czech Republic,Europe,4.358568845,76.486
+Denmark,Europe,4.547509111,78.332
+Finland,Europe,4.521230746,79.313
+France,Europe,4.483872692,80.657
+Germany,Europe,4.507456116,79.406
+Greece,Europe,4.439938891,79.483
+Hungary,Europe,4.255488258,73.338
+Iceland,Europe,4.558478036,81.757
+Ireland,Europe,4.6093382,78.885
+Italy,Europe,4.45590598,80.546
+Montenegro,Europe,3.96632462,74.543
+Netherlands,Europe,4.565823428,79.762
+Norway,Europe,4.693350428,80.196
+Poland,Europe,4.187236494,75.563
+Portugal,Europe,4.311958202,78.098
+Romania,Europe,4.033764447,72.476
+Serbia,Europe,3.990628941,74.002
+Slovak Republic,Europe,4.27133768,74.663
+Slovenia,Europe,4.411085053,77.926
+Spain,Europe,4.459710005,80.941
+Sweden,Europe,4.529683726,80.884
+Switzerland,Europe,4.574105602,81.701
+Turkey,Europe,3.927281872,71.777
+United Kingdom,Europe,4.521180743,79.425
+Australia,Oceania,4.537004721,81.235
+New Zealand,Oceania,4.401142112,80.204

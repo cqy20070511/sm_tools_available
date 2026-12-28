@@ -1,0 +1,61 @@
+{
+  "file": "residual.csv",
+  "sha256": "95bece4de0c37d234d769b3cbd3932d0dd59b45696de0e54fe3e0be09b6075d4",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "actual": "observed",
+    "pred": "predicted",
+    "group": "continent"
+  },
+  "columns": [
+    "country",
+    "continent",
+    "observed",
+    "predicted"
+  ],
+  "ranges": {
+    "actual": [
+      39.613,
+      82.603
+    ],
+    "pred": [
+      39.193,
+      82.0
+    ]
+  },
+  "chart": "residual",
+  "style": "journal",
+  "title": "Where the persistence forecast misses",
+  "xlabel": "Predicted life expectancy (years)",
+  "ylabel": "Observed − predicted (years)",
+  "note": "Holdout year 2007 • Forecast equals the 2002 value • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据回测",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "metrics": {
+    "MAE": 1.4850774647887321,
+    "RMSE": 1.6888298661799563,
+    "mean_observed_minus_predicted": 1.3124999999999996,
+    "n": 142
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "37564b28077d921f1cb35d4972de45fd95740495b4e5ddd884735a029337fc75",
+    "svg": "a7de93b21dbd7f3d327a17f83f82488533ab6a8ce30456d5bd605a70487854f5",
+    "pdf": "b633decc1b13ff6b3819cfc79ef415b6d7016e04b81d8d2064297c54a2d735e9"
+  }
+}

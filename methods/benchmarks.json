@@ -1,0 +1,233 @@
+[
+  {
+    "id": "holdout-01",
+    "text": "沿江冷库每隔 4 分钟记录一次室温与室外温度，还记下停机、开门时间和用电量。现有六次断电记录。估算最热一天停电后还能安全存放多久，指出现场最值得补测的两个量。",
+    "methods": [
+      "ode",
+      "inverse",
+      "sensitivity"
+    ],
+    "why": "库温由环境换热与内部负荷共同改变。断电曲线可用于反演传热参数，再比较参数扰动对超温时刻的影响。"
+  },
+  {
+    "id": "holdout-02",
+    "text": "A thin ceramic strip is heated at one end. Seven sensors along it record a noisy trace every second. Two end temperatures are known. Infer the material property governing the spread of heat and report the earliest time the midpoint crosses 85 °C under a new heating pulse.",
+    "methods": [
+      "pde",
+      "inverse"
+    ],
+    "why": "位置差异使集中参数模型丢失关键信息。需要用传热方程预测多点响应，再由测温曲线估计材料参数。"
+  },
+  {
+    "id": "holdout-03",
+    "text": "一座雨水花园同时接收道路径流和屋顶来水。已有逐小时降水、蒸发、地下渗排能力范围及 12 次水位过程。比较两种蓄水深度在暴雨季造成外溢的频率，给出水量收支核对表。",
+    "methods": [
+      "system_dynamics",
+      "ode",
+      "monte_carlo"
+    ],
+    "why": "水量按输入与输出累计，渗排受状态约束。重复抽取有依据的降雨与参数情景即可估计外溢风险。"
+  },
+  {
+    "id": "holdout-04",
+    "text": "A pendulum clock is read by two drifting optical sensors. Calibration runs provide the variance of each sensor, and occasional manual observations provide a reference angle. Recover the current motion without using future records, then estimate when the next swing will fall below a stated amplitude.",
+    "methods": [
+      "state_space",
+      "ode",
+      "inverse"
+    ],
+    "why": "角度与角速度服从连续运动方程。实时估计须遵守可用信息时点，阻尼参数可通过校准试验拟合。"
+  },
+  {
+    "id": "holdout-05",
+    "text": "一座展馆要在六天内搬迁 27 件不可拆分展品。表中给有重量、所在仓、目的厅、最早装车和最迟送达时间以及道路耗时。车辆型号和租金不同，提交不超载的逐车计划与可核验的费用上界。",
+    "methods": [
+      "route",
+      "milp"
+    ],
+    "why": "逐车路线受容量和时间窗约束，车型租用及订单分配均为离散选择。只用单条最短路无法覆盖要求。"
+  },
+  {
+    "id": "holdout-06",
+    "text": "A village council must place exactly four mobile repair depots among 19 candidate lots. The input lists demand by hamlet, road lengths and two bridges that might close. Choose lots that keep travel reasonable both normally and after either bridge closure. Identify the worst-served hamlet.",
+    "methods": [
+      "facility",
+      "shortest_path",
+      "robust"
+    ],
+    "why": "先由路网在各封桥情景生成到站距离，再选同一组可部署点并比较最坏服务水平。"
+  },
+  {
+    "id": "holdout-07",
+    "text": "设计一个分八周开展的演出团巡演计划。每周只能演一场，已有城市之间的转移费用、各周各地票房和演出后的最短休整时间。还要能回答第三周临时取消某站后剩余周次如何重排。",
+    "methods": [
+      "dynamic_programming",
+      "milp"
+    ],
+    "why": "时段、地点和休整状态决定后续可行动作，适合分阶段倒推或用离散变量一次建模后重算。"
+  },
+  {
+    "id": "holdout-08",
+    "text": "A repair shop can hire zero to three extra staff for each shift. A file gives arrival times and job durations for 40 historical days. Select a roster keeping the fraction of waits above 25 minutes below 5% at the lowest wage bill, and check it on days withheld from selection.",
+    "methods": [
+      "queue",
+      "simulation_optimization"
+    ],
+    "why": "从到达和服务记录重放排队过程，按相同日期筛选排班，再在独立日期核验长等待率与成本。"
+  },
+  {
+    "id": "holdout-09",
+    "text": "有 60 所图书馆近三年的月度活动场次、开放小时数、未到场人数和预约名额。估计下季度每家馆未到场人数，并解释在预约规模不同的情况下能否公平比较各馆。需展示未参与拟合月份的误差。",
+    "methods": [
+      "glm",
+      "time_series",
+      "mixed_effects"
+    ],
+    "why": "需区分计数与机会数，按月回测未来预测。若未到场人数受预约名额上界约束，应选择二项族或说明计数近似，并处理馆内相关。"
+  },
+  {
+    "id": "holdout-10",
+    "text": "The league gives you a dated list of head-to-head matches without draws, opponents and home venues. Estimate each team's chance of winning its next match and test whether including venue improves probabilities on the final four rounds. Keep those rounds out of development.",
+    "methods": [
+      "ranking",
+      "logistic",
+      "bootstrap"
+    ],
+    "why": "胜负数据可用两两实力差或带主场特征的逻辑模型。按比赛配对比较两种预测误差，必要时按轮次重抽。"
+  },
+  {
+    "id": "holdout-11",
+    "text": "每台租赁设备有上线时间、检查记录、首次返修日期和最后观察日。有的设备从未返修。按使用环境比较投入使用一年仍无需返修的比例，给出不确定性范围并说明失联的设备如何处理。",
+    "methods": [
+      "survival",
+      "bootstrap"
+    ],
+    "why": "随访终点仍未返修对应右删失。先估计各组生存比例，再按独立设备重抽并评估非随机失访的影响。"
+  },
+  {
+    "id": "holdout-12",
+    "text": "A museum has monthly visitor totals, exhibition dates and school holidays. Management wants a six-month attendance projection with error bands. Compare against repeating the same month last year. One gallery closed abruptly for renovations, so explain how much the forecast depends on that interval.",
+    "methods": [
+      "time_series",
+      "state_space",
+      "sensitivity"
+    ],
+    "why": "月度季节性和突变要求按时间回测，可用状态模型表示水平变化，并比较纳入或排除闭馆期的预测。"
+  },
+  {
+    "id": "holdout-13",
+    "text": "沿海四个中转港的仓存、船班、每班运量上限和每吨费用见表。铁路也能转运，但每启用一条专线要交一次开通费。请逐日列出各港收发量与期末库存，并找出哪条线路增容最能降低总支出。",
+    "methods": [
+      "flow",
+      "milp"
+    ],
+    "why": "货量守恒可用时间展开网络表示。专线固定费用要求启用变量，需要整数决策与连续运输量共同建模。"
+  },
+  {
+    "id": "holdout-14",
+    "text": "A city's district heating network is supplied through 43 junctions. Edge data give travel delays and maximum transfer rates. Recommend which three junctions to reinforce by comparing interrupted service and unmet demand after a failure. Provide a map of remaining access and a table of shortfalls.",
+    "methods": [
+      "network",
+      "flow",
+      "shortest_path"
+    ],
+    "why": "节点失效后的通达性与可供热量是两种不同量。比较图结构变化，按容量重新分配供给，再检查延迟与未满足需求。"
+  },
+  {
+    "id": "holdout-15",
+    "text": "海岛渡轮班次受潮汐窗口限制。已有站点间航行时间、分时段乘客到达、船只载客量和每班油耗。调整出发时刻与船只指派，展示居民等待和运营费用之间有哪些真正可选的折中方案。",
+    "methods": [
+      "milp",
+      "queue",
+      "multiobjective"
+    ],
+    "why": "指派和出发时间可离散处理，排队重放给出乘客等待。以费用和等待构造非支配候选集。"
+  },
+  {
+    "id": "holdout-16",
+    "text": "A theatre holds 800 seats for each show. Each morning it may release another block to discount outlets or reserve it for later full-price buyers. Historical requests vary by days remaining. Derive a release rule indexed by remaining seats and days, and test it against a fixed quota under repeated demand paths.",
+    "methods": [
+      "dynamic_programming",
+      "simulation_optimization",
+      "monte_carlo"
+    ],
+    "why": "剩余库存和天数构成有限期状态，逐步决策重要。用多条新需求路径复评与固定配额之间的差异。"
+  },
+  {
+    "id": "holdout-17",
+    "text": "有 74 个街区逐月噪声强度、用地、人口和共享边界表。判断控制道路密度后相邻街区的异常噪声是否仍聚在一起，并说明如果改用步行十分钟可达作为邻居定义，结论是否变化。",
+    "methods": [
+      "spatial",
+      "regression",
+      "sensitivity"
+    ],
+    "why": "先拟合道路等解释变量，再分析残差的空间相关，并对邻接结构做敏感性验证。"
+  },
+  {
+    "id": "holdout-18",
+    "text": "A mountain town can replace roofs or add exterior awnings. Hourly solar angles, weather histories and room temperatures are available. Propose dimensions that reduce summer overheating without losing too much winter sunlight, and compare up-front expense against comfort over a typical year.",
+    "methods": [
+      "nonlinear",
+      "multiobjective",
+      "ode"
+    ],
+    "why": "遮阳几何引入连续非线性设计，室温随能量输入和散热而变。冬夏舒适性与成本构成多目标取舍。"
+  },
+  {
+    "id": "holdout-19",
+    "text": "某湖泊每月接收上游来水和周边取水，水位下降又会减少次年游客和养护收入。给定 15 年月度账目，评估三种限水规则在连续两个枯水年中维持最低水位和当地就业的能力。",
+    "methods": [
+      "system_dynamics",
+      "robust",
+      "multiobjective"
+    ],
+    "why": "水位与后续收入存在延迟反馈。对连续枯水情景检查各规则能否守住水位底线，再比较就业代价。"
+  },
+  {
+    "id": "holdout-20",
+    "text": "Conservation staff track 120 patches of restored grassland each spring. Every patch is labelled bare, recovering or established. Estimate the share established after five years under two maintenance regimes and quantify how repeated measurements of the same patch affect uncertainty.",
+    "methods": [
+      "markov",
+      "bootstrap"
+    ],
+    "why": "离散状态逐年变化可构造转移概率。重抽时保留整块草地历史，避免把同一地点的复测当成独立样本。"
+  },
+  {
+    "id": "holdout-21",
+    "text": "一批城市在同一年发放夜间公交券，其他城市保持原政策。已知实施前四年和后两年的分区客流与人口。向交通部门说明如何判断低收入地区的变化能否归因于政策，并列出推广前必须核验的证据。",
+    "methods": [
+      "causal",
+      "bootstrap"
+    ],
+    "why": "共同实施期和未实施城市可构造前后对照，需检查干预前趋势与溢出。推断按政策实施城市进行，不能按区独立重抽。"
+  },
+  {
+    "id": "holdout-22",
+    "text": "Two adjacent towns can each pay for a joint recycling centre or rely on their neighbour. You are given the collection costs and participation revenues for every pair of actions. Advise the province on the smallest matching grant that makes joint investment self-enforcing, including sensitivity to uncertain revenues.",
+    "methods": [
+      "game_theory",
+      "sensitivity"
+    ],
+    "why": "双方收益决定各自是否愿意退出，需核验单边偏离条件并在收入变化时重新计算补贴门槛。"
+  },
+  {
+    "id": "holdout-23",
+    "text": "市议会要在五套托育补贴中选一套。家庭、经营者与财政部门分别提交了关于费用、覆盖和公平的两两重要性判断。请先剔除突破年度预算的方案，再展示各群体首选及最容易引起争议的比较项。",
+    "methods": [
+      "ahp",
+      "topsis",
+      "sensitivity"
+    ],
+    "why": "从分组判断中获取并核验偏好权重，在预算可行集内排序，改变关键判断以检查排名反转。"
+  },
+  {
+    "id": "holdout-24",
+    "text": "A school district offers optional evening tutoring. Families may enrol after enough friends have enrolled. You have anonymized peer links, weekly sign-ups and a range of plausible participation thresholds. Compare universal notices with outreach through selected groups and identify when the recommended strategy reverses.",
+    "methods": [
+      "agent_based",
+      "network",
+      "sensitivity"
+    ],
+    "why": "邻居参与度影响个体行为，需结合关系图和阈值更新。切换触达对象与行为阈值可识别结论翻转条件。"
+  }
+]

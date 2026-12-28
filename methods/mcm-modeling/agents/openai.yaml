@@ -1,0 +1,4 @@
+interface:
+  display_name: "美赛选模与核验"
+  short_description: "从题面和字段选择方法，适配本地模板，复核样本外误差与决策边界"
+  default_prompt: "请使用 $mcm-modeling 拆解这道美赛题的子任务，提出基线、模型、数据要求和可复核的验证方案。"

@@ -1,0 +1,3678 @@
+{
+  "repositories": {
+    "Jackksonns/MCM-ICM-Outstanding-Papers": "75746d23a76b10e6e2a7c37eaafddc00bb96ccd5",
+    "Zhangxzhang20/MCM-ICM2025": "4304c3d11e9fce3d226eab511d6c2bebc8510280",
+    "haiziyao/MCMICM": "ffea7fd98c1fbf7d25edcba4dbc834631e9adbf2",
+    "dick20/MCM-ICM": "e9a060887be6b5941d487c54ad3b4fea34e218a6",
+    "Chen-Jin-Han/Math-Modeling": "d517f466338fb9bd0995299f173de433eaa40e0d"
+  },
+  "matches": [
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "25142",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/25142.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "C",
+      "team": "25318",
+      "tags": [
+        "优劣解距离法 Topsis",
+        "弗洛伊德算法 Floyd algorithm"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/25318.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "26160",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/26160.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "26333",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/26333.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "26636",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/26636.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "26911",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/26911.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "C",
+      "team": "27688",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/27688.pdf"
+    },
+    {
+      "year": 2014,
+      "problem": "C",
+      "team": "28199",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/28199.pdf"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "28414",
+      "tags": [
+        "层次分析法 AHP",
+        "插值算法 interpolation"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/28414.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "C",
+      "team": "28747",
+      "tags": [
+        "优劣解距离法 Topsis",
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/28747.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "28875",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/28875.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "29282",
+      "tags": [
+        "层次分析法 AHP",
+        "排队论 queuing theory"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/29282.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "29696",
+      "tags": [
+        "主成分分析 PCA",
+        "回归分析 regression analysis",
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/29696.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "29911",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/29911.pdf"
+    },
+    {
+      "year": 2014,
+      "problem": "C",
+      "team": "30221",
+      "tags": [
+        "弗洛伊德算法 Floyd algorithm"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/30221.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "30532",
+      "tags": [
+        "因子分析 factor analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/30532.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "B",
+      "team": "30680",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/30680.pdf"
+    },
+    {
+      "year": 2014,
+      "problem": "C",
+      "team": "31262",
+      "tags": [
+        "主成分分析 PCA",
+        "弗洛伊德算法 Floyd algorithm"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/31262.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "31333",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2014/31333.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "A",
+      "team": "32150",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/32150.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "A",
+      "team": "32722",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/32722.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "B",
+      "team": "32879",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/32879.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "C",
+      "team": "33572",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/33572.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "C",
+      "team": "33900",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/33900.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "A",
+      "team": "34317",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/34317.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "D",
+      "team": "34985",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/34985.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "A",
+      "team": "35532",
+      "tags": [
+        "优劣解距离法 Topsis",
+        "模拟退火 simulated annealing"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/35532.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "C",
+      "team": "35778",
+      "tags": [
+        "神经网络 neural networks"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/35778.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "D",
+      "team": "35780",
+      "tags": [
+        "动态规划 dynamic programming"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/35780.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "B",
+      "team": "36178",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/36178.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "C",
+      "team": "37075",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/37075.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "C",
+      "team": "37284",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/37284.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "B",
+      "team": "38720",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/38720.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "D",
+      "team": "38727",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/38727.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "D",
+      "team": "38996",
+      "tags": [
+        "回归分析 regression analysis",
+        "时间序列 ARMA",
+        "模拟退火 simulated annealing"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/38996.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "C",
+      "team": "39160",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/39160.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "B",
+      "team": "39173",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/39173.pdf"
+    },
+    {
+      "year": 2015,
+      "problem": "B",
+      "team": "40612",
+      "tags": [
+        "插值算法 interpolation"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/40612.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2015,
+      "problem": "A",
+      "team": "40764",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2015/40764.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "A",
+      "team": "42221",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/A/42221.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "A",
+      "team": "44398",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/A/44398.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "A",
+      "team": "44845",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/A/44845.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "A",
+      "team": "46830",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/A/46830.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "A",
+      "team": "48649",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/A/48649.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "A",
+      "team": "54164",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/A/54164.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "B",
+      "team": "42745",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/B/42745.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "B",
+      "team": "48573",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/B/48573.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "B",
+      "team": "52221",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/B/52221.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "C",
+      "team": "42939",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/C/42939.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "C",
+      "team": "47823",
+      "tags": [
+        "主成分分析 PCA"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/C/47823.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "C",
+      "team": "50193",
+      "tags": [
+        "主成分分析 PCA",
+        "动态规划 dynamic programming",
+        "层次分析法 AHP",
+        "灰色预测 Grey Prediction",
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/C/50193.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "C",
+      "team": "52815",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/C/52815.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "D",
+      "team": "42220",
+      "tags": [
+        "回归分析 regression analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/D/42220.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "D",
+      "team": "44173",
+      "tags": [
+        "回归分析 regression analysis",
+        "神经网络 neural networks"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/D/44173.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "D",
+      "team": "47876",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/D/47876.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "D",
+      "team": "49436",
+      "tags": [
+        "回归分析 regression analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/D/49436.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "D",
+      "team": "54740",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/D/54740.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "E",
+      "team": "43443",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/E/43443.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "E",
+      "team": "49630",
+      "tags": [
+        "回归分析 regression analysis",
+        "灰色预测 Grey Prediction"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/E/49630.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "E",
+      "team": "52831",
+      "tags": [
+        "回归分析 regression analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/E/52831.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "E",
+      "team": "52849",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/E/52849.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "E",
+      "team": "53494",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/E/53494.pdf"
+    },
+    {
+      "year": 2016,
+      "problem": "F",
+      "team": "43181",
+      "tags": [
+        "主成分分析 PCA"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/F/43181.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "F",
+      "team": "44348",
+      "tags": [
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/F/44348.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2016,
+      "problem": "F",
+      "team": "46634",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2016/F/46634.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "A",
+      "team": "55069",
+      "tags": [
+        "优劣解距离法 Topsis",
+        "动态规划 dynamic programming",
+        "模拟退火 simulated annealing",
+        "神经网络 neural networks"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/A/55069.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "A",
+      "team": "55280",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/A/55280.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "A",
+      "team": "65448",
+      "tags": [
+        "插值算法 interpolation"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/A/65448.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "A",
+      "team": "66500",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/A/66500.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "B",
+      "team": "56731",
+      "tags": [
+        "排队论 queuing theory"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/B/56731.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "B",
+      "team": "68303",
+      "tags": [
+        "主成分分析 PCA"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/B/68303.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "B",
+      "team": "69427",
+      "tags": [
+        "排队论 queuing theory"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/B/69427.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "B",
+      "team": "70174",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/B/70174.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "B",
+      "team": "70545",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/B/70545.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "C",
+      "team": "55261",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/C/55261.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "C",
+      "team": "55278",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/C/55278.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "C",
+      "team": "55583",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/C/55583.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "C",
+      "team": "55585",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/C/55585.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "D",
+      "team": "55285",
+      "tags": [
+        "排队论 queuing theory"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/D/55285.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "D",
+      "team": "55295",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/D/55295.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "D",
+      "team": "56632",
+      "tags": [
+        "动态规划 dynamic programming"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/D/56632.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "D",
+      "team": "67316",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/D/67316.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "D",
+      "team": "68942",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/D/68942.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "E",
+      "team": "61502",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/E/61502.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "E",
+      "team": "65123",
+      "tags": [
+        "主成分分析 PCA",
+        "插值算法 interpolation",
+        "支持向量机 Support Vector Machines"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/E/65123.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "E",
+      "team": "67171",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/E/67171.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "E",
+      "team": "68242",
+      "tags": [
+        "主成分分析 PCA",
+        "灰色预测 Grey Prediction",
+        "神经网络 neural networks"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/E/68242.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2017,
+      "problem": "E",
+      "team": "71672",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/E/71672.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "F",
+      "team": "64486",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/F/64486.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "F",
+      "team": "68940",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/F/68940.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "F",
+      "team": "72197",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/F/72197.pdf"
+    },
+    {
+      "year": 2017,
+      "problem": "F",
+      "team": "72283",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2017/F/72283.pdf"
+    },
+    {
+      "year": 2018,
+      "problem": "A",
+      "team": "76082",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/A/76082.pdf",
+      "filename_title": "HF Radio Propagation under Different Terrains"
+    },
+    {
+      "year": 2018,
+      "problem": "A",
+      "team": "76271",
+      "tags": [
+        "插值算法 interpolation"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/A/76271.pdf",
+      "filename_title": "Wave Goodbye to Poor Reception",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "A",
+      "team": "77845",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/A/77845.pdf",
+      "filename_title": "MHPM and MSRSM Simulation and Modeling of Multi-hop HF Radio Propagation"
+    },
+    {
+      "year": 2018,
+      "problem": "A",
+      "team": "86103",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/A/86103.pdf",
+      "filename_title": "Simulation Analysis of Multi-hop HF Radio"
+    },
+    {
+      "year": 2018,
+      "problem": "A",
+      "team": "88255",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/A/88255.pdf"
+    },
+    {
+      "year": 2018,
+      "problem": "B",
+      "team": "73410",
+      "tags": [
+        "模拟退火 simulated annealing"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/B/73410.pdf",
+      "filename_title": "Language Population Projection and Location",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "B",
+      "team": "74316",
+      "tags": [
+        "主成分分析 PCA",
+        "插值算法 interpolation",
+        "方差分析 variance analysis",
+        "聚类分析 Cluster analysis",
+        "逻辑回归 logistic regression"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/B/74316.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "B",
+      "team": "77238",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/B/77238.pdf"
+    },
+    {
+      "year": 2018,
+      "problem": "B",
+      "team": "79002",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/B/79002.pdf",
+      "filename_title": "How many languages"
+    },
+    {
+      "year": 2018,
+      "problem": "B",
+      "team": "91566",
+      "tags": [
+        "元胞自动机 cellular automata"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/B/91566.pdf",
+      "filename_title": "Forecasting the Language Distribution",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "C",
+      "team": "73767",
+      "tags": [
+        "主成分分析 PCA",
+        "插值算法 interpolation",
+        "时间序列 ARMA"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/C/73767.pdf",
+      "filename_title": "A Setting System of Interstate Energy Cooperation Goals Based on Data Insight",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "C",
+      "team": "78577",
+      "tags": [
+        "主成分分析 PCA",
+        "层次分析法 AHP",
+        "插值算法 interpolation"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/C/78577.pdf",
+      "filename_title": "Sustainable Energy Assessment",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "C",
+      "team": "80560",
+      "tags": [
+        "时间序列 ARMA"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/C/80560.pdf",
+      "filename_title": "A New Keynesian Approach to Optimizing Energy Compact",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "C",
+      "team": "82150",
+      "tags": [
+        "优劣解距离法 Topsis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/C/82150.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "D",
+      "team": "73156",
+      "tags": [
+        "回归分析 regression analysis",
+        "排队论 queuing theory",
+        "聚类分析 Cluster analysis",
+        "逻辑回归 logistic regression"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/D/73156.pdf",
+      "filename_title": "Construct all-electric network",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "D",
+      "team": "78826",
+      "tags": [
+        "动态规划 dynamic programming"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/D/78826.pdf",
+      "filename_title": "A Design of Elecomb",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "D",
+      "team": "80386",
+      "tags": [
+        "回归分析 regression analysis",
+        "排队论 queuing theory"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/D/80386.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "D",
+      "team": "81402",
+      "tags": [
+        "迪杰斯特拉模型 Dijkstra"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/D/81402.pdf",
+      "filename_title": "Forecast, Blueprint, Strategy, for EV's Future",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "D",
+      "team": "82504",
+      "tags": [
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/D/82504.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "D",
+      "team": "82794",
+      "tags": [
+        "排队论 queuing theory"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/D/82794.pdf",
+      "filename_title": "How to achieve the full adoption of all-electric vehicles",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "72968",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/72968.pdf",
+      "filename_title": "SPEC A Climate-based Fragility Model",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "73119",
+      "tags": [
+        "回归分析 regression analysis",
+        "层次分析法 AHP",
+        "灰色预测 Grey Prediction"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/73119.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "74971",
+      "tags": [
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/74971.pdf",
+      "filename_title": "Climate counts! Less Fragility & better Countries",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "78511",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/78511.pdf",
+      "filename_title": "How Will Climate Change A ect Fragility",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "88902",
+      "tags": [
+        "层次分析法 AHP",
+        "神经网络 neural networks"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/88902.pdf",
+      "filename_title": "A Probabilistic Model of the Relationships between Countries and Climate Change",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "89499",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/89499.pdf",
+      "filename_title": "An Evaluation Model of State Fragility related to Climate Change Based on the PSR Model and Entropy Weight Method"
+    },
+    {
+      "year": 2018,
+      "problem": "E",
+      "team": "93840",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/E/93840.pdf"
+    },
+    {
+      "year": 2018,
+      "problem": "F",
+      "team": "83744",
+      "tags": [
+        "决策树 decision tree",
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/F/83744.pdf",
+      "filename_title": "Private Information Pricing System Based on Game Theory and Graph Theory",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "F",
+      "team": "87280",
+      "tags": [
+        "决策树 decision tree"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/F/87280.pdf",
+      "filename_title": "How much is your privacy information",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "F",
+      "team": "88508",
+      "tags": [
+        "优劣解距离法 Topsis",
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/F/88508.pdf",
+      "filename_title": "A Smart Privacy Commodity a Quantitative Model of Dynamic Pricing Strategy",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2018,
+      "problem": "F",
+      "team": "93036",
+      "tags": [
+        "神经网络 neural networks",
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2018/F/93036.pdf",
+      "filename_title": "PIPE Estimate the Value of Private Information",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2019,
+      "problem": "A",
+      "team": "1902727",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/A/1902727.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "A",
+      "team": "1910246",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/A/1910246.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "A",
+      "team": "1917933",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/A/1917933.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "A",
+      "team": "1919022",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/A/1919022.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "A",
+      "team": "1924781",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/A/1924781.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "A",
+      "team": "1926690",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/A/1926690.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "B",
+      "team": "1908286",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/B/1908286.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "B",
+      "team": "1908904",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/B/1908904.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "B",
+      "team": "1915782",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/B/1915782.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "B",
+      "team": "1923964",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/B/1923964.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "B",
+      "team": "1924588",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/B/1924588.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "C",
+      "team": "1900577",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/C/1900577.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "C",
+      "team": "1901213",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/C/1901213.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "C",
+      "team": "1901679",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/C/1901679.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "C",
+      "team": "1906204",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/C/1906204.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "C",
+      "team": "1909434",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/C/1909434.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "C",
+      "team": "1922154",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/C/1922154.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1900007",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1900007.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1902407",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1902407.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1908810",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1908810.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1922074",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1922074.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1922748",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1922748.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1923074",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1923074.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "D",
+      "team": "1924801",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/D/1924801.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1902029",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1902029.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1902054",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1902054.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1902917",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1902917.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1903455",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1903455.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1916129",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1916129.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1916777",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1916777.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1924813",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1924813.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "E",
+      "team": "1926224",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/E/1926224.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "F",
+      "team": "1904381",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/F/1904381.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "F",
+      "team": "1905127",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/F/1905127.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "F",
+      "team": "1916375",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/F/1916375.pdf"
+    },
+    {
+      "year": 2019,
+      "problem": "F",
+      "team": "1916704",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2019/F/1916704.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2001334",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2001334.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2002354",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2002354.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2003298",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2003298.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2003485",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2003485.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2004833",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2004833.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2007799",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2007799.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2017785",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2017785.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "A",
+      "team": "2018167",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/A/2018167.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "B",
+      "team": "2007698",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/B/2007698.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "B",
+      "team": "2010821",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/B/2010821.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "B",
+      "team": "2011873",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/B/2011873.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "B",
+      "team": "2013836",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/B/2013836.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "B",
+      "team": "2019696",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/B/2019696.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "C",
+      "team": "2002116",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/C/2002116.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "C",
+      "team": "2003717",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/C/2003717.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "C",
+      "team": "2004647",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/C/2004647.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "C",
+      "team": "2007707",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/C/2007707.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "C",
+      "team": "2009116",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/C/2009116.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "C",
+      "team": "2010638",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/C/2010638.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2002526",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2002526.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2003723",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2003723.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2006782",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2006782.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2013140",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2013140.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2013245",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2013245.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2015044",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2015044.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "D",
+      "team": "2022868",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/D/2022868.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "E",
+      "team": "2008521",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/E/2008521.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "E",
+      "team": "2010035",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/E/2010035.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "E",
+      "team": "2016287",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/E/2016287.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "E",
+      "team": "2017963",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/E/2017963.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "E",
+      "team": "2021103",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/E/2021103.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "F",
+      "team": "2005623",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/F/2005623.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "F",
+      "team": "2006291",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/F/2006291.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "F",
+      "team": "2009139",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/F/2009139.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "F",
+      "team": "2013233",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/F/2013233.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "F",
+      "team": "2013733",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/F/2013733.pdf"
+    },
+    {
+      "year": 2020,
+      "problem": "F",
+      "team": "2013772",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2020/F/2013772.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "A",
+      "team": "2100454",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/A/2100454.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "A",
+      "team": "2101951",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/A/2101951.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "A",
+      "team": "2103782",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/A/2103782.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "A",
+      "team": "2110178",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/A/2110178.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "A",
+      "team": "2120808",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/A/2120808.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "A",
+      "team": "2122025",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/A/2122025.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "B",
+      "team": "2102199",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/B/2102199.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "B",
+      "team": "2104673",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/B/2104673.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "B",
+      "team": "2105363",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/B/2105363.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "B",
+      "team": "2116496",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/B/2116496.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "B",
+      "team": "2127300",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/B/2127300.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "C",
+      "team": "2101166",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/C/2101166.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "C",
+      "team": "2101587",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/C/2101587.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "C",
+      "team": "2107815",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/C/2107815.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "C",
+      "team": "2107870",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/C/2107870.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "C",
+      "team": "2109298",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/C/2109298.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "C",
+      "team": "2123823",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/C/2123823.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2100112",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2100112.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2100242",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2100242.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2101855",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2101855.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2106028",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2106028.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2107091",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2107091.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2121604",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2121604.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2124497",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2124497.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "D",
+      "team": "2124668",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/D/2124668.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "E",
+      "team": "2102057",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/E/2102057.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "E",
+      "team": "2113869",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/E/2113869.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "E",
+      "team": "2119031",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/E/2119031.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "E",
+      "team": "2119893",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/E/2119893.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "E",
+      "team": "2122175",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/E/2122175.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "F",
+      "team": "2102185",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/F/2102185.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "F",
+      "team": "2103649",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/F/2103649.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "F",
+      "team": "2106074",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/F/2106074.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "F",
+      "team": "2109443",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/F/2109443.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "F",
+      "team": "2122374",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/F/2122374.pdf"
+    },
+    {
+      "year": 2021,
+      "problem": "F",
+      "team": "2123945",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2021/F/2123945.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2200289",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2200289.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2207343",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2207343.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2209466",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2209466.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2209812",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2209812.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2210307",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2210307.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2212245",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2212245.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "A",
+      "team": "2216547",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/A/2216547.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "B",
+      "team": "2200084",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/B/2200084.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "B",
+      "team": "2202748",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/B/2202748.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "B",
+      "team": "2207864",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/B/2207864.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "B",
+      "team": "2211922",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/B/2211922.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "B",
+      "team": "2213970",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/B/2213970.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "B",
+      "team": "2228168",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/B/2228168.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2200401",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2200401.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2200688",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2200688.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2203120",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2203120.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2204883",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2204883.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2208834",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2208834.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2212336",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2212336.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2218743",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2218743.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2218931",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2218931.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2224507",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2224507.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "C",
+      "team": "2229059",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/C/2229059.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "D",
+      "team": "2208928",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/D/2208928.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "D",
+      "team": "2215444",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/D/2215444.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "D",
+      "team": "2218897",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/D/2218897.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "D",
+      "team": "2224178",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/D/2224178.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2202171",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2202171.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2202666",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2202666.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2202838",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2202838.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2203489",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2203489.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2209336",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2209336.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2216618",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2216618.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2218144",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2218144.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2220714",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2220714.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2223269",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2223269.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "E",
+      "team": "2223495",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/E/2223495.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2204803",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2204803.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2208238",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2208238.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2209952",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2209952.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2211240",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2211240.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2218577",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2218577.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2220722",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2220722.pdf"
+    },
+    {
+      "year": 2022,
+      "problem": "F",
+      "team": "2224021",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2022/F/2224021.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2300336",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2300336.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2300661",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2300661.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2303950",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2303950.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2309229",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2309229.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2316994",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2316994.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2321860",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2321860.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "A",
+      "team": "2322687",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/A/2322687.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "B",
+      "team": "2300136",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/B/2300136.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "B",
+      "team": "2315379",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/B/2315379.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "B",
+      "team": "2318300",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/B/2318300.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2300348",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2300348.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2301192",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2301192.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2307166",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2307166.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2307946",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2307946.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2309397",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2309397.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2310767",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2310767.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2311035",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2311035.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2311717",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2311717.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2314151",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2314151.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2318036",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2318036.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2318982",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2318982.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "C",
+      "team": "2322645",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/C/2322645.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "D",
+      "team": "2300229",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/D/2300229.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "D",
+      "team": "2303967",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/D/2303967.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "D",
+      "team": "2304962",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/D/2304962.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2301428",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2301428.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2305598",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2305598.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2307336",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2307336.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2308000",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2308000.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2312411",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2312411.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2314354",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2314354.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2314817",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2023/E/2314817.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "A",
+      "team": "2400996",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/A/2400996.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "A",
+      "team": "2405424",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/A/2405424.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "A",
+      "team": "2407093",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/A/2407093.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "A",
+      "team": "2424371",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/A/2424371.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "A",
+      "team": "2425397",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/A/2425397.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "B",
+      "team": "2407038",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/B/2407038.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "B",
+      "team": "2411570",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/B/2411570.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "B",
+      "team": "2419984",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/B/2419984.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "B",
+      "team": "2425792",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/B/2425792.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2401298",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2401298.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2401445",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2401445.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2401919",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2401919.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2403774",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2403774.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2406176",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2406176.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2406324",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2406324.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2409404",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2409404.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2409961",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2409961.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2410482",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2410482.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2418251",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2418251.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "C",
+      "team": "2425454",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/C/2425454.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "D",
+      "team": "2417004",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/D/2417004.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "D",
+      "team": "2417831",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/D/2417831.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "D",
+      "team": "2419588",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/D/2419588.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "D",
+      "team": "2429211",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/D/2429211.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "E",
+      "team": "2400860",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/E/2400860.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "E",
+      "team": "2401102",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/E/2401102.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "E",
+      "team": "2407414",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/E/2407414.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "E",
+      "team": "2410578",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/E/2410578.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "E",
+      "team": "2410889",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/E/2410889.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "E",
+      "team": "2413552",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/E/2413552.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "F",
+      "team": "2409949",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/F/2409949.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "F",
+      "team": "2413565",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/F/2413565.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "F",
+      "team": "2417340",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/F/2417340.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "F",
+      "team": "2422054",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/F/2422054.pdf"
+    },
+    {
+      "year": 2024,
+      "problem": "F",
+      "team": "2426941",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2024/F/2426941.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "A",
+      "team": "2500836",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/A/2500836.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "A",
+      "team": "2501567",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/A/2501567.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "A",
+      "team": "2501909",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/A/2501909.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "A",
+      "team": "2504218",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/A/2504218.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "A",
+      "team": "2511565",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/A/2511565.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2501687",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2501687.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2502617",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2502617.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2503268",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2503268.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2504448",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2504448.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2505199",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2505199.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2509557",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2509557.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "B",
+      "team": "2517929",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/B/2517929.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2500759",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2500759.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2501869",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2501869.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2503389",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2503389.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2505964",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2505964.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2507817",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2507817.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2510006",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2510006.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2510185",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2510185.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2510862",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2510862.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2513314",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2513314.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2514362",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2514362.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2514461",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2514461.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2515235",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2515235.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2516178",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2516178.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2516695",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2516695.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2517690",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2517690.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2521556",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2521556.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2522820",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2522820.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "C",
+      "team": "2524070",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/C/2524070.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "D",
+      "team": "2504188",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/D/2504188.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "D",
+      "team": "2507692",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/D/2507692.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "D",
+      "team": "2516219",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/D/2516219.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "D",
+      "team": "2519935",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/D/2519935.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "E",
+      "team": "2502355",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/E/2502355.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "E",
+      "team": "2508861",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/E/2508861.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "E",
+      "team": "2515136",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/E/2515136.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "E",
+      "team": "2517273",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/E/2517273.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "F",
+      "team": "2504223",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/F/2504223.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "F",
+      "team": "2507789",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/F/2507789.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "F",
+      "team": "2513705",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/F/2513705.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "F",
+      "team": "2517199",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/F/2517199.pdf"
+    },
+    {
+      "year": 2025,
+      "problem": "F",
+      "team": "2521039",
+      "tags": [],
+      "archive_url": "https://github.com/Jackksonns/MCM-ICM-Outstanding-Papers/blob/75746d23a76b10e6e2a7c37eaafddc00bb96ccd5/2025/F/2521039.pdf"
+    },
+    {
+      "year": 2004,
+      "problem": "B",
+      "team": "381",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2004%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-381-Outstanding.pdf"
+    },
+    {
+      "year": 2004,
+      "problem": "B",
+      "team": "22",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2004%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-22-Meritorious.pdf"
+    },
+    {
+      "year": 2005,
+      "problem": "B",
+      "team": "770",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2005%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-770-Outstanding.pdf"
+    },
+    {
+      "year": 2005,
+      "problem": "A",
+      "team": "31",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2005%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-31-Meritorious.pdf"
+    },
+    {
+      "year": 2005,
+      "problem": "B",
+      "team": "851",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2005%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-851-Meritorious.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "A",
+      "team": "883",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-883-Outstanding.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "B",
+      "team": "868",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-868-Outstanding.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "C",
+      "team": "787",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-787-Outstanding.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "C",
+      "team": "788",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-788-Outstanding.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "A",
+      "team": "666",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-666-Meritorious.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "A",
+      "team": "728",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-728-%20Meritorious.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "B",
+      "team": "162",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-162-Meritorious.pdf"
+    },
+    {
+      "year": 2006,
+      "problem": "B",
+      "team": "22",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2006%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-22-Meritorious.pdf"
+    },
+    {
+      "year": 2007,
+      "problem": "A",
+      "team": "1034",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2007%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-1034-Outstanding.pdf"
+    },
+    {
+      "year": 2007,
+      "problem": "A",
+      "team": "1036",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2007%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-1036-Outstanding.pdf"
+    },
+    {
+      "year": 2007,
+      "problem": "A",
+      "team": "1421",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2007%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-1421-Outstanding.pdf"
+    },
+    {
+      "year": 2007,
+      "problem": "B",
+      "team": "2053",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2007%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-2053-Outstanding.pdf"
+    },
+    {
+      "year": 2007,
+      "problem": "B",
+      "team": "2056",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2007%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-2056-Outstanding.pdf"
+    },
+    {
+      "year": 2007,
+      "problem": "C",
+      "team": "2052",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2007%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-2052-Outstanding.pdf"
+    },
+    {
+      "year": 2008,
+      "problem": "A",
+      "team": "3694",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2008%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-3694-Outstanding.pdf"
+    },
+    {
+      "year": 2008,
+      "problem": "B",
+      "team": "2858",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2008%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-2858-Outstanding.pdf"
+    },
+    {
+      "year": 2008,
+      "problem": "B",
+      "team": "3780",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2008%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-3780-Outstanding.pdf"
+    },
+    {
+      "year": 2009,
+      "problem": "A",
+      "team": "4339",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2009%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-4339-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "A",
+      "team": "6749",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-6749-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "A",
+      "team": "7571",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-7571-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "A",
+      "team": "7586",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-7586-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "A",
+      "team": "7920",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-7920-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "B",
+      "team": "7273",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-7273-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "B",
+      "team": "7507",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-7507-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "B",
+      "team": "7947",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-7947-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "B",
+      "team": "8362",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-8362-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "B",
+      "team": "8479",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-8479-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "C",
+      "team": "6947",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-6947-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "C",
+      "team": "7812",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-7812-OUtstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "C",
+      "team": "8048",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-8048-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "C",
+      "team": "8088",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-8088-Outstanding.pdf"
+    },
+    {
+      "year": 2010,
+      "problem": "B",
+      "team": "6539",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2010%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-6539-Meritorious.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "A",
+      "team": "11199",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-11199-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "A",
+      "team": "12149",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-12149-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "A",
+      "team": "9159",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-9159-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "A",
+      "team": "9582",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-9582-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "B",
+      "team": "10496",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-10496-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "B",
+      "team": "11759",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-11759-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "B",
+      "team": "12114",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-12114-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "B",
+      "team": "9440",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-9440-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "C",
+      "team": "10607",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-10607-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "C",
+      "team": "11325",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-11325-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "C",
+      "team": "11422",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-11422-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "C",
+      "team": "11893",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-11893-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "C",
+      "team": "8882",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-8882-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "C",
+      "team": "9089",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-9089-Outstanding.pdf"
+    },
+    {
+      "year": 2011,
+      "problem": "A",
+      "team": "9665",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2011%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-9665-Finalist.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "A",
+      "team": "14297",
+      "tags": [
+        "回归分析 regression analysis"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-14297-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "A",
+      "team": "14990",
+      "tags": [
+        "层次分析法 AHP"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-14990-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "A",
+      "team": "15065",
+      "tags": [
+        "回归分析 regression analysis"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-15065-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "A",
+      "team": "16831",
+      "tags": [
+        "神经网络 neural networks",
+        "聚类分析 Cluster analysis",
+        "逻辑回归 logistic regression"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-16831-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "B",
+      "team": "13074",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-13074-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "B",
+      "team": "13955",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-13955-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "B",
+      "team": "15171",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-15171-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "B",
+      "team": "15417",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-15417-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "B",
+      "team": "15420",
+      "tags": [
+        "模拟退火 simulated annealing"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-15420-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "B",
+      "team": "15878",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-15878-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "12218",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-12218-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "13215",
+      "tags": [
+        "迪杰斯特拉模型 Dijkstra"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-13215-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "13855",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-13855-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "14531",
+      "tags": [
+        "逻辑回归 logistic regression"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-14531-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "15356",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-15356-Outstanding.pdf"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "16075",
+      "tags": [
+        "层次分析法 AHP",
+        "神经网络 neural networks"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-16075-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2012,
+      "problem": "C",
+      "team": "17160",
+      "tags": [
+        "聚类分析 Cluster analysis"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2012%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-17160-Outstanding.pdf",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2013,
+      "problem": "A",
+      "team": "20559",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-20559-Outstanding.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "A",
+      "team": "23004",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/A-23004-Outstanding.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "B",
+      "team": "21185",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/B-21185-Outstanding.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "C",
+      "team": "18492",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C-18492-Outstanding.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "A",
+      "team": "19064",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-19064-Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "A",
+      "team": "21623",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-21623-Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "A",
+      "team": "22063",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-22063-Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "A",
+      "team": "22927",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-22927-%20Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "B",
+      "team": "17578",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-17578-Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "B",
+      "team": "22362",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-22362-Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "B",
+      "team": "22905",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/B-22905-Meritorious.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "C",
+      "team": "21165",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/C-21165-Finalist.pdf"
+    },
+    {
+      "year": 2013,
+      "problem": "C",
+      "team": "22895",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2013%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/C-22895-Meritorious.pdf"
+    },
+    {
+      "year": 2014,
+      "problem": "A",
+      "team": "28079",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2014%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/%E5%85%B6%E4%BB%96%E5%A5%96%E9%A1%B9/A-28079-Meritorious.pdf"
+    },
+    {
+      "year": 2018,
+      "problem": "C",
+      "team": "72969",
+      "tags": [
+        "优劣解距离法 Topsis",
+        "回归分析 regression analysis",
+        "时间序列 ARMA"
+      ],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2018%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/C%E9%A2%985%E7%AF%87/C72969-CAFE%20Characterization%2C%20Analysis%2C%20Forecasting%2C%20and%20Evaluation%20of%20Energy%20Profile.pdf",
+      "filename_title": "CAFE Characterization, Analysis, Forecasting, and Evaluation of Energy Profile",
+      "tag_source": "https://github.com/Chen-Jin-Han/Math-Modeling/tree/d517f466338fb9bd0995299f173de433eaa40e0d/20%E4%B8%AA%E6%9C%80%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86%E7%9A%84%E7%BE%8E%E8%B5%9B%E8%AE%BA%E6%96%87"
+    },
+    {
+      "year": 2023,
+      "problem": "E",
+      "team": "2320131",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/E/2320131.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "F",
+      "team": "2305794",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/F/2305794.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "F",
+      "team": "2311258",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/F/2311258.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "F",
+      "team": "2311517",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/F/2311517.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "F",
+      "team": "2315018",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/F/2315018.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "Y",
+      "team": "2330646",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Y/2330646.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "Y",
+      "team": "2332142",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Y/2332142.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "Z",
+      "team": "2330003",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Z/2330003.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "Z",
+      "team": "2330610",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Z/2330610.pdf"
+    },
+    {
+      "year": 2023,
+      "problem": "Z",
+      "team": "2330760",
+      "tags": [],
+      "archive_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2023%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Z/2330760.pdf"
+    }
+  ]
+}

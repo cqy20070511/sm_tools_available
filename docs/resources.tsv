@@ -1,0 +1,66 @@
+分组	标题	适用任务	适用题型	关键词	网址	练习与限制
+官方	COMAP 2027 赛程与完整规则	选题和交卷前核对	ABCDEF	contest submission AI summary	https://www.contest.comap.com/undergraduate/contests/mcm/instructions.html	临赛再看更新。记录停笔和交卷两个时间，核查匿名、大小、页眉和 AI 报告。
+官方	COMAP 1985 年以来赛题矩阵	查找赛题和赛果	ABCDEF	contest historical papers	https://www.contest.comap.com/undergraduate/contests/matrix/index.html	先按年份再按题目查，旧 C 题及 2023 Y/Z 不能直接套近年分类。
+官方	COMAP 历年比赛入口	核验原题与题目附件	ABCDEF	contest data worksheet	https://www.contest.comap.com/undergraduate/contests/mcm/previous-contests.php	按年打开 Problems 及 Results，部分入口跳转会员页。
+官方	COMAP AI 政策及示例	文内引用与使用记录	ABCDEF	AI policy disclosure	https://www.contest.comap.com/undergraduate/contests/mcm/flyer/Contest_AI_Policy.pdf	按实际工具保留模型、版本、用途、输入和输出。正式提交前逐项核对当年例子。
+官方	官方 Word 首页	替换题号与控制号	ABCDEF	summary sheet word	https://www.contest.comap.com/undergraduate/contests/mcm/flyer/MCM-ICM_Summary.docx	核验年份并删除模板提示，另在 PDF 复查页码和标识。
+官方	官方 LaTeX 首页	排版与样张	ABCDEF	summary sheet latex	https://www.contest.comap.com/undergraduate/contests/mcm/flyer/MCM-ICM_Summary.tex	下载时文件注释和首页年份不一致。先编译再对照报名年度。
+官方	提交步骤图解	检查表单字段	ABCDEF	submission	https://www.contest.comap.com/undergraduate/contests/mcm/flyer/MCM-ICM_SubProcess.pdf	只对照字段。报名和截止时间以本届规则网页为准。
+官方	COMAP 赛前说明会与 FAQ	组织演练	ABCDEF	summary workflow question	https://www.comap.org/blog/item/mcm-icm-info-session-recording-resources-faqs	查找往年常见问题与时间分配建议，旧年度信息勿直接沿用。
+模型	ModSimPy	连续模型、仿真与参数校准	AE	dynamic equation energy battery ode simulate	https://github.com/AllenDowney/ModSimPy	用教科书案例练习单位检查、时步选择和验证。
+模型	PyBaMM	电池动力学与放电模型	A	smartphone power battery drain energy SOC ode 电池 电量	https://github.com/pybamm-team/PyBaMM	从等效电路和输入条件入手。复杂参数必须有真实测量支持，不能直接套到手机。
+模型	pvlib Python	太阳位置、日照和遮挡	AE	solar energy heat shading radiation temperature 日照 遮阳	https://github.com/pvlib/pvlib-python	先统一时区、方位角和太阳高度定义，再核对遮阳几何。
+模型	SciPy solve_ivp	微分方程和事件检测	AE	continuous time ode event dynamics trajectory 连续 方程	https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html	以事件值过零给出首次耗尽时间，用收紧容差复核。
+模型	OR-Tools	路径、排班和分配	BD	route routing scheduling facility assignment milp 选址 调度 路径	https://developers.google.com/optimization/introduction	先做可行解，给出容量、时间窗和不可行证据。限制计算时长时注明停止状态。
+模型	Pyomo	自定义线性与混合整数模型	BD	integer optimization allocation constraint milp lp 规划	https://github.com/Pyomo/pyomo	核对单位、约束方向和求解器可用性。先用自带小案例。
+模型	SimPy	离散事件排队与瓶颈	BD	queue waiting service simulation throughput 排队 通道	https://simpy.readthedocs.io/en/latest/	记录热身期、随机种子与等待上分位，比较重复试验。
+模型	NetworkX	最短路、流量与影响网络	BD	network route edge node centrality flow connection graph 图 网络	https://github.com/networkx/networkx	明确边方向、连通分量、权重是成本还是强度。用小图校正结果。
+模型	OSMnx	真实城市道路与设施	BD	transport roads city street bus road map traffic accessibility 道路 城市	https://github.com/gboeing/osmnx	核查路网方向、投影和抓取日期。仅在题面允许时使用外部网络数据。
+模型	SALib	全局敏感性	ABDEF	sobol morris sensitivity uncertainty robustness validation 敏感性	https://github.com/SALib/SALib	高维先筛选，再分解方差。检查参数相关性与采样量，不能把独立假设省略。
+模型	Statsmodels GLM	计数、概率与暴露	CEF	count probability medal event poisson glm logistic 奖牌 计数	https://www.statsmodels.org/stable/glm.html	对非负计数先查零值、暴露量和过度离散，再决定是否换分布。
+模型	Forecasting Principles and Practice	时间序列滚动验证	BCDE	forecast predict time_series backtest future time series 预测 时间 回测	https://otexts.com/fpp3/tscv.html	按预测日期向前滚动，每轮只用当时可得特征；与季节朴素基线比较。
+模型	scikit-learn 常见陷阱	防止训练与验证泄漏	ACDEF	validation classification regression data leakage test train 验证 分类	https://scikit-learn.org/stable/common_pitfalls.html	划分在前，插补、标准化和特征筛选只在训练折拟合。
+模型	scikit-learn 交叉验证	按组、按时间拆分	ACDF	group cross validation folds season time model 比赛 分组	https://scikit-learn.org/stable/modules/cross_validation.html	同一球员、同一赛事或同一设备的相关记录不能任意拆到训练和验证两边。
+模型	因果推断公开教材	政策识别与反事实	CDEF	causal effect treatment policy intervention 因果 政策	https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/	先明确可识别性、选择偏差和混杂路径。无识别设计时只写关联。
+模型	SciPy Bootstrap	区间估计	ACDEF	bootstrap uncertainty interval prediction resample 区间	https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html	说明抽样单位。时间序列和面板按块或按组重采样。
+模型	SciPy MILP	本地整数规划基线	BD	integer allocation milp optimize scheduling 配置 优化	https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html	求解后回代验证每条约束，保留 MIP gap、耗时和状态。
+模型	GeoPandas	空间数据和投影	ABDE	spatial location map region geography 空间 地图	https://geopandas.org/en/stable/	经纬度先转合适的投影再计算面积与距离，保留坐标参考系。
+数据	世界银行指标 API	跨国人口与经济面板	CEF	national countries population income GDP economic trade 跨国 国家 经济	https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation	先确定单位、现价或不变价、分母和缺失年份。排除世界合计等非国家行。
+数据	联合国可持续发展指标	公共政策和跨国对照	DEF	policy SDG indicators development poverty sustainable country 联合国 发展	https://unstats.un.org/sdgs/indicators/en/	把目标拆到指标代码。检查元数据定义和地理可比性。
+数据	NASA POWER 逐小时接口	气象、太阳辐射和温度	AE	solar climate radiation temperature weather building energy shading 气象 日照	https://power.larc.nasa.gov/docs/services/api/temporal/hourly/	保存坐标、时制、辐射单位和请求参数。避免以多年平均替代峰值负荷。
+数据	USGS Water Data	湖泊、河流与监测站	ADE	water lake river dam streamflow discharge reservoir flow 水库 河流 水位	https://api.waterdata.usgs.gov/	辨认水位基准面、时区和临时质量标志，按站点核对流量单位。
+数据	NOAA Climate Data Online	历史气象与极端事件	ABE	weather storm temperature precipitation climate extreme 气候 降雨 极端	https://www.ncei.noaa.gov/cdo-web/	站点和时间窗先对齐。部分接口需申请令牌。
+数据	Natural Earth	地图底图	ABDEF	map boundary location geographic country spatial 底图 地图	https://www.naturalearthdata.com/downloads/	按目标尺度选图层，投影后叠加分析数据。行政边界与统计口径另核对。
+数据	美国 O*NET 职业数据库	职业任务、技能与技术采用	DF	career education profession skill Gen-AI jobs employment task 职业 教育 就业	https://www.onetcenter.org/database.html	用职业代码连接任务与技能；美国样本不可直接推广到其他国家。
+数据	美国劳工统计局职业展望	职业发展与基线预测	F	career employment labor occupation education 职业 人力 就业	https://www.bls.gov/ooh/	区分预测区间、年度新增岗位和就业总量。保留发布日期。
+数据	OWID Energy	能源、行业与排放	AE	energy electricity fuel emissions consumption 能源 用电 排放	https://github.com/owid/energy-data	读 codebook，对照人均与总量，确认每个原始来源的许可。
+数据	OpenStreetMap	街道、设施与路网	BD	street traffic network route transport station 路网 交通	https://www.openstreetmap.org/copyright	按许可要求署名。提取范围、时间、交通方式和标签决定完整性。
+数据	UCI 机器学习库	用开放数据练分类回归	C	classification regression data test 分类 回归 练习	https://archive.ics.uci.edu/	逐数据集查许可和原论文。赛题限定数据时只用于赛前演习。
+数据	美国人口普查局数据服务	县区统计与人口分层	BCDF	county city population demographics census housing urban 社区 城市 人口	https://www.census.gov/data/developers/data-sets.html	拼接前保留有前导零的地区代码，核对不同年份边界变更。
+数据	国际电信联盟 GCI	比较国家政策	F	cybersecurity country policy GCI internet 网络安全 政策	https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx	按版本和支柱解释公开指标，考虑报告偏差。注意 2025 F 要求研究政策模式。
+数据	FAOSTAT	粮食产量与土地利用	EF	agriculture food farm land forest species crop 粮食 农业	https://www.fao.org/faostat/en/	核对面积、年份、物种、产量与单产，不要混淆产地和消费地。
+数据	Our World in Data	主题指标和出处	CEF	world population climate education international 全球 社会	https://ourworldindata.org/faqs	沿图表追溯到原始数据和处理说明。每个第三方数据源单独查许可。
+复现	2024 C 网球动量	阅读分析代码与正文	C	tennis momentum swing 2024C 网球 势头	https://github.com/XiaoyanHe0713/MCM_Problem_C_2024	重点对照发球方修正、动量定义和整场验证。先阅读，运行前审查脚本。
+复现	2024 C 代码案例	对比不同实现	C	tennis match 2024C 网球	https://github.com/JinChicheng/2024MCM_C	在同一场上比较指标响应时延，留意未来信息。
+复现	2025 C 奖牌榜	看数据拼接和预测	C	medal olympic games 2025C 奖牌 奥运	https://github.com/cityu-lm/2025_MCM_Problem_C	先核实是否遵守题给数据限制和国家更名映射，复核预测区间。
+复现	2025 C 另一种建模路线	模型选择与复现实验	C	olympic medals 2025C 奖牌	https://github.com/Jiaye2027/2025-MCM-C-Models-for-Olympic-Medal-Tables	比较按届留出与随机划分对误差的影响。复现实验前核对路径。
+复现	2026 A 电量模型	连续模型和代码	A	battery smartphone 2026A 电池 手机	https://github.com/MCM-Team-2625227/MCM-2026-A	检查连续机理、参数出处、能量单位及可验证场景，不直接采用仓库结论。
+复现	2026 B 运输方案	物流情景实验	B	moon launch transport space elevator 2026B 月球	https://github.com/lyingloong/2026-mcm-b-solution	对照运力约束、时间线和非理想情景，检查是否把建造与补给分开。
+复现	2022 C 交易回测	按交易日回放策略	C	trading bitcoin gold backtest 2022C 交易	https://github.com/jishengpeng/2022MCM-C-problem	核查当日可用数据、手续费和市场开放日。只作建模复盘。
+复现	2020 D 球队配合	传球图与团队协作	D	team sports passes football network 2020D 足球	https://github.com/GZNGroup/2020MCM-ICM	区分传球机会、成功次数和比赛时间，核验赛题所在周末。
+复现	CQULeaf 备赛资料	模拟赛到论文	ABCDEF	practice workflow sample	https://github.com/CQULeaf/MCM-ICM_Study_Resources	先挑同题的原始数据、代码、终稿逐层核对，勿批量执行不明项目。
+复现	doubleZ0108 参赛回顾	团队训练素材	ABCDEF	practice modeling experience	https://github.com/doubleZ0108/Mathematical-Contest-in-Modeling	区分不同比赛的写作规范；页数和模板须按当届 COMAP 重核。
+写作	Manchester Academic Phrasebank · Results	报告数值与比较	ABCDEF	writing results table reporting	https://www.phrasebank.manchester.ac.uk/reporting-results/	按比较、趋势、异常等目的学习动词，回到自己的图表重写。
+写作	Manchester Academic Phrasebank · Discussion	解释机制和范围	ABCDEF	writing discuss interpretation	https://www.phrasebank.manchester.ac.uk/discussing-findings/	用基线解释差异，再指出替代解释和可检验条件。
+写作	Manchester Academic Phrasebank · Caution	控制推断强度	ABCDEF	writing uncertainty claims	https://www.phrasebank.manchester.ac.uk/using-cautious-language/	区分观察、推断和预测，删掉没有证据的绝对判断。
+写作	Purdue OWL · Style	明确主语与简洁表述	ABCDEF	writing style active	https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/apa_stylistics_basics.html	用具体动词替代抽象名词串。APA 风格并非比赛强制格式。
+写作	mcmthesis	社区 LaTeX 宏包	ABCDEF	writing latex template	https://github.com/latexstudio-org/mcmthesis	核查实际首页、年份、字号、页边和编译后页码。不是官方模板。
+写作	Typst 社区模板	排版备选路线	ABCDEF	typst template	https://github.com/sxdl/MCM-Typst-template	适合已用 Typst 的团队。确认页数及匿名字段再用。
+写作	zh-scientific-humanizer	中文底稿编辑技能	ABCDEF	editing skill scientific writing	https://github.com/XuanjinZhu/zh-scientific-humanizer	参考术语与证据保护做法；润色后保留修改记录、AI 披露和全部引用。
+写作	paper-expression-editor-skill	中文表达审校方法	ABCDEF	editing skill revision	https://github.com/M1kasaYU/paper-expression-editor-skill	适合先定位空话，再按具体证据改写。英文终稿以原始推导和数据为准。
+工具	Zotero	文献元数据与引用管理	ABCDEF	citation bibliography DOI	https://www.zotero.org/support/quick_start_guide	建一个队内文献库，生成后逐条核对标题、日期、作者和 DOI。
+工具	Crossref REST	出版元数据查询	ABCDEF	citation metadata DOI	https://www.crossref.org/documentation/retrieve-metadata/rest-api/	按准确标题或 DOI 查原文，题名相似不意味着结论可用。
+工具	Ollama 结构化输出	本地 AI 接口	ABCDEF	local model JSON	https://docs.ollama.com/capabilities/structured-outputs	模型输出需继续做数值和证据校验。随附程序只认本地服务。
+工具	多语 E5 模型说明	语义检索	ABCDEF	embedding classification	https://huggingface.co/intfloat/multilingual-e5-small	本项目使用归一化的平均池化向量，作为检索和训练特征。
+工具	多语 E5 量化 ONNX	本地模型权重	ABCDEF	embedding multilingual	https://huggingface.co/Xenova/multilingual-e5-small/tree/main/onnx	加载固定版本并核对哈希。新题分析无需访问外部推理接口。
+工具	Tesseract OCR 语言数据	扫描件识别	ABCDEF	ocr tesseract	https://github.com/tesseract-ocr/tessdata_fast	本地英文、简体中文识别，数学符号及上下标需复核。

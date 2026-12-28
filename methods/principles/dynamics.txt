@@ -1,0 +1,572 @@
+@ode
+? 只知道每一刻的变化速度，怎样还原整个过程？
+> 当一个系统的下一步主要由当前状态、外部输入和时间决定时，直接描述状态怎样变化，通常比猜测一整条曲线更容易。常微分方程把局部规律沿时间累积起来。建立模型时先确认哪些量必须记住。若相同状态在同一输入下仍因过去经历而表现不同，需要增加能记录历史的状态，或考虑带时滞的模型。常微分方程适合空间差异可以忽略或已经分区汇总的过程。
+: 用 $t$ 表示统一单位的时间，$x(t)\in\mathbb R^m$ 为列向量，第 $i$ 个分量表示一种状态量。$u(t)$ 为已知输入，$\theta$ 为待定参数，$x_0$ 为时刻 $t_0$ 的初值。各分量可以有不同量纲，右端第 $i$ 项的单位必须是对应状态单位除以时间。
+# 从一个短时段写出收支
+先给每个状态划定边界。记进入与离开的瞬时速率为 $a_i$ 和 $b_i$，同时考虑系统内部产生或消耗的净速率 $r_i$。短时段内若速率连续，增量等于起点净速率乘时长，再加一个相对于时长可忽略的余项。
+= x_i(t+h)-x_i(t)=h\,[a_i(t)-b_i(t)+r_i(t)]+o(h)
+把两边同除以 $h$ 并令 $h$ 趋于零，就得到瞬时变化律。内部转移在来源和去向中要分别记负号与正号，检查总量时两者应相消。
+# 让初始状态选定一条轨迹
+将各项速率写成当前状态和输入的函数，合并成向量 $f$。同一变化律允许不同起点，因此还要给出初值。把导数从起点积分到任意时刻就能看清累积关系。
+= \dot x=f(t,x,u(t);\theta),\quad x(t_0)=x_0
+= x(t)=x_0+\int_{t_0}^{t}f(s,x(s),u(s);\theta)\,ds
+右端对时间连续、对状态局部满足利普希茨条件时，初值附近存在唯一解。这个条件限制相近状态的速度差，不保证解在任意长的区间都有限。已知输入跳变时分段积分，按真实机制衔接端点。
+# 在每一步中点重估速度
+积分中的未来状态未知。为简化书写，暂将输入和参数并入 $f(t,x)$。从数值状态 $x_n$ 出发，先用起点斜率推半步，再用预估中点处的斜率推进完整一步。
+= \begin{aligned} k_1&=f(t_n,x_n),\\ k_2&=f(t_n+h/2,x_n+hk_1/2),\\ x_{n+1}&=x_n+h k_2. \end{aligned}
+中点速度能反映步内的一阶变化。足够光滑且积分稳定时，单步局部误差为 $O(h^3)$，固定区间上累积为 $O(h^2)$。若快慢过程相差很大，显式步长可能被稳定性限制，此时应考虑隐式积分。
+# 区分计算误差与模型偏差
+用步长 $h$ 和 $h/2$ 到达相同输出时刻。若主误差项近似按步长平方缩放，细网格误差约为粗网格误差的四分之一，两者之差约为细网格误差的三倍。
+= e_i(t)\approx\frac{|x_i^{h/2}(t)-x_i^h(t)|}{2^2-1}
+对各分量分别设定有物理单位的绝对容差和无量纲相对容差。若关心首次越界，还要在跨越阈值的步内定位交点，并检查减半步长后交点时间是否稳定。
+! 再次细化步长，确认误差确实按预期缩小。检查非负性、守恒关系及边界方向。用独立时段的观测核对预测，分别改变参数和初值。数值轨迹稳定只能说明离散近似可靠，参数能否从观测中区分还需另行检验。
++ 我们按状态分量建立净变化率方程，在给定初值与外部输入下求解耦合初值问题。采用显式中点法推进状态，在输入跳变处分段积分，并以步长减半前后的同刻差值估计离散误差。模型验证同时考察守恒关系、状态边界和独立时段的预测偏差。
+~ We formulated a coupled initial value problem from the net rate of change of each state variable. We integrated the equations with the explicit midpoint method, splitting the integration interval at known input discontinuities. We estimated discretization error by comparing solutions at common times after halving the step size. We also checked conservation laws, admissible state ranges, and prediction errors over an independent time interval.
+% 各状态、速率的单位与初值分别是什么？ | 输入跳变、边界和首次越界怎样处理？ | 能否提供步长减半的差值表和独立时段的预测残差？
+
+@pde
+? 当相邻位置彼此影响，局部变化怎样传向整个区域？
+> 如果同一时刻不同位置的状态差异会推动物质或能量移动，仅跟踪区域平均值会丢掉方向和局部峰值。偏微分方程让未知量同时依赖时间与空间。先从一小块区域的收支推导局部方程，再用边界条件把各处连成一个整体。以下推导采用一维扩散方程，适用于连续介质、输运主要由局部梯度驱动且扩散系数为正的情形。存在明显定向运动时还要加入相应通量。
+: 空间坐标 $x\in[0,L]$，时间 $t\ge0$。$u(x,t)$ 为单位长度内的储量，$J(x,t)$ 为向右通过截面的净通量，单位是储量除以时间。$s(x,t)$ 是单位长度的净生成率，$D$ 是扩散系数，量纲为长度平方除以时间。假定截面均匀，初始分布记为 $u_0(x)$。
+# 先让任意小段的收支平衡
+取固定区间 $[a,b]$。左端向右的通量带入储量，右端向右的通量带走储量，内部还可能持续生成或消耗。把这三项放在同一个时间尺度上。
+= \frac{d}{dt}\int_a^b u(x,t)\,dx=J(a,t)-J(b,t)+\int_a^b s(x,t)\,dx
+把两端通量之差改写为空间导数的积分。由于区间任意，在函数充分光滑处，被积函数必须逐点相等。
+= \partial_t u=-\partial_x J+s
+# 给出通量规律和边界信息
+扩散沿浓度降低的方向发生，取通量与负梯度成正比。代入守恒式，空间一阶导数再作用一次，因而出现二阶空间项。
+= J=-D\partial_xu,\qquad \partial_tu=\partial_x(D\partial_xu)+s
+常数 $D$ 才能直接提到导数外。起点需要整条初始分布，两端各需合适的边界条件。以两端值已知为例，设它们分别为 $g_0(t)$ 和 $g_L(t)$。
+= u(x,0)=u_0(x),\quad u(0,t)=g_0(t),\quad u(L,t)=g_L(t)
+若边界封闭，则用 $J=0$ 取代该端定值条件。无通量只约束空间变化率，并不要求该点储量为零。
+# 把连续区域变成相邻节点
+令 $\Delta x=L/M$，节点为 $x_i=i\Delta x$，时刻为 $t_n=n\Delta t$。用 $u_i^n$ 近似网格值。对于常数 $D$，分别用左右相邻点的差商近似两侧梯度，再将通量差除以网格宽度。
+= \frac{du_i}{dt}\approx D\frac{u_{i+1}-2u_i+u_{i-1}}{(\Delta x)^2}+s_i
+内部点若高于两边的平均值，扩散项就为负。这既解释了峰值为何趋于平缓，也能用来检查公式符号。边界点单独处理，不得凭空读取区域外的数值。
+# 每一层同时向前推进
+在时间上用当前层估计下一层。记无量纲比值 $r=D\Delta t/(\Delta x)^2$，对内部节点 $i=1,\ldots,M-1$ 计算下式。
+= u_i^{n+1}=r u_{i-1}^n+(1-2r)u_i^n+r u_{i+1}^n+\Delta t\,s_i^n
+先从旧数组算完整个新数组，再写入下一时刻的边界值。无源时若 $0\le r\le1/2$，三个权重非负且和为一，内部点不会超过旧邻域的极值。网格宽度减半时，保持 $r$ 不变就要把时间步缩至原来的四分之一。
+! 先检查常量初值在无源、同值边界下是否保持不变，再核对总储量的变化能否由源项和边界通量解释。分别细化时间和空间网格，比较峰值及其位置。上述稳定条件针对一维常系数显式扩散，非线性源项、变量系数和更高维度都需要重新分析。
++ 我们由局部守恒关系与梯度驱动的通量定律建立一维扩散方程，明确初始分布与两端边界条件。对常系数模型采用空间中心差分和时间前向差分，依据扩散比选择步长，并通过网格细化及全域收支检查评估数值解的可靠性。
+~ We derived a one-dimensional diffusion equation from local conservation and a gradient-driven flux law. We specified the initial profile and the boundary conditions at both endpoints. For constant diffusivity, we used centered spatial differences and forward time stepping. We selected the time step using the diffusion number and assessed numerical accuracy through grid refinement and a global balance of sources and boundary fluxes.
+% 扩散系数和初始空间分布怎样取得？ | 两端采用哪些边界条件，如何离散？ | 能否提供不同网格下的峰值位置、稳定性参数和收支误差？
+
+@monte_carlo
+? 随机输入经过复杂模型后，怎样估计结果和误差？
+> 当模型能对给定输入算出结果，却很难对所有可能输入逐一积分时，可以按输入出现的概率反复生成样本，再汇总输出。蒙特卡洛方法依赖大数定律。只要抽样机制与目标分布一致，独立重复且目标期望存在，样本平均就会向理论期望靠近。输入维度较高时，无须在每个方向都铺满网格，但很小的事件概率仍可能需要大量样本。
+: 令 $X=(X_1,\ldots,X_d)$ 为随机输入向量，联合分布为 $P$，模型输出为 $Y=g(X)$。用 $X^{(i)}$ 表示第 $i$ 次完整抽样，$Y_i=g(X^{(i)})$ 为对应结果，$N$ 为独立重复次数。估计均值时保留输出单位，估计事件概率时使用无量纲指示变量。
+# 先把目标写成一次运行能记录的量
+总体均值是模型在所有输入上的概率加权平均。若关心结果是否超过阈值 $c$，把每次输出换成超过时为一、否则为零的指示变量，其期望正好等于超限概率。
+= \mu=\int g(x)\,dP(x),\qquad p=\mathbb E[\mathbf1\{g(X)>c\}]
+由此两类任务都可以用样本平均求解。若关心分位数，则需保留各次结果并按大小排序，单独保存平均值无法恢复尾部形状。
+# 从联合分布抽取一整组输入
+若各分量相关，只按各自的边缘分布独立抽样会破坏共同变化的结构。可按条件分布顺次抽取，先产生第一个分量，再根据已经抽到的分量决定下一个分量的分布。
+= f(x)=f_1(x_1)\prod_{j=2}^{d}f_{j\mid 1:j-1}(x_j\mid x_1,\ldots,x_{j-1})
+这里 $f$ 是联合密度，右侧来自条件概率的乘法规则。若条件分布函数为 $F$，取均匀随机数 $U$，用广义逆 $F^{-1}(U)$ 得到所需样本。各次完整运行使用独立随机数，记录随机种子以便复现。
+# 汇总结果并估计抽样波动
+将每次完整运行视为一个观测单位，计算输出均值和样本方差。用样本均值代替未知总体均值消耗了一个自由度，因此样本方差的分母是 $N-1$。
+= \widehat\mu=\frac1N\sum_{i=1}^N Y_i,\qquad s^2=\frac1{N-1}\sum_{i=1}^N(Y_i-\widehat\mu)^2
+独立性使和的方差等于各项方差之和，平均后再除以 $N^2$。若总体方差 $\sigma^2$ 有限，就能用样本标准差估计均值的标准误。
+= \operatorname{Var}(\widehat\mu)=\frac{\sigma^2}{N},\qquad \widehat{\mathrm{SE}}=\frac{s}{\sqrt N}
+标准误反映重复整批模拟时估计值的起伏。模型输出本身的离散程度由 $s$ 衡量，增加重复次数不会消除真实输入的随机性。
+# 从允许误差倒推重复次数
+在正态近似足够准确时，置信水平 $1-\alpha$ 对应的双侧临界值记为 $z_{1-\alpha/2}$。先用独立试运行估计标准差 $s_0$，再按目标半宽 $\varepsilon$ 规划正式运行规模。
+= \widehat\mu\pm z_{1-\alpha/2}\frac{s}{\sqrt N},\qquad N\ge\left(\frac{z_{1-\alpha/2}s_0}{\varepsilon}\right)^2
+把右侧向上取整，完成后重新报告实际半宽。若要让标准误减半，在其余条件相同的情况下通常需要四倍样本量。
+! 检查抽样后的边缘分布、相关性与不可行输入比例。稀有事件未出现不能证明概率为零，可改用二项分布的精确区间。时间相关输出应以独立轨迹或合理分块估计误差。输入分布估计偏差与模型结构误差需要单独讨论，不能借增加模拟次数消除。
++ 我们按输入的联合分布生成独立样本，逐次运行模型并保存输出与超限指示变量。由试运行方差和目标区间半宽确定重复次数，分别估计期望、超限概率及其抽样不确定性，同时核对输入相关结构与模拟精度。
+~ We generated independent input vectors from their joint distribution and recorded both the model output and an exceedance indicator for each run. We chose the number of replications using the pilot variance and the target interval half-width. We estimated the expected response and exceedance probability, quantified sampling uncertainty, and checked whether the simulated inputs preserved the intended dependence structure.
+% 输入边缘分布与相关结构怎样估计和核对？ | 试运行方差、随机种子和正式重复次数是多少？ | 能否提供样本分位数、超限次数以及区间半宽？
+
+@markov
+? 知道当前处在哪个状态，怎样推出未来各种可能？
+> 如果系统在若干离散状态间转换，且给定当前状态后，更早的经历对下一步不再提供额外信息，就可以用马尔可夫链描述。方法的核心是估计每种起点通往各终点的条件概率，再把当前分布沿这些路径向前传递。先选定观察间隔与状态定义。过粗的分类会掩盖不同的转移倾向，过细的分类又会使许多状态缺少可估计的转移记录。
+: 设 $X_t\in\{1,\ldots,m\}$ 是第 $t$ 个时刻的状态，时间间隔固定。$P$ 是 $m\times m$ 的行随机矩阵，第 $i$ 行表示从状态 $i$ 出发的条件分布。$\pi_t$ 是长度为 $m$ 的行向量，第 $i$ 项为时刻 $t$ 处于该状态的概率。以下假定转移规律不随时间改变。
+# 先写清下一步依赖什么
+一阶马尔可夫假设要求当前状态已经包含预测下一步所需的历史信息。用它把任意长的条件概率缩减为一个只带两个状态下标的数。
+= \Pr(X_{t+1}=j\mid X_0,\ldots,X_t=i)=\Pr(X_{t+1}=j\mid X_t=i)=P_{ij}
+同一行的事件互斥且穷尽所有去向，因此 $P_{ij}\ge0$ 且 $\sum_jP_{ij}=1$。停留原处也算一次转移。若停留越久，离开概率越大，可把已停留时长纳入状态，或另建持续时间模型。
+# 用相邻记录估计每行概率
+分别在每条完整序列内统计从 $i$ 到 $j$ 的次数 $N_{ij}$。不能把两条独立序列的尾和头连起来，也不能把跨越多个观察间隔的一对记录当成单步。
+= \ell(P)=\sum_{i,j}N_{ij}\log P_{ij},\qquad \widehat P_{ij}=\frac{N_{ij}}{\sum_kN_{ik}}
+给定各序列起点，路径概率是沿途转移概率的乘积。取对数后逐行最大化，在行和为一的约束下得到频率比。若某行分母为零，数据不能识别该行，应说明合并状态、补充先验或保留未知的依据。
+# 沿所有可能路径推进分布
+要求下一步到达 $j$ 的概率，先按当前状态分组。每一组的贡献等于当前落在该组的概率乘上从它到达 $j$ 的概率。对所有起点求和就是一次矩阵乘法。
+= \pi_{t+1,j}=\sum_i\pi_{t,i}P_{ij},\qquad \pi_{t+h}=\pi_tP^h
+若起点确定，对应分量取一，其余为零。连续乘 $h$ 次把中途所有可能路径自动加总。时变模型需按时间顺序乘不同的转移矩阵，不能继续使用同一个矩阵的幂。
+# 区分期末占有与期间访问
+考虑目标状态集合 $A$。若关心到第 $h$ 步为止是否进入过它，就把进入目标后的路径从未到达者中移除。记 $Q$ 为 $P$ 在非目标行列上的子矩阵，$\pi_{0,B}$ 为初始分布限制在补集 $B$ 上的向量，保留原有概率质量。
+= \Pr(\tau_A\le h)=1-\pi_{0,B}Q^h\mathbf1,\qquad \tau_A=\inf\{t\ge0:X_t\in A\}
+全一列向量将仍留在非目标状态中的质量加总。取补集就包含所有曾到达目标的路径，即使它们后来又离开。若关注长期占比，则改解平稳方程。
+= \pi_*P=\pi_*,\qquad \sum_i\pi_{*,i}=1
+! 有限不可约链存在唯一平稳分布，再要求非周期性才可保证任意初始分布逐步收敛到它。按时段比较转移矩阵，检验在相同当前状态下不同前一状态的去向是否有系统差别，并用留出的完整序列核对多步预测与首次到达频率。
++ 我们将等间隔状态记录表示为有限状态马尔可夫链，在各独立序列内部统计相邻状态转移并逐行估计条件概率。通过矩阵递推获得多步分布，以非目标状态子矩阵计算首次到达概率，并通过分时段与留出序列检验转移规律的稳定性及预测表现。
+~ We represented the regularly sampled observations as a finite-state Markov chain. We estimated the transition probabilities from adjacent observations within each independent sequence. Repeated matrix multiplication yielded the multistep state distributions. We computed first-passage probabilities using the submatrix of non-target states and assessed transition stability and predictive performance across time periods and held-out sequences.
+% 状态划分、观察间隔和跨缺测记录的处理规则是什么？ | 能否提供原始转移计数、估计矩阵和零频行的处理依据？ | 多步分布与首次到达概率在独立序列上的误差分别是多少？
+
+@agent_based
+? 每个个体只掌握局部信息，群体规律怎样形成？
+> 当个体之间存在异质性、相互影响和有限信息时，群体平均值未必能代替每个人面对的局部环境。基于个体的模型把决定写到个体层面，再观察许多次互动如何改变整体分布。它适合研究局部规则能否解释宏观模式，也能比较规则改变后的动态差异。每条行为规则都要有观察依据或清晰的假设身份，模拟中出现某种现象并不能单独证明现实采用了同一种决策机制。
+: 设有 $N$ 个个体，$i$ 为个体下标，$t$ 为离散轮次。$x_{i,t}$ 表示可变状态，$\theta_i$ 为个体属性，$e_t$ 为共享环境。非负矩阵 $W_t=(w_{ij,t})$ 的第 $i$ 行表示谁影响 $i$ 以及影响强度。以下以二值选择规则说明一轮通用更新，连续状态可替换相应的行为与状态函数。
+# 创建个体和可见范围
+按初始联合分布生成属性、状态和位置，或直接读取经过核验的记录。若属性与位置相关，独立打乱两列会改变个体接触到的信息。建立邻接关系后，将邻居状态汇总成局部信号。
+= m_{i,t}=\frac{\sum_{j\ne i}w_{ij,t}x_{j,t}}{\sum_{j\ne i}w_{ij,t}}
+分母消除邻居总权重差异，使二值状态的信号落在零与一之间。若决策取决于总接触量，还需保留分母。孤立个体没有邻居，预先规定它只依赖自身与环境，不能把缺少信息误解为所有邻居都反对。
+# 将局部信号转为一次行为
+把个体属性、原状态及环境编码成特征向量 $z_{i,t}$。设线性评分为 $\eta_{i,t}$，用逻辑函数把任意实数压到概率范围内。系数单位要使每一项都无量纲。
+= \eta_{i,t}=\beta^\top z_{i,t}+\gamma m_{i,t},\qquad p_{i,t}=\frac1{1+\exp(-\eta_{i,t})}
+= a_{i,t}=\mathbf1\{U_{i,t}<p_{i,t}\},\qquad U_{i,t}\sim\mathrm{Unif}(0,1)
+均匀随机数落在区间 $[0,p_{i,t})$ 的概率恰为 $p_{i,t}$，所以指示变量实现了该选择概率。若存在共同冲击，要把它放入共享环境或显式构造相关随机量。
+# 确定决策先后及冲突处理
+同步更新时，所有人先读同一份旧状态并生成意向 $a_t$。若多人争用有限资源，先用规则 $C$ 分配得到实际行动 $b_t$，再统一改变个体和环境。
+= \begin{aligned} b_t&=C(a_t,e_t),\\ x_{i,t+1}&=F(x_{i,t},b_{i,t},e_t;\theta_i),\\ e_{t+1}&=G(e_t,b_t,x_t). \end{aligned}
+这种写法避免程序遍历顺序暗中决定谁先获得资源。若现实确有先后，改用异步更新并说明顺序怎样生成。每轮结束后重建受移动或关系变化影响的邻接矩阵。
+# 从多条独立轨迹提取群体结论
+用函数 $h$ 读取每个个体需要汇总的特征。先在同一轮内部求平均，再用 $R$ 次独立仿真估计时刻 $t$ 的平均群体表现。
+= M_t^{(r)}=\frac1N\sum_{i=1}^N h(x_{i,t}^{(r)}),\qquad \overline M_t=\frac1R\sum_{r=1}^R M_t^{(r)}
+同一轨迹的个体因相互作用而相关，误差应从独立轨迹之间的差异估计。另存群体分布、局部聚集和达到目标的时间，平均曲线可能把两类完全不同的结局抹平。
+! 关闭互动项，核对程序能否恢复独立决策的预期表现。改变初始分布、网络结构和更新顺序，检查宏观排序是否稳定。校准时同时核对个体转移频率和未用于拟合的群体统计量，防止多套相反的行为假设都能拟合同一条平均曲线。
++ 我们构建包含异质属性与局部交互的个体模型，依据个体可见信息生成行为意向，先处理资源冲突，再同步更新个体状态和共享环境。对各方案进行独立重复仿真，以轨迹间差异量化抽样不确定性，并检查初始状态、交互结构与更新次序的影响。
+~ We specified an agent-based model with heterogeneous attributes and local interactions. Agents formed intended actions from the information available to them. We resolved competing claims on shared resources before updating agents and their environment synchronously. We repeated each simulation independently, quantified variation across trajectories, and examined sensitivity to initialization, interaction structure, and update order.
+% 个体属性的联合分布和邻居关系如何生成？ | 行为规则、更新顺序及资源冲突怎样处理？ | 能否提供不同随机种子的群体分布、轨迹和关闭互动后的对照结果？
+
+@system_dynamics
+? 当结果反过来改变变化速度，怎样追踪长期反馈？
+> 一个量会随时间积累，积累到一定程度又会改变进入或离开的速度。系统动力学从这种双向作用入手，将历史累积写成存量，将单位时间的增减写成流量，再把决策、信息和延迟接回流量方程。它适合解释总量的增长、停滞、振荡及政策效果迟到的原因。若系统主要由少量个体的随机事件决定，连续的总量近似可能掩盖重要波动。
+: 设时间为 $t$，存量向量为 $S(t)\in\mathbb R^m$，流量向量为 $q(t)\in\mathbb R^r$。系数矩阵 $B\in\mathbb R^{m\times r}$ 记录每股流量对各存量的增减方向和换算比例。$u(t)$ 为外部输入，$\theta$ 为参数，$S_0$ 为起始存量。所有速率、时间常数和仿真步长采用同一时间单位。
+# 把能够累积的量单独列出来
+设想所有进出暂时停止，仍然保留下来的量适合作为存量。先画出每股流量的起点和终点，再用积分连接初始水平与后来发生的净变化。
+= S(t)=S_0+\int_0^t Bq(s)\,ds,\qquad \dot S=Bq
+若一股流量只是把同一种资源从内部一处移到另一处，对应的列有一个负项和一个等量正项，列和为零。只有跨过系统边界或发生转化的流量才能改变相应总量。比较不同单位的存量前必须先作换算。
+# 用流量方程封闭反馈回路
+流量常由现有存量、外部条件和管理规则共同决定。将共同影响多个流量的中间量记为 $z$，先算中间量，再算流量，最后求存量变化。
+= z=H(S,u;\theta),\qquad q=F(S,z,u;\theta)
+固定其他因素，逐条判断上游变量上升会使下游增加还是减少。沿闭合路径把影响方向相乘，正号表示原扰动得到强化，负号表示存在抵消倾向。回路方向只能描述局部作用，系统是否振荡还取决于强度、延迟及多个回路的相互作用。
+# 把信息滞后写成可更新的状态
+如果决策依据是对实际信号 $y(t)$ 的逐渐认识，可让感知量 $p(t)$ 按当前差距的一定比例调整。用正时间常数 $\tau$ 控制跟随速度。
+= \tau\dot p=y-p
+在信号固定为 $\bar y$ 时，差值 $p-\bar y$ 非零时，导数与差值符号相反，大小正比于差值的绝对值，因此差值按指数衰减。
+= p(t)=\bar y+(p(0)-\bar y)e^{-t/\tau}
+将感知量替代即时信号送回决策方程，就能保留过去信息。若现实是等待固定时长后才交付，需跟踪尚未完成的存量或历史队列，指数平滑无法表示严格的固定延迟。
+# 逐步推进并寻找平衡
+选定步长 $\Delta t$，每一步先读取全部旧状态，计算同一时刻的中间量与流量，再统一写入下一层。将感知量等辅助状态一起更新。
+= S_{n+1}=S_n+\Delta t\,Bq_n,\qquad p_{n+1}=p_n+\frac{\Delta t}{\tau}(y_n-p_n)
+在外部输入固定时，平衡要求所有状态的净变化率都为零。令扩充状态为 $X=(S,p)$，其右端函数为 $G$，在候选平衡点 $X_*$ 附近考察小扰动。
+= G(X_*)=0,\qquad \dot{\delta X}\approx D G(X_*)\,\delta X
+若局部雅可比矩阵的特征值实部全为负，小扰动随时间衰减。若有零实部方向，需要结合守恒限制或更高阶项判断。
+! 检查每一步的流出是否超过可用存量，避免用事后截零掩盖守恒破坏。缩小步长确认振荡周期和转折时刻不由计算误差产生。依次关闭反馈路径、改变延迟及外部输入，对照历史轨迹，区分可被数据识别的机制与仅在假设下成立的解释。
++ 我们利用存量与流量的收支关系描述系统演化，将反馈决策和信息延迟显式写入状态方程。所有流量依据同一时刻的状态计算，随后统一更新存量。通过守恒检查、步长细化、平衡点扰动及逐项改变反馈路径，评估动态行为对结构和参数的依赖。
+~ We represented system evolution through stock balances, with explicit equations for decision feedback and information delays. We calculated all flows from the same state before updating the stocks. We checked conservation, refined the time step, perturbed candidate equilibria, and varied feedback paths individually to assess how the simulated dynamics depended on model structure and parameter values.
+% 存量、流量、系统边界与换算系数怎样定义？ | 哪些反馈路径有观测依据，延迟参数和初始感知量如何估计？ | 能否提供守恒误差、步长对照和关闭各反馈回路后的轨迹？
+
+@queue
+? 到达和服务都不均匀，怎样推算每个人要等多久？
+> 排队的根源在于需求到达与服务完成的时刻无法完全协调。即使长期平均服务能力充足，短时集中到达也会形成等待。若手里有逐次记录，或者到达和服务规律复杂，可以按事件先后直接重建队列。以下采用多个同质服务台共用一条先到先服务队列，服务一旦开始便不中断，等待期间无人退出。更复杂的规则需要改变事件处理方式。
+: 按到达顺序编号 $i=1,\ldots,n$，记到达时刻为 $A_i$，所需服务时长为 $S_i$，开始与完成时刻为 $B_i,D_i$。共有 $c$ 个服务台，$F_j$ 表示第 $j$ 台下一次可用的时刻。所有时间统一到同一起点和单位，明确同刻到达的次序及观察开始前的遗留任务。
+# 从最早能开始的一刻排起
+一个任务只有在自己已到达且服务台空闲后才能开始。当前队首选择最早可用的服务台，若存在并列，按事先约定的规则选择。服务结束后只更新被占用的那一台。
+= j_i\in\arg\min_j F_j,\qquad B_i=\max(A_i,F_{j_i})
+= D_i=B_i+S_i,\qquad F_{j_i}\leftarrow D_i
+依次处理到达记录即可得到所有起止时间。若系统开始时为空，令各台初始可用时刻为观察起点。若服务时长取决于所选服务台，应在分配之后用对应的条件分布计算时长。
+# 把等待和服务分开统计
+等待只计算到达至开始服务的间隔，系统逗留时间还包括服务过程。将二者分开才能判断延误主要来自排队还是处理本身。
+= W_i=B_i-A_i,\qquad T_i=D_i-A_i=W_i+S_i
+在单服务台的特例中，下一次到达前的空档能够消化已有工作量。由上一人的完成时刻代入下一人的开始时刻，可得到只依赖相邻到达和当前等待的递推。
+= W_{i+1}=\max\{0,W_i+S_i-(A_{i+1}-A_i)\}
+若括号内为负，意味着服务台在下一次到达前已空闲，空闲时间不能存起来抵消未来等待。
+# 沿时间轴还原队列长度
+时刻 $t$ 已到达但尚未开始服务的人构成等待队列。采用左闭右开的时间区间，可以避免在交接时刻重复计数。
+= Q(t)=\sum_i\mathbf1\{A_i\le t<B_i\}
+把观察窗 $[0,H]$ 内所有到达与开始事件排序成 $t_k$，补上两端点。事件之间人数不变，平均队长等于每一段的队长乘持续时间，再除以总时长。
+= \overline Q=\frac1H\sum_k Q(t_k)(t_{k+1}-t_k)
+直接平均各事件时刻的队长会给事件密集的时段过多权重。等价的核查方法是逐人计算等待区间与观察窗的交集长度，两种方法所得面积必须相等。
+# 评价拥堵发生频率和持续程度
+指定等待目标 $w$，用完成等待记录的人群估计超时比例，同时报告平均等待和较高分位数。若按到达批次评价，要继续追踪到这批人都开始服务，不能只留下较早完成者。
+= \overline W=\frac1n\sum_i W_i,\qquad \widehat p_w=\frac1n\sum_i\mathbf1\{W_i>w\}
+比较不同台数或排班时，对各方案重放同一批到达和服务需求。若数据来自随机生成，按独立运行计算方案间配对差异和区间。
+! 核对任一时刻累计到达数减去累计完成数是否等于等待人数加服务中人数，计入初始遗留量。有限观察窗可能包含启动和收尾效应。若存在优先级、插队、放弃、暂停或中途换台，应在事件发生时重新选择队首，不能沿用简单的到达顺序递推。
++ 我们采用事件驱动的多服务台排队模型，按照达顺序将任务分配至最早可用的服务台，记录开始、完成和等待时间。通过队长曲线的时间积分计算平均队长，以等待分布及超时比例评价服务表现，并在相同输入序列下比较备选方案。
+~ We used an event-driven queue with multiple servers and a common first-come, first-served line. Each arrival was assigned to the earliest available server. We recorded service start and completion times, integrated the queue length over time, and assessed the waiting-time distribution and the fraction exceeding a specified limit. We compared alternatives using identical arrival and service requirements.
+% 到达、开始、完成三个时间戳分别在哪里记录？ | 初始积压、同刻事件和退出规则如何处理？ | 能否提供逐人等待表、队长时间曲线及各方案配对差异？
+
+@mm1
+? 单个服务台的利用率接近满载时，等待为何急剧增长？
+> 单服务台随机队列可以从每次人数增减的速率直接推导长期等待。这里采用 $M/M/1$ 模型，独立到达服从速率固定的泊松过程，服务时长相互独立且服从同一指数分布，并与到达过程独立。系统采用先到先服务，等待空间充足，没有放弃或插队。这些条件使当前人数足以描述下一次变化，因而可以求出完整的稳态分布。
+: 以 $\lambda>0$ 表示单位时间平均到达数，$\mu>0$ 表示服务台持续忙碌时的单位时间平均完成数，平均服务时长是 $1/\mu$。$N(t)$ 为系统内总人数，包含正在服务者。$\pi_n$ 表示稳态下恰有 $n$ 人的概率，$W_q$ 为等待时长，$T$ 为包含服务的总逗留时间。
+# 用人数变化确定相邻状态的关系
+在很短的时间内，到达使人数增加一。只要系统非空，完成一次服务就使人数减少一。指数分布的无记忆性保证完成速率不受已服务时长影响。
+= q_{n,n+1}=\lambda\quad(n\ge0),\qquad q_{n,n-1}=\mu\quad(n\ge1)
+到达速率在空系统同样为 $\lambda$，空系统的离开速率则为零。在稳态下，人数不超过 $n$ 的概率总量不随时间变化，因此跨越 $n$ 与 $n+1$ 之间分界的两个方向流率必须相等。
+= \lambda\pi_n=\mu\pi_{n+1},\qquad \pi_{n+1}=\rho\pi_n,\quad \rho=\lambda/\mu
+# 把相邻比值归一化
+反复使用递推得到 $\pi_n=\rho^n\pi_0$。要求所有可能人数的概率总和为一，就要让这串几何级数收敛。
+= 1=\pi_0\sum_{n=0}^{\infty}\rho^n,\qquad \pi_n=(1-\rho)\rho^n,\quad 0<\rho<1
+系统空闲的比例为 $1-\rho$，所以 $\rho$ 也是服务台长期忙碌的比例。若到达速率不低于服务速率，无法把上述级数归一化，无限等待空间下不存在该稳态。
+# 从平均人数推导平均等待
+把几何级数对 $\rho$ 求导并乘回 $\rho$，得到带权和。系统总人数减去正在服务的平均人数，就是平均排队人数。
+= L=\sum_{n\ge0}n\pi_n=\frac{\rho}{1-\rho},\qquad L_q=L-\rho=\frac{\rho^2}{1-\rho}
+稳定系统中，长期累计人数时间既可沿时间积分，也可逐人加总逗留时间。除以观察时长就得到利特尔关系，分别应用于整个系统和等待队列。
+= \mathbb E[T]=\frac L\lambda=\frac1{\mu-\lambda},\qquad \mathbb E[W_q]=\frac{L_q}{\lambda}=\frac{\rho}{\mu-\lambda}
+分母是尚未被到达消耗的服务能力。它趋近于零时，少量额外到达就能显著放大等待。
+# 计算超过指定时长的概率
+泊松到达所见的人数分布与稳态时间分布一致。到达者若看到 $n$ 人，需要等前面完成 $n$ 次服务。利用指数服务的无记忆性，条件等待是 $n$ 个独立指数时长之和。等到时刻 $w$ 仍需继续等待，意味着持续忙碌的服务台在这段时间内完成的服务次数至多为 $n-1$。这个次数服从均值为 $\mu w$ 的泊松分布。
+= \Pr(W_q>w)=\sum_{n=1}^{\infty}\pi_n e^{-\mu w}\sum_{k=0}^{n-1}\frac{(\mu w)^k}{k!}
+交换求和次序，固定 $k$ 时需累加的概率为 $\sum_{n\ge k+1}\pi_n=\rho^{k+1}$。剩余部分恰好是指数函数展开式。
+= \Pr(W_q>w)=\rho e^{-(\mu-\lambda)w},\qquad w\ge0
+! 在 $w=0$ 处，需等待的概率应等于利用率。检查到达间隔和服务时长的分布、时间趋势及相关性。服务率应用实际忙碌时长估计，不能用含空闲的全日完成率替代。若峰谷明显，稳态平均值可能低估高峰队列，应与逐时仿真对照。
++ 我们将单服务台系统建模为连续时间生灭过程，由相邻状态的流率平衡求得稳态人数分布。确认到达率低于服务率后，利用利特尔关系推导平均等待时间，并按到达时所见人数加权计算等待超时概率。
+~ We modeled the single-server queue as a continuous-time birth–death process. We derived its stationary occupancy distribution from the balance of flows between adjacent states. After checking that the arrival rate was below the service rate, we applied Little’s law to obtain mean waiting time and averaged conditional waiting probabilities over the occupancy distribution seen by arrivals.
+% 到达率和忙碌期服务率分别如何估计？ | 到达间隔、服务时长和时段平稳性有哪些检验证据？ | 能否提供利用率、平均排队时长以及不同阈值下的超时概率？
+
+@mmc
+? 多个服务台共用一条队伍时，增加一台能减少多少等待？
+> 共用队列允许下一位顾客使用最先空出的服务台，等待概率取决于所有服务台同时繁忙的机会。$M/M/c$ 模型假设到达为齐次泊松过程，服务台同质，单次服务时长相互独立并服从指数分布，到达与服务独立。队列遵循先到先服务，等待空间无上限，无放弃。只有在这些条件下，系统总人数才足以决定总完成速率。
+: 设服务台数量为正整数 $c$，到达率为 $\lambda>0$，单台忙时服务率为 $\mu>0$，单位均为每单位时间的任务数。记 $a=\lambda/\mu$ 为平均提供的工作负荷，$\rho=a/c$ 为单台平均利用率。$\pi_n$ 是稳态系统人数为 $n$ 的概率，$W_q$ 为开始服务前的等待时长。
+# 按忙碌台数写出完成速率
+系统中只有 $n$ 人时，最多有 $\min(n,c)$ 台在工作。每个忙台独立完成服务，所以总完成速率是这些速率之和。超过台数的顾客只能进入等待队列。
+= \mu_n=\min(n,c)\mu,\qquad \lambda\pi_n=\mu_{n+1}\pi_{n+1}
+根据稳态下跨越相邻人数分界的双向流率相等，从空系统依次递推。台数尚未占满时，每多一人都会增加完成速率。占满后，完成速率固定为 $c\mu$。
+= \pi_n=\pi_0\begin{cases}a^n/n!,&0\le n<c,\\ (a^c/c!)\rho^{n-c},&n\ge c.\end{cases}
+# 把全部占满的状态加起来
+上式后半段是公比为 $\rho$ 的几何级数。只有 $\rho<1$ 时稳态概率才能归一化。把未满部分和占满部分分开求和，得到空系统概率。
+= \pi_0=\left(\sum_{n=0}^{c-1}\frac{a^n}{n!}+\frac{a^c}{c!(1-\rho)}\right)^{-1}
+泊松到达看到的状态概率等于各状态的时间占比。到达时只要已有至少 $c$ 人就要等待，故等待概率等于后半段的总质量，通常称为埃尔朗等待公式。
+= C=\Pr(W_q>0)=\frac{\pi_0 a^c}{c!(1-\rho)}
+# 从队尾位置推到等待分布
+已知到达者需要等待，前面另有 $k$ 人排队的条件概率是 $(1-\rho)\rho^k$。轮到他之前需要完成 $k+1$ 次服务，全体服务台始终忙碌，相邻两次完成之间的平均间隔是 $1/(c\mu)$。
+= \mathbb E[W_q]=C\sum_{k=0}^{\infty}\frac{(1-\rho)\rho^k(k+1)}{c\mu}=\frac C{c\mu-\lambda}
+在等待过程中，潜在完成次数服从参数为 $c\mu w$ 的泊松分布。若到时刻 $w$ 已发生 $j$ 次完成，仍需等待要求原有排队人数至少为 $j$，对应的条件概率为 $\rho^j$。
+= \Pr(W_q>w)=C\sum_{j=0}^{\infty}e^{-c\mu w}\frac{(c\mu w)^j}{j!}\rho^j=C e^{-(c\mu-\lambda)w}
+# 反解满足服务目标的最少台数
+设希望至少有比例 $\eta$ 的到达者在 $w_*$ 内开始服务。先从严格大于 $a$ 的最小整数开始枚举，每换一个候选台数，都要重新计算利用率和等待概率。
+= c_*=\min\{c\in\mathbb N:c>a,\ 1-C(c,a)e^{-(c\mu-\lambda)w_*}\ge\eta\}
+若还要报告系统总逗留时间，需在平均等待之外再加 $1/\mu$。若各台成本不同，最小台数未必对应最低成本。
+! 取单台情形检查能否退化为单服务台公式。台数较大时用对数求和或递推计算权重，避免阶乘溢出。分别模拟共用队列与分队排队，检查到达集中、人员技能差异和换班对结果的影响。无限等待队列的公式不适用于满员后拒绝进入的系统。
++ 我们采用共用等待队列的多服务台生灭模型，根据实际忙碌台数构造状态相关的完成速率。通过稳态归一化计算等待概率和等待时间分布，在满足稳定性条件的整数台数中，搜索达到指定服务水平的最小配置。
+~ We represented the shared queue as a multiserver birth–death process with a departure rate determined by the number of busy servers. Normalizing the stationary probabilities gave the probability of waiting. We then derived the waiting-time distribution and searched over stable integer staffing levels for the smallest configuration that met the specified service target.
+% 是否共用队列，各台服务速度和排班差异有多大？ | 目标等待阈值与要求达到的比例如何确定？ | 能否提供候选台数、稳定性余量、等待概率及峰值时段的对照结果？
+
+@time_series
+? 预测未来时，怎样保证模型始终只看到当时能看到的信息？
+> 时间序列中相邻观测常常相关，水平、趋势和周期也可能随时间改变。预测的任务是利用当前已知信息，推断尚未观测的未来值。必须先定义作出预测的时刻，再决定哪些数据、特征与参数可以使用。按时间向前移动预测起点，能够重现模型实际使用时面对的信息限制，并检验它在不同预测距离和不同阶段是否稳定。
+: 设等间隔观测为 $y_1,\ldots,y_T$，相邻两点相隔一个时间单位。$\mathcal F_t$ 表示时刻 $t$ 确实可用的信息，$h$ 为向前预测的步数，$\widehat y_{t+h\mid t}$ 为基于 $\mathcal F_t$ 的预测。$m$ 表示一个完整季节含有的观测数。先统一时区、频率、缺失标记、统计口径及数据发布日期。
+# 用预测损失确定目标
+同一个未来分布可以对应不同的点预测。若按平方误差评价，一个确定预测值 $a$ 的条件期望损失可以拆成未来自身的不确定性和预测值偏离条件均值的部分。
+= \begin{aligned} \mathbb E[(y_{t+h}-a)^2\mid\mathcal F_t]&=\operatorname{Var}(y_{t+h}\mid\mathcal F_t)\\ &\quad+(\mathbb E[y_{t+h}\mid\mathcal F_t]-a)^2. \end{aligned}
+第一项不随 $a$ 改变，所以令第二项为零就得到最优均方预测。若采用绝对损失，条件中位数更合适。高估与低估代价不对称时，应先明确损失，再选择相应分位数。
+# 先建立能够真实执行的参照
+没有明显周期时，可直接沿用最近观测。若有稳定季节结构，用最近已知的同季节值作参照。预测跨度超过一个季节时也要回退足够多的整周期。
+= \widehat y^{\,\mathrm{last}}_{t+h\mid t}=y_t,\qquad \widehat y^{\,\mathrm{season}}_{t+h\mid t}=y_{t+h-m\lceil h/m\rceil}
+第二个下标永远不超过 $t$。候选模型至少应与这些低成本方法在同一批预测起点比较。若周期需要从数据中估计，这个步骤也要限制在训练窗口内部。
+# 按预测步长构造可用特征
+设 $p$ 为保留的滞后长度，将近期观测与当时已知的辅助变量 $z_t$ 组成输入。为每个步长分别拟合函数 $f_h$，可以避免训练时使用预测阶段尚不存在的真实中间值。
+= X_t=(y_t,y_{t-1},\ldots,y_{t-p+1},z_t),\qquad \widehat y_{t+h\mid t}=f_h(X_t)
+在当前预测起点 $o$，训练行的标签必须已经出现，故只能使用满足 $t+h\le o$ 的配对。若标签公布有延迟，还要相应提前截止。插补、标准化和变量筛选均在每个窗口内重新估计。
+# 逐次前移预测起点
+将候选起点集合记为 $\mathcal O_h$。每次只使用当时的训练记录拟合，预测并存下真实值与预测值之差。可选择不断扩大的历史窗口，或限定只用最近一段记录以应对结构变化。
+= e_{o,h}=y_{o+h}-\widehat y_{o+h\mid o},\qquad \mathrm{MAE}_h=\frac{\sum_{o\in\mathcal O_h}|e_{o,h}|}{|\mathcal O_h|}
+按步长分别报告误差，保留正负号求平均以检查长期偏高或偏低。利用较早回测误差的经验分位数 $q_{h,p}$ 构造未来区间时，需要假定误差分布在目标阶段仍具有可比性。
+= I_{t,h}=\big[\widehat y_{t+h\mid t}+q_{h,\alpha/2},\ \widehat y_{t+h\mid t}+q_{h,1-\alpha/2}\big]
+! 留出最后一整段做最终检验，不用它选择参数。核对各步长区间的覆盖率与宽度，并画出不同时间段的带符号误差。重叠预测窗口会产生相关误差，评估不确定性时应按连续时间块重采样。历史修订数据须使用预测当时可得的版本。
++ 我们按数据实际可用时间构造滞后特征，分别拟合不同预测步长的模型。在逐次前移的预测起点重新完成数据预处理与参数估计，并以最近值及同季节值预测为参照。使用独立末段数据评估分步长误差、系统偏差和预测区间覆盖率。
+~ We constructed lagged predictors according to their actual availability and fitted separate models for each forecast horizon. At every rolling origin, we repeated preprocessing and parameter estimation using only information then available. We compared forecasts with last-value and seasonal benchmarks and evaluated horizon-specific errors, bias, and interval coverage on a final holdout period.
+% 预测起点、步长和各特征实际可用日期如何定义？ | 训练窗口与末段留出期怎样划分，预处理在哪个阶段拟合？ | 能否提供每个起点的真实值、预测值、基准预测和区间覆盖记录？
+
+@arima
+? 序列水平不断移动时，怎样利用过去的变化预测下一步？
+> 原序列若存在随机趋势，今天与较早时刻的水平可能不具有可比性。差分自回归移动平均模型先通过差分提取相对稳定的变化，再用过去的变化与过去未预料到的冲击解释当前变化。它适合经过有限次差分后均值、方差和依赖结构近似稳定的等间隔序列。突发制度变化、明显季节性或持续变化的波动强度需要额外处理。
+: 记原序列为 $y_t$，滞后算子满足 $By_t=y_{t-1}$。模型阶数为 $(p,d,q)$，分别表示自回归阶数、普通差分次数和移动平均阶数。$\varepsilon_t$ 是均值为零、方差为 $\sigma^2$、与过去信息正交的创新。每期创新表示在利用此前信息后仍未能预测的增量，单位与变换后的序列一致。
+# 先找到足够稳定的建模尺度
+对原序列重复应用当前值减去前值的运算。一次差分反映相邻变化，再差分则反映变化本身的增减。选取能消除主要非平稳性的较小差分次数。
+= z_t=(1-B)^d y_t,\qquad (1-B)^2y_t=y_t-2y_{t-1}+y_{t-2}
+观察滚动均值、方差和自相关随滞后的衰减，并结合平稳性检验。过度差分会放大短期噪声，常留下较强的负一阶相关。若存在稳定的确定性趋势，也应与先拟合趋势再建模残差的做法比较。
+# 把过去观测和过去意外分开
+用常数 $c$、自回归系数 $\phi_i$ 及移动平均系数 $\theta_j$ 写出变换后序列的条件结构。这里采用移动平均项前为正号的约定。
+= z_t=c+\sum_{i=1}^p\phi_i z_{t-i}+\varepsilon_t+\sum_{j=1}^q\theta_j\varepsilon_{t-j}
+第一组权重描述已观测变化的延续，第二组权重描述过去冲击怎样传入当前。移动平均项作用在创新上。若变换后序列平稳，其均值应为 $c/(1-\sum_i\phi_i)$，常数项一般不能直接读作长期均值。
+# 在训练窗口内估计阶数和参数
+给定候选参数与初始化方式，将上式移项，逐期用观测减去一步预测，得到创新估计。可用条件平方和初估，或通过状态空间表示计算高斯似然，从而处理初始状态的不确定性。
+= \widehat\varepsilon_t=z_t-c-\sum_i\phi_i z_{t-i}-\sum_j\theta_j\widehat\varepsilon_{t-j}
+固定差分和样本口径后，用信息准则缩小候选范围。设最大对数似然为 $\ell$，自由参数个数为 $k$，有效样本量为 $n$，当 $n>k+1$ 时可作小样本修正。
+= \mathrm{AICc}=-2\ell+2k+\frac{2k(k+1)}{n-k-1}
+核对自回归多项式 $1-\sum_i\phi_i z^i$ 与移动平均多项式 $1+\sum_j\theta_j z^j$ 的根是否在单位圆外，分别检查平稳性和可逆性。
+# 向前递推并逐层还原
+从预测起点 $T$ 开始，右侧已经观测到的项取实际值或估计创新，未来观测项用较短步长的预测替代，未来创新的条件均值取零。若只差分一次，就从最后一个实际水平累加各步预测增量。
+= \widehat y_{T+h\mid T}=y_T+\sum_{j=1}^h\widehat z_{T+j\mid T}
+差分次数更高时，按相反次序逐层累加。预测区间需考虑不同步增量误差共享同一冲击，可模拟完整创新路径再还原，不能把各步区间端点直接相加。
+! 检查残差相关图、白噪声检验和平方残差的依赖性。用滚动预测比较不同阶数及简单参照方法，避免只凭拟合优度定阶。若残差仍有周期峰值，需检验季节结构。接近单位根时报告长跨度预测对参数扰动的敏感程度。
++ 我们在训练窗口内确定使序列近似平稳的差分次数，以自回归项和历史创新表示变换后序列。按统一的似然口径比较候选阶数，并结合滚动预测和残差诊断选择模型。多步预测在差分尺度上递推，再按相反顺序还原至原始尺度。
+~ We selected the differencing order within the training window and modeled the transformed series using lagged observations and innovations. We compared candidate orders under a common likelihood convention and used rolling forecasts and residual diagnostics for model selection. We computed multistep forecasts recursively and reversed the differencing operations to return predictions to the original scale.
+% 差分阶数和季节结构根据哪些图与检验确定？ | 参数符号约定、创新初始化和多项式根的检查结果是什么？ | 能否提供候选模型的滚动误差、残差相关检验和原尺度预测区间？
+
+@ets
+? 一次预测偏差应当怎样分给当前水平、趋势和季节？
+> 指数平滑将序列中缓慢变化的基准、持续增长或下降的速度、反复出现的季节偏离分别存入状态。每得到一个新观测，先看它与原有预测相差多少，再用不同的更新系数修正各状态。误差、趋势和季节三种结构的组合称为 ETS 模型。下面采用加性误差、加性趋势与加性季节的创新形式，适合季节波动幅度与序列水平基本无关的情形。
+: 设 $y_t$ 为等间隔观测，每个季节周期含 $m$ 期。$\ell_t$ 为调整后的水平，$b_t$ 为每期趋势增量，$s_t$ 为当前季节相对于基准的偏离。$\varepsilon_t$ 为一步预测误差，均值为零。$\alpha,\beta,\gamma$ 分别控制三个状态对同一个创新的响应，均为无量纲系数。
+# 先用上一期状态给出可核对的预测
+在看到 $y_t$ 前，已知上一期水平和趋势。将水平向前推一期，再加上最近一个完整周期中相同位置的季节效应，就得到一步预测。
+= \widehat y_{t\mid t-1}=\ell_{t-1}+b_{t-1}+s_{t-m},\qquad \varepsilon_t=y_t-\widehat y_{t\mid t-1}
+初始水平和趋势可从早期完整周期估计，初始季节项通常约束为和为零，以免所有季节都增加同一常数又由水平抵消。若可用周期过少，季节与趋势容易混淆。
+# 让同一个创新修正三个状态
+新信息只有实际观测超出预期的那部分。以确定性外推为起点，将误差分别乘以对应系数，得到更新后的状态。
+= \begin{aligned}\ell_t&=\ell_{t-1}+b_{t-1}+\alpha\varepsilon_t,\\ b_t&=b_{t-1}+\beta\varepsilon_t,\\ s_t&=s_{t-m}+\gamma\varepsilon_t.\end{aligned}
+水平修正从下一期开始影响预测，趋势修正会随预测距离累积，季节修正则作用于同一周期位置。三个系数对应不同的状态方程，无需强制相加为一。不同软件若采用逐项平滑公式，报告参数时需核对其与创新系数的换算。
+# 理解旧信息为什么逐渐减弱
+先去掉趋势和季节，仅保留水平。将误差定义代回水平更新方程，再把前一期水平连续展开，得到每个旧观测实际占据的权重。
+= \ell_t=\alpha y_t+(1-\alpha)\ell_{t-1}
+= \ell_t=\alpha\sum_{j=0}^{t-1}(1-\alpha)^j y_{t-j}+(1-\alpha)^t\ell_0
+当 $0<\alpha<1$ 时，观测每早一期，权重就乘一次 $1-\alpha$。因此较大的系数追踪变化更快，也更容易响应噪声。完整模型中各状态相互作用，不能把这条单水平权重公式原样套到趋势和季节项上。
+# 估计参数并向未来外推
+在训练数据内联合估计初始状态和允许范围内的更新系数。独立同方差高斯创新下，固定观测数时最大化条件似然等价于最小化一步误差平方和。
+= \widehat\vartheta=\arg\min_{\vartheta}\sum_t\varepsilon_t(\vartheta)^2
+未来创新的条件均值为零。把更新后的水平向前推 $h$ 期，季节项回到最近可用的同一周期位置。
+= \widehat y_{t+h\mid t}=\ell_t+h b_t+s_{t+h-m\lceil h/m\rceil}
+若长期直线外推缺乏依据，可比较阻尼趋势。在相应状态更新中也要同步引入阻尼参数，不能只在最终图上人为压平预测。
+! 检查创新是否仍存在季节相关和水平依赖的方差。预测区间可通过模拟创新并逐期更新状态获得。若波动幅度随水平扩大，可比较乘性模型，但需核查零值、负值及相对误差定义。使用滚动检验判断额外趋势或季节项是否真正改善预测。
++ 我们采用加性创新指数平滑模型，将一步预测误差分别反馈至水平、趋势和季节状态。在训练样本内联合估计初始状态和更新系数，按同季节位置递推多步预测，并结合创新诊断与滚动预测评价模型结构的适用性。
+~ We fitted an additive innovations model in which each one-step forecast error updated the level, trend, and seasonal states. We estimated initial states and smoothing coefficients jointly on the training sample. We obtained multistep forecasts by extrapolating the trend and reusing the latest relevant seasonal state, then evaluated the specification using innovation diagnostics and rolling forecasts.
+% 误差、趋势与季节分别采用哪种形式，周期如何确定？ | 初始状态、各更新系数及软件采用的参数约定是什么？ | 能否提供一步创新、各状态曲线和不同预测步长下的回测误差？
+
+@prophet
+? 长期趋势、重复周期和已知事件怎样分开估计？
+> 当观测随时间整体变化，同时反复出现日历周期和特定日期的偏离时，可以把预测函数拆成若干可解释的部分。Prophet 的一种常用形式以连续分段直线描述趋势，用正弦和余弦表示周期，再用日期指示变量描述已知事件。它依靠历史规律能够延续、日历信息预先可得以及各部分在数据中具有足够差异。若事件总在同一季节位置出现，模型很难分清二者各自的贡献。
+: 设观测为 $(t_i,y_i)$，$i=1,\ldots,n$，时间 $t_i$ 采用从共同起点算起的连续单位。$g$、$s$、$h$ 分别为趋势、周期和事件效应，单位与 $y$ 相同。设 $\varepsilon_i$ 为均值为零的观测误差。以下使用加性结构与分段线性趋势，所有周期长度和变点位置均按相同时间单位记录。
+# 先把时间结构写成一个回归问题
+同一时刻的拟合值由各部分相加得到。分别规定各部分能表达的形状，才能限制某个过于灵活的部分把其他规律全部吸收。
+= y_i=g(t_i)+s(t_i)+h(t_i)+\varepsilon_i
+先统一时间戳和时区，辨明缺测与真实零值。周期项可在实际观测日期上直接计算，不必为了填满时间轴而制造观测。若记录长期只覆盖周期中的一小段，未观测区间的波形很难可靠推断。
+# 用连续折线表示增长速度改变
+在训练区间内选取候选变点 $\tau_j$，令 $k_0$ 为初始斜率，$b$ 为起始截距，$\delta_j$ 为第 $j$ 次斜率改变量。用仅在变点以后起作用的折线基函数连接各段。
+= g(t)=b+k_0t+\sum_{j=1}^{J}\delta_j(t-\tau_j)_+,\qquad (v)_+=\max(v,0)
+变点处新增项为零，因此趋势没有跳跃。通过变点后，斜率增加 $\delta_j$。对改变量施加向零收缩的约束，可以保留候选位置，又不必让趋势在每处都转弯。
+# 把日历上的重复和特例分别编码
+对于周期长度 $P$，用 $K$ 对正余弦表示波形。第 $k$ 对在一个周期内振荡 $k$ 次，两个系数共同决定振幅和相位。
+= s_P(t)=\sum_{k=1}^{K}\left[a_k\cos\left(\frac{2\pi kt}{P}\right)+b_k\sin\left(\frac{2\pi kt}{P}\right)\right]
+多个周期分别建立这组基函数再相加。若已知事件可能在前后数日产生影响，将各事件与相对日期组合成特征 $Z_j(t)$，出现时为一，否则为零。
+= h(t)=\sum_{j=1}^{H}\kappa_j Z_j(t)
+拟合后 $\kappa_j$ 表示在控制其他项后与该日期特征相关的平均偏离。预测时只能使用当时已知的日期安排，不能回看未来结果再定义特殊日期。
+# 联合估计并限制过度弯曲
+令 $r_i=y_i-g(t_i)-s(t_i)-h(t_i)$，用向量 $\beta$ 汇集周期与事件系数。为展示正则项的来源，设观测误差独立且服从同方差高斯分布。斜率改变量取独立的零中心拉普拉斯先验，$\beta$ 的分量取独立同方差的零均值高斯先验，截距和初始斜率不加惩罚。固定各尺度后，求后验众数等价于最小化以下目标。
+= \min\ \frac12\sum_i r_i^2+\lambda_1\sum_j|\delta_j|+\frac{\lambda_2}{2}\|\beta\|_2^2
+两个惩罚强度分别等于误差方差除以拉普拉斯尺度、误差方差除以系数先验方差。绝对值惩罚鼓励部分斜率改变恰好为零，平方惩罚则平缓压缩周期和事件幅度。用滚动检验选择惩罚强度与谐波阶数。若未来不引入新变点，趋势延续最后一段斜率。
+! 检查候选变点附近是否有大段缺测或异常值，逐项去掉事件和周期比较外推误差。若采用未来变点模拟构造区间，须说明历史变点的强度与频率怎样迁移到未来，并核对区间覆盖率。分量曲线可用于描述关联，不能据此孤立判断事件的因果影响。
++ 我们以连续分段线性趋势、傅里叶周期基函数和已知事件指示变量构成加性时间模型。通过收缩斜率改变量及周期与事件系数控制模型复杂度，使用滚动预测选择正则强度和谐波阶数，并检查各分量对预测误差的贡献。
+~ We represented the response as the sum of a continuous piecewise linear trend, Fourier seasonal terms, and indicators for known events. We controlled flexibility by shrinking changes in trend slope and regularizing the seasonal and event coefficients. Rolling forecasts guided the choice of penalty strengths and harmonic orders. We assessed each component by comparing prediction errors with and without it.
+% 时间单位、周期长度、谐波阶数和候选变点怎样设定？ | 事件日期在预测时是否已知，重叠的日期效应如何处理？ | 能否提供分量曲线、逐项去除后的回测误差和区间覆盖率？
+
+@state_space
+? 直接看到的只是测量值，怎样推断背后的真实状态？
+> 许多动态系统有两个不同层次。潜在状态依照内部规律向前演化，传感器或统计记录只能间接反映它。状态空间模型分别描述状态怎样变化，以及给定状态时会看到什么。它能区分系统本身的随机性与测量过程的误差，也允许部分状态从未被直接观测。核心前提是状态中包含足够的历史信息，观测关系能为相关状态提供辨识依据。
+: 设 $x_t\in\mathbb R^m$ 为潜在状态，$y_t\in\mathbb R^p$ 为观测，$u_t$ 为已知输入。$\theta$ 汇集过程与测量参数，$y_{1:t}$ 表示截至 $t$ 的全部可用观测。用 $p(\cdot)$ 统一表示密度或概率质量。对离散状态，下文的积分替换为对全部可能状态求和。
+# 将演化和测量写成两条规律
+用条件分布描述给定上一状态后下一状态可能落在哪里，再描述给定当前状态后各观测值出现的可能性。输入与参数在后续递推中省略书写。
+= x_t\sim p_\theta(x_t\mid x_{t-1},u_t),\qquad y_t\sim p_\theta(y_t\mid x_t)
+若采用加性噪声，可写成状态函数 $f$ 和观测函数 $h$。过程扰动 $w_t$ 会进入后续状态，测量噪声 $v_t$ 只改变当期读数。
+= x_t=f(x_{t-1},u_t)+w_t,\qquad y_t=h(x_t)+v_t
+需要说明初始分布 $p(x_0)$、两类噪声的分布及独立性。若观测误差存在持续偏移，可将偏移作为额外状态，避免把它全算成真实系统变化。
+# 在新读数出现前预测状态
+上一步只知道状态的条件分布，不能简单把它当作一个确定的点。对所有可能的上一状态，计算其转移到当前状态的密度，再按上一时刻的可信程度加权。
+= p(x_t\mid y_{1:t-1})=\int p(x_t\mid x_{t-1})p(x_{t-1}\mid y_{1:t-1})\,dx_{t-1}
+这一步使用全概率公式。对于非线性演化，将状态均值代入函数通常得不到下一状态的均值，因此要保留分布或采用明确的近似算法。
+# 用新观测更新各状态的相对可能性
+先把预测状态代入测量规律，积分得到当前观测的预测密度。它也是使更新后分布总质量恢复为一的归一化因子。
+= c_t=p(y_t\mid y_{1:t-1})=\int p(y_t\mid x_t)p(x_t\mid y_{1:t-1})\,dx_t
+= p(x_t\mid y_{1:t})=\frac{p(y_t\mid x_t)p(x_t\mid y_{1:t-1})}{c_t}
+与实际读数更一致的状态获得更大权重。若整期观测缺失且缺失机制可忽略，就只保留预测分布。部分缺失时仅使用可见分量对应的测量分布。
+# 由逐期预测确定参数与输出
+利用联合概率的链式分解，整条观测序列的对数似然等于逐期预测对数密度之和。可在训练段最大化该值估计参数。
+= \ell(\theta)=\sum_{t=1}^{T}\log c_t(\theta)
+线性高斯情形可用卡尔曼滤波精确递推，离散状态可用概率向量求和，非线性非高斯情形可用加权粒子近似。实时估计只条件于截至当时的数据。事后重建允许用全段观测，称为平滑，不能当作实时预测成绩。
+! 检查不同状态或参数是否产生几乎相同的观测分布，尤其警惕过程方差与测量方差相互补偿。比较多组初始分布的结果，检查一步预测残差的相关性和区间覆盖。观测缺失若依赖潜在状态，简单跳过更新可能引入选择偏差。
++ 我们分别指定潜在状态的转移分布、观测条件分布和初始分布。通过全概率预测与贝叶斯更新递推状态分布，并以逐期预测密度构成观测似然。实时预测仅使用当时可得信息，事后平滑单独用于历史状态重建。
+~ We specified an initial state distribution, a transition model, and a conditional observation model. We propagated state uncertainty through the transition law and updated the predictive distribution using each new observation. We formed the likelihood from the sequence of predictive densities. Real-time forecasts used only information available at each origin, while retrospective smoothing was reserved for reconstructing past states.
+% 哪些量是潜在状态，哪些能直接测量，初始分布如何设定？ | 两类扰动的分布与参数靠哪些数据区分？ | 能否分别提供预测、滤波和平滑输出及一步预测残差？
+
+@kalman
+? 预测与测量都不完全可靠，应该各相信多少？
+> 卡尔曼滤波用协方差决定一次新观测能把预测拉动多少。预测不确定性大时，测量能提供更多修正。测量噪声大时，更新更依赖系统演化。线性状态方程和线性观测方程配合高斯初始分布与独立高斯噪声时，状态的条件分布始终是高斯分布，因此只需递推均值与协方差。非高斯但二阶矩适当时，线性最小均方估计的解释仍有价值。
+: 设状态 $x_t\in\mathbb R^m$，观测 $y_t\in\mathbb R^p$。$F_t$ 为 $m\times m$ 状态转移矩阵，$B_tu_t$ 为已知控制增量，$H_t$ 为 $p\times m$ 观测矩阵。过程噪声 $w_t$ 和测量噪声 $v_t$ 均值为零，协方差为 $Q_t,R_t$，彼此独立，跨期独立且与初始状态独立。上标 $-$ 表示测量前的预测，$+$ 表示测量后的估计。
+# 从上一步的不确定性出发
+初始估计为 $\widehat x_0^+$ 和 $P_0^+$。线性系统将上期状态映射到当前，再加入控制量与随机扰动。观测只是当前状态的线性组合加噪声。
+= x_t=F_tx_{t-1}+B_tu_t+w_t,\qquad y_t=H_tx_t+v_t
+对状态方程取条件均值，零均值扰动消失。误差经过线性变换后，协方差在左右两边分别乘矩阵及其转置，再加独立过程扰动的协方差。
+= \widehat x_t^-=F_t\widehat x_{t-1}^++B_tu_t,\qquad P_t^-=F_tP_{t-1}^+F_t^\top+Q_t
+# 把预测和测量放到同一空间
+状态与观测的维度可能不同，先用 $H_t$ 把状态预测映射成可观测量。实测减去该预测的差称为创新，记为 $\nu_t$。
+= \nu_t=y_t-H_t\widehat x_t^-,\qquad S_t=H_tP_t^-H_t^\top+R_t
+创新协方差 $S_t$ 同时包含预测误差和测量误差。只有把两者都算进去，才知道某次看似很大的偏差对于当前系统究竟是否异常。
+# 从最小均方误差推出增益
+用矩阵 $K_t$ 将创新转成状态修正。最优线性估计要求剩余误差与用于修正的创新不相关，否则仍可用创新的线性组合继续减小误差。
+= \mathbb E[(x_t-\widehat x_t^--K_t\nu_t)\nu_t^\top\mid y_{1:t-1}]=P_t^-H_t^\top-K_tS_t=0
+= K_t=P_t^-H_t^\top S_t^{-1},\qquad \widehat x_t^+=\widehat x_t^-+K_t\nu_t
+状态与观测预测之间的交叉协方差决定哪些未直接测量的分量也会得到修正。实际计算优先解线性方程 $K_tS_t=P_t^-H_t^\top$，避免显式求逆。直接测量单个标量时，增益退化为 $P^-/(P^-+R)$。
+# 保存更新后的协方差并继续递推
+将更新公式代入误差，更新后的误差等于旧预测误差经 $I-K_tH_t$ 变换后减去 $K_tv_t$。两项独立，协方差可以直接相加。
+= P_t^+=(I-K_tH_t)P_t^-(I-K_tH_t)^\top+K_tR_tK_t^\top
+这一形式有助于减少浮点误差造成的非对称和负方差。将新均值与协方差送到下一期。若无有效观测且缺失可忽略，就取预测值作为本期输出。
+! 检查每次更新的协方差是否对称半正定。以创新协方差标准化残差，核查均值、时间相关和异常偏离。若某些状态始终无法通过观测辨认，改变初始值可能长期影响结果。错误的噪声尺度、时间步长或非线性关系会使滤波器过度自信。
++ 我们在离散线性状态空间模型下递推状态均值与协方差，通过创新及其协方差计算卡尔曼增益，并采用保留两项误差来源的协方差更新形式。利用标准化创新和留出时段观测检验噪声设定及状态估计的可靠性。
+~ We propagated state means and covariances under a discrete linear state-space model. We obtained the Kalman gain by solving a linear system involving the innovation covariance and updated uncertainty using the Joseph covariance form. We inspected standardized innovations and held-out observations to assess the noise specification and the reliability of the resulting estimates.
+% 各状态和观测的单位与矩阵维度是否一致？ | 初始协方差、过程噪声和测量噪声依据什么确定？ | 能否提供逐期增益、标准化创新、协方差检查和留出段误差？
+
+@survival
+? 观察结束时事件还没发生，怎样利用这部分信息？
+> 研究从统一起点到某事件首次发生的时间时，一些对象在观察截止时仍未经历事件。它们提供了至少存续到最后观察时刻的信息。若直接舍弃，样本会偏向较早发生事件者。生存分析把观察到的事件与右删失区分开，在每个事件时刻只向当时仍处于风险中的对象询问条件概率。以下采用独立个体、共同时间起点且无延迟入组的非参数估计。
+: 令 $T_i$ 为第 $i$ 个对象的真实事件时间，$C_i$ 为停止观察时间，两者均从同一类起点计量。实际记录为 $Y_i=\min(T_i,C_i)$ 和 $\delta_i=\mathbf1\{T_i\le C_i\}$。假定删失独立于事件时间，或在明确分层后满足条件独立。$S(t)$ 表示事件时间超过 $t$ 的概率。
+# 先分清存续概率和瞬时发生率
+生存函数给出从起点一直未发生事件的概率。风险率关心已经存续至某时刻的人在接下来很短时间内发生事件的速度，它带有时间倒数的单位。
+= S(t)=\Pr(T>t),\qquad \lambda(t)=\lim_{\Delta t\downarrow0}\frac{\Pr(t\le T<t+\Delta t\mid T\ge t)}{\Delta t}
+若事件时间连续且有密度 $f$，风险率为 $f(t)/S(t)$。利用 $f(t)=-S'(t)$，可将风险率写成生存函数对数的负导数，因此在 $S(0)=1$ 时有下列关系。
+= S(t)=\exp\left[-\int_0^t\lambda(u)\,du\right]
+# 在每个事件时刻重新确定分母
+把不同的实际事件时刻按升序记为 $t_1,\ldots,t_K$。在 $t_j$ 之前仍被观察且没有发生事件的人构成风险集，记其人数为 $n_j$，该时刻的实际事件数为 $d_j$。
+= n_j=\sum_i\mathbf1\{Y_i\ge t_j\},\qquad d_j=\sum_i\mathbf1\{Y_i=t_j,\delta_i=1\}
+同一时刻先计算事件概率，再移除该时刻的删失对象。单纯停止观察不会让曲线下降，它只改变之后的风险集。若存在延迟入组，还要把尚未进入观察的人从分母排除。
+# 把条件存续概率逐次相乘
+已存续到 $t_j$ 之前的对象在此时刻继续存续的比例为 $1-d_j/n_j$。要从起点一直存续到 $t$，需依次通过所有较早的事件时刻。由条件概率乘法规则得到乘积极限估计。
+= \widehat S(t)=\prod_{t_j\le t}\left(1-\frac{d_j}{n_j}\right)
+初值为一，曲线在事件时刻下降，在相邻事件间保持水平。若要报告中位事件时间，寻找曲线第一次降到二分之一或以下的时刻。观察期内未达到时，应报告中位时间尚不可估。
+# 给曲线的不确定性留下位置
+在风险集足够大且每次事件后仍有存续者时，格林伍德公式通过累加各条件比例的相对方差来近似估计生存曲线的方差。
+= \widehat{\operatorname{Var}}\{\widehat S(t)\}=\widehat S(t)^2\sum_{t_j\le t}\frac{d_j}{n_j(n_j-d_j)}
+越到尾部，风险集越小，单次事件带来的相对误差可能越大。可在双对数尺度上构造点置信区间再反变换，使上下界处于概率范围内。曲线等于零或一时需专门处理边界。
+! 列出各时点在险人数与删失原因，检查退出是否和潜在事件风险有关。若其他类型事件会阻止目标事件发生，应区分竞争风险与普通删失，必要时估计累积发生概率。随访尾部缺少风险集时，不要把末段水平线无限延伸。
++ 我们以事件时间和右删失标记定义逐时风险集，采用乘积极限法估计生存函数，并利用格林伍德公式评估点估计的不确定性。结果同时列示在险人数和删失情况，避免在随访支持范围以外推断事件时间分布。
+~ We defined risk sets from observed follow-up times and right-censoring indicators. We estimated the survival function with the Kaplan–Meier product-limit estimator and quantified pointwise uncertainty using Greenwood’s formula. We reported the numbers at risk and the censoring pattern alongside the curve and restricted interpretation to periods supported by follow-up data.
+% 观察起点、事件、删失和同一时刻发生多类记录的规则是什么？ | 删失独立性有何依据，是否存在延迟进入或竞争事件？ | 能否提供逐时在险人数、实际事件数、生存估计及区间？
+
+@bayesian
+? 先验知识和新观测各有多大分量，怎样一起作预测？
+> 贝叶斯推断把未知参数的不确定性表示为概率分布。先说明哪些参数值在看到当前数据之前较可信，再用每种参数解释新观测的能力调整其权重。更新后的分布可以用于区间估计和未来预测。整个过程依赖先验、观测机制和数据依赖结构的明确设定，尤其要避免把同一批信息既当先验依据又当新证据使用。
+: 记未知参数为 $\theta$，取值空间为 $\Theta$，已观测数据为 $y$，未来观测为 $\widetilde y$。先验密度为 $p(\theta)$，观测模型为 $p(y\mid\theta)$，后验密度为 $p(\theta\mid y)$。连续参数使用积分，离散参数使用求和。参数可以是向量，各维的尺度和支持范围应与生成机制一致。
+# 从联合分布推导更新规则
+同一个联合分布既可以按参数在前的顺序分解，也可以按已观测数据在前的顺序分解。令两种表达相等，再除以观测数据的边缘概率密度，即得到贝叶斯公式。
+= p(y,\theta)=p(y\mid\theta)p(\theta)=p(\theta\mid y)p(y)
+= p(\theta\mid y)=\frac{p(y\mid\theta)p(\theta)}{\int_\Theta p(y\mid v)p(v)\,dv}
+分母将加权后的密度归一化。比较同一模型下不同参数的相对权重时可以省去它，但必须保证分母有限且为正。若先验在某段区间严格为零，有限似然不能给该区间重新分配概率。
+# 按观测之间的依赖关系构造似然
+若给定参数后各观测独立，联合似然可以写成单项似然的乘积。取对数后相乘变成相加，避免大量小概率连乘造成数值下溢。
+= \log p(\theta\mid y)=\log p(\theta)+\sum_{i=1}^n\log p(y_i\mid\theta)+\mathrm{const}
+若观测有时间依赖，则应用链式法则，将每一项改成给定过去观测和参数的条件密度。忽略相关性容易让有效信息量显得过大，区间过窄。
+# 从共轭形式看出权重怎样变化
+对二值独立观测，令成功概率为 $\theta$，共观察 $n$ 次且成功 $k$ 次。取形状参数 $a,b>0$ 的贝塔先验。乘上伯努利似然后，同底数的幂次相加，后验仍属于贝塔分布。
+= p(\theta\mid y)\propto\theta^{a+k-1}(1-\theta)^{b+n-k-1}
+= \mathbb E[\theta\mid y]=\frac{a+k}{a+b+n}=\frac{a+b}{a+b+n}\frac a{a+b}+\frac n{a+b+n}\frac kn
+当 $n>0$ 时，后验均值是先验均值与观测比例的加权平均。这个权重解释依赖于当前共轭结构。一般模型可通过数值积分或后验抽样求分位数，不应套用相同的比例公式。
+# 把参数不确定性传入预测
+若未来结果与已观测数据在给定参数后独立，将每种参数下的未来分布按后验概率加权。每次先取一个后验参数，再按相应观测模型生成未来结果。
+= p(\widetilde y\mid y)=\int_\Theta p(\widetilde y\mid\theta)p(\theta\mid y)\,d\theta
+后验参数的分位数描述参数可信区间。未来模拟结果的分位数还包含新的观测波动，得到的是预测区间。两者回答的问题不同。
+! 拟合前从先验生成观测，核查是否允许明显不合理的取值。拟合后检查后验预测能否重现实测分布的关键特征。使用马尔可夫链抽样时比较多链轨迹、收敛诊断和有效样本量。改变先验尺度并报告敏感性，后验结论只在所设模型和先验下成立。
++ 我们依据参数支持范围与已有信息指定先验，按观测的条件依赖结构构造似然，并由后验分布估计参数及其可信区间。通过后验预测积分传播参数不确定性，同时采用预测检验与先验敏感性分析评估推断的稳健性。
+~ We specified prior distributions consistent with the parameter domains and available information. We constructed the likelihood according to the conditional dependence among observations and summarized parameter uncertainty using posterior credible intervals. We propagated parameter uncertainty through the posterior predictive distribution and assessed robustness with predictive checks and prior sensitivity analyses.
+% 先验分布的支持范围和信息来源是什么？ | 哪些观测在给定参数后独立，后验怎样计算或抽样？ | 能否分别提供参数可信区间、未来预测区间与先验敏感性结果？
+
+@inverse
+? 只能看到带误差的结果，怎样反推出藏在模型里的参数？
+> 正向模型从给定参数推算观测，反问题则根据已知观测寻找可能的参数。困难在于不同参数组合可能产生近似相同的输出，微小测量误差也可能被反推过程放大。合理的做法是先定义观测怎样产生、误差有多大，再判断数据能否区分参数，最后依据误差结构和额外知识估计参数。求得一个残差很小的解不等于参数已经唯一确定。
+: 记未知参数为 $\theta\in\mathbb R^p$，观测为 $y\in\mathbb R^n$，正向算子 $F$ 将参数映射到与观测同维、同单位的预测。设测量误差 $\varepsilon$ 的均值为零，协方差为正定矩阵 $\Sigma$。$\Theta$ 为可行参数集合，$\theta_0$ 为有独立依据的参考值，$L$ 为控制偏离或粗糙程度的线性算子。
+# 将误差换到可比较的尺度
+若观测精度不同，直接相加残差平方会让量纲大或噪声大的分量主导估计。令 $\Sigma=CC^\top$ 为协方差分解，解一个三角方程把原始残差换成标准化残差。
+= y=F(\theta)+\varepsilon,\qquad r(\theta)=C^{-1}[y-F(\theta)]
+= \|r(\theta)\|_2^2=[y-F(\theta)]^\top\Sigma^{-1}[y-F(\theta)]
+若各次测量独立，这相当于把每个残差除以其标准差。高斯误差且协方差固定时，最小化该平方和等价于最大化似然。
+# 先判断哪些参数方向有信息
+在当前估计 $\theta_k$ 附近，将标准化预测对参数作一阶展开，记灵敏度矩阵为 $J_k$，参数增量为 $\Delta$。
+= J_k=C^{-1}\frac{\partial F}{\partial\theta}(\theta_k),\qquad r(\theta_k+\Delta)\approx r(\theta_k)-J_k\Delta
+先用有意义的参数变化尺度调整各列，再考察奇异值。若某方向的奇异值很小，沿该方向较大的参数变化只能引起很小的观测变化。局部满秩也不能排除远处存在另一组同样能解释数据的参数。
+# 在拟合与额外信息之间作权衡
+当数据不足以稳定反演时，加入对不合理偏离的惩罚。若 $L$ 是单位矩阵，惩罚偏离参考值的大小。若是差分矩阵，则可限制相邻参数的剧烈跳动。
+= \widehat\theta=\arg\min_{\theta\in\Theta}\left\{\|r(\theta)\|_2^2+\lambda\|L(\theta-\theta_0)\|_2^2\right\}
+正则强度 $\lambda$ 控制额外信息的分量，应通过独立验证、已知噪声水平或有依据的先验确定。即便惩罚使解唯一，也不能把正则化提供的信息归功于观测。
+# 反复线性化并检验真实目标
+把当前残差近似代入目标，先在增量空间解一个带约束的线性最小二乘问题。将两项上下拼接，可以直接使用稳定的矩阵分解。
+= \min_{\theta_k+\Delta\in\Theta}\left\|\begin{bmatrix}J_k\\ \sqrt\lambda L\end{bmatrix}\Delta-\begin{bmatrix}r(\theta_k)\\-\sqrt\lambda L(\theta_k-\theta_0)\end{bmatrix}\right\|_2^2
+用原正向模型复算候选参数。若实际目标未下降，缩小步长或信赖域后重试。检查目标变化、相对增量和可行方向上的梯度，再决定是否停止。
+! 用已知参数生成带噪声的合成观测，检查能否恢复参数。比较多起点解、正则强度和独立观测预测误差。若参数不同而输出近似相同，应报告可辨识的组合或参数范围。重采样时保留误差相关结构，正则化引起的系统偏差需要单独评估。
++ 我们利用测量协方差标准化正向模型残差，并结合可行域与正则项构造反演目标。通过局部灵敏度矩阵的奇异值检查可辨识性，采用迭代线性化求解。以多起点、正则强度扰动和独立观测检验参数估计及预测的稳定性。
+~ We standardized residuals from the forward model using the measurement covariance and estimated parameters under explicit feasibility constraints and regularization. We examined singular values of the scaled sensitivity matrix to assess local identifiability and solved the problem by iterative linearization. We checked stability across initializations, penalty strengths, and independent observations.
+% 正向算子怎样对应实际观测，误差协方差如何获得？ | 参数尺度、可行边界、正则算子与惩罚强度依据是什么？ | 能否提供奇异值、多起点解、标准化残差及独立预测检验？
+
+@interpolation
+? 如何补出观测点之间的值，同时保留原有的增减方向？
+> 插值从已知节点出发，在相邻节点之间定义一条连续曲线。当节点值被视为准确、局部升降和平台又有明确意义时，可以采用保形分段三次埃尔米特插值。它为每个节点估计一条左右共用的切线，使曲线经过原数据且一阶导数连续。通过限制切线斜率，能够减少普通高阶插值可能产生的额外起伏。若观测本身噪声较大，精确穿点也会保留噪声。
+: 设节点 $x_0<\cdots<x_n$，对应函数值 $y_i$，区间编号为 $i=0,\ldots,n-1$。$h_i$ 为区间长度，$d_i$ 为割线斜率，$m_i$ 为待构造的节点导数。后两者的单位均为纵轴单位除以横轴单位。先排序、统一单位并处理重复横坐标，若同一位置对应不一致的值，需先核对测量口径。
+# 先确定每一段应当上升还是下降
+用差商描述相邻节点之间的平均变化率。不同区间长度不必相同，因此不能只比较纵坐标之差。
+= h_i=x_{i+1}-x_i,\qquad d_i=\frac{y_{i+1}-y_i}{h_i}
+最简单的参照是分段直线 $y_i+d_i(x-x_i)$，它不会在两点之间越过端点值，但相邻段的斜率可能在节点处突变。若希望一阶导数连续，就要先协调左右两条割线的方向。
+# 根据两侧割线构造内部切线
+对于内部节点，若两侧斜率异号，说明该点附近发生方向转折。若其中一侧斜率为零，则相邻区间是平台。两种情况下都令节点切线水平。
+= d_{i-1}d_i\le0\quad\Longrightarrow\quad m_i=0
+两侧方向相同时，使用考虑区间长度的加权调和平均，使较缓一侧也能限制切线的大小。先判断符号再做除法，避免在平台处除以零。
+= \begin{aligned}w_1&=2h_i+h_{i-1},\quad w_2=h_i+2h_{i-1},\\m_i&=\frac{w_1+w_2}{w_1/d_{i-1}+w_2/d_i}.\end{aligned}
+# 单独处理只有一侧数据的端点
+首端没有前一个区间。若至少有三个节点，先对最左三个点作局部二次插值，再取其在首端的一阶导数作为候选斜率。
+= m_0^*=\frac{(2h_0+h_1)d_0-h_0d_1}{h_0+h_1}
+若候选与首段方向相反或首段水平，就令 $m_0=0$。若首两段斜率异号且 $|m_0^*|>3|d_0|$，取 $m_0=3d_0$，其余情形保留候选值。末端交换区间顺序，用最后两段按同一规则计算。只有两个节点时，两端都取唯一割线斜率。
+# 用端点值和导数确定三次曲线
+对查询点 $x\in[x_i,x_{i+1}]$，令 $u=(x-x_i)/h_i$。三次多项式有四个系数，恰好由两个端点值和两个端点导数确定。将四项写成对各条件的独立贡献。
+= \begin{aligned}H_i(x)&=(2u^3-3u^2+1)y_i+(-2u^3+3u^2)y_{i+1}\\&\quad+(u^3-2u^2+u)h_i m_i+(u^3-u^2)h_i m_{i+1}.\end{aligned}
+在 $u=0$ 和 $u=1$ 分别代入即可还原端点值。由于 $du/dx=1/h_i$，导数项必须乘回 $h_i$。相邻两段共享同一个 $m_i$，所以在节点处切线自然接上。
+! 分段检查插值误差、端点导数和平台是否保持。每段的一阶导数是至多二次的多项式，核对其在端点及区间内部驻点处的符号即可判断整段单调性。保形规则不保证二阶导数连续，也不证明真实过程在稀疏节点之间没有峰值。超出节点范围的外推要另立假设。
++ 我们采用保形分段三次埃尔米特插值，在割线斜率同号时使用加权调和平均估计内部导数，在方向转折和平台处使用零导数。端点采用受限单侧估计，各区间根据端点值和共享导数组合成三次曲线，并逐段检验单调性。
+~ We used shape-preserving piecewise cubic Hermite interpolation. We estimated interior derivatives with a weighted harmonic mean of neighboring slopes when their signs agreed and set derivatives to zero at reversals and plateaus. We limited one-sided endpoint estimates, constructed each cubic from its endpoint values and derivatives, and checked monotonicity on every interval.
+% 重复横坐标、平台和缺失值如何处理？ | 各区间的割线斜率、内部导数和端点限制值是多少？ | 能否提供节点还原误差、导数符号检查和留点插值误差？
+
+@cubic_spline
+? 每段只用三次多项式，怎样把整条曲线光滑地接起来？
+> 若相邻区间需要同时保持函数值、斜率和二阶导数连续，逐段独立拟合往往无法处理连接处的条件。三次样条把整条曲线拆成低次多项式，用共享的节点导数把各段联立起来。自然三次样条进一步令两端二阶导数为零，适合节点可靠且没有额外端点斜率信息的插值任务。光滑性约束描述曲线如何连接，不能代替对单调性、正值性等实际条件的核查。
+: 设有 $n+1$ 个不同节点 $x_0<\cdots<x_n$ 与观测 $y_0,\ldots,y_n$。记 $h_i=x_{i+1}-x_i$，$d_i=(y_{i+1}-y_i)/h_i$，$M_i=S''(x_i)$。其中 $S$ 为整条样条，$S_i$ 为第 $i$ 段，$M_i$ 的单位是纵轴单位除以横轴单位的平方。以下假设区间长度均为正。
+# 先核对需要多少个条件
+每个区间采用以左端点为原点的局部多项式。令 $z=x-x_i$，写成下式可避免在较大的绝对坐标上反复计算高次幂。
+= S_i(x)=a_i+b_i z+c_i z^2+e_i z^3
+共有 $4n$ 个待定系数。每段通过左右端点给出 $2n$ 个条件，内部节点的一阶与二阶导数连续再给出 $2(n-1)$ 个条件。还差两个条件，需由端点设定补足。自然边界取 $M_0=M_n=0$，若有可靠的端点斜率，可改用指定一阶导数的边界。
+# 用节点二阶导数消去局部未知量
+三次多项式的二阶导数是一条直线。它在左右端点分别取 $M_i$ 和 $M_{i+1}$，中间值由线性插值完全决定。
+= S_i''(x)=M_i+\frac{M_{i+1}-M_i}{h_i}z
+积分两次后，左端函数值确定常数项，右端函数值再确定一次项。逐项对比原多项式可得到全部系数。
+= \begin{aligned}a_i&=y_i,\qquad b_i=d_i-\frac{h_i}{6}(2M_i+M_{i+1}),\\ c_i&=\frac{M_i}{2},\qquad e_i=\frac{M_{i+1}-M_i}{6h_i}.\end{aligned}
+# 用切线连续条件建立三对角方程
+未知量现已缩减为各节点的 $M_i$。在内部节点 $x_i$，前一段从右端到达的斜率必须等于后一段在左端的斜率，否则曲线在节点处出现折角。
+= d_{i-1}+\frac{h_{i-1}}6(M_{i-1}+2M_i)=d_i-\frac{h_i}6(2M_i+M_{i+1})
+将未知量移到同一边，每条方程只联系三个相邻节点，因此矩阵只有主对角线及其两侧非零。
+= h_{i-1}M_{i-1}+2(h_{i-1}+h_i)M_i+h_iM_{i+1}=6(d_i-d_{i-1})
+代入自然边界值后，内部方程组严格对角占优。按行向前消元，再从最后一行向前回代，即可在线性时间内得到全部内部二阶导数。
+# 还原曲线并检查区间内部
+将解出的节点二阶导数代回系数公式，存储每段四个系数。查询时先在有序节点中找出所属区间，再采用嵌套乘法求值。
+= S_i(x)=a_i+z\{b_i+z(c_i+ze_i)\},\qquad S_i'(x)=b_i+2c_i z+3e_i z^2
+对每段求导数为零且位于区间内的根，将对应函数值与两端比较，就能发现节点之间的额外峰谷。只有两个节点时，自然边界直接给出连接它们的直线。
+! 检查每个节点的穿点误差及相邻两段一阶、二阶导数之差。比较自然边界、指定斜率边界和保形插值，尤其注意首尾区间与稀疏区间。自然边界只规定端点处的二阶导数为零，不能由此推断区间外真实变化必为直线。
++ 我们在各相邻节点间构造三次多项式，以节点二阶导数为未知量，将一阶连续条件和自然端点条件写成三对角方程组。求解后恢复各段系数，检验函数值及导数的连接误差，并通过区间内部驻点识别可能的过冲。
+~ We constructed cubic polynomials on successive knot intervals and used the second derivatives at the knots as unknowns. First-derivative continuity and natural endpoint conditions yielded a tridiagonal system. We recovered the polynomial coefficients, verified continuity of the fitted values and derivatives, and examined interior stationary points for overshoot.
+% 节点间距、重复值和量纲怎样处理？ | 为什么选择当前边界条件，各节点的二阶导数是多少？ | 能否提供分段系数、连接误差和区间内部驻点检查结果？
+
+@smoothing_spline
+? 观测本身含有噪声时，曲线应该多贴近这些点？
+> 逐点插值会把测量误差也画成局部变化。平滑样条允许拟合曲线偏离观测，同时对频繁弯曲施加代价。前一项鼓励解释已有信息，后一项限制曲线对短尺度扰动的响应。两项的相对强度由平滑参数决定。该方法适合真实关系具有一定连续性、观测误差可量化的场景。若过程包含突变，应先考虑分段建模，以免平滑跨越实际存在的断点。
+: 记不同横坐标为 $x_1<\cdots<x_n$，观测为 $y_i$，相对精度权重为 $w_i>0$。$W=\operatorname{diag}(w_i)$，$y$ 为观测列向量。拟合函数 $f$ 具有平方可积的二阶导数。平滑参数 $\lambda\ge0$ 的尺度依赖横纵坐标单位、权重和残差项是否取平均，跨数据集比较前须统一这些约定。
+# 将拟合偏差与弯曲程度放入同一目标
+用加权平方残差衡量拟合偏差，用二阶导数平方的积分累计曲线弯曲程度。平方使正负方向的弯曲不会相互抵消。
+= J(f)=\sum_{i=1}^n w_i[y_i-f(x_i)]^2+\lambda\int_{x_1}^{x_n}[f''(x)]^2\,dx
+任意直线的二阶导数恒为零，斜率再大也不会受到弯曲惩罚。固定权重时，$\lambda$ 越大越偏向整体直线。$\lambda=0$ 时所有穿点函数都有零残差，通常取其中弯曲代价最小的自然插值样条作为极限解。
+# 将无限维搜索缩减到自然三次样条
+固定各节点的拟合值，令 $s$ 为经过这些拟合值的自然三次样条，写 $f=s+v$，其中 $v$ 在所有节点为零。逐段分部积分两次，内部端点因二阶导数连续和 $v$ 的节点值为零而抵消，外端点由自然边界消去。
+= \int s''v''\,dx=0,\qquad \int(f'')^2\,dx=\int(s'')^2\,dx+\int(v'')^2\,dx
+每段的四阶导数为零，因此没有剩余的内部积分项。两条曲线的观测残差相同，样条的弯曲代价更小或相等。这样只需在有限个样条基函数的线性组合中寻找解。
+# 解带惩罚的正规方程
+取自然样条基函数 $B_j$，写成 $f(x)=\sum_j c_jB_j(x)$。设计矩阵 $X$ 的元素为 $X_{ij}=B_j(x_i)$，惩罚矩阵由基函数的二阶导数内积给出。
+= \Omega_{jk}=\int_{x_1}^{x_n}B_j''(x)B_k''(x)\,dx,\qquad J(c)=(y-Xc)^\top W(y-Xc)+\lambda c^\top\Omega c
+对系数向量求导并令梯度为零，得到一组线性方程。实际计算用矩阵分解求解，再将系数乘回设计矩阵获得节点拟合值。
+= (X^\top WX+\lambda\Omega)\widehat c=X^\top Wy,\qquad \widehat y=X\widehat c
+# 用预测误差选择平滑强度
+给定平滑参数时，拟合值是观测的线性变换。令 $A_\lambda$ 为平滑矩阵，其迹可视为有效自由度，反映曲线能随数据变化的灵活程度。
+= A_\lambda=X(X^\top WX+\lambda\Omega)^{-1}X^\top W
+在独立同方差、等权条件下，可用广义交叉验证选择平滑参数。它用平均杠杆值替代逐点留一修正中的各点杠杆值，惩罚单靠增加自由度得到的低残差。
+= \mathrm{GCV}(\lambda)=\frac{\|y-A_\lambda y\|_2^2/n}{[1-\operatorname{tr}(A_\lambda)/n]^2}
+在正参数网格上比较并细化最低点附近的搜索。若观测具有时间相关性，应采用连续分块或向前验证，避免邻近信息泄漏。
+! 核对参数两端的插值极限与加权直线极限。比较相邻平滑强度下峰值、转折点和残差的变化，检查局部异常是否主导整条曲线。平滑得到的导数通常比函数值更敏感，未观察区间的走势尤其需要独立证据。
++ 我们以加权残差平方和与二阶导数平方积分构造平滑目标，在自然三次样条空间内求解带惩罚的线性方程。按观测依赖结构选择交叉验证方式确定平滑参数，并结合有效自由度、残差结构与局部特征稳定性评价拟合。
+~ We fitted a natural cubic smoothing spline by minimizing weighted squared residuals plus a penalty on the integrated squared second derivative. We solved the penalized linear system and selected the smoothing parameter by cross-validation appropriate to the dependence among observations. We assessed fit using effective degrees of freedom, residual patterns, and the stability of local features.
+% 权重来自哪里，坐标是否标准化，目标按总和还是均值定义？ | 平滑参数按哪种验证方式选择，最优点附近的误差曲线怎样？ | 能否提供有效自由度、残差和不同平滑强度下的局部峰谷位置？

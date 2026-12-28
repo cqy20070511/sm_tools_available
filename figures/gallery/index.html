@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>美赛 · 科研绘图册</title>
+  <link rel="stylesheet" href="atlas.css">
+  <script src="catalog.js" defer></script>
+  <script src="atlas.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="name"><svg width="33" height="33" aria-hidden="true" viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#003e43"/><path d="M6 28V8M6 28H30M10 20l5-6 6 3 8-8" fill="none" stroke="#f8fffc" stroke-width="1.5"/><g fill="#d4ed7a"><circle cx="15" cy="14" r="2.5"/><circle cx="21" cy="17" r="2.5"/><circle cx="29" cy="9" r="2.5"/></g></svg> MCM / ICM <span>绘图册</span></div>
+  <nav><a href="../guide.md">使用指南</a><a href="../mcm-figures/SKILL.md">绘图技能</a><a href="../research.md">参考资源 ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div><h1>从研究问题选图</h1>
+    <p>先选图型和风格，再打开样例获取输入数据、复现命令和可编辑的 AI 提示词。</p></div>
+    <div class="stat" id="stat"></div>
+  </section>
+  <section aria-label="选择风格">
+    <div class="styles" id="styles"></div>
+    <div class="styleNote" id="styleNote" aria-live="polite"></div>
+  </section>
+  <section class="filter">
+    <div class="topics" id="topics" aria-label="按研究目的筛选"></div>
+    <label class="query"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" fill="none"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l5 5"/></g></svg><input id="search" type="search" placeholder="搜图名、用途、关键词" aria-label="搜索绘图样例"></label>
+  </section>
+  <section class="gallery" id="cards" aria-label="图表样例"></section>
+  <p id="noresults" hidden>没有匹配的图型。<button type="button" id="reset">清空筛选</button></p>
+  <noscript>此离线画廊需要浏览器支持 JavaScript。也可直接查看各风格文件夹内的 PNG 与 JSON。</noscript>
+</main>
+<footer class="wrap">
+  <p>历史示例使用 Jennifer Bryan 整理的 1952–2007 年数据。模拟实验和示意流程用于演练，不可当作真实赛题结果。</p>
+  <p>Based on free material from <a href="https://www.gapminder.org/data/">GAPMINDER.ORG</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY</a> • <a href="../sources/attribution.md">数据口径与出处</a></p>
+</footer>
+<dialog id="details" aria-labelledby="chartName">
+  <div class="bar">
+    <div><strong id="chartName"></strong><span id="dataType"></span></div>
+    <button type="button" id="close" aria-label="关闭样例">关闭 <kbd>Esc</kbd></button>
+  </div>
+  <div class="panel">
+    <section class="plate">
+      <div class="figurePreview"><a id="imageLink" target="_blank" rel="noopener"><img id="image" alt=""></a></div>
+      <p id="caption"></p>
+      <div class="downloads" id="downloads"></div>
+      <p class="eyebrow">输入表头与映射</p>
+      <div id="columns"></div>
+      <p class="eyebrow">在项目根目录复现当前样例</p>
+      <div class="command"><code id="cmd"></code><button type="button" id="copyCmd" title="复制 PowerShell 命令">复制</button></div>
+      <p class="muted">各风格都能导出 SVG、PDF 和 PNG。画廊提供紧凑预览。正式排版时在命令末尾添加 <code>--paper</code> 导出大字版，并在最终 PDF 中核对实际字号。</p>
+    </section>
+    <section class="editor">
+      <div class="editorRow">
+        <label>配色与字形<select id="stylePick"></select></label>
+        <label>AI 任务<select id="mode"></select></label>
+      </div>
+      <p id="use"></p>
+      <label>你的问题与材料<textarea rows="3" id="question" placeholder="例如，用 data/test.csv 比较两种模型的样本外误差。单位是分钟，分组列为 model。"></textarea></label>
+      <div class="promptHead"><label for="prompt">提示词 · 可直接编辑</label><button type="button" id="rebuild">恢复模板</button></div>
+      <textarea id="prompt" spellcheck="false" rows="15"></textarea>
+      <button type="button" id="copyPrompt">复制提示词</button>
+      <p id="status" role="status"></p>
+      <p class="muted">本页离线生成文字，不上传材料，不调用模型。切换风格、任务或修改研究问题会重建提示词。</p>
+    </section>
+  </div>
+</dialog>
+</body></html>

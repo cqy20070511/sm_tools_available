@@ -1,0 +1,45 @@
+{
+  "file": "line.csv",
+  "sha256": "79f8acf915b3eae44e1e24859f5672c4851f889b2ce9612e0294ded900f382b2",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 60,
+  "mapping": {
+    "x": "year",
+    "y": "median",
+    "group": "continent"
+  },
+  "columns": [
+    "continent",
+    "year",
+    "median"
+  ],
+  "ranges": {
+    "x": [
+      1952.0,
+      2007.0
+    ],
+    "y": [
+      38.833,
+      80.7195
+    ]
+  },
+  "chart": "line",
+  "style": "engineering",
+  "title": "Life expectancy rose across all five groups",
+  "xlabel": "Year",
+  "ylabel": "Median life expectancy at birth (years)",
+  "note": "Country medians by continent • 142 countries in the full sample • Gapminder",
+  "dpi": 155,
+  "source_type": "历史数据统计",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "artifacts": {
+    "png": "dd36fa8c465c97eb2e912732fb489954aa755bdfe90b2a11da6d80c417ed1b53"
+  }
+}

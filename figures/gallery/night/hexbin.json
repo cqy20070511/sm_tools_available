@@ -1,0 +1,51 @@
+{
+  "file": "hexbin.csv",
+  "sha256": "44c1534faede5383bb39cfc56f0344a387aa05827a697a2ed4b6084c956de966",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 1704,
+  "mapping": {
+    "x": "log10_GDPpc",
+    "y": "lifeExp"
+  },
+  "columns": [
+    "country",
+    "year",
+    "log10_GDPpc",
+    "lifeExp"
+  ],
+  "ranges": {
+    "x": [
+      2.382315858,
+      5.055084368
+    ],
+    "y": [
+      23.599,
+      82.603
+    ]
+  },
+  "chart": "hexbin",
+  "style": "night",
+  "title": "Country-year observations across income levels",
+  "xlabel": "Log₁₀ GDP per capita (inflation-adjusted USD)",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "One observation per country and year • 1,704 records • Gapminder",
+  "dpi": 240,
+  "source_type": "历史观测",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "hexbin": {
+    "gridsize": 22,
+    "total": 1704
+  },
+  "artifacts": {
+    "png": "a371fdfaf3e1ef091b6d56b2b27df70d29c3e37e65498fcd0ef454ec18e346bf",
+    "svg": "715a09c54d7bc4676f44379acb15778dc412abbac4b050fbdd5bb667b542191c",
+    "pdf": "83ffb579033b17d92f6cf86b174a6153d3297f5c67c6e96ac1d2e12f9e7193df"
+  }
+}

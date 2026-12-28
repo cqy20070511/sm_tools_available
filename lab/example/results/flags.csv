@@ -1,0 +1,9 @@
+﻿source_row,column,flag,input,numeric_value
+6,actual,outside_1.5_IQR,75.80,75.8
+7,actual,outside_1.5_IQR,75.81,75.81
+31,actual,outside_1.5_IQR,75.91,75.91
+32,actual,outside_1.5_IQR,75.80,75.8
+7,baseline,outside_1.5_IQR,75.80,75.8
+8,baseline,outside_1.5_IQR,75.81,75.81
+32,baseline,outside_1.5_IQR,75.91,75.91
+33,baseline,outside_1.5_IQR,75.80,75.8

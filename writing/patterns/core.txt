@@ -1,0 +1,54 @@
+建模与求解|我们采用[方法]预测[对象]。|We used [方法] to forecast [对象].|用 建模 预测 预报 估计 未来|对象需要带时间指向。若任务是估计未观测量，请用 estimate。|to forecast;to predict;we use
+建模与求解|我们使用[方法]估计[参数]。|We estimated [参数] using [方法].|利用 估算 参数估计 方法 拟合|把待估量放在前面，方法放在句尾，便于下一句说明参数。|we estimate;we estimated;estimated using
+建模与求解|我们用[方法]分析[变量甲]与[变量乙]之间的关系。|We used [方法] to examine the relationship between [变量甲] and [变量乙].|关系 相关性 联系 研究 探究 建立关系|适合观察性分析。这里陈述研究问题，尚未对因果作判断。|relationship between;the relationship;to examine
+建模与求解|我们建立了[模型]来预测[对象]。|We developed [模型] to predict [对象].|构建 预测模型 建立模型 预估|模型槽填带冠词的完整名词短语。后面应说明如何独立验证。|we developed;we develop;to predict
+建模与求解|我们以[目标]最小化为目标，同时满足[约束]。|We minimized [目标] subject to [约束].|最小化 以最小 成本最低 最小 约束条件 优化|用于明确写出了约束的优化模型。若只建立模型，应用 formulated 说明建模动作。|minimize;subject to
+建模与求解|我们以[目标]最大化为目标，同时满足[约束]。|We maximized [目标] subject to [约束].|最大化 收益最高 最大 效益 约束条件 优化|目标和约束分别对应数学模型中的目标函数和可行域。|maximize;subject to
+建模与求解|我们采用[方法]求解该模型。|We solved the model using [方法].|用 求解 寻优 得到解 算法|若只能保证近似解，改写为 searched for a feasible solution using，避免暗示精确最优。|solve the model;to solve;we solve
+摘要与任务|我们的目标是在[约束]下最小化[目标]。|Our objective is to minimize [目标] subject to [约束].|目标 目的 在限制下 最小化 优化|摘要中说明要做什么决定，求解步骤留给后文。|our objective;to minimize;subject to
+摘要与任务|我们研究[变量甲]与[变量乙]之间的关系。|We examine the relationship between [变量甲] and [变量乙].|研究 相关 关系 联系 探讨|适合引出研究问题，无需先假定方向。|relationship between;we examine
+摘要与任务|本文提出一种估计[对象]的方法。|We propose a method for estimating [对象].|本文 提出 新方法 估计 新模型|后文要交代具体贡献，不能仅靠 propose 表示创新。|we propose;a method for
+假设与定义|我们假设[变量]保持不变。|We assume that [变量] remains constant.|设 假定 保持恒定 不随时间变化 不变 常数|变量填单数名词或符号，后文交代假设在哪个范围内成立。|we assume;remains constant;assume that
+假设与定义|在其他条件不变的情况下，我们考察[变量]变化的影响。|Holding all other factors constant, we examined the effect of varying [变量].|其他条件相同 控制变量 其余固定 单因素变化|仅在确实保持其他输入不变的模型试验中使用。|other factors;held constant;keeping other
+假设与定义|用[符号]表示[变量]。|Let [符号] denote [变量].|令 定义 记作 代表 为 表示符号|符号可用 LaTeX。变量建议补齐下标、范围与单位。|denote;denotes;let
+数据处理|我们用[方法]填补缺失值。|We imputed missing values using [方法].|缺失值 空值 插补 填补 缺失数据 补全|说明采用什么信息估计缺测，时间预测还需排除未来信息。|missing values;missing data;interpolation
+数据处理|我们对[变量]进行标准化。|We standardized [变量].|标准化 z分数 去量纲 尺度|方法节应紧跟标准化公式，说明中心和尺度由哪组数据估计。|standardized;standardization
+数据处理|我们将数据集划分为训练集和测试集。|We divided the data into a training set and a test set.|分为 划分 数据切分 测试集 训练集 训练数据 测试数据|补充划分依据，尤其注意时间、地区或主体泄漏。|training set;test set;training data
+数据处理|我们剔除了[剔除条件]的观测。|We excluded observations with [剔除条件].|删除 去掉 剔除 异常值 无效 数据清洗|条件填名词短语。应说明阈值来源及被删除的条数。|we excluded;we removed;outliers
+验证与比较|我们采用[方法]验证模型。|We evaluated the model using [方法].|检验 效果 评价 模型性能 交叉验证 用 验证|说明具体指标和验证单位。evaluate 只表示评价动作。|to evaluate;cross-validation;model performance
+验证与比较|我们用[指标]衡量预测误差。|We measured prediction error using [指标].|均方根误差 平均绝对误差 评价指标 评估 模型精度|写清误差单位和数值越小越好。|prediction error;mean absolute error;root mean squared error
+验证与比较|我们将[模型甲]与[模型乙]在同一测试集上进行比较。|We compared [模型甲] with [模型乙] on the same test set.|相同测试集 同一数据 模型比较 基线 对照 对比|检查两组预测是否使用了相同的信息截止点。|we compared;test set;compared with
+结果与图表|与[基准]相比，[指标]降低了[幅度]。|Relative to [基准], [指标] decreased by [幅度].|相比 基准 对照 下降了 减少了 降低了 误差 降幅 比原来 低了|by 表示差额或相对降幅。基准不为零时才能计算相对降幅。|relative to;decreased by;reduced by
+结果与图表|与[基准]相比，[指标]提高了[幅度]。|Relative to [基准], [指标] increased by [幅度].|相比 增加了 提升了 上升了 提高了 增幅 高了|区分相对增加和百分点之差，确认对比的分母。|relative to;increased by;improved by
+结果与图表|[指标]从[初值]降至[终值]。|[指标] fell from [初值] to [终值].|从 下降到 降低到 由 降至 减少到 前后|两端要使用同一口径和单位。保留终值，读者能自行核算变化幅度。|decreased from;fell from;reduced from;a decrease;declined
+结果与图表|[指标]从[初值]升至[终值]。|[指标] rose from [初值] to [终值].|从 增加到 提升到 由 升至 增至 提高到 上升到|明确先后时间或策略顺序。|increased from;rose from;grew from
+结果与图表|[指标]下降了[幅度]。|[指标] decreased by [幅度].|下降了 减少了 降低了 下降幅度 下降百分比 下跌了|by 后面接变化量，需在前文交代相对哪一期或哪一组。|decreased by;reduced by;fell by
+结果与图表|[指标]下降到[终值]。|[指标] decreased to [终值].|降至 下降到 降到了 减少到 降低到 下降至 仅剩|to 后面放最终水平，不能把降幅填在这里。|decreased to;reduced to;dropped to
+结果与图表|[指标]提高了[幅度]。|[指标] increased by [幅度].|上升了 提升了 提高了 增加了 上涨了 增长了 改善幅度|确认是变化量。准确率等百分数之差可写 percentage points。|increased by;rose by;improved by
+结果与图表|[指标]提高到[终值]。|[指标] increased to [终值].|升至 提高至 提升至 增长至 上升到 提高到 增加到 增至|to 后面只写最终水平。|increased to;rose to;reached
+结果与图表|[变量甲]与[变量乙]呈正相关。|[变量甲] was positively correlated with [变量乙].|正相关 正向关系 同向 上升 相关关系|只在计算了相关性后使用。主语为复数时用 were，另报相关系数和样本范围。|positively correlated;positive correlation
+结果与图表|[变量甲]与[变量乙]呈负相关。|[变量甲] was negatively correlated with [变量乙].|负相关 负向关系 反向 相关关系|描述相关方向，不能据此声称存在因果效应。主语为复数时用 were。|negatively correlated;negative correlation
+结果与图表|图[图号]展示了[对象]随时间的变化。|Figure [图号] shows how [对象] changed over time.|如图所示 图中给出 随时间变化 趋势 图示|图号可带子图字母。后续指出值得注意的转折或组间差，而非再抄图题。|figure;over time;as shown in
+结果与图表|表[表号]汇总了[对象]。|Table [表号] summarizes [对象].|如表所示 表格 汇总表 见表 所列|适用于正文引出汇总表，随后指出最重要的一项对照。|table;summarizes
+结果与图表|结果表明，[结论]。|The results indicate that [结论].|结果显示 研究表明 可以看出 指出 由此可见 分析发现|补入包含主语和谓语的完整从句。若证据有限，可换用 suggest。|results indicate;results show;results suggest
+结果与图表|[指标]为[数值]。|[指标] was [数值].|为 达到 等于 结果数值 指标 得分|此句用于单数或不可数指标。数值填入量纲和时间范围。|was estimated;accuracy;error
+敏感性与不确定性|我们对[参数]进行了敏感性分析。|We assessed the sensitivity of the model output to [参数].|参数扰动 敏感度 灵敏度 敏感性分析 变化幅度|说明扰动范围及“模型输出”具体指什么量。|sensitivity analysis;sensitivity of;sensitive to
+敏感性与不确定性|我们将[参数]上下调整[幅度]，其余参数保持不变。|We varied [参数] by ±[幅度] while holding the other parameters fixed.|参数 上下浮动 上下调整 上下波动 正负 波动 扰动 固定其他|说明基准值、扰动尺度及选择该范围的依据。|parameters;varied by;perturbation
+敏感性与不确定性|当[参数]在[下界]至[上界]之间变化时，排序保持不变。|The ranking remained unchanged as [参数] varied from [下界] to [上界].|敏感性 参数范围 排名稳定 排序不变 稳健 性能稳定|只在实际检查过的范围内陈述稳定性，离散测试点不保证整段区间。|ranking;remained unchanged;varied from
+局限与建议|相关性并不意味着因果关系。|Correlation alone does not establish causation.|相关不代表因果 相关性不等于因果 因果推断 不能说明导致 无法证明因果|在报告观察性关联后使用。若已用识别设计，可进一步交代其依赖的假设。|causal;causation;correlation
+局限与建议|由于缺少[数据]，我们无法估计[对象]。|Without [数据], we could not estimate [对象].|数据不足 缺少数据 资料有限 局限 无法估计|指出缺失信息怎样限制具体结论。|lack of;limited data;due to
+衔接与总结|在此基础上，我们进一步分析[对象]。|Building on these results, we examine [对象].|在此基础上 基于上述结果 接下来 进一步 承上启下|上一句需要有明确可用的结果，避免空指代。|based on;building on;further analyze
+衔接与总结|我们将上述估计值作为下一阶段的输入。|We use these estimates as inputs to the next stage.|上一问 上一阶段 代入 输入 后续 模型衔接 作为下一问的基础|前文须说明有哪些估计值和它们的单位。|as input;as inputs;next stage
+衔接与总结|综上，这些结果支持[结论]。|Taken together, these findings support [结论].|综上所述 总而言之 综合来看 总结 可见 因此|用名词短语说明共同支持的判断。若证据方向相反，应先解释分歧。|taken together;in conclusion;these results
+结果与图表|[指标]从[初值]降至[终值]，减少了[点数]个百分点。|[指标] fell from [初值] to [终值], a decrease of [点数] percentage points.|百分点 下降 少了 降低了 减少多少个点 降幅|初值与终值均为百分数。绝对差写 percentage points，相对下降才用百分比。如果差值为一，使用单数 point。|percentage points;a decrease of;decrease in
+结果与图表|[指标]先升后降。|[指标] initially rose and then declined.|先升后降 先增后减 先上升后下降 先涨后跌 先上去再下来 倒U形|描述趋势时补充横轴含义，若要定位峰值需进一步报告转折点。|initially;then decreased;first increases
+结果与图表|[指标]先降后升。|[指标] initially declined and then rose.|先降后升 先减后增 先下降后上升 先跌后涨 先下去再上来 U形|描述走势，并说明转折前后的区间。|initially;then increased;first decreases
+数据处理|我们将空白项记为缺失，保留实际观测到的零值。|We treated blank entries as missing and retained recorded zeros.|缺失值 不能当零 空缺 没填 没写 空着 空白 零值 缺失编码|适用于记录规则明确区分未观测和观测为零的情形。|missing data;missing values;missing value
+数据处理|我们在相邻的有效观测之间用线性插值补齐缺口。|We filled gaps by linear interpolation between adjacent valid observations.|断档 前后连线 补齐 缺几天 没数据 缺失值 线性插值|只对两侧都有观测的缺口采用。若是实时预测，后一端观测会泄露未来信息。|linear interpolation;interpolation;missing values
+数据处理|我们计算此前[天数]天的平均值，不计入当天。|We averaged the observations over the preceding [天数] days, excluding the current day.|前几天 过去一周 移动平均 滚动均值 滑动 不包含今天|适用于按日汇总的观测，注明缺测日如何处理。|average;moving average;previous
+验证与比较|我们在移除[组件]前后比较模型的预测准确率。|We compared predictive accuracy with and without [组件].|移除模块 消融实验 去掉组件 模型一部分 有无模块 效果 准不准|说明两次拟合的测试集、训练预算和其他设置是否一致。|with and without;predictive accuracy;we compared
+衔接与总结|然而，[限制]使这一结论的适用范围受到限制。|However, [限制] limits the scope of this conclusion.|但是 不过 然而 转折 反过来 相反 前面结论 限制|衔接上文结论。限制用单数名词短语，复数主语请把 limits 改为 limit。|however,;limitation;the scope
+衔接与总结|因此，我们将[结果]用于[用途]。|We therefore used [结果] to [用途].|因此 所以 由此 接下来 作为输入 上一问的输出|therefore 应当连接存在实质推理关系的两步。用途填动词原形起始的短语。|therefore;thus;as a result
+验证与比较|我们使用[折数]折交叉验证评估模型性能。|We assessed model performance using [折数]-fold cross-validation.|折交叉验证 K折 五折 十折 评估效果 预测性能|折数填英文数词或阿拉伯数字。时间或分组数据还需说明分折单位和顺序。|cross-validation;cross validation;model performance
+摘要与任务|我们的目标是最小化[目标]。|Our objective is to minimize [目标].|使最小 减少 尽可能低 越小越好 成本最低 优化目标|给出可计算的目标，若有多个目标要说明权衡规则。|to minimize;our objective
+摘要与任务|我们的目标是最大化[目标]。|Our objective is to maximize [目标].|使最大 增加 尽可能高 越大越好 利润最高 优化目标|若已将多项指标合成一个目标，请给出归一化和赋权依据。|to maximize;our objective

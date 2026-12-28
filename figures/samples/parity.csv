@@ -1,0 +1,143 @@
+﻿country,continent,observed,predicted
+Algeria,Africa,72.301,70.994
+Angola,Africa,42.731,41.003
+Benin,Africa,56.728,54.406
+Botswana,Africa,50.728,46.634
+Burkina Faso,Africa,52.295,50.65
+Burundi,Africa,49.58,47.36
+Cameroon,Africa,50.43,49.856
+Central African Republic,Africa,44.741,43.308
+Chad,Africa,50.651,50.525
+Comoros,Africa,65.152,62.974
+"Congo, Dem. Rep.",Africa,46.462,44.966
+"Congo, Rep.",Africa,55.322,52.97
+Cote d'Ivoire,Africa,48.328,46.832
+Djibouti,Africa,54.791,53.373
+Egypt,Africa,71.338,69.806
+Equatorial Guinea,Africa,51.579,49.348
+Eritrea,Africa,58.04,55.24
+Ethiopia,Africa,52.947,50.725
+Gabon,Africa,56.735,56.761
+Gambia,Africa,59.448,58.041
+Ghana,Africa,60.022,58.453
+Guinea,Africa,56.007,53.676
+Guinea-Bissau,Africa,46.388,45.504
+Kenya,Africa,54.11,50.992
+Lesotho,Africa,42.592,44.593
+Liberia,Africa,45.678,43.753
+Libya,Africa,73.952,72.737
+Madagascar,Africa,59.443,57.286
+Malawi,Africa,48.303,45.009
+Mali,Africa,54.467,51.818
+Mauritania,Africa,64.164,62.247
+Mauritius,Africa,72.801,71.954
+Morocco,Africa,71.164,69.615
+Mozambique,Africa,42.082,44.026
+Namibia,Africa,52.906,51.479
+Niger,Africa,56.867,54.496
+Nigeria,Africa,46.859,46.608
+Reunion,Africa,76.442,75.744
+Rwanda,Africa,46.242,43.413
+Sao Tome and Principe,Africa,65.528,64.337
+Senegal,Africa,63.062,61.6
+Sierra Leone,Africa,42.568,41.012
+Somalia,Africa,48.159,45.936
+South Africa,Africa,49.339,53.365
+Sudan,Africa,58.556,56.369
+Swaziland,Africa,39.613,43.869
+Tanzania,Africa,52.517,49.651
+Togo,Africa,58.42,57.561
+Tunisia,Africa,73.923,73.042
+Uganda,Africa,51.542,47.813
+Zambia,Africa,42.384,39.193
+Zimbabwe,Africa,43.487,39.989
+Argentina,Americas,75.32,74.34
+Bolivia,Americas,65.554,63.883
+Brazil,Americas,72.39,71.006
+Canada,Americas,80.653,79.77
+Chile,Americas,78.553,77.86
+Colombia,Americas,72.889,71.682
+Costa Rica,Americas,78.782,78.123
+Cuba,Americas,78.273,77.158
+Dominican Republic,Americas,72.235,70.847
+Ecuador,Americas,74.994,74.173
+El Salvador,Americas,71.878,70.734
+Guatemala,Americas,70.259,68.978
+Haiti,Americas,60.916,58.137
+Honduras,Americas,70.198,68.565
+Jamaica,Americas,72.567,72.047
+Mexico,Americas,76.195,74.902
+Nicaragua,Americas,72.899,70.836
+Panama,Americas,75.537,74.712
+Paraguay,Americas,71.752,70.755
+Peru,Americas,71.421,69.906
+Puerto Rico,Americas,78.746,77.778
+Trinidad and Tobago,Americas,69.819,68.976
+United States,Americas,78.242,77.31
+Uruguay,Americas,76.384,75.307
+Venezuela,Americas,73.747,72.766
+Afghanistan,Asia,43.828,42.129
+Bahrain,Asia,75.635,74.795
+Bangladesh,Asia,64.062,62.013
+Cambodia,Asia,59.723,56.752
+China,Asia,72.961,72.028
+"Hong Kong, China",Asia,82.208,81.495
+India,Asia,64.698,62.879
+Indonesia,Asia,70.65,68.588
+Iran,Asia,70.964,69.451
+Iraq,Asia,59.545,57.046
+Israel,Asia,80.745,79.696
+Japan,Asia,82.603,82
+Jordan,Asia,72.535,71.263
+"Korea, Dem. Rep.",Asia,67.297,66.662
+"Korea, Rep.",Asia,78.623,77.045
+Kuwait,Asia,77.588,76.904
+Lebanon,Asia,71.993,71.028
+Malaysia,Asia,74.241,73.044
+Mongolia,Asia,66.803,65.033
+Myanmar,Asia,62.069,59.908
+Nepal,Asia,63.785,61.34
+Oman,Asia,75.64,74.193
+Pakistan,Asia,65.483,63.61
+Philippines,Asia,71.688,70.303
+Saudi Arabia,Asia,72.777,71.626
+Singapore,Asia,79.972,78.77
+Sri Lanka,Asia,72.396,70.815
+Syria,Asia,74.143,73.053
+Taiwan,Asia,78.4,76.99
+Thailand,Asia,70.616,68.564
+Vietnam,Asia,74.249,73.017
+West Bank and Gaza,Asia,73.422,72.37
+"Yemen, Rep.",Asia,62.698,60.308
+Albania,Europe,76.423,75.651
+Austria,Europe,79.829,78.98
+Belgium,Europe,79.441,78.32
+Bosnia and Herzegovina,Europe,74.852,74.09
+Bulgaria,Europe,73.005,72.14
+Croatia,Europe,75.748,74.876
+Czech Republic,Europe,76.486,75.51
+Denmark,Europe,78.332,77.18
+Finland,Europe,79.313,78.37
+France,Europe,80.657,79.59
+Germany,Europe,79.406,78.67
+Greece,Europe,79.483,78.256
+Hungary,Europe,73.338,72.59
+Iceland,Europe,81.757,80.5
+Ireland,Europe,78.885,77.783
+Italy,Europe,80.546,80.24
+Montenegro,Europe,74.543,73.981
+Netherlands,Europe,79.762,78.53
+Norway,Europe,80.196,79.05
+Poland,Europe,75.563,74.67
+Portugal,Europe,78.098,77.29
+Romania,Europe,72.476,71.322
+Serbia,Europe,74.002,73.213
+Slovak Republic,Europe,74.663,73.8
+Slovenia,Europe,77.926,76.66
+Spain,Europe,80.941,79.78
+Sweden,Europe,80.884,80.04
+Switzerland,Europe,81.701,80.62
+Turkey,Europe,71.777,70.845
+United Kingdom,Europe,79.425,78.471
+Australia,Oceania,81.235,80.37
+New Zealand,Oceania,80.204,79.11

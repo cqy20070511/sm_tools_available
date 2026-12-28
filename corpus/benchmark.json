@@ -1,0 +1,478 @@
+{
+  "metrics": {
+    "zh": {
+      "n": 12,
+      "hit": 8,
+      "all_hit": 4,
+      "recall": 0.5,
+      "precision": 0.2667
+    },
+    "en": {
+      "n": 12,
+      "hit": 11,
+      "all_hit": 2,
+      "recall": 0.5417,
+      "precision": 0.2833
+    },
+    "all": {
+      "n": 24,
+      "hit": 19,
+      "all_hit": 6,
+      "recall": 0.5208,
+      "precision": 0.275
+    }
+  },
+  "detail": [
+    {
+      "id": "holdout-01",
+      "language": "zh",
+      "target": [
+        "ode",
+        "inverse",
+        "sensitivity"
+      ],
+      "predicted": [
+        "ode",
+        "sensitivity",
+        "robust",
+        "inverse",
+        "multiobjective"
+      ],
+      "hits": [
+        "inverse",
+        "ode",
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "holdout-02",
+      "language": "en",
+      "target": [
+        "pde",
+        "inverse"
+      ],
+      "predicted": [
+        "ode",
+        "nonlinear",
+        "sensitivity",
+        "pde",
+        "inverse"
+      ],
+      "hits": [
+        "inverse",
+        "pde"
+      ]
+    },
+    {
+      "id": "holdout-03",
+      "language": "zh",
+      "target": [
+        "system_dynamics",
+        "ode",
+        "monte_carlo"
+      ],
+      "predicted": [
+        "network",
+        "flow",
+        "robust",
+        "spatial",
+        "sensitivity"
+      ],
+      "hits": []
+    },
+    {
+      "id": "holdout-04",
+      "language": "en",
+      "target": [
+        "state_space",
+        "ode",
+        "inverse"
+      ],
+      "predicted": [
+        "monte_carlo",
+        "ode",
+        "spatial",
+        "sensitivity",
+        "inverse"
+      ],
+      "hits": [
+        "inverse",
+        "ode"
+      ]
+    },
+    {
+      "id": "holdout-05",
+      "language": "zh",
+      "target": [
+        "route",
+        "milp"
+      ],
+      "predicted": [
+        "robust",
+        "milp",
+        "multiobjective",
+        "network",
+        "flow"
+      ],
+      "hits": [
+        "milp"
+      ]
+    },
+    {
+      "id": "holdout-06",
+      "language": "en",
+      "target": [
+        "facility",
+        "shortest_path",
+        "robust"
+      ],
+      "predicted": [
+        "milp",
+        "multiobjective",
+        "network",
+        "flow",
+        "spatial"
+      ],
+      "hits": []
+    },
+    {
+      "id": "holdout-07",
+      "language": "zh",
+      "target": [
+        "dynamic_programming",
+        "milp"
+      ],
+      "predicted": [
+        "robust",
+        "milp",
+        "multiobjective",
+        "network",
+        "heuristic"
+      ],
+      "hits": [
+        "milp"
+      ]
+    },
+    {
+      "id": "holdout-08",
+      "language": "en",
+      "target": [
+        "queue",
+        "simulation_optimization"
+      ],
+      "predicted": [
+        "survival",
+        "multiobjective",
+        "queue",
+        "milp",
+        "robust"
+      ],
+      "hits": [
+        "queue"
+      ]
+    },
+    {
+      "id": "holdout-09",
+      "language": "zh",
+      "target": [
+        "glm",
+        "time_series",
+        "mixed_effects"
+      ],
+      "predicted": [
+        "spatial",
+        "robust",
+        "multiobjective",
+        "regression",
+        "time_series"
+      ],
+      "hits": [
+        "time_series"
+      ]
+    },
+    {
+      "id": "holdout-10",
+      "language": "en",
+      "target": [
+        "ranking",
+        "logistic",
+        "bootstrap"
+      ],
+      "predicted": [
+        "ranking",
+        "hypothesis",
+        "spatial",
+        "robust",
+        "network"
+      ],
+      "hits": [
+        "ranking"
+      ]
+    },
+    {
+      "id": "holdout-11",
+      "language": "zh",
+      "target": [
+        "survival",
+        "bootstrap"
+      ],
+      "predicted": [
+        "sensitivity",
+        "robust",
+        "multiobjective",
+        "monte_carlo",
+        "network"
+      ],
+      "hits": []
+    },
+    {
+      "id": "holdout-12",
+      "language": "en",
+      "target": [
+        "time_series",
+        "state_space",
+        "sensitivity"
+      ],
+      "predicted": [
+        "time_series",
+        "spatial",
+        "multiobjective",
+        "robust",
+        "monte_carlo"
+      ],
+      "hits": [
+        "time_series"
+      ]
+    },
+    {
+      "id": "holdout-13",
+      "language": "zh",
+      "target": [
+        "flow",
+        "milp"
+      ],
+      "predicted": [
+        "milp",
+        "flow",
+        "robust",
+        "multiobjective",
+        "heuristic"
+      ],
+      "hits": [
+        "flow",
+        "milp"
+      ]
+    },
+    {
+      "id": "holdout-14",
+      "language": "en",
+      "target": [
+        "network",
+        "flow",
+        "shortest_path"
+      ],
+      "predicted": [
+        "multiobjective",
+        "network",
+        "flow",
+        "milp",
+        "robust"
+      ],
+      "hits": [
+        "flow",
+        "network"
+      ]
+    },
+    {
+      "id": "holdout-15",
+      "language": "zh",
+      "target": [
+        "milp",
+        "queue",
+        "multiobjective"
+      ],
+      "predicted": [
+        "queue",
+        "multiobjective",
+        "robust",
+        "milp",
+        "system_dynamics"
+      ],
+      "hits": [
+        "milp",
+        "multiobjective",
+        "queue"
+      ]
+    },
+    {
+      "id": "holdout-16",
+      "language": "en",
+      "target": [
+        "dynamic_programming",
+        "simulation_optimization",
+        "monte_carlo"
+      ],
+      "predicted": [
+        "queue",
+        "monte_carlo",
+        "robust",
+        "network",
+        "milp"
+      ],
+      "hits": [
+        "monte_carlo"
+      ]
+    },
+    {
+      "id": "holdout-17",
+      "language": "zh",
+      "target": [
+        "spatial",
+        "regression",
+        "sensitivity"
+      ],
+      "predicted": [
+        "spatial",
+        "network",
+        "sensitivity",
+        "milp",
+        "shortest_path"
+      ],
+      "hits": [
+        "sensitivity",
+        "spatial"
+      ]
+    },
+    {
+      "id": "holdout-18",
+      "language": "en",
+      "target": [
+        "nonlinear",
+        "multiobjective",
+        "ode"
+      ],
+      "predicted": [
+        "multiobjective",
+        "sensitivity",
+        "nonlinear",
+        "robust",
+        "pca"
+      ],
+      "hits": [
+        "multiobjective",
+        "nonlinear"
+      ]
+    },
+    {
+      "id": "holdout-19",
+      "language": "zh",
+      "target": [
+        "system_dynamics",
+        "robust",
+        "multiobjective"
+      ],
+      "predicted": [
+        "robust",
+        "multiobjective",
+        "system_dynamics",
+        "milp",
+        "sensitivity"
+      ],
+      "hits": [
+        "multiobjective",
+        "robust",
+        "system_dynamics"
+      ]
+    },
+    {
+      "id": "holdout-20",
+      "language": "en",
+      "target": [
+        "markov",
+        "bootstrap"
+      ],
+      "predicted": [
+        "spatial",
+        "monte_carlo",
+        "regression",
+        "bootstrap",
+        "inverse"
+      ],
+      "hits": [
+        "bootstrap"
+      ]
+    },
+    {
+      "id": "holdout-21",
+      "language": "zh",
+      "target": [
+        "causal",
+        "bootstrap"
+      ],
+      "predicted": [
+        "robust",
+        "spatial",
+        "network",
+        "multiobjective",
+        "system_dynamics"
+      ],
+      "hits": []
+    },
+    {
+      "id": "holdout-22",
+      "language": "en",
+      "target": [
+        "game_theory",
+        "sensitivity"
+      ],
+      "predicted": [
+        "robust",
+        "sensitivity",
+        "multiobjective",
+        "milp",
+        "spatial"
+      ],
+      "hits": [
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "holdout-23",
+      "language": "zh",
+      "target": [
+        "ahp",
+        "topsis",
+        "sensitivity"
+      ],
+      "predicted": [
+        "robust",
+        "multiobjective",
+        "milp",
+        "network",
+        "flow"
+      ],
+      "hits": []
+    },
+    {
+      "id": "holdout-24",
+      "language": "en",
+      "target": [
+        "agent_based",
+        "network",
+        "sensitivity"
+      ],
+      "predicted": [
+        "network",
+        "milp",
+        "agent_based",
+        "sensitivity",
+        "spatial"
+      ],
+      "hits": [
+        "agent_based",
+        "network",
+        "sensitivity"
+      ]
+    }
+  ]
+}

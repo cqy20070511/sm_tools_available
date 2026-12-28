@@ -1,0 +1,54 @@
+{
+  "file": "line.csv",
+  "sha256": "79f8acf915b3eae44e1e24859f5672c4851f889b2ce9612e0294ded900f382b2",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 60,
+  "mapping": {
+    "x": "year",
+    "y": "median",
+    "group": "continent"
+  },
+  "columns": [
+    "continent",
+    "year",
+    "median"
+  ],
+  "ranges": {
+    "x": [
+      1952.0,
+      2007.0
+    ],
+    "y": [
+      38.833,
+      80.7195
+    ]
+  },
+  "chart": "line",
+  "style": "journal",
+  "title": "Life expectancy rose across all five groups",
+  "xlabel": "Year",
+  "ylabel": "Median life expectancy at birth (years)",
+  "note": "Country medians by continent • 142 countries in the full sample • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据统计",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.678926,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "04e72e99d276b624563887d5eaee0ebda956c1528b4a2a9bebbc17349ea0ae59",
+    "svg": "b81763796f44d23b8f34a4840f4fdf3ec851001243d84538fffc8a7f63872487",
+    "pdf": "b2d8fef26ab01098136316053c1d9fe891006a2550b3f0caaf48aba9ad0bb7a6"
+  }
+}

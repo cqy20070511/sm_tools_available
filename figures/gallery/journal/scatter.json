@@ -1,0 +1,46 @@
+{
+  "file": "scatter.csv",
+  "sha256": "60b8db4a707844db57039272faafc935a18d1f1729d875feb480f0384752ee49",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "x": "log10_GDPpc",
+    "y": "lifeExp",
+    "group": "continent"
+  },
+  "columns": [
+    "country",
+    "continent",
+    "log10_GDPpc",
+    "lifeExp"
+  ],
+  "ranges": {
+    "x": [
+      2.44334414,
+      4.693350428
+    ],
+    "y": [
+      39.613,
+      82.603
+    ]
+  },
+  "chart": "scatter",
+  "style": "journal",
+  "title": "Income and life expectancy in 2007",
+  "xlabel": "Log₁₀ GDP per capita (inflation-adjusted USD)",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "Each marker represents a country • 142 observations • Gapminder",
+  "dpi": 155,
+  "source_type": "历史观测",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "artifacts": {
+    "png": "08c9d65c8c51c2a1cb250d1228973cdb2d8101b1d14447807fe947522ca0c2aa"
+  }
+}

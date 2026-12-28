@@ -1,0 +1,2222 @@
+[
+  {
+    "year": 2009,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "MCM Judges’ Commentary",
+    "topic_zh": "交通环岛",
+    "source_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2009%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Results/2009_MCM_Judges_Commentary_Problem_A.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/designing-a-traffic-circle",
+    "note": "第三方文件名索引。原文请优先查看官方学术资源。"
+  },
+  {
+    "year": 2009,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "MCM Judges’ Commentary",
+    "topic_zh": "手机能源",
+    "source_url": "https://github.com/Zhangxzhang20/MCM-ICM2025/blob/4304c3d11e9fce3d226eab511d6c2bebc8510280/2009%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/Results/2009_MCM_Judges_Commentary_Problem_B.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/energy-and-the-cell-phone",
+    "note": "第三方文件名索引。原文请优先查看官方学术资源。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Controlling departing airport traffic",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/1989%20B%20Controlling%20departing%20airport%20traffic%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "How to please most of the people most of the time",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/1989%20B%20How%20to%20please%20most%20of%20the%20people%20most%20of%20the%20time.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Janet a better airport queue-sorting model",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/1989%20B%20Janet%20%20a%20better%20airport%20queue-sorting%20model%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Runway management a mathematical model",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/1989%20B%20Runway%20management%20a%20mathematical%20model%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "simulation of airport scheduling",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/89%20%20simulation%20of%20airport%20scheduling%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "commentary the outstanding aircraft queueing papers",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/s%20commentary%20%20the%20outstanding%20aircraft%20queueing%20papers%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1989,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "commentary modeling aircraft departures",
+    "topic_zh": "飞机起飞排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1989b/s%20commentary%20modeling%20aircraft%20departures%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Author’s Commentary the outstanding brain drug papers",
+    "topic_zh": "药物在大脑中的分布",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990a/1990%20A%20Author%E2%80%99s%20Commentary%20%20the%20outstanding%20brain%20drug%20papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-brain-drug-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Distribution of dopamine in the brain",
+    "topic_zh": "药物在大脑中的分布",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990a/1990%20A%20Distribution%20of%20dopamine%20in%20the%20brain%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-brain-drug-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Judge’s Commentary the outstanding brain drug papers",
+    "topic_zh": "药物在大脑中的分布",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990a/1990%20A%20Judge%E2%80%99s%20Commentary%20the%20outstanding%20brain%20drug%20papers%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-brain-drug-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A real snow job",
+    "topic_zh": "扫雪车调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990b/1990%20B%20A%20real%20snow%20job.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-snowplow-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Plower power",
+    "topic_zh": "扫雪车调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990b/1990%20B%20Plower%20power%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-snowplow-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The snowplow problem",
+    "topic_zh": "扫雪车调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990b/1990%20B%20The%20snowplow%20problem%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-snowplow-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The two-snowplow routing problem",
+    "topic_zh": "扫雪车调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990b/1990%20B%20The%20two-snowplow%20routing%20problem%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-snowplow-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1990,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "commentary the outstanding snowplow papers",
+    "topic_zh": "扫雪车调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1990b/s%20commentary%20the%20outstanding%20snowplow%20papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-snowplow-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1991,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A polynomial model for estimating water flow",
+    "topic_zh": "水箱流量",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991a/1991%20A%20A%20polynomial%20model%20for%20estimating%20water%20flow%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-water-tank-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Go with the flow",
+    "topic_zh": "水箱流量",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991a/1991%20A%20Go%20with%20the%20flow%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-water-tank-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Pump up the volume!",
+    "topic_zh": "水箱流量",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991a/1991%20A%20Pump%20up%20the%20volume%21.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-water-tank-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "commentary the outstanding water tank papers",
+    "topic_zh": "水箱流量",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991a/s%20commentary%20%20the%20outstanding%20water%20tank%20papers%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-water-tank-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Finding optimal Steiner trees",
+    "topic_zh": "斯坦纳树",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991b/1991%20B%20Finding%20optimal%20Steiner%20trees.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-steiner-tree-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Iterative and constructive models",
+    "topic_zh": "斯坦纳树",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991b/1991%20B%20Iterative%20and%20constructive%20models%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-steiner-tree-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Judge’s Commentary the outstanding Steiner tree papers",
+    "topic_zh": "斯坦纳树",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991b/1991%20B%20Judge%E2%80%99s%20Commentary%20%20the%20outstanding%20Steiner%20tree%20papers%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-steiner-tree-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The construction of a minimal-cost Steiner-tree",
+    "topic_zh": "斯坦纳树",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991b/1991%20B%20The%20construction%20of%20a%20minimal-cost%20Steiner-tree%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-steiner-tree-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1991,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "commentary the outstanding Steiner tree papers",
+    "topic_zh": "斯坦纳树",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1991b/s%20commentary%20the%20outstanding%20Steiner%20tree%20papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-steiner-tree-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1992,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Author’s Commentary the outstanding emergency power restoration papers",
+    "topic_zh": "紧急供电恢复",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1992b/1992%20B%20Author%E2%80%99s%20Commentary%20%20the%20outstanding%20emergency%20power%20restoration%20papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-emergency-power-restoration-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1992,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Development of an emergency response system",
+    "topic_zh": "紧急供电恢复",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1992b/1992%20B%20Development%20of%20an%20emergency%20response%20system%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-emergency-power-restoration-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1992,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Restoring power after storm to take months and millions",
+    "topic_zh": "紧急供电恢复",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1992b/1992%20B%20Restoring%20power%20after%20storm%20to%20take%20months%20and%20millions%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-emergency-power-restoration-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1992,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "commentary the outstanding emergency power restoration papers",
+    "topic_zh": "紧急供电恢复",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1992b/s%20commentary%20the%20outstanding%20emergency%20power%20restoration%20papers%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-emergency-power-restoration-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1993,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Coal tipple operations",
+    "topic_zh": "煤炭装卸",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1993b/1993%20B%20Coal%20tipple%20operations%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-coal-tipple-operations-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1993,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Judges' commentary the outstanding coal tipple operations papers",
+    "topic_zh": "煤炭装卸",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1993b/Judges%27%20commentary%20the%20outstanding%20coal%20tipple%20operations%20papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-coal-tipple-operations-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1993,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Practitioner's commentary the outstanding coal tipple operations papers",
+    "topic_zh": "煤炭装卸",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1993b/Practitioner%27s%20commentary%20the%20outstanding%20coal%20tipple%20operations%20papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-coal-tipple-operations-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1994,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Talking fast finding the makespan of a communications network",
+    "topic_zh": "通信网络",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1994b/1994%20B%20Talking%20fast%20finding%20the%20makespan%20of%20a%20communications%20network%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-communications-network-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1994,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "commentary finding makespans is NP-complete",
+    "topic_zh": "通信网络",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1994b/s%20commentary%20%20finding%20makespans%20is%20NP-complete%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-communications-network-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1994,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "commentary the outstanding communications network papers",
+    "topic_zh": "通信网络",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1994b/s%20commentary%20the%20outstanding%20communications%20network%20papers%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-communications-network-problem",
+    "note": "文件名索引，未核实正文和奖项。原目录 A、B 对调，按官方题意归类。"
+  },
+  {
+    "year": 1995,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Author’s Commentary The Outstanding Helix Intersections Papers",
+    "topic_zh": "螺旋线",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995a/1995%20A%20C%20Author%E2%80%99s%20Commentary%20The%20Outstanding%20Helix%20Intersections%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-single-helix-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Specialized Root-Finding Method",
+    "topic_zh": "螺旋线",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995a/1995%20A%20O%20A%20Specialized%20Root-Finding%20Method.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-single-helix-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Planes and Helices",
+    "topic_zh": "螺旋线",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995a/1995%20A%20O%20Planes%20and%20Helices.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-single-helix-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Single Helix",
+    "topic_zh": "螺旋线",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995a/1995%20A%20O%20The%20Single%20Helix.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-single-helix-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Helix Intersections Papers",
+    "topic_zh": "螺旋线",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995a/s%20Commentary%20%20The%20Outstanding%20Helix%20Intersections%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-single-helix-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Long-Term and Transient Pay Scale for College Faculty",
+    "topic_zh": "大学薪酬分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995b/1995%20B%20O%20Long-Term%20and%20Transient%20Pay%20Scale%20for%20College%20Faculty.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aluacha-balaclava-college-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Paying Professors What They’re Worth",
+    "topic_zh": "大学薪酬分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995b/1995%20B%20O%20Paying%20Professors%20What%20They%E2%80%99re%20Worth.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aluacha-balaclava-college-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1995,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The World’s Most Complicated Payroll",
+    "topic_zh": "大学薪酬分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1995b/1995%20B%20O%20The%20World%E2%80%99s%20Most%20Complicated%20Payroll.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aluacha-balaclava-college-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Detection of a Silent Submarine",
+    "topic_zh": "潜艇探测",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996a/1996%20A%20O%20Detection%20of%20a%20Silent%20Submarine.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-submarine-detection-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Gone Fishin",
+    "topic_zh": "潜艇探测",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996a/1996%20A%20O%20Gone%20Fishin.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-submarine-detection-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "How to Locate a Submarine",
+    "topic_zh": "潜艇探测",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996a/1996%20A%20O%20How%20to%20Locate%20a%20Submarine.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-submarine-detection-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Imaging Underwater Objects with Ambient Noise",
+    "topic_zh": "潜艇探测",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996a/1996%20A%20O%20Imaging%20Underwater%20Objects%20with%20Ambient%20Noise.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-submarine-detection-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Judge’s Commentary The Outstanding Contest Judging Papers A",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20J%20Judge%E2%80%99s%20Commentary%20The%20Outstanding%20Contest%20Judging%20Papers%20A.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "The Outstanding Contest Judging Papers B",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20J%20The%20Outstanding%20Contest%20Judging%20Papers%20B.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Judging a Mathematics Contest",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20O%20Judging%20a%20Mathematics%20Contest.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Modeling Better Modeling Judges",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20O%20Modeling%20Better%20Modeling%20Judges.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Select the Winners Fast",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20O%20Select%20the%20Winners%20Fast.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "The Inconsistent Judge",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20O%20The%20Inconsistent%20Judge.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Paper Selection Scheme Simulation Analysis",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/1996%20B%20O%20The%20Paper%20Selection%20Scheme%20Simulation%20Analysis.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1996,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Commentary Computer Support for The MCM",
+    "topic_zh": "竞赛评审",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1996b/s%20Commentary%20%20Computer%20Support%20for%20The%20MCM.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Three-Phase Model for Predator–Prey Analysis",
+    "topic_zh": "迅猛龙追逐",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997a/1997%20A%20O%20A%20Three-Phase%20Model%20for%20Predator%E2%80%93Prey%20Analysis.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-velociraptor-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Lunch on the Run",
+    "topic_zh": "迅猛龙追逐",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997a/1997%20A%20O%20Lunch%20on%20the%20Run.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-velociraptor-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Modeling Optimal Predator and Prey Strategies",
+    "topic_zh": "迅猛龙追逐",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997a/1997%20A%20O%20Modeling%20Optimal%20Predator%20and%20Prey%20Strategies.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-velociraptor-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Pursuit–Evasion Games in the Late Cretaceous",
+    "topic_zh": "迅猛龙追逐",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997a/1997%20A%20O%20Pursuit%E2%80%93Evasion%20Games%20in%20the%20Late%20Cretaceous.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-velociraptor-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Geometry and the Game Theory of Chases",
+    "topic_zh": "迅猛龙追逐",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997a/1997%20A%20O%20The%20Geometry%20and%20the%20Game%20Theory%20of%20Chases.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-velociraptor-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Judge’s Commentary The Outstanding Discussion Groups Papers",
+    "topic_zh": "讨论小组优化",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997b/1997%20B%20J%20Judge%E2%80%99s%20Commentary%20The%20Outstanding%20Discussion%20Groups%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Well-Mixed Assignments",
+    "topic_zh": "讨论小组优化",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997b/1997%20B%20M%20The%20Well-Mixed%20Assignments.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Greedy Algorithm for Solving Meeting Mixing Problems",
+    "topic_zh": "讨论小组优化",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997b/1997%20B%20O%20A%20Greedy%20Algorithm%20for%20Solving%20Meeting%20Mixing%20Problems.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "An Assignment Model for Fruitful Discussions",
+    "topic_zh": "讨论小组优化",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997b/1997%20B%20O%20An%20Assignment%20Model%20for%20Fruitful%20Discussions.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Meetings Bloody Meetings",
+    "topic_zh": "讨论小组优化",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997b/1997%20B%20O%20Meetings%20Bloody%20Meetings.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1997,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Using Simulated Annealing",
+    "topic_zh": "讨论小组优化",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1997b/1997%20B%20O%20Using%20Simulated%20Annealing.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Quick Algorithm for MRI Problem",
+    "topic_zh": "扫描成像",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998a/1998%20A%20M%20A%20Quick%20Algorithm%20for%20MRI%20Problem.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Image Reconstruction in MRI",
+    "topic_zh": "扫描成像",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998a/1998%20A%20M%20Image%20Reconstruction%20in%20MRI.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Method for Taking Cross Sections of Three-Dimensional Gridded Data",
+    "topic_zh": "扫描成像",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998a/1998%20A%20O%20A%20Method%20for%20Taking%20Cross%20Sections%20of%20Three-Dimensional%20Gridded%20Data.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Tricubic Interpolation Algorithm for MRI Image Cross Sections",
+    "topic_zh": "扫描成像",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998a/1998%20A%20O%20A%20Tricubic%20Interpolation%20Algorithm%20for%20MRI%20Image%20Cross%20Sections.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "MRI Slice Picturing",
+    "topic_zh": "扫描成像",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998a/1998%20A%20O%20MRI%20Slice%20Picturing.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Scanner Papers",
+    "topic_zh": "扫描成像",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998a/s%20Commentary%20The%20Outstanding%20Scanner%20Papers%282%29.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Place Students in Deciles Reasonably",
+    "topic_zh": "成绩膨胀",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998b/1998%20B%20H%20Place%20Students%20in%20Deciles%20Reasonably.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-grade-inflation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Case for Stricter Grading",
+    "topic_zh": "成绩膨胀",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998b/1998%20B%20O%20A%20Case%20for%20Stricter%20Grading.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-grade-inflation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Alternatives to the Grade Point Average",
+    "topic_zh": "成绩膨胀",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998b/1998%20B%20O%20Alternatives%20to%20the%20Grade%20Point%20Average.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-grade-inflation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Grade Infation A Systematic Approach",
+    "topic_zh": "成绩膨胀",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998b/1998%20B%20O%20Grade%20Infation%20%20A%20Systematic%20Approach.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-grade-inflation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1998,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Grade Inflation Papers",
+    "topic_zh": "成绩膨胀",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1998b/s%20Commentary%20The%20Outstanding%20Grade%20Inflation%20Papers%282%29.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-grade-inflation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Assessment Metheod of Impact",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/1999%20A%20H%20The%20Assessment%20Metheod%20of%20Impact.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Antarctic Asteroid Effects",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/1999%20A%20O%20Antarctic%20Asteroid%20Effects%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Asteroid Impact at the South Pole A Model-Based Risk Assessment",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/1999%20A%20O%20Asteroid%20Impact%20at%20the%20South%20Pole%20A%20Model-Based%20Risk%20Assessment.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Deep Impact",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/1999%20A%20O%20Deep%20Impact.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Not an Armageddon",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/1999%20A%20O%20Not%20an%20Armageddon.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Sky is Falling",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/1999%20A%20O%20The%20Sky%20is%20Falling.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Asteroid Impact Papers",
+    "topic_zh": "小行星撞击",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999a/s%20Commentary%20The%20Outstanding%20Asteroid%20Impact%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "How to Calculate the Lawful Capcity in the Constrained Condition",
+    "topic_zh": "非法集会",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999b/1999%20B%20H%20How%20to%20Calculate%20the%20Lawful%20Capcity%20in%20the%20Constrained%20Condition%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Determining the People Capacity of a Structur",
+    "topic_zh": "非法集会",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999b/1999%20B%20O%20Determining%20the%20People%20Capacity%20of%20a%20Structur.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Hexagonal Unpacking",
+    "topic_zh": "非法集会",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999b/1999%20B%20O%20Hexagonal%20Unpacking.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Room Capacity Analysis Using a Pair of Evacuation Models",
+    "topic_zh": "非法集会",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999b/1999%20B%20O%20Room%20Capacity%20Analysis%20Using%20a%20Pair%20of%20Evacuation%20Models.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Standing Room Only",
+    "topic_zh": "非法集会",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999b/1999%20B%20O%20Standing%20Room%20Only.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 1999,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Lawful Capacity Papers",
+    "topic_zh": "非法集会",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/1999b/s%20Commentary%20%20The%20Outstanding%20Lawful%20Capacity%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Channel Assignment Strategies for Cellular Phone Systems",
+    "topic_zh": "空中交通管制",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000a/2000%20A%20M%20Channel%20Assignment%20Strategies%20for%20Cellular%20Phone%20Systems.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Air Traffic Control",
+    "topic_zh": "空中交通管制",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000a/2000%20A%20O%20Air%20Traffic%20Control.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Iron Laws of Air Traffic Control",
+    "topic_zh": "空中交通管制",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000a/2000%20A%20O%20The%20Iron%20Laws%20of%20Air%20Traffic%20Control.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Safe Distance Between Airplanes and the Complexity of an Airspace Sector",
+    "topic_zh": "空中交通管制",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000a/2000%20A%20O%20The%20Safe%20Distance%20Between%20Airplanes%20and%20the%20Complexity%20of%20an%20Airspace%20Sector.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "You Make the Call Feasibility of Computerized Aircraft Control",
+    "topic_zh": "空中交通管制",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000a/2000%20A%20O%20You%20Make%20the%20Call%20Feasibility%20of%20Computerized%20Aircraft%20Control.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Air Traffic Control Papers",
+    "topic_zh": "空中交通管制",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000a/s%20Commentary%20%20The%20Outstanding%20Air%20Traffic%20Control%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Space Aliens Land, Threaten Global Destruction",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/2000%20B%20J%20Space%20Aliens%20Land%2C%20Threaten%20Global%20Destruction.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Channel Assignment Model The Span Without a Face",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/2000%20B%20O%20A%20Channel%20Assignment%20Model%20The%20Span%20Without%20a%20Face.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Radio Channel Assignments",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/2000%20B%20O%20Radio%20Channel%20Assignments.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Utilize the Limited Frequency Resources Efficiently",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/2000%20B%20O%20Utilize%20the%20Limited%20Frequency%20Resources%20Efficiently.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "re Outside the Coverage Area",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/re%20Outside%20the%20Coverage%20Area.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Channel Assignment Papers",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/s%20Commentary%20The%20Outstanding%20Channel%20Assignment%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2000,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "with the Big Band(width)",
+    "topic_zh": "无线电频率分配",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2000b/with%20the%20Big%20Band%28width%29.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Systematic Technique for Optimal Bicycle Wheel Selection",
+    "topic_zh": "自行车车轮",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001a/2001%20A%20O%20A%20Systematic%20Technique%20for%20Optimal%20Bicycle%20Wheel%20Selection.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-bicycle-wheel-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Selection of a Bicycle Wheel Type",
+    "topic_zh": "自行车车轮",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001a/2001%20A%20O%20Selection%20of%20a%20Bicycle%20Wheel%20Type.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-bicycle-wheel-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Spokes or Discs",
+    "topic_zh": "自行车车轮",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001a/2001%20A%20O%20Spokes%20or%20Discs.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-bicycle-wheel-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Bicycle Wheel Papers",
+    "topic_zh": "自行车车轮",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001a/s%20Commentary%20The%20Outstanding%20Bicycle%20Wheel%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-bicycle-wheel-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "When a Hard Wind Blows the Traffic Slows",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/2001%20B%20M%20When%20a%20Hard%20Wind%20Blows%20the%20Traffic%20Slows.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Please Move Quickly and Quietly to the Nearest Freeway",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/2001%20B%20O%20Please%20Move%20Quickly%20and%20Quietly%20to%20the%20Nearest%20Freeway.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Project H.E.R.O. Hurricane Evacuation Route Optimization",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/2001%20B%20O%20Project%20H.E.R.O.%20Hurricane%20Evacuation%20Route%20Optimization.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Crowd Before the Storm",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/2001%20B%20O%20The%20Crowd%20Before%20the%20Storm.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Traffic Flow Models and the Evacuation Problempdf",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/2001%20B%20O%20Traffic%20Flow%20Models%20and%20the%20Evacuation%20Problempdf.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Hurricane Evacuation Papers",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/s%20Commentary%20The%20Outstanding%20Hurricane%20Evacuation%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2001,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "with Floyd A Traffic Flow Analysis of South Carolina Hurricane Evacuation",
+    "topic_zh": "飓风疏散",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2001b/with%20Floyd%20A%20Traffic%20Flow%20Analysis%20of%20South%20Carolina%20Hurricane%20Evacuation.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Judge’s Commentary The Outstanding Wind and Waterspray Papers",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/2002%20A%20J%20Judge%E2%80%99s%20Commentary%20The%20Outstanding%20Wind%20and%20Waterspray%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Fountain Spray as a Particle Model",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/2002%20A%20M%20Fountain%20Spray%20as%20a%20Particle%20Model.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Foul Weather Fountain",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/2002%20A%20O%20A%20Foul%20Weather%20Fountain.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Simulating a Fountain",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/2002%20A%20O%20Simulating%20a%20Fountain.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Fountain That Math Built",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/2002%20A%20O%20The%20Fountain%20That%20Math%20Built.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Wind and Waterspray",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/2002%20A%20O%20Wind%20and%20Waterspray.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "in the Wind",
+    "topic_zh": "风与水雾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002a/in%20the%20Wind.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Judge’s Commentary The Outstanding Airline Overbooking Papers",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20J%20Judge%E2%80%99s%20Commentary%20The%20Outstanding%20Airline%20Overbooking%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "ACE is High",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20O%20ACE%20is%20High.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Models for Evaluating Airline Overbooking",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20O%20Models%20for%20Evaluating%20Airline%20Overbooking.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Optimal Overbooking",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20O%20Optimal%20Overbooking.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Probabilistically Optimized Airline Overbooking Strategies",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20O%20Probabilistically%20Optimized%20Airline%20Overbooking%20Strategies.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Airline Overbooking Problem",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20O%20The%20Airline%20Overbooking%20Problem.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Things That Go Bump in the Flight",
+    "topic_zh": "机票超售",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2002b/2002%20B%20O%20Things%20That%20Go%20Bump%20in%20the%20Flight.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Time-Independent Model of Box Safety for Stunt Motorcyclists",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/2003%20A%20O%20A%20Time-Independent%20Model%20of%20Box%20Safety%20for%20Stunt%20Motorcyclists.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Cardboard Comfortable When it comes to Crashing",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/2003%20A%20O%20Cardboard%20Comfortable%20When%20it%20comes%20to%20Crashing.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Fly With Confidence",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/2003%20A%20O%20Fly%20With%20Confidence.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Safe Landings",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/2003%20A%20O%20Safe%20Landings.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Thinking Outside the Box and Over the Elephant",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/2003%20A%20O%20Thinking%20Outside%20the%20Box%20and%20Over%20the%20Elephant.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "You Too Can Be James Bond",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/2003%20A%20O%20You%20Too%20Can%20Be%20James%20Bond.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Stunt Person Papers",
+    "topic_zh": "特技表演",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003a/s%20Commentary%20%20The%20Outstanding%20Stunt%20Person%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Optimization of Stereotactic Radiosurgery Treatment Planning",
+    "topic_zh": "伽马刀治疗规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003b/2003%20B%20M%20Optimization%20of%20Stereotactic%20Radiosurgery%20Treatment%20Planning.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Sphere-Packing Model for the Optimal Treatment Plan",
+    "topic_zh": "伽马刀治疗规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003b/2003%20B%20O%20A%20Sphere-Packing%20Model%20for%20the%20Optimal%20Treatment%20Plan.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Shelling Tumors with Caution and Wiggles",
+    "topic_zh": "伽马刀治疗规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003b/2003%20B%20O%20Shelling%20Tumors%20with%20Caution%20and%20Wiggles.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Shoot to Kill",
+    "topic_zh": "伽马刀治疗规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003b/2003%20B%20O%20Shoot%20to%20Kill.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Gamma Knife Problem",
+    "topic_zh": "伽马刀治疗规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003b/2003%20B%20O%20The%20Gamma%20Knife%20Problem.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2003,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Genetic Algorithm-Based Optimization Approach for Gamma Unit Treatment",
+    "topic_zh": "伽马刀治疗规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2003b/2003%20B%20O%20The%20Genetic%20Algorithm-Based%20Optimization%20Approach%20for%20Gamma%20Unit%20Treatment.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Fe-Fi-Fo Thumb",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/2004%20A%20M%20Fe-Fi-Fo%20Thumb.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Not Such a Small Whorl After All",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/2004%20A%20O%20Not%20Such%20a%20Small%20Whorl%20After%20All.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Myth of The Myth of Fingerprints",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/2004%20A%20O%20The%20Myth%20of%20The%20Myth%20of%20Fingerprints.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Rule of Thumb Prints Beat DNA",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/2004%20A%20O%20Z%20Rule%20of%20Thumb%20Prints%20Beat%20DNA.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary Fingerprint Identification",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/s%20Commentary%20%20Fingerprint%20Identification%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Fingerprints Papers",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/s%20Commentary%20The%20Outstanding%20Fingerprints%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Editorial The Good Fight",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/s%20Editorial%20The%20Good%20Fight.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "t Quite Put Our Finger On It",
+    "topic_zh": "指纹识别",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004a/t%20Quite%20Put%20Our%20Finger%20On%20It.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Virtual Lines in Topoland with these Designs",
+    "topic_zh": "快速通行排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004b/2004%20B%20M%20Virtual%20Lines%20in%20Topoland%20with%20these%20Designs.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Myopic Aggregate-Decision Model for Reservation Systems in Amusement Parks",
+    "topic_zh": "快速通行排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004b/2004%20B%20O%20A%20Myopic%20Aggregate-Decision%20Model%20for%20Reservation%20Systems%20in%20Amusement%20Parks.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Developing Improved Algorithms for QuickPass Systems",
+    "topic_zh": "快速通行排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004b/2004%20B%20O%20Developing%20Improved%20Algorithms%20for%20QuickPass%20Systems.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "KalmanQueue An Adaptive Approach to Virtual Queueing",
+    "topic_zh": "快速通行排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004b/2004%20B%20O%20KalmanQueue%20%20An%20Adaptive%20Approach%20to%20Virtual%20Queueing.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Theme-Park Queueing Systems",
+    "topic_zh": "快速通行排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004b/2004%20B%20O%20Theme-Park%20Queueing%20Systems.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2004,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Theme Park Simulation with a Nash-Equilibrium-Based Visitor Behavior Model",
+    "topic_zh": "快速通行排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2004b/2004%20B%20O%20Z%20Theme%20Park%20Simulation%20with%20a%20Nash-Equilibrium-Based%20Visitor%20Behavior%20Model.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "One Two Step",
+    "topic_zh": "洪水规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005a/2005%20A%20M%20One%20Two%20Step%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Analysis of Dam Failure in the Saluda River Valley",
+    "topic_zh": "洪水规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005a/2005%20A%20O%20Analysis%20of%20Dam%20Failure%20in%20the%20Saluda%20River%20Valley.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "From Lake Murray to a Dam Slurry",
+    "topic_zh": "洪水规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005a/2005%20A%20O%20From%20Lake%20Murray%20to%20a%20Dam%20Slurry.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Through the Breach Modeling Flooding from a Dam Failure in South Carolina",
+    "topic_zh": "洪水规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005a/2005%20A%20O%20Through%20the%20Breach%20%20Modeling%20Flooding%20from%20a%20Dam%20Failure%20in%20South%20Carolina.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Catastrophic Consequences of Earthquake Destruction of the Saluda Dam",
+    "topic_zh": "洪水规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005a/2005%20A%20O%20Z%20Catastrophic%20Consequences%20of%20Earthquake%20Destruction%20of%20the%20Saluda%20Dam.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Flood Planning Papers",
+    "topic_zh": "洪水规划",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005a/s%20Commentary%20%20The%20Outstanding%20Flood%20Planning%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Giving Queueing the Booth",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20M%20Giving%20Queueing%20the%20Booth.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Quasi-Sequential Cellular-Automaton Approach to Traffic Modeling",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20A%20Quasi-Sequential%20Cellular-Automaton%20Approach%20to%20Traffic%20Modeling.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Single-Car Interaction Model of Traffic for a Highway Toll Plaza",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20A%20Single-Car%20Interaction%20Model%20of%20Traffic%20for%20a%20Highway%20Toll%20Plaza.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "For Whom the Booth Tolls",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20For%20Whom%20the%20Booth%20Tolls.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Lane Changes and Close Following Troublesome Tollbooth Traffic",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20Lane%20Changes%20and%20Close%20Following%20%20Troublesome%20Tollbooth%20Traffic.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Booth Tolls for Thee",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20The%20Booth%20Tolls%20for%20Thee%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Multiple Single Server Queueing System",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20The%20Multiple%20Single%20Server%20Queueing%20System.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Two Tools for Tollbooth Optimization",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/2005%20B%20O%20Two%20Tools%20for%20Tollbooth%20Optimization.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2005,
+    "problem": "B",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Tollbooths Papers",
+    "topic_zh": "收费站排队",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2005b/s%20Commentary%20%20The%20Outstanding%20Tollbooths%20Papers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Optimizing a Handmove Sprinkler System",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006%20A%20M%20Optimizing%20a%20Handmove%20Sprinkler%20System%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Piping Hot Weather",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006%20A%20M%20Piping%20Hot%20Weather.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Optimization of Irrigation",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006%20A%20O%20Optimization%20of%20%20Irrigation1.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Sprinkler Systems for Dummies Optimizing a Hand-Moved Sprinkler System",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006%20A%20O%20Z%20Sprinkler%20Systems%20for%20Dummies%20Optimizing%20a%20Hand-Moved%20Sprinkler%20System.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Positioning and Moving Sprinkler Systems for Irrigation",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006%20A%20P%20Positioning%20and%20Moving%20Sprinkler%20Systems%20for%20Irrigation%20.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Schedule for Lazy but Smart Ranchers",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006_A_O_A_Schedule_for_Lazy_but_Smart_Ranchers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Developing Improved Algorithms for Irrigation Systems",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006_A_O_Developing_Improved_Algorithms_for_Irrigation_Systems.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Fastidious Farmer Algorithms",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006_A_O_Fastidious_Farmer_Algorithms.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Sprinkle, Sprinkle, Little Yard",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/2006_A_O_Sprinkle%2C_Sprinkle%2C_Little_Yard..pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "A",
+    "kind": "点评线索",
+    "title": "Commentary The Outstanding Irrigation Problem Papers",
+    "topic_zh": "灌溉喷头布置",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006a/s%20Commentary%20The%20Outstanding%20Irrigation%20Problem%20Papers..pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Minimal Costs for Serving Disabilities",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20M%20Minimal%20Costs%20for%20Serving%20Disabilities.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Operational Research for Wheelchair Service Provided by Epsilon Airlines",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20M%20Operational%20Research%20for%20Wheelchair%20Service%20Provided%20by%20Epsilon%20Airlines.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "When the Model Hits the Runway",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20M%20When%20the%20Model%20Hits%20the%20Runway.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Cost Minimization of Providing a Wheelchair Escort Service",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20O%20%20Cost%20Minimization%20of%20Providing%20a%20Wheelchair%20Escort%20Service.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Application of Min-Cost Flow to Airline Accessibility Services",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20O%20Application%20of%20Min-Cost%20Flow%20to%20Airline%20Accessibility%20Services..pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Minimization of Cost for Transfer Escorts in an Airport Terminal",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20O%20Minimization%20of%20Cost%20for%20Transfer%20Escorts%20in%20an%20Airport%20Terminal.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2006,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Profit Maximizing Allocation of Wheelchairs in a Multi-Concourse Airport",
+    "topic_zh": "机场轮椅调度",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2006b/2006%20B%20O%20Profit%20Maximizing%20Allocation%20of%20Wheelchairs%20in%20a%20Multi-Concourse%20Airport.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Genetic Algorithm for Non-Partisan Legislative Districting",
+    "topic_zh": "选区划分",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007a/2007%20A%20H%20Genetic%20Algorithm%20for%20Non-Partisan%20Legislative%20Districting.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Cluster-Theoretic Approach to Political Districting",
+    "topic_zh": "选区划分",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007a/2007%20A%20O%20A%20Cluster-Theoretic%20Approach%20to%20Political%20Districting.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Applying Voronoi Diagrams to the Redistricting Problem",
+    "topic_zh": "选区划分",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007a/2007%20A%20O%20Applying%20Voronoi%20Diagrams%20to%20the%20Redistricting%20Problem.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "Electoral Redistricting with Moment of Inertia",
+    "topic_zh": "选区划分",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007a/2007%20A%20O%20P%20Electoral%20Redistricting%20with%20Moment%20of%20Inertia.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "What to Feed a Gerrymander",
+    "topic_zh": "选区划分",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007a/2007%20A%20O%20What%20to%20Feed%20a%20Gerrymander.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "When Topologists Are Politicians",
+    "topic_zh": "选区划分",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007a/2007%20A%20O%20When%20Topologists%20Are%20Politicians.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "American Airlines Next Top Model",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20American%20Airlines%20%20Next%20Top%20Model.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Boarding at the Speed of Flight",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Boarding%20at%20the%20Speed%20of%20Flight.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Novel Approaches to Airplane Boarding",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Novel%20Approaches%20to%20Airplane%20Boarding.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Airliner Boarding and Deplaning Strategy",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20Airliner%20Boarding%20and%20Deplaning%20Strategy%282%29.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Best Boarding uses Buffers",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20Best%20Boarding%20uses%20Buffers.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Boarding-Step by Step",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20Boarding-Step%20by%20Step.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Deboarding Strategy",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20Deboarding%20Strategy.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Loading and Unloading Passenger Airliners",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20Loading%20and%20Unloading%20Passenger%20Airliners.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Modeling Airplane Boarding Procedures",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20Modeling%20Airplane%20Boarding%20Procedures.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2007,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "The Unique Best Boarding Plan",
+    "topic_zh": "飞机登机",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2007b/2007%20B%20O%20Z%20The%20Unique%20Best%20Boarding%20Plan.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2008,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "a convenient truth a model for sea level rise fore",
+    "topic_zh": "海平面上升",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2008a/a%20convenient%20truth%20a%20model%20for%20sea%20level%20rise%20fore.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/take-a-bath",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2008,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "A Difficulty Metric and Puzzle Generator for Sudoku",
+    "topic_zh": "数独生成",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2008b/A%20Difficulty%20Metric%20and%20Puzzle%20Generator%20for%20Sudoku.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/creating-sudoku-puzzles",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2008,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "ease and toil analyzing sudoku",
+    "topic_zh": "数独生成",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2008b/ease%20and%20toil%20analyzing%20sudoku.pdf.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/creating-sudoku-puzzles",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2010,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "The Sweet Spot AWave Model of",
+    "topic_zh": "击球甜点",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2010a/A%E9%A2%98%E7%94%9C%E8%9C%9C%E7%82%B9/2010The%20Sweet%20Spot%20AWave%20Model%20of.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-sweet-spot",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2010,
+    "problem": "C",
+    "kind": "历史题名",
+    "title": "Shedding Light on Marine Pollution",
+    "topic_zh": "海洋垃圾",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2010b/C%E9%A2%98/2010Shedding%20Light%20on%20Marine%20Pollution.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-great-pacific-ocean-garbage-patch",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2011,
+    "problem": "A",
+    "kind": "历史题名",
+    "title": "A Half-Blood Half-Pipe,",
+    "topic_zh": "单板滑雪场",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2011a/A%E9%A2%98%E6%BB%91%E9%9B%AA%E5%9C%BA%E9%97%AE%E9%A2%98/2011A%20Half-Blood%20Half-Pipe%2C.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/snowboard-course",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2011,
+    "problem": "B",
+    "kind": "历史题名",
+    "title": "Fewest Repeaters for a Circular Area",
+    "topic_zh": "中继站协调",
+    "source_url": "https://github.com/Chen-Jin-Han/Math-Modeling/blob/d517f466338fb9bd0995299f173de433eaa40e0d/%E6%95%B0%E6%A8%A1%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87/%E7%BE%8E%E8%B5%9B/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B/%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E8%AE%BA%E6%96%87/1989-2020%E7%BE%8E%E8%B5%9B%E5%BB%BA%E6%A8%A1%E8%AE%BA%E6%96%87/2013%E5%B9%B4%E5%89%8D%E6%89%80%E6%9C%89%E7%9A%84%E8%AE%BA%E6%96%87/2011b/%E4%B8%AD%E7%BB%A7%E7%AB%99%E7%9A%84%E5%8D%8F%E8%B0%83/2011Fewest%20Repeaters%20for%20a%20Circular%20Area.pdf",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/repeater-coordination",
+    "note": "文件名索引，未核实正文和奖项。"
+  },
+  {
+    "year": 2002,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2002 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2002mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2003,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2003 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2003mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2004,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2004 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2004mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2005,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2005 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2005mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2006,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2006 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2006mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2007,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2007 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2007mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2008,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2008 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2008mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2009,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2009 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2009mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2010,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2010 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2010mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2011,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2011 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2011mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  },
+  {
+    "year": 2012,
+    "problem": "",
+    "kind": "高校目录",
+    "title": "University of Wisconsin–Madison · 2012 MCM Solutions",
+    "topic_zh": "年度合辑",
+    "source_url": "https://people.math.wisc.edu/~spagnolie/COMAP/solns/2012mcmsolutions.pdf",
+    "portal_url": "https://people.math.wisc.edu/~spagnolie/COMAP/",
+    "note": "高校备赛网站的往届资料入口，可能包含期刊编辑版，非标准提交模板。"
+  }
+]

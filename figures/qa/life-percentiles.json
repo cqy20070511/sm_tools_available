@@ -1,0 +1,66 @@
+{
+  "file": "band.csv",
+  "sha256": "bb18007eb9b9e9598e0dff5a8fdcbab3e87495ce11c445e470f6b44749dcc067",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 12,
+  "mapping": {
+    "x": "year",
+    "y": "median",
+    "low": "p10",
+    "high": "p90"
+  },
+  "columns": [
+    "year",
+    "median",
+    "p10",
+    "p90",
+    "region"
+  ],
+  "ranges": {
+    "x": [
+      1952.0,
+      2007.0
+    ],
+    "y": [
+      45.1355,
+      71.9355
+    ],
+    "low": [
+      35.5095,
+      48.1734
+    ],
+    "high": [
+      66.906,
+      79.8223
+    ]
+  },
+  "chart": "band",
+  "style": "terrain",
+  "title": "",
+  "xlabel": "Year",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "Median and 10th–90th percentiles across 142 countries • Gapminder",
+  "dpi": 300,
+  "source_type": "历史数据统计",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "band": "Bounds supplied by user. No distribution assumed.",
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.679551,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "8b019727c626487ab2c22b2a5975b24565f120d6def857da4d8eaa12ea08167a",
+    "svg": "68a85db44b7653ced758a6bd978b01aaab3f3fa07fba14ecb56e3b34e2b4ed88",
+    "pdf": "3ae33b62edd90c3b4641bd36d3d45ed8d49156f852cc408e4a85e1a1ec2ee9fb"
+  }
+}

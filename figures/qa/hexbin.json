@@ -1,0 +1,58 @@
+{
+  "file": "hexbin.csv",
+  "sha256": "44c1534faede5383bb39cfc56f0344a387aa05827a697a2ed4b6084c956de966",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 1704,
+  "mapping": {
+    "x": "log10_GDPpc",
+    "y": "lifeExp"
+  },
+  "columns": [
+    "country",
+    "year",
+    "log10_GDPpc",
+    "lifeExp"
+  ],
+  "ranges": {
+    "x": [
+      2.382315858,
+      5.055084368
+    ],
+    "y": [
+      23.599,
+      82.603
+    ]
+  },
+  "chart": "hexbin",
+  "style": "night",
+  "title": "Country-year observations across income levels",
+  "xlabel": "Log₁₀ GDP per capita (inflation-adjusted USD)",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "One observation per country and year • 1,704 records • Gapminder",
+  "dpi": 160,
+  "source_type": "历史观测",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 154.9 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "hexbin": {
+    "gridsize": 22,
+    "total": 1704
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.257416,
+    "min_width_mm_for_12pt": 154.86
+  },
+  "artifacts": {
+    "png": "d5d4fd7a88c46e5ffe39700c74fee8e3fd092b894980c7826952be871bb66bd2",
+    "svg": "a8b4712b5ad1a5445a8314afc9204ef9cd6192b85c463ce4176235d3537ff6c6",
+    "pdf": "0115ff008bc2d46aaffcb3a00e448a49a0149911c5eb776a6d986ba88c19e7a8"
+  }
+}

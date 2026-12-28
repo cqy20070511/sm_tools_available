@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "kind": "abstract",
+  "style": "accessible",
+  "title": "Evaluating flood response plans",
+  "subtitle": "",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Satellite imagery",
+      "detail": "Map exposed areas",
+      "icon": "auto"
+    },
+    {
+      "id": "n2",
+      "label": "Runoff model",
+      "detail": "Route water across the catchment",
+      "icon": "auto"
+    },
+    {
+      "id": "n3",
+      "label": "Scenario comparison",
+      "detail": "Weigh costs against resilience",
+      "icon": "auto"
+    },
+    {
+      "id": "n4",
+      "label": "Decision brief",
+      "detail": "Specify when to revise the plan",
+      "icon": "auto"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n2",
+      "label": ""
+    },
+    {
+      "source": "n2",
+      "target": "n3",
+      "label": ""
+    },
+    {
+      "source": "n3",
+      "target": "n4",
+      "label": ""
+    }
+  ]
+}

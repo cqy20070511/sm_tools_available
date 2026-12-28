@@ -1,0 +1,7 @@
+﻿source,target
+Fix data splits,Fit baseline
+Fix data splits,Fit candidate
+Fit baseline,Compare on validation set
+Fit candidate,Compare on validation set
+Compare on validation set,Freeze model and thresholds
+Freeze model and thresholds,Evaluate once on holdout

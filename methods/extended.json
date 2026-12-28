@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "ols",
+    "title": "普通最小二乘 OLS",
+    "parent": "regression",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "线性回归",
+      "估计"
+    ],
+    "keywords": [
+      "最小二乘",
+      "ordinary least squares",
+      "OLS",
+      "least squares fit"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://www.statsmodels.org/stable/regression.html",
+      "https://scikit-learn.org/stable/modules/linear_model.html"
+    ],
+    "plain": "找一条线或一个平面，使各观测在响应方向的偏差平方和最小。",
+    "principle": "最小化 Σ(yᵢ−xᵢᵀβ)²。满列秩时满足 XᵀXβ=Xᵀy，计算宜用 QR 或奇异值分解，避免显式求逆。",
+    "inputs": "包含截距约定的设计矩阵 X 和连续响应 y。",
+    "outputs": "系数、残差、预测及条件标准误。",
+    "assumptions": "条件均值近似线性，误差与解释变量的关系满足估计目的。独立同方差才适用经典标准误。",
+    "steps": [
+      "检查单位、秩和异常值",
+      "留出独立观测",
+      "用训练数据求系数",
+      "看残差和样本外误差"
+    ],
+    "baseline": "训练集平均值或中位数。",
+    "pitfalls": "平方损失使大残差影响突出。高 R² 无法排除时序泄漏和共线性。",
+    "validation": "核对 Xᵀ残差接近 0，比较验证集 MAE。",
+    "sensitivity": "去掉高杠杆观测，检查系数符号与预测。",
+    "cost": "低。稠密 QR 在 n≥p 时约 O(np²)。",
+    "example": "由船龄和长度估计挂牌价，另查不同船型下的系统偏差。",
+    "writing": "We estimated [outcome] by least squares and evaluated the residuals separately for [groups]."
+  },
+  {
+    "id": "curve_fit",
+    "title": "非线性曲线拟合 Curve Fit",
+    "parent": "inverse",
+    "types": [
+      "A",
+      "C",
+      "E"
+    ],
+    "tags": [
+      "反演",
+      "参数",
+      "回归"
+    ],
+    "keywords": [
+      "曲线拟合",
+      "curve fitting",
+      "nonlinear least squares",
+      "exponential decay"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html"
+    ],
+    "plain": "先由过程机理选一个形状，再求曲线中未知的常数。",
+    "principle": "选函数 f(t,θ) 使 Σ[(yᵢ−f(tᵢ,θ))/σᵢ]² 最小。参数协方差的局部近似要求雅可比矩阵信息充分。",
+    "inputs": "采样时刻、观测值、误差尺度、正向函数、多个初值和边界。",
+    "outputs": "参数估计、拟合曲线、残差和可辨识性诊断。",
+    "assumptions": "形状有机理或数据支持，观测覆盖足够的变化阶段。",
+    "steps": [
+      "先画散点并明确极限行为",
+      "多初值计算",
+      "查看残差与参数相关",
+      "用新工况验证外推"
+    ],
+    "baseline": "直线趋势或固定物理参数的简化模型。",
+    "pitfalls": "平台未出现时，增长速度和上限可能同时漂移。返回的协方差不等于预测区间。",
+    "validation": "在已知参数的模拟数据中回收真值，再与独立观测比较。",
+    "sensitivity": "改变拟合窗口、σ 和边界，绘制参数剖面。",
+    "cost": "取决于每次函数计算时间和迭代次数。",
+    "example": "从开机温度曲线反推稳定温度与热时间常数。",
+    "writing": "Fitting [function] over [window] gave [estimate]. The estimate shifted by [change] when we omitted the final observations."
+  },
+  {
+    "id": "cubic_spline",
+    "title": "三次样条 Cubic Spline",
+    "parent": "interpolation",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "插值",
+      "连续",
+      "光滑"
+    ],
+    "keywords": [
+      "三次样条",
+      "cubic spline",
+      "natural spline",
+      "piecewise polynomial"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.CubicSpline.html"
+    ],
+    "plain": "每两次测量之间画一条三次曲线，并让相邻曲线的斜率与弯曲程度在连接处一致。",
+    "principle": "各区间为三次多项式。节点插值并匹配一、二阶导数，再以自然、固定斜率或其他端点条件补足方程。",
+    "inputs": "严格递增坐标、观测值、端点条件与内部查询位置。",
+    "outputs": "分段多项式、插值与导数。",
+    "assumptions": "过程足够平滑，节点精度适合精确穿过。",
+    "steps": [
+      "排查重复坐标与突变",
+      "依据物理端点选择边界",
+      "在观测内插值",
+      "检查过冲与异常导数"
+    ],
+    "baseline": "线性插值。",
+    "pitfalls": "自然边界并不保证区间外线性延伸。极值附近可能超过物理上限。",
+    "validation": "屏蔽连续片段后算误差，同 PCHIP 比较。",
+    "sensitivity": "切换端点条件及最大允许缺口。",
+    "cost": "低。一维三对角结构可线性求解。",
+    "example": "重建连续传感器剖面，评估峰值位置。",
+    "writing": "A cubic spline with [boundary condition] reconstructed the missing segment with an MAE of [value]."
+  },
+  {
+    "id": "smoothing_spline",
+    "title": "平滑样条 Smoothing Spline",
+    "parent": "interpolation",
+    "types": [
+      "A",
+      "C",
+      "E"
+    ],
+    "tags": [
+      "平滑",
+      "曲线",
+      "非参数"
+    ],
+    "keywords": [
+      "平滑样条",
+      "smoothing spline",
+      "roughness penalty",
+      "noisy curves"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.make_smoothing_spline.html"
+    ],
+    "plain": "测量本身有噪声时，允许曲线略微偏离实测点，以减少不必要的起伏。",
+    "principle": "最小化 Σwᵢ[yᵢ−f(tᵢ)]²+λ∫[f″(t)]²dt。λ 大时更偏好低弯曲度。",
+    "inputs": "坐标、观测、可靠性权重和候选平滑程度。",
+    "outputs": "平滑曲线、变化率、选择的惩罚强度。",
+    "assumptions": "真实信号比高频噪声平滑，独立观测时可考虑广义交叉验证。",
+    "steps": [
+      "识别物理断点",
+      "仅在训练段选 λ",
+      "比较曲线与残差",
+      "在留出片段检查峰值"
+    ],
+    "baseline": "滚动均值或分段线性趋势。",
+    "pitfalls": "过度平滑会削弱真实尖峰，双侧平滑会使用未来信息。",
+    "validation": "核对遮挡区间的 MAE、峰值偏差和导数方向。",
+    "sensitivity": "将 λ 增减一个数量级并检查端点曲线。",
+    "cost": "低到中。搜索 λ 会重复求解。",
+    "example": "从有测量抖动的水位曲线估计增长率。",
+    "writing": "The selected smoothing penalty retained [feature] while reducing short-term variation by [measure]."
+  },
+  {
+    "id": "ridge",
+    "title": "岭回归 Ridge",
+    "parent": "regression",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "回归",
+      "正则化",
+      "多变量"
+    ],
+    "keywords": [
+      "岭回归",
+      "ridge",
+      "L2 regularization",
+      "collinearity"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html"
+    ],
+    "plain": "多个特征几乎重复时，允许一点拟合偏差，换取更稳定的系数。",
+    "principle": "最小化 ∥y−Xβ∥₂²+λ∥β∥₂²，截距一般单独估计。λ 增大使系数向零收缩。",
+    "inputs": "训练与验证特征、连续目标、候选 λ。",
+    "outputs": "收缩系数、验证预测和误差。",
+    "assumptions": "线性或经过预设特征变换后近似线性，尺度可比。",
+    "steps": [
+      "冻结留出组",
+      "训练折内编码与标准化",
+      "在内层验证中选 λ",
+      "重拟合并核查外部误差"
+    ],
+    "baseline": "同样特征的普通最小二乘。",
+    "pitfalls": "一般不会自动删掉多余变量。若先用全数据标准化就会泄漏。",
+    "validation": "按对象或时间比较 MAE，检查极端值误差。",
+    "sensitivity": "扫描 λ 并画预测误差与系数轨迹。",
+    "cost": "低到中。高维稀疏特征可用迭代求解。",
+    "example": "2023 Y 可把船龄和长度与制造商分类特征合并预测对数挂牌价。",
+    "writing": "With [features] held fixed, ridge regression achieved [metric] on previously unseen [units]."
+  },
+  {
+    "id": "lasso",
+    "title": "套索回归 Lasso",
+    "parent": "regression",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "筛选",
+      "正则化",
+      "线性回归"
+    ],
+    "keywords": [
+      "套索回归",
+      "Lasso",
+      "L1 selection",
+      "sparse regression"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/linear_model.html"
+    ],
+    "plain": "给每个非零系数增加代价，让较弱的变量有机会直接退出模型。",
+    "principle": "最小化 ∥y−Xβ∥₂²/(2n)+λΣabs(βⱼ)，绝对值在零处的折角使部分系数恰好为零。",
+    "inputs": "特征矩阵、连续目标和正则化路径。",
+    "outputs": "稀疏系数、入选变量、样本外误差。",
+    "assumptions": "少数特征足以表示主要信息，特征可按训练尺度比较。",
+    "steps": [
+      "先固定外层数据",
+      "训练内缩放",
+      "用内层验证选惩罚",
+      "保存各折入选变量"
+    ],
+    "baseline": "OLS 或 Ridge。",
+    "pitfalls": "高度相关的替代变量可能轮流入选。选择结果无法直接证明因果。",
+    "validation": "同时看留出误差与重复重抽样的入选频率。",
+    "sensitivity": "改变 λ 和相似变量分组，必要时与 Elastic Net 比较。",
+    "cost": "中。需沿正则化路径反复求解。",
+    "example": "从几十个城市指标中筛出可低成本监测的预测变量。",
+    "writing": "Across [k] training folds, [feature] retained a nonzero coefficient in [count] fits."
+  },
+  {
+    "id": "knn",
+    "title": "K 近邻 KNN",
+    "parent": "",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "监督学习",
+      "分类",
+      "回归"
+    ],
+    "keywords": [
+      "最近邻",
+      "KNN",
+      "k nearest neighbors",
+      "similar observations"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/neighbors.html"
+    ],
+    "plain": "为新对象寻找最相近的 K 个历史对象，用邻居的标签投票或对数值求平均。",
+    "principle": "对给定距离 d 取距离最小的 k 行。回归预测为邻居响应加权平均，分类可用加权类别频率。",
+    "inputs": "有标签的历史特征、距离度量、k 与待预测行。",
+    "outputs": "估计类别、分数或连续值，以及相近样本。",
+    "assumptions": "特征距离反映实际相似性，新对象附近有足够数据。",
+    "steps": [
+      "训练内标准化",
+      "确定距离和类别处理",
+      "交叉验证 k",
+      "对远离训练集的对象标记低支持"
+    ],
+    "baseline": "总体平均值或多数类。",
+    "pitfalls": "高维距离可能失去区分力。实体重复和邻近日期会让测试误差虚低。",
+    "validation": "分组留出后比较 MAE、Brier 或类别召回率。",
+    "sensitivity": "调整 k、距离函数及距离权重。",
+    "cost": "朴素查询每个对象 O(np)，大数据可考虑空间索引。",
+    "example": "用相近船型、船龄和长度寻找参考挂牌价，保留匹配距离。",
+    "writing": "We used [k] nearby observations to estimate [target] and flagged queries farther than [distance] from their nearest match."
+  },
+  {
+    "id": "svm",
+    "title": "支持向量机 SVM 与 SVR",
+    "parent": "",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "核方法",
+      "分类",
+      "回归"
+    ],
+    "keywords": [
+      "支持向量机",
+      "SVM",
+      "SVR",
+      "support vector",
+      "kernel classifier"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/svm.html"
+    ],
+    "plain": "寻找把两类样本尽量分开的边界，同时允许少量难以分开的观测。",
+    "principle": "软间隔分类最小化 ½∥w∥²+CΣξᵢ，并约束 yᵢ(wᵀφ(xᵢ)+b)≥1−ξᵢ。SVR 用 ε 管道定义忽略小偏差的损失。",
+    "inputs": "数值特征、类别或连续目标、核、C 及核参数。",
+    "outputs": "决策分数或回归值、支持向量与样本外表现。",
+    "assumptions": "特征可合理缩放，核表达的相似性与业务有关。",
+    "steps": [
+      "训练折内缩放",
+      "先拟合线性核",
+      "内层检验 RBF 的 C 与 γ",
+      "按实际成本评价输出"
+    ],
+    "baseline": "逻辑回归或岭回归。",
+    "pitfalls": "决策距离不是事件概率，若需概率要在训练内部单独校准。",
+    "validation": "分类检查少数类召回及校准，回归检查留出 MAE。",
+    "sensitivity": "同时变化 C、γ 和类别权重，检查支持向量占比。",
+    "cost": "中到高。核矩阵在大样本时昂贵。",
+    "example": "从一组传感特征识别设备是否处于异常工况。",
+    "writing": "The radial-basis classifier improved [metric] over the linear baseline on [held-out units]."
+  },
+  {
+    "id": "random_forest",
+    "title": "随机森林 RF",
+    "parent": "tree",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "集成",
+      "树",
+      "非线性"
+    ],
+    "keywords": [
+      "随机森林",
+      "random forest",
+      "RF",
+      "bagging"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/ensemble.html"
+    ],
+    "plain": "在不同抽样数据和随机特征子集上训练很多树，让单棵树的偶然偏差彼此抵消。",
+    "principle": "回归取 B 棵树输出的平均，分类通常汇总叶节点类别概率。随机特征选择降低树之间的相关性。",
+    "inputs": "训练与留出特征、目标、树数、叶节点最小样本和种子。",
+    "outputs": "预测、样本外误差、置换特征重要性。",
+    "assumptions": "数据覆盖未来应用范围，训练中的阈值与交互关系具有可重复性。",
+    "steps": [
+      "固定实体切分",
+      "设树数与叶子下限",
+      "冻结设置并评估",
+      "置换关键特征核查"
+    ],
+    "baseline": "同一数据划分下的线性模型。",
+    "pitfalls": "高相关特征会互相替代，重要性低可能是信息重复。树不擅长区间外趋势外推。",
+    "validation": "按群体计算误差，比较训练与验证差距。",
+    "sensitivity": "更换树数、叶子下限、种子与历史窗口。",
+    "cost": "中。可并行训练，置换重要性需多次预测。",
+    "example": "用报价、尺寸与品牌信息预测新船型价格，并对照岭回归。",
+    "writing": "On the same held-out variants, the forest achieved [error] compared with [ridge error] for ridge regression."
+  },
+  {
+    "id": "xgboost",
+    "title": "梯度提升树 XGBoost",
+    "parent": "tree",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "集成",
+      "树",
+      "提升"
+    ],
+    "keywords": [
+      "梯度提升",
+      "XGBoost",
+      "boosted trees",
+      "gradient boosting"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://xgboost.readthedocs.io/en/stable/tutorials/model.html"
+    ],
+    "plain": "后一棵树专门修正前面各树仍未解释好的部分。",
+    "principle": "逐轮加入树，利用损失对当前预测的一阶和二阶导数近似每次增益，并对叶数与叶值加惩罚。",
+    "inputs": "特征、响应、目标损失、训练内早停集和迭代限制。",
+    "outputs": "多棵树的加法预测、最佳轮数和验证表现。",
+    "assumptions": "数据量支持非线性划分，评估划分反映部署场景。",
+    "steps": [
+      "确定损失与简单模型",
+      "设小树深和学习率",
+      "在内部验证集早停",
+      "冻结后看最终评估集"
+    ],
+    "baseline": "普通回归与随机森林。",
+    "pitfalls": "反复用最终测试集控制早停会产生选择偏差。重要性与解释因果不同。",
+    "validation": "对比多个时间起点或分组的预测误差及训练曲线。",
+    "sensitivity": "更改深度、学习率、子采样比例和叶节点最小权重。",
+    "cost": "中到高。逐轮拟合，重调参成本较大。",
+    "example": "估计场馆日客流，捕捉天气、周末和节假日的交互。",
+    "writing": "Boosting stopped after [rounds] rounds on the validation window. The final test MAE was [value]."
+  },
+  {
+    "id": "kmeans",
+    "title": "K 均值聚类 K-means",
+    "parent": "clustering",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "分群",
+      "无监督",
+      "原型"
+    ],
+    "keywords": [
+      "K均值",
+      "KMeans",
+      "k-means",
+      "centroids"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/clustering.html"
+    ],
+    "plain": "先放 k 个代表点，每个对象跟随最近的代表，再用每组平均值更新代表点。",
+    "principle": "交替最小化簇内平方距离 Σᵢ∥xᵢ−μzᵢ∥²。固定分组时最优中心为组内均值，迭代通常收敛到局部解。",
+    "inputs": "数值特征、候选 k、缩放策略和多次初始化。",
+    "outputs": "簇标签、中心、簇内平方和和轮廓系数。",
+    "assumptions": "欧氏距离有解释，簇相对紧凑且不存在大量异质噪声。",
+    "steps": [
+      "去除重复指标与编号",
+      "统一尺度",
+      "比较 k 和不同种子",
+      "还原原始单位解释中心"
+    ],
+    "baseline": "已有业务分组和不分组的总体分布。",
+    "pitfalls": "簇内平方和随 k 增大而下降，不能单独作为选 k 准则。",
+    "validation": "看轮廓系数、分组稳定性和极小簇组成。",
+    "sensitivity": "扰动输入特征、缩放方式与初始化。",
+    "cost": "一次拟合约 O(nkpI)，I 为迭代轮数。",
+    "example": "按城市通勤方式与密度识别典型出行结构。",
+    "writing": "Across [runs] starts, the selected [k]-cluster solution yielded a silhouette score of [value]."
+  },
+  {
+    "id": "dbscan",
+    "title": "密度聚类 DBSCAN",
+    "parent": "clustering",
+    "types": [
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "无监督",
+      "噪声",
+      "空间"
+    ],
+    "keywords": [
+      "密度聚类",
+      "DBSCAN",
+      "density clusters",
+      "noise points"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/clustering.html"
+    ],
+    "plain": "从邻居足够密集的点出发，连起相邻密集区域，把无法加入任何簇的点暂列为噪声。",
+    "principle": "半径 ε 内的样本数达到 min_samples 的点称为核心点。核心点的密度连通分量形成簇，并吸收邻接边界点。",
+    "inputs": "坐标或可比特征、距离度量、邻域半径和最小样本数。",
+    "outputs": "任意形状的簇、核心点与噪声标记。",
+    "assumptions": "密度阈值有意义，距离单位正确，主要空间尺度相近。",
+    "steps": [
+      "选择投影或适当球面距离",
+      "查看第 k 近邻距离分布",
+      "试探 ε 与最小样本数",
+      "核对噪声位置"
+    ],
+    "baseline": "规则网格计数或 K-means。",
+    "pitfalls": "不同区域密度差很大时单一 ε 可能合并或裂解真实群组。噪声点未必是数据错误。",
+    "validation": "对照独立地理边界，检查簇大小、噪声占比和核心区域稳定性。",
+    "sensitivity": "替换半径与样本稀疏度，观察核心簇保持情况。",
+    "cost": "邻域搜索依赖索引，极端情况下时间和内存可达平方量级。",
+    "example": "用实际步行距离找出自行车停放密集带，并保留偏远点位。",
+    "writing": "At radius [distance], DBSCAN identified [count] dense areas and left [share] of observations unassigned."
+  },
+  {
+    "id": "mlp",
+    "title": "多层感知机 MLP",
+    "parent": "",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "神经网络",
+      "监督学习",
+      "非线性"
+    ],
+    "keywords": [
+      "神经网络",
+      "MLP",
+      "neural network",
+      "multilayer perceptron",
+      "backpropagation"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/neural_networks_supervised.html"
+    ],
+    "plain": "多层加权和与非线性变换依次组合，让模型学习原始变量之间的复杂交互。",
+    "principle": "隐藏层 hₗ=σ(Wₗhₗ₋₁+bₗ)。反向传播按链式法则计算损失梯度，分类和回归使用对应输出层与损失。",
+    "inputs": "数值特征、目标、层宽、学习率、权重惩罚及验证集。",
+    "outputs": "预测、训练与验证曲线、跨种子波动。",
+    "assumptions": "样本覆盖应用范围且数量支撑参数规模，数值特征按训练集缩放。",
+    "steps": [
+      "从小型单隐层开始",
+      "划出独立训练内验证集",
+      "监测验证损失并早停",
+      "跨种子复验"
+    ],
+    "baseline": "岭回归及树模型。",
+    "pitfalls": "数据很少时模型可能记住个体，训练误差无法代表实用效果。",
+    "validation": "在相同划分、相同指标下核对泛化差距和分组误差。",
+    "sensitivity": "换网络宽度、学习率和种子，记录波动。",
+    "cost": "中到高。每轮成本与样本数和连接参数数目成正比。",
+    "example": "对大量标准工况下的连续能耗做非线性回归。",
+    "writing": "The network used [width] hidden units. Test MAE varied from [low] to [high] over [n] initializations."
+  },
+  {
+    "id": "lstm",
+    "title": "长短期记忆网络 LSTM",
+    "parent": "time_series",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "神经网络",
+      "序列",
+      "预测"
+    ],
+    "keywords": [
+      "长短期记忆",
+      "LSTM",
+      "long short-term memory",
+      "sequence model"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://www.tensorflow.org/api_docs/python/tf/keras/layers/LSTM",
+      "https://d2l.ai/chapter_recurrent-modern/lstm.html"
+    ],
+    "plain": "给序列模型一个可保留的内部状态，用几个门控制哪些旧信息留下、哪些新信息写入和输出。",
+    "principle": "细胞状态 cₜ=fₜ⊙cₜ₋₁+iₜ⊙gₜ，隐状态 hₜ=oₜ⊙tanh(cₜ)。门值由当前输入和上一隐状态计算。",
+    "inputs": "多条长序列或大量有效窗口、回望长度、目标步长与时间边界。",
+    "outputs": "未来多步估计、留出误差和消融结果。",
+    "assumptions": "有足够独立序列信息，序列依赖较长且有稳定重现结构。",
+    "steps": [
+      "先按时间切训练验证测试",
+      "训练内缩放并建立因果窗口",
+      "早停与跨种子复现",
+      "逐步长比较基线"
+    ],
+    "baseline": "上期值、季节朴素法、ARIMA 或 ETS。",
+    "pitfalls": "重叠窗口随机切分会泄漏，只有少数届比赛时不能靠窗口复制获得独立样本。",
+    "validation": "按未来起点滚动验证，比较不同预测距离和关键异常阶段。",
+    "sensitivity": "改变输入窗口、隐藏宽度及可获得特征，记录增益是否稳定。",
+    "cost": "高。依赖时间步长和隐藏宽度，调参预算需预先限制。",
+    "example": "用多台设备的长时段传感序列预测下一小时负荷。",
+    "writing": "We trained on windows ending before [cutoff]. At [horizon], the LSTM changed MAE by [amount] relative to [baseline]."
+  },
+  {
+    "id": "arima",
+    "title": "差分自回归移动平均 ARIMA",
+    "parent": "time_series",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "时序",
+      "预测",
+      "统计"
+    ],
+    "keywords": [
+      "ARIMA",
+      "SARIMA",
+      "autoregressive integrated moving average",
+      "差分自回归"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://otexts.com/fpp3/arima.html",
+      "https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html"
+    ],
+    "plain": "先用差分去除缓慢漂移，再用序列自身的滞后与过去意外误差预测下一期。",
+    "principle": "用滞后算子 B 写成 Φ(B)(1−B)ᵈyₜ=c+Θ(B)εₜ。p、d、q 分别控制自回归阶、差分阶和移动平均阶。",
+    "inputs": "等间隔历史值、预测步长、候选阶数和真实滚动起点。",
+    "outputs": "点预测、给定模型的预测区间、创新序列和分步误差。",
+    "assumptions": "差分后序列近似平稳，结构变化和季节性已有处理方案。",
+    "steps": [
+      "查趋势与周期",
+      "固定少量可解释阶数",
+      "按历史窗口选阶",
+      "滚动检验误差、相关与覆盖"
+    ],
+    "baseline": "末值法或上一季同位置值。",
+    "pitfalls": "多差分会引入伪相关。样本内信息准则较低也可能未来更差。",
+    "validation": "按每个预测步长计算 MAE，核对残差相关和覆盖率。",
+    "sensitivity": "小范围改阶数、起点以及异常期处理。",
+    "cost": "低到中。对候选和验证起点重复拟合。",
+    "example": "预测下一周客流，用过去几次周末作为专门的误差分组。",
+    "writing": "An ARIMA([p], [d], [q]) model achieved [metric] over [n] rolling origins at a horizon of [h]."
+  },
+  {
+    "id": "ets",
+    "title": "指数平滑 ETS 与 Holt–Winters",
+    "parent": "time_series",
+    "types": [
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "时序",
+      "趋势",
+      "季节"
+    ],
+    "keywords": [
+      "指数平滑",
+      "ETS",
+      "Holt-Winters",
+      "exponential smoothing"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://otexts.com/fpp3/ets.html",
+      "https://otexts.com/fpp3/holt-winters.html"
+    ],
+    "plain": "随着新数据到来，分别更新当前水平、增长趋势和季节效应，近期观测通常获得更高权重。",
+    "principle": "加性季节模型的 h 步预测由当前水平 ℓₜ、h 倍趋势 bₜ 与对应季节 s 组成。ETS 另明确误差类型，可用状态空间表达。",
+    "inputs": "规则时间轴、稳定周期 m、足够多完整周期与预测步长。",
+    "outputs": "水平、趋势、季节项、区间和预测轨迹。",
+    "assumptions": "季节结构有重复性，乘法型通常需正值且波动随水平改变。",
+    "steps": [
+      "确认周期与缺口",
+      "选加性或乘法及阻尼趋势",
+      "估计平滑系数",
+      "按滚动窗口检验"
+    ],
+    "baseline": "季节朴素预测。",
+    "pitfalls": "只有一个周期很难分开季节和趋势。长期线性外推可能不符合物理上限。",
+    "validation": "比较分季节误差，检查去趋势后残差是否仍有明显周期。",
+    "sensitivity": "比较阻尼趋势、固定季节项与不同周期设定。",
+    "cost": "低到中。固定参数时可随到来观测递推更新。",
+    "example": "预测多年月度观众数量并分离旺季高峰与长期需求变化。",
+    "writing": "Seasonal smoothing reduced [metric] by [amount] on [periods] relative to a seasonal naïve forecast."
+  },
+  {
+    "id": "prophet",
+    "title": "可加趋势与节假日预测 Prophet",
+    "parent": "time_series",
+    "types": [
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "时序",
+      "节日",
+      "趋势"
+    ],
+    "keywords": [
+      "Prophet",
+      "节假日",
+      "changepoints",
+      "holiday effects"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://github.com/meta/prophet/blob/main/python/README.md",
+      "https://github.com/meta/prophet/blob/main/docs/_docs/multiplicative_seasonality.md"
+    ],
+    "plain": "把观察值拆成长趋势、日历周期、节假日和剩余波动，让已知日历事件在未来预测中有单独位置。",
+    "principle": "基础加法模型 y(t)=g(t)+s(t)+h(t)+εₜ。分段趋势允许变化点，季节项可用傅里叶展开，节日项由日期指示变量表示。",
+    "inputs": "日期与观测列、未来已知节日表、周期和变化点约束。",
+    "outputs": "趋势、季节、节假日分量和未来预测。",
+    "assumptions": "日历规律可重复，预测所需外部日期提前可知。使用外部数据前核对题面许可。",
+    "steps": [
+      "按时间冻结训练段",
+      "在训练段定义候选周期",
+      "收缩过多变化点",
+      "以多个未来窗口评估"
+    ],
+    "baseline": "季节朴素法与 ETS。",
+    "pitfalls": "断点太多会适配一次性冲击。节假日系数可能混入同时发生的促销影响。",
+    "validation": "在节假日和普通日分别计算误差，并核对区间覆盖。",
+    "sensitivity": "调整趋势灵活度、季节复杂度与节日窗口。",
+    "cost": "中。每个模拟截止日期需重新拟合。",
+    "example": "评估法定节假日前后三天的访客量变化。",
+    "writing": "We included [calendar events] known at the forecast date and evaluated holiday and nonholiday errors separately."
+  },
+  {
+    "id": "kalman",
+    "title": "多维卡尔曼滤波 Kalman Filter",
+    "parent": "state_space",
+    "types": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "滤波",
+      "隐状态",
+      "递推"
+    ],
+    "keywords": [
+      "Kalman filter",
+      "卡尔曼滤波",
+      "innovation",
+      "state covariance"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://sreal.ucf.edu/wp-content/uploads/2017/02/kalman_intro.pdf",
+      "https://www.statsmodels.org/stable/statespace.html"
+    ],
+    "plain": "先根据运动机制推测当前位置和速度，再让实测信号按相对精度修正两者。",
+    "principle": "预测 x⁻=Fx 与 P⁻=FPFᵀ+Q，增益 K=P⁻Hᵀ(HP⁻Hᵀ+R)⁻¹，更新 x⁺=x⁻+K(y−Hx⁻)。实现用线性求解代替显式逆。",
+    "inputs": "转移矩阵、观测矩阵、过程与测量噪声协方差、新观测及初值。",
+    "outputs": "逐步状态估计、协方差、创新与预测区间。",
+    "assumptions": "线性动态和正确的噪声二阶结构，高斯假设下可给出完整条件分布。",
+    "steps": [
+      "定义状态与单位",
+      "用标定约束 R 和过程误差 Q",
+      "预测再更新",
+      "检查创新序列"
+    ],
+    "baseline": "匀速外推、末次观测或平滑移动平均。",
+    "pitfalls": "双向平滑使用后续信息，不能代表实时性能。非线性机制需要其他近似。",
+    "validation": "核验标准化创新近似无偏，检查区间覆盖和缺测时方差增长。",
+    "sensitivity": "改变 Q/R 尺度与初始方差，观察跟踪滞后。",
+    "cost": "中。协方差矩阵运算常为稠密三次量级。",
+    "example": "用位置传感器同步估计小车位置和速度，遇到缺测时只预测。",
+    "writing": "During [gap], the state uncertainty increased from [value] to [value] before the next measurement update."
+  },
+  {
+    "id": "did",
+    "title": "双重差分 DID 与分期实施",
+    "parent": "causal",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "政策评估",
+      "识别",
+      "面板"
+    ],
+    "keywords": [
+      "双重差分",
+      "DID",
+      "DiD",
+      "staggered adoption",
+      "event study"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://bcallaway11.github.io/did/",
+      "https://matheusfacure.github.io/python-causality-handbook/13-Difference-in-Differences.html"
+    ],
+    "plain": "对同时实施政策的地区，比较两组前后变化。若分批实施，先分别研究每批与尚未实施或从未实施地区的差异。",
+    "principle": "对首次处理期为 g 的队列，估计各时间 t 的 ATT(g,t)，比较以处理前为基期的变化，再按队列或事件时间汇总。",
+    "inputs": "多个时期、实施单位标识、首次实施期、结果和未处理对照。",
+    "outputs": "分组分期效应、动态汇总、安慰剂和区间。",
+    "assumptions": "对照可比，存在所需的平行趋势、共同支持、无预期和干扰假设。",
+    "steps": [
+      "画实际时间与事件时间图",
+      "选有效对照",
+      "逐队列估计",
+      "按实施层级聚类并报告加权方法"
+    ],
+    "baseline": "两组共同实施时点的前后变化差。",
+    "pitfalls": "处理效应异质时，简单双向固定效应可能把已实施对象错误用作对照。前期无显著差异不能证明趋势平行。",
+    "validation": "核验干预前趋势、安慰剂时点和支持样本量。",
+    "sensitivity": "比较不同对照组、事件窗口与实施队列权重。",
+    "cost": "中到高。多个队列和时间需要足够独立单位。",
+    "example": "比较各市分年投入夜间公交后的客流变化，区分政策前后和城市间差异。",
+    "writing": "We compared each adoption cohort with [comparison units] and aggregated cohort-specific estimates using [weights]."
+  },
+  {
+    "id": "gpr",
+    "title": "高斯过程回归 GPR",
+    "parent": "bayesian",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "非参数",
+      "核",
+      "不确定性"
+    ],
+    "keywords": [
+      "高斯过程",
+      "Gaussian process regression",
+      "GPR",
+      "kernel covariance"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/gaussian_process"
+    ],
+    "plain": "先描述相近输入下的函数值应该有多相关，再由观测更新整条曲线的均值和不确定性。",
+    "principle": "零均值先验下，预测均值为 k*ᵀ(K+σ²I)⁻¹y，潜函数方差为 k**−k*ᵀ(K+σ²I)⁻¹k*。未来观测方差还需计入噪声。",
+    "inputs": "中小规模观测、核函数、尺度与观测噪声模型。",
+    "outputs": "预测均值、协方差、条件区间和拟合核参数。",
+    "assumptions": "核能表达平滑性或周期等结构，取样范围支持目标预测。",
+    "steps": [
+      "标准化特征与目标",
+      "比较核函数",
+      "训练内估计参数",
+      "留出区域检查覆盖"
+    ],
+    "baseline": "线性拟合与局部插值。",
+    "pitfalls": "核选择错误会造成错误外推和过窄区间，异方差时统一噪声模型可能不够。",
+    "validation": "按空间或时间块留出，比较误差、覆盖及区间宽度。",
+    "sensitivity": "更换长度尺度、核类型和噪声参数。",
+    "cost": "高。标准稠密方法训练约 O(n³)，存储 O(n²)。",
+    "example": "用有限仿真点近似材料设计与舒适度损失函数。",
+    "writing": "The Gaussian process predicted [response] at untested settings, with the widest intervals near [region]."
+  },
+  {
+    "id": "mm1",
+    "title": "单服务台排队 M/M/1",
+    "parent": "queue",
+    "types": [
+      "B",
+      "D"
+    ],
+    "tags": [
+      "排队",
+      "稳态",
+      "服务"
+    ],
+    "keywords": [
+      "M/M/1",
+      "单服务台",
+      "Little law",
+      "arrival rate"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/927056a1af54772a587fd84ad4951e71_MIT2_854F16_Mm1Queue.pdf"
+    ],
+    "plain": "把随机到达、逐个服务的系统看成顾客数上下跳动的过程，计算长期平均积压。",
+    "principle": "泊松到达率 λ，指数服务率 μ，利用率 ρ=λ/μ。ρ<1 时平均逗留 W=1/(μ−λ)，平均排队 Wq=ρ/(μ−λ)，L=λW。",
+    "inputs": "统一时间单位的到达率和服务率，单个服务台。",
+    "outputs": "稳态利用率、平均队长、等待与系统总逗留时间。",
+    "assumptions": "稳定输入、独立指数服务、无限等待空间、先到先服务，无中途离队。",
+    "steps": [
+      "从到达间隔与服务时长估计速率",
+      "核验 λ<μ",
+      "计算等待及积压",
+      "和事件重放比较"
+    ],
+    "baseline": "不排队时的平均服务时间 1/μ。",
+    "pitfalls": "μ 为单位时间能服务的数量。误把平均时长作为 μ 会颠倒关系，ρ≥1 时无有限稳态均值。",
+    "validation": "核验 Lq=λWq，比较剔除预热后的长期模拟。",
+    "sensitivity": "扫描 λ/μ 接近 1 时等待时间的增长。",
+    "cost": "低。固定参数可直接计算。",
+    "example": "估计售票窗口在平峰可否满足等待时间要求。",
+    "writing": "At [arrival rate], the steady-state mean queueing delay was [time] under exponential service times."
+  },
+  {
+    "id": "mmc",
+    "title": "并行服务台 M/M/c 与 Erlang C",
+    "parent": "queue",
+    "types": [
+      "B",
+      "D"
+    ],
+    "tags": [
+      "排队",
+      "容量",
+      "解析"
+    ],
+    "keywords": [
+      "M/M/c",
+      "Erlang C",
+      "并行服务台",
+      "服务台数量"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://web.mit.edu/1.041/www/lectures/L8-queuing-models-2026sp.pdf#page=31"
+    ],
+    "plain": "多个同质窗口共用一队，只有所有窗口都忙时到达者才要等待。",
+    "principle": "令 a=λ/μ，ρ=a/c<1，A=aᶜ/[c!(1−ρ)]。等待概率 C=A/(Σₖ₌₀至c−1 aᵏ/k!+A)，平均排队时间 Wq=C/(cμ−λ)。",
+    "inputs": "泊松到达率 λ、每台独立指数服务率 μ 和并行台数 c。",
+    "outputs": "等待概率、平均等待、满足服务目标的最低可行台数。",
+    "assumptions": "共享单队、同质服务台、无中途离队、稳态负载小于 1。",
+    "steps": [
+      "估计峰谷时段速率",
+      "按 c 从可稳定值递增",
+      "计算平均等待与超时概率",
+      "用记录重放"
+    ],
+    "baseline": "固定现行窗口数的实际等待时间。",
+    "pitfalls": "分队排队、优先服务和快速变动高峰会打破公式。大 c 时阶乘直接计算会溢出。",
+    "validation": "c=1 时应退化到 M/M/1。核验等待尾概率 C exp[−(cμ−λ)t]。",
+    "sensitivity": "提高到达率与平均服务时长，观察最低窗口数跳变。",
+    "cost": "低。递推或对数域求和可避免溢出。",
+    "example": "在给定长等待比例上限下选择最少服务窗口数。",
+    "writing": "With [c] pooled servers, the estimated probability of waiting longer than [time] was [p]."
+  },
+  {
+    "id": "lagrange",
+    "title": "拉格朗日乘子与 KKT 条件",
+    "parent": "nonlinear",
+    "types": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "约束",
+      "优化",
+      "对偶"
+    ],
+    "keywords": [
+      "Lagrange multiplier",
+      "KKT",
+      "拉格朗日乘子",
+      "影子价格"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://web.stanford.edu/class/ee364a/lectures/duality.pdf"
+    ],
+    "plain": "最优点附近，目标函数继续下降的方向可能被某条约束挡住，乘子能帮助判断哪条约束最值得放宽。",
+    "principle": "最小化 f 时 L=f+Σλᵢgᵢ+Σνⱼhⱼ，其中 g≤0、h=0。KKT 包括原始可行、λ≥0、驻点 ∇L=0 和互补 λᵢgᵢ=0。",
+    "inputs": "可微目标、等式与不等式、变量域与尺度。",
+    "outputs": "候选点、活跃约束、乘子与一阶残差。",
+    "assumptions": "局部必要条件依赖约束资格条件。凸目标和凸不等式、仿射等式下满足 KKT 的点可判定全局最优。",
+    "steps": [
+      "统一约束方向",
+      "列出拉格朗日函数",
+      "分活跃集合求候选",
+      "核验可行性、互补和目标"
+    ],
+    "baseline": "一维网格或边界候选的直接比较。",
+    "pitfalls": "非凸问题可有鞍点。等式乘子无非负限制，改变约束单位会改变乘子数值。",
+    "validation": "将资源上界 b 微调，比较最小目标变化与 −λΔb。",
+    "sensitivity": "扰动活跃约束，找出活跃集合切换位置。",
+    "cost": "小规模可解析，多约束时宜结合数值解和残差。",
+    "example": "在面积和材料预算约束下设计遮阳板尺寸。",
+    "writing": "Relaxing [bound] by [amount] changed the optimum by [observed], close to the local multiplier estimate of [predicted]."
+  },
+  {
+    "id": "ga",
+    "title": "遗传算法 GA",
+    "parent": "heuristic",
+    "types": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "启发式",
+      "种群",
+      "组合"
+    ],
+    "keywords": [
+      "遗传算法",
+      "genetic algorithm",
+      "GA",
+      "mutation",
+      "crossover"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://pymoo.org/algorithms/soo/ga.html"
+    ],
+    "plain": "维护一批候选方案，让较好的方案贡献更多后代，同时保留变异来探索新的区域。",
+    "principle": "定义编码、适应度和约束处理，以选择、交叉、变异和生存机制迭代分布。目标函数调用次数是公平比较的主要预算。",
+    "inputs": "可解码的候选、可行性检查、目标函数和种子。",
+    "outputs": "发现的最好可行解、收敛曲线、重复运行分布。",
+    "assumptions": "可构造保留问题结构的交叉或修复，函数评估成本在预算内。",
+    "steps": [
+      "定义排列或二元编码",
+      "构造可行初始群体",
+      "实施交叉变异并修复",
+      "按预算与停止条件保存最好可行解"
+    ],
+    "baseline": "贪心、局部交换与小规模整数规划。",
+    "pitfalls": "普通交叉可能让同一客户出现两次。处罚过轻会保留非法低成本解。",
+    "validation": "独立复算各约束，等预算多种子比较最好、中位与最差成本。",
+    "sensitivity": "改变种群大小、变异率、选择压力与初始化。",
+    "cost": "较高。约为代数乘种群规模乘单次评估成本。",
+    "example": "对带容量与时间窗的订单顺序做排列搜索。",
+    "writing": "Under [budget] objective evaluations, the median feasible cost across [runs] runs was [value]."
+  },
+  {
+    "id": "simulated_annealing",
+    "title": "模拟退火 SA",
+    "parent": "heuristic",
+    "types": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "启发式",
+      "邻域",
+      "优化"
+    ],
+    "keywords": [
+      "模拟退火",
+      "SA",
+      "simulated annealing",
+      "temperature schedule"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://optimization.cbe.cornell.edu/index.php?title=Simulated_annealing",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.dual_annealing.html"
+    ],
+    "plain": "早期允许暂时走差一点来跳出局部困境，后期逐步降低这种接受概率。",
+    "principle": "最小化中改进解直接接受，代价增加 Δ>0 时以 exp(−Δ/T) 接受对称邻域提议。按预设降温并独立保留历史最佳可行解。",
+    "inputs": "初始方案、可逆邻域、成本、温度曲线和迭代上限。",
+    "outputs": "最好可行方案、接受率与成本轨迹。",
+    "assumptions": "目标可重复估算，邻域能连接重要可行区域，温度尺度与成本变化匹配。",
+    "steps": [
+      "采样成本增量设初温",
+      "随机交换或移动",
+      "按规则接受并降温",
+      "多次重启比较"
+    ],
+    "baseline": "不允许走差的贪心局部搜索。",
+    "pitfalls": "降温太快会冻结，太慢会浪费预算。SciPy dual_annealing 是连续变量变体。",
+    "validation": "对小问题穷举对照，重算每个输出方案的成本和约束。",
+    "sensitivity": "改变初温、冷却率与邻域大小，固定评估预算。",
+    "cost": "中。单条链主要成本在提案数与单次增量评估。",
+    "example": "调整生产排程以减少换线损耗和迟交代价。",
+    "writing": "The best feasible schedule reduced [cost] by [amount] after [evaluations] local moves."
+  },
+  {
+    "id": "pso",
+    "title": "粒子群优化 PSO",
+    "parent": "heuristic",
+    "types": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "启发式",
+      "连续",
+      "搜索"
+    ],
+    "keywords": [
+      "粒子群",
+      "PSO",
+      "particle swarm optimization",
+      "swarm"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://pymoo.org/algorithms/soo/pso.html"
+    ],
+    "plain": "每个候选点都参考自己经历过的好位置和群体找到的好位置，同时保留一部分原先的移动趋势。",
+    "principle": "速度 v←ωv+c₁r₁⊙(pbest−x)+c₂r₂⊙(gbest−x)，位置 x←x+v。随机向量各分量通常独立均匀。",
+    "inputs": "连续设计变量、上下界、成本函数、种群、速度限制与约束处理。",
+    "outputs": "历史最好可行点、成本与搜索多样性。",
+    "assumptions": "变量尺度合理，连续移动能产生有意义的新方案。",
+    "steps": [
+      "把变量缩放到相近尺度",
+      "初始化位置速度",
+      "处理越界和约束",
+      "重复运行并局部精修"
+    ],
+    "baseline": "随机搜索与多起点梯度法。",
+    "pitfalls": "整数取整会造成重复点，群体过快聚集也会停在局部区域。",
+    "validation": "同预算多种子比较，独立核实每个变量边界和业务条件。",
+    "sensitivity": "改变惯性、学习因子和种群规模，报告稳定性。",
+    "cost": "中到高。每轮约一次种群全评估。",
+    "example": "调整建筑朝向、窗体比例和挑檐长度以降低模拟能耗。",
+    "writing": "Across [n] swarm runs, feasible objective values ranged from [low] to [high]."
+  },
+  {
+    "id": "aco",
+    "title": "蚁群优化 ACO",
+    "parent": "heuristic",
+    "types": [
+      "B",
+      "D"
+    ],
+    "tags": [
+      "启发式",
+      "路径",
+      "组合"
+    ],
+    "keywords": [
+      "蚁群算法",
+      "ant colony optimization",
+      "ACO",
+      "pheromone"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://staff.washington.edu/paymana/swarm/dorigo97-bs.pdf"
+    ],
+    "plain": "多条候选路线留下与质量相关的偏好信息，新路线倾向先试过去较好且当前距离合理的边。",
+    "principle": "在允许后继中按 τᵢⱼᵅηᵢⱼᵝ 的归一化权重抽边，η 可取距离倒数。每轮信息素按 (1−ρ) 衰减并叠加优质路径贡献。",
+    "inputs": "边成本、禁行规则、后继集合、蚂蚁数与挥发率。",
+    "outputs": "候选巡回、最好里程、边选择频率和收敛表现。",
+    "assumptions": "构造部分路径时可判断下一步可行性，成本具有合理局部启发意义。",
+    "steps": [
+      "设可行后继和初始信息素",
+      "逐点构造完整路线",
+      "核验后挥发与强化",
+      "局部搜索改进"
+    ],
+    "baseline": "最近邻与 2-opt。",
+    "pitfalls": "早期错误偏好会导致停滞，零距离会使倒数启发无定义。时间窗要追踪到达时刻。",
+    "validation": "小实例与穷举比较，核验不重复、闭环、容量和时间。",
+    "sensitivity": "改变信息素权重、距离权重、挥发率与候选邻居数。",
+    "cost": "中到高。朴素逐点构造每只蚂蚁可达 O(n²)。",
+    "example": "比较巡检路线在道路中断情景下的通行代价。",
+    "writing": "The best tour found in [runs] trials was [distance] long and satisfied [constraints]."
+  },
+  {
+    "id": "nsga2",
+    "title": "非支配排序遗传算法 NSGA-II",
+    "parent": "multiobjective",
+    "types": [
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "多目标",
+      "遗传",
+      "近似"
+    ],
+    "keywords": [
+      "NSGA-II",
+      "NSGA2",
+      "非支配排序",
+      "crowding distance"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://pymoo.org/algorithms/moo/nsga2.html"
+    ],
+    "plain": "先让不被其他方案同时压过的候选进入下一代，再优先保留拥挤程度低的点以展示不同折中。",
+    "principle": "合并父代与子代进行非支配分层。保留前几层，最后一层按各目标归一化邻距之和形成的拥挤距离择优。",
+    "inputs": "多个目标、变量编码、硬约束、种群规模与评估次数。",
+    "outputs": "近似 Pareto 前沿、决策变量与权衡解集。",
+    "assumptions": "不同目标存在冲突且可重复评估，编码和变异能保持有效性。",
+    "steps": [
+      "统一各目标方向",
+      "生成可行群体",
+      "交叉变异并分层筛选",
+      "从非支配集中按现实底线选方案"
+    ],
+    "baseline": "加权和扫描或 ε 约束法。",
+    "pitfalls": "返回的是预算内近似前沿。若不说明参考点和归一化尺度，超体积比较难以复核。",
+    "validation": "独立重算所有约束与支配关系，用小规模精确前沿比较覆盖。",
+    "sensitivity": "换种子、预算和种群规模，对照边界方案稳定性。",
+    "cost": "高。经典非支配排序每代约 O(MN²)，另计目标模拟。",
+    "example": "比较运输成本、持续时间和排放三项冲突目标。",
+    "writing": "The sampled frontier offered [n] feasible trade-offs. We selected [option] under a budget of [limit]."
+  },
+  {
+    "id": "bayes_opt",
+    "title": "贝叶斯优化 BO",
+    "parent": "simulation_optimization",
+    "types": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "代理模型",
+      "采样",
+      "搜索"
+    ],
+    "keywords": [
+      "贝叶斯优化",
+      "Bayesian optimization",
+      "expected improvement",
+      "acquisition function"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://github.com/meta-pytorch/botorch",
+      "https://archive.botorch.org/v/latest/api/acquisition.html"
+    ],
+    "plain": "真实试验很贵时，先用少量结果训练一个会表达不确定性的近似函数，再决定下一次最值得测试的地点。",
+    "principle": "代理模型给出 f(x) 的后验分布。无噪声最小化的期望改善 EI(x)=E[max(f_best−f(x),0)]，按采集函数选下一点并更新。",
+    "inputs": "有边界的设计域、初始试验、可重复评估函数、噪声和试验预算。",
+    "outputs": "实际评估过的最佳方案、采样轨迹和代理不确定性。",
+    "assumptions": "单次目标较贵，维度适中，代理模型能捕捉可复用结构。",
+    "steps": [
+      "空间填充取初始点",
+      "拟合代理",
+      "优化采集函数",
+      "实测新点并独立复评候选"
+    ],
+    "baseline": "同一真实评估次数下的随机或拉丁超立方搜索。",
+    "pitfalls": "把代理预测最优当作实测结果会产生偏差。噪声显著时应使用含噪采集函数或复测。",
+    "validation": "用独立重复仿真核实入选方案与基线的差异，保存全部试验点。",
+    "sensitivity": "变更初始设计、核函数、探索强度与预算。",
+    "cost": "少量昂贵仿真时有价值，代理自身拟合也会逐步变贵。",
+    "example": "在只能运行 40 次热环境仿真的情况下寻找较低能耗的建筑参数。",
+    "writing": "After [n] simulator evaluations, the best verified design achieved [value] on an independent run."
+  },
+  {
+    "id": "dea",
+    "title": "数据包络分析 DEA",
+    "parent": "lp",
+    "types": [
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "效率",
+      "前沿",
+      "线性规划"
+    ],
+    "keywords": [
+      "数据包络分析",
+      "DEA",
+      "CCR",
+      "BCC",
+      "efficiency frontier"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://cran.r-project.org/web/packages/Benchmarking/Benchmarking.pdf",
+      "https://cran.r-project.org/web/packages/DEA/DEA.pdf"
+    ],
+    "plain": "拿同类机构中做得好的组合当参照，问某机构在维持现有产出时理论上可以按比例缩减多少投入。",
+    "principle": "投入导向 CCR 最小化 θ，满足 Xλ≤θx₀、Yλ≥y₀、λ≥0。增加 Σλ=1 得可变规模报酬的 BCC 形式。",
+    "inputs": "可比较决策单元的非负投入与产出、方向和规模报酬假设。",
+    "outputs": "相对效率、参照组合、投入冗余和产出不足。",
+    "assumptions": "单元技术环境可比较，指标有实际生产意义，样本足以区分效率。",
+    "steps": [
+      "统一投入产出定义",
+      "确定投入或产出导向",
+      "逐单元解线性规划",
+      "核验松弛量和参照单元"
+    ],
+    "baseline": "单项产出除以投入的简单生产率。",
+    "pitfalls": "指标太多会让大量单位看似有效率。前沿对测量误差和极端点敏感，θ=1 也需检查松弛。",
+    "validation": "检查自身可行、参照重构和同类机构比较，报告前沿单位数量。",
+    "sensitivity": "比较 CCR 与 BCC，剔除异常参照单位并重算。",
+    "cost": "中。每个单位至少求一次线性规划。",
+    "example": "用运营人员、预算和服务时长比较可比图书馆的服务产出。",
+    "writing": "Under input orientation and [scale assumption], [unit] had a radial efficiency score of [value] relative to [peer set]."
+  },
+  {
+    "id": "vikor",
+    "title": "VIKOR 折中排序",
+    "parent": "topsis",
+    "types": [
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "多指标",
+      "权衡",
+      "排序"
+    ],
+    "keywords": [
+      "VIKOR",
+      "折中排序",
+      "group utility",
+      "individual regret"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://cran.r-project.org/web/packages/mcdabench/refman/mcdabench.html"
+    ],
+    "plain": "同时比较每个方案总体还差多少，以及最差的一项落后多少。",
+    "principle": "同向归一化遗憾 dᵢⱼ 取理想为 0、最差为 1。Sᵢ=Σwⱼdᵢⱼ，Rᵢ=maxⱼwⱼdᵢⱼ。Qᵢ=v·norm(Sᵢ)+(1−v)·norm(Rᵢ)，越小越好。",
+    "inputs": "候选指标表、方向、权重和总体效用偏好 v。",
+    "outputs": "综合排序、最大单项遗憾、可接受的折中集合。",
+    "assumptions": "目标允许合理折中，硬约束已先排除，指标范围与偏好有依据。",
+    "steps": [
+      "定义同向遗憾并处理常量列",
+      "计算 S、R、Q",
+      "检查领先幅度与稳定性",
+      "必要时给并列折中集"
+    ],
+    "baseline": "等权加总或 TOPSIS。",
+    "pitfalls": "当某项归一化分母为零时应明确剔除或统一处理。不能仅凭极小 Q 差强行选唯一方案。",
+    "validation": "复算各分量，检查首选优势与其在 S 或 R 的稳定性。",
+    "sensitivity": "扫描 v 从 0 到 1 及不同利益方权重，标出排名翻转点。",
+    "cost": "低。评分随候选和指标数量线性增加，排序另计。",
+    "example": "平衡城市公交总体服务水平和最不利区域的损失。",
+    "writing": "The preferred compromise shifted from [A] to [B] when the weight on aggregate regret exceeded [v]."
+  },
+  {
+    "id": "critic",
+    "title": "CRITIC 对比强度与冲突赋权",
+    "parent": "entropy",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "赋权",
+      "相关",
+      "多指标"
+    ],
+    "keywords": [
+      "CRITIC",
+      "指标冲突",
+      "客观权重",
+      "criteria importance"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://pymcdm.readthedocs.io/en/master/modules/objective_weights.html"
+    ],
+    "plain": "既看指标能否拉开对象差距，也看它是否只是在重复其他指标的信息。",
+    "principle": "同向化后计算 Cⱼ=σⱼΣₖ(1−rⱼₖ)，再将 C 归一化为权重。r 通常取 Pearson 相关系数。",
+    "inputs": "可比方案矩阵、指标方向和归一化约定。",
+    "outputs": "标准差、相关矩阵、信息量和权重。",
+    "assumptions": "样本数支持相关估计，统计冲突与评价目的相符。",
+    "steps": [
+      "剔除常量列",
+      "统一尺度与方向",
+      "计算相关性和离散度",
+      "与等权和熵权对照"
+    ],
+    "baseline": "等权和单纯离散度权重。",
+    "pitfalls": "方向未统一时同一信息的反向编码会被当成冲突。所有信息量为零时无法归一化。",
+    "validation": "检查重复列、符号及权重和，重抽对象核查稳定性。",
+    "sensitivity": "改变尺度、相关系数类型与极端样本，比较权重顺序。",
+    "cost": "低到中。n 个对象、m 个指标的相关矩阵约 O(nm²)。",
+    "example": "比较地区资源投入指标时防止多个高度相关统计量共同主导。",
+    "writing": "Criteria with high dispersion and limited correlation received larger weights under CRITIC."
+  },
+  {
+    "id": "gra",
+    "title": "灰色关联分析 GRA",
+    "parent": "topsis",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "相似度",
+      "多指标",
+      "排序"
+    ],
+    "keywords": [
+      "灰色关联",
+      "GRA",
+      "grey relational analysis",
+      "grey relational grade"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://cran.r-project.org/web/packages/mcdabench/refman/mcdabench.html"
+    ],
+    "plain": "把各指标放到同尺度后，逐项比较每个对象离理想参照序列还有多远。",
+    "principle": "距离 Δᵢⱼ 取对应元素绝对差，系数 ξᵢⱼ=(Δmin+ρΔmax)/(Δᵢⱼ+ρΔmax)，关联度为 Σwⱼξᵢⱼ，通常 0<ρ<1。",
+    "inputs": "参照序列、候选序列、归一化规则、分辨系数 ρ 和权重。",
+    "outputs": "逐指标关联系数与加权相似度排序。",
+    "assumptions": "序列位置一一对应，参照有业务意义，差异可经无量纲化比较。",
+    "steps": [
+      "设定参照",
+      "逐列标准化",
+      "计算全局差值范围及关联系数",
+      "按权重汇总"
+    ],
+    "baseline": "归一化曼哈顿距离。",
+    "pitfalls": "关联度表示给定定义下的接近程度，不能推导因果。全部相同时应直接报告并列。",
+    "validation": "用理想对象和明显较差对象检查方向，检查参照改变后的排名。",
+    "sensitivity": "改变 ρ、权重与尺度，列首位保持率。",
+    "cost": "低。逐项扫描约 O(nm)。",
+    "example": "比较多种水资源方案与目标用水和环境指标的接近程度。",
+    "writing": "Under [reference profile], [option] achieved a grey relational grade of [value]. The ranking changed when [condition]."
+  },
+  {
+    "id": "dijkstra",
+    "title": "Dijkstra 单源最短路",
+    "parent": "shortest_path",
+    "types": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "图论",
+      "距离",
+      "路径"
+    ],
+    "keywords": [
+      "Dijkstra",
+      "迪杰斯特拉",
+      "single source",
+      "nonnegative costs"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://networkx.org/documentation/stable/reference/algorithms/shortest_paths/dijkstra.html"
+    ],
+    "plain": "每次把尚未确定且暂时最便宜的地点固定下来，再尝试从它经过的更短通路。",
+    "principle": "对边 u→v 用 d(v)←min[d(v),d(u)+w(u,v)] 松弛。非负边保证每次取出的最小暂定距离可最终确定。",
+    "inputs": "非负边权、源点、有向性，可选目标点。",
+    "outputs": "从源点出发的距离、前驱、目标路径和不可达集合。",
+    "assumptions": "路径成本可相加且边权在规划期间固定，所有边权非负。",
+    "steps": [
+      "统一成本单位",
+      "从源点距离 0 初始化优先队列",
+      "按最小代价松弛",
+      "用前驱回溯"
+    ],
+    "baseline": "等权时用广度优先搜索。",
+    "pitfalls": "道路速度不能直接当通行时间，负成本与时变拥堵需要其他建模。",
+    "validation": "小图逐条路径求和验证，核对不可达边界。",
+    "sensitivity": "撤除桥梁、改变限速与路段耗时，比较绕行比。",
+    "cost": "二叉堆实现常约 O((V+E)log V)。",
+    "example": "预测每个居民点到最近服务中心所需时间，必要时从反向图的中心出发。",
+    "writing": "The shortest feasible route from [origin] to [destination] cost [value] under [network condition]."
+  },
+  {
+    "id": "floyd_warshall",
+    "title": "Floyd–Warshall 全点对最短路",
+    "parent": "shortest_path",
+    "types": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "图论",
+      "距离",
+      "全点对"
+    ],
+    "keywords": [
+      "Floyd-Warshall",
+      "Floyd",
+      "全点对最短路径",
+      "all pairs shortest paths"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.dense.floyd_warshall.html"
+    ],
+    "plain": "逐个允许新的中转点，看看任意两个地点之间是否因此出现更短通路。",
+    "principle": "外层依次遍历中转 k，更新 dᵢⱼ←min(dᵢⱼ,dᵢₖ+dₖⱼ)。对角初始化为零，无边为无穷。负环相关路径无有限最短值。",
+    "inputs": "点数中等的稠密图、边成本矩阵与方向。",
+    "outputs": "完整距离矩阵、可选前驱矩阵和负环提示。",
+    "assumptions": "需要大量起终点组合，内存可存全矩阵，无影响所求路径的负环。",
+    "steps": [
+      "处理重复边取最小费用",
+      "初始化矩阵",
+      "以中转节点为最外层循环",
+      "检查对角与不可达项"
+    ],
+    "baseline": "对非负稀疏图从各源重复 Dijkstra。",
+    "pitfalls": "把无边填零会凭空造出免费通路。对角出现负值提示负环，不能继续解释相关距离。",
+    "validation": "抽取节点对与独立单源算法比较，检查三角不等式。",
+    "sensitivity": "改变关键边后重算距离矩阵并比较服务覆盖。",
+    "cost": "时间 O(V³)，内存 O(V²)。",
+    "example": "在几十个岛屿间计算所有码头对的最短旅行成本供选址调用。",
+    "writing": "We computed all pairwise travel costs and retained unreachable pairs as infeasible assignments."
+  },
+  {
+    "id": "max_flow",
+    "title": "最大流与最小割",
+    "parent": "flow",
+    "types": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "网络",
+      "容量",
+      "瓶颈"
+    ],
+    "keywords": [
+      "最大流",
+      "最小割",
+      "maximum flow",
+      "minimum cut",
+      "throughput"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.flow.maximum_flow.html",
+      "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.flow.minimum_cut.html"
+    ],
+    "plain": "只问源头最多能往目的地送多少货，并找出阻挡更多流量的那组边。",
+    "principle": "对有向容量网络，最大化源点净流出，满足中间点守恒与 0≤f≤c。最大流值等于最小源汇割容量。",
+    "inputs": "源点、汇点、有向边和非负容量。",
+    "outputs": "最大通量、边流量、源汇分区和割边。",
+    "assumptions": "单货类、同一时间单位、固定容量，无运输费用目标。",
+    "steps": [
+      "统一容量单位",
+      "必要时引入超级源汇",
+      "求流并找最小割",
+      "按割边生成备选增容方案"
+    ],
+    "baseline": "从源点出发的边容量总和作为粗上界。",
+    "pitfalls": "割不唯一，增容一条割边未必提升全网通量。最小费用与最大通量目标不同。",
+    "validation": "逐点验证守恒，独立加总割边容量与最大流值比较。",
+    "sensitivity": "对各候选边单独及组合增容，重新计算实际收益。",
+    "cost": "依赖算法与网络规模，大型稀疏图宜按拓扑选择实现。",
+    "example": "判断转运网络中限制供应量的是码头装卸还是中间通道。",
+    "writing": "The minimum cut had capacity [value], matching the maximum feasible throughput in [units]."
+  },
+  {
+    "id": "sobol",
+    "title": "Sobol 全局方差分解",
+    "parent": "sensitivity",
+    "types": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "全局敏感性",
+      "交互",
+      "方差"
+    ],
+    "keywords": [
+      "Sobol index",
+      "Sobol",
+      "方差分解",
+      "total effect"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://salib.readthedocs.io/en/latest/user_guide/basics.html",
+      "https://salib.readthedocs.io/en/latest/api/SALib.analyze.html"
+    ],
+    "plain": "让输入在整个合理范围内一起变化，估计结果波动有多少能由某一项单独解释，又有多少涉及其交互。",
+    "principle": "对独立输入，Sᵢ=Var(E[Y给定Xᵢ])/Var(Y)，总效应 STᵢ=1−Var(E[Y给定X₋ᵢ])/Var(Y)。总效应与一阶之差包含该输入参与的交互。",
+    "inputs": "输入联合假设、独立边际分布、专用采样设计和非恒定模型输出。",
+    "outputs": "一阶与总效应指数、估计区间及交互线索。",
+    "assumptions": "经典分解要求输入独立、输出方差非零且有限，随机模拟误差须受控。",
+    "steps": [
+      "给定分布而非只给点值",
+      "生成与分析器配套的抽样矩阵",
+      "按原顺序运行每一行",
+      "比较指数和抽样不确定性"
+    ],
+    "baseline": "单因素端点扰动和 Morris 筛选。",
+    "pitfalls": "打乱采样矩阵、删掉失败行或独立抽取本来相关的量都会破坏分析。有限样本估计可能略小于零。",
+    "validation": "用可解析加性函数检验主要效应之和接近 1，扩大样本至排序稳定。",
+    "sensitivity": "换分布或边界，区分参数范围假设与模型结构的作用。",
+    "cost": "高。常见不求二阶的设计约需 N(d+2) 次运行。",
+    "example": "把房间峰值温度的波动分解到传热、朝向和表面反射参数。",
+    "writing": "The first-order and total indices for [input] were [S] and [ST], suggesting [degree] of interaction."
+  },
+  {
+    "id": "morris",
+    "title": "Morris 基本效应筛选",
+    "parent": "sensitivity",
+    "types": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "全局敏感性",
+      "筛选",
+      "基本效应"
+    ],
+    "keywords": [
+      "Morris method",
+      "基本效应",
+      "elementary effects",
+      "input screening"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://salib.readthedocs.io/en/latest/api/SALib.analyze.html",
+      "https://github.com/SALib/SALib"
+    ],
+    "plain": "从多个不同起点依次只动一个参数，先找出值得精细研究的少数输入。",
+    "principle": "在归一化网格上计算 EEᵢ=[f(x+Δeᵢ)−f(x)]/Δ。μ* 为基本效应绝对值的均值，σ 描述效应随起点变化的程度。",
+    "inputs": "合理参数边界、轨迹数、网格级数、可行输入与响应。",
+    "outputs": "μ*、σ、筛选排序与候选交互项。",
+    "assumptions": "输入能按设计分开改变，所走轨迹均有实际意义，随机程序有稳定输出。",
+    "steps": [
+      "归一化参数",
+      "生成互相分散的轨迹",
+      "逐轨迹保存响应",
+      "对高影响组再做定量分析"
+    ],
+    "baseline": "仅在基准点附近做单因素导数。",
+    "pitfalls": "σ 较大可能来自非线性、交互或噪声，无法单独证明两参数之间存在交互。",
+    "validation": "重复生成轨迹并观察重要因素是否稳定，抽查基本效应手算值。",
+    "sensitivity": "调整轨迹数、网格级数和边界。",
+    "cost": "中。d 个独立参数和 r 条基本轨迹一般需 r(d+1) 次运行。",
+    "example": "先从数十个能源模型输入中筛出少数关键参数，再做 Sobol 分析。",
+    "writing": "We retained [inputs] for detailed analysis because their mean absolute elementary effects remained high across [runs] designs."
+  },
+  {
+    "id": "wls",
+    "title": "加权最小二乘 WLS",
+    "parent": "regression",
+    "types": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "tags": [
+      "回归",
+      "异方差",
+      "测量误差"
+    ],
+    "keywords": [
+      "WLS",
+      "加权最小二乘",
+      "weighted least squares",
+      "heteroskedasticity"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.WLS.html"
+    ],
+    "plain": "测量越精确，拟合时越认真对待那条记录。",
+    "principle": "最小化 Σwᵢ(yᵢ−xᵢᵀβ)²。独立异方差观测的精度权重通常取 wᵢ∝1/σᵢ²，可将各行乘以 √wᵢ 后求 OLS。",
+    "inputs": "设计矩阵、连续响应、误差方差的外部估计或训练内拟合规则。",
+    "outputs": "回归系数、加权残差和预测。",
+    "assumptions": "条件均值模型合理，权重来源能说明数据精度，与直接重要性加权区分。",
+    "steps": [
+      "从重复测量估计方差",
+      "检查极大权重",
+      "拟合与诊断加权残差",
+      "用原始单位报告留出误差"
+    ],
+    "baseline": "普通最小二乘与异方差稳健标准误。",
+    "pitfalls": "误把逆标准差传给要求逆方差的接口会改变结果。共享系统误差需更一般的协方差模型。",
+    "validation": "核验变换后的残差离散程度，比较未加权留出 MAE。",
+    "sensitivity": "限制极端权重或切换方差估计方式，重算核心系数。",
+    "cost": "低到中。权重固定时与 OLS 同量级。",
+    "example": "不同测站的仪器误差有标定记录时拟合温度与海拔关系。",
+    "writing": "We weighted each reading by its estimated inverse variance and reported prediction errors in the original units."
+  },
+  {
+    "id": "naive_bayes",
+    "title": "高斯朴素贝叶斯 Gaussian NB",
+    "parent": "bayesian",
+    "types": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "tags": [
+      "概率",
+      "分类",
+      "基线"
+    ],
+    "keywords": [
+      "朴素贝叶斯",
+      "GaussianNB",
+      "naive Bayes",
+      "conditional independence"
+    ],
+    "template": "",
+    "function": "",
+    "sources": [
+      "https://scikit-learn.org/stable/modules/naive_bayes.html"
+    ],
+    "plain": "先看每个类别在历史中多常见，再根据各项特征在该类别下出现的可能性更新类别判断。",
+    "principle": "给定类别后假设特征独立且分别服从高斯分布。分类分数为 log P(c)+Σⱼ log p(xⱼ给定c)，归一化后得到模型概率。",
+    "inputs": "训练标签、连续特征、类别先验和方差平滑设置。",
+    "outputs": "类别预测、后验分数和每类参数。",
+    "assumptions": "类内独立与高斯近似尚可接受，训练样本足以估计各类均值与方差。",
+    "steps": [
+      "检查特征分布和共线性",
+      "按组划分验证",
+      "估计先验和类内参数",
+      "核对预测概率与实际比例"
+    ],
+    "baseline": "多数类、恒定发生率和逻辑回归。",
+    "pitfalls": "强相关特征可能重复计算同一条证据，造成概率过于极端。计数型文本可考虑多项式变体。",
+    "validation": "比较留出集的混淆矩阵、Brier 分数与可靠性图。",
+    "sensitivity": "替换类别先验、去掉相关特征和调整方差平滑强度。",
+    "cost": "低。训练随样本量和特征数近似线性增长。",
+    "example": "将设备读数分为几种运行状态，作为后续分类器的概率基线。",
+    "writing": "Gaussian naive Bayes achieved [metric] on [test set], with the largest calibration error in [group]."
+  }
+]

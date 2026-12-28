@@ -1,0 +1,96 @@
+/* Inline, single-parameter examples inside a lecture. */
+.ll-box {
+  --accent:#2254c2;
+  --ll-ink:#183765;
+  --ll-dim:#536984;
+  container-type:inline-size;
+  margin:22px 0;
+  padding:clamp(14px,2vw,23px);
+  border-radius:15px;
+  border:1px solid #cbdcf0;
+  background:linear-gradient(145deg,#f6f9ff 0,#f4fbfb 100%);
+  font-size:14px;
+  line-height:1.7;
+  color:var(--ll-ink);
+  letter-spacing:.012em;
+  font-variant-numeric:tabular-nums;
+  break-inside:avoid;
+}
+.ll-top,.ll-marks,.ll-presets,.ll-control label,.ll-figures,.ll-flow,.ll-gauge>div:last-child {
+  display:flex;
+  align-items:center;
+}
+.ll-top,.ll-marks,.ll-control label,.ll-gauge>div:last-child {justify-content:space-between}
+.ll-top span {font-size:12px;font-weight:650;letter-spacing:.09em;color:#116864}
+.ll-top span::before {content:"";display:inline-block;vertical-align:middle;margin:0 7px 2px 0;width:7px;height:7px;border-radius:50%;background:#0c8a79}
+.ll-box .ll-top button {font-size:12px;color:var(--accent);padding:4px 2px}
+.ll-box .ll-top button:hover {text-decoration:underline}
+.ll-box h4 {font-size:17px;line-height:1.5;letter-spacing:.005em;margin:7px 0 5px}
+.ll-prompt {color:var(--ll-dim);font-size:13px}
+.ll-control {margin-top:16px;padding:11px 15px 13px;border:1px solid #e1eaf5;border-radius:11px;background:#fff}
+.ll-control label {flex-wrap:wrap;gap:3px 8px;line-height:1.5;font-size:13px}
+.ll-control label>span {min-width:0}
+.ll-control output {font-weight:680;font-size:16px;line-height:1.8;color:var(--accent)}
+.ll-control input[type=range]:not([type=checkbox]):not([type=radio]){
+  display:block;
+  width:100%;
+  height:26px;
+  min-height:26px;
+  padding:0;
+  border:none;
+  border-radius:4px;
+  margin:1px 0 0;
+  cursor:pointer;
+  accent-color:var(--accent);
+  background:transparent;
+}
+.ll-control input[type=range]:focus-visible {outline:2px solid #4785cd;outline-offset:2px}
+.ll-box small {color:var(--ll-dim);font-size:12px;line-height:1.45}
+.ll-presets {margin-top:10px;gap:7px;flex-wrap:wrap}
+.ll-presets button {padding:4px 10px;border-radius:20px;font-size:12px;color:#385577;border:1px solid #dee7f2;background:#f9fbfe}
+.ll-presets button:hover,.ll-presets button[aria-pressed=true] {color:#1a51b1;border-color:#a1bced;background:#edf4ff}
+.ll-result {display:grid;gap:12px;margin-top:15px}
+.ll-bars,.ll-intervals {display:grid;gap:8px}
+.ll-bar,.ll-range-row {display:grid;grid-template-columns:6.5em minmax(40px,1fr) 6em;align-items:center;gap:10px;font-size:13px;color:#364f72}
+.ll-bar b,.ll-range-row b {text-align:right;font-weight:600;color:#183965}
+.ll-track,.ll-range {display:block;position:relative;background:#dce7f4;border-radius:6px;height:9px}
+.ll-fill {height:100%;display:block;border-radius:6px}
+.ll-color0 {background:#376bc8}
+.ll-color1 {background:#198980}
+.ll-color2 {background:#8a6bb2}
+.ll-figures>div,.ll-flow>div {flex:1;min-width:0}
+.ll-figures>div+div {border-left:1px solid #d7e2ee;padding-left:14px}
+.ll-figures,.ll-flow {gap:10px}
+.ll-figures strong,.ll-flow strong,.ll-figures small,.ll-flow small {display:block;overflow-wrap:anywhere}
+.ll-figures strong {font-size:17px;font-weight:670;line-height:1.45;margin-top:3px}
+.ll-flow {text-align:center}
+.ll-flow>span {color:#6286b8}
+.ll-flow strong {font-weight:640;font-size:14px}
+.ll-flow>div:last-child strong {color:#116c64}
+.ll-calc {font-size:13px;letter-spacing:0;color:var(--ll-dim);line-height:1.65}
+.ll-explain {background:#fff;border-radius:10px;border-left:3px solid #3d9c94;padding:10px 13px;color:#395977}
+.ll-explain b {color:#116960;font-weight:650;font-size:14px}
+.ll-explain>div {font-size:13px;margin-top:3px}
+.ll-range-row {grid-template-columns:7.2em minmax(32px,1fr) 8em}
+.ll-range i {display:block;position:absolute;height:100%;border-radius:6px}
+.ll-range em,.ll-gauge i {position:absolute;top:-4px;width:2px;height:17px;background:#172e50;border-radius:1px}
+.ll-gauge {padding-top:4px}
+.ll-gauge i {background:#a14f14;width:3px}
+.ll-gauge>div:last-child {font-size:12px;margin-top:7px;position:relative}
+.ll-gauge b {position:absolute;left:42%;transform:translateX(-50%);color:#85410d;font-weight:600}
+@container (max-width:420px){
+  .ll-figures,.ll-flow {gap:5px;align-items:flex-start}
+  .ll-figures>div+div {padding-left:7px}
+  .ll-figures strong {font-size:15px}
+  .ll-flow strong,.ll-flow small {font-size:12px}
+  .ll-flow>span {align-self:center}
+  .ll-control {padding:10px}
+  .ll-bar,.ll-range-row {grid-template-columns:1fr auto;gap:3px 8px}
+  .ll-bar>.ll-track,.ll-range-row>.ll-range {grid-column:1/-1;grid-row:2}
+  .ll-bars,.ll-intervals {gap:11px}
+}
+@media print {
+  .ll-box {margin:10px 0;padding:10px;print-color-adjust:exact}
+  .ll-top button,.ll-presets,.ll-marks,.ll-control input[type=range] {display:none!important}
+  .ll-control {margin-top:7px;padding:4px 9px}
+}

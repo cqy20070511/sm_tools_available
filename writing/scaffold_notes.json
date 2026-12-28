@@ -1,0 +1,227 @@
+[
+  {
+    "src": "We denote X by Y later.",
+    "en": "In what follows, we denote X by Y.",
+    "zh": "下文将 X 记作 Y。"
+  },
+  {
+    "src": "X is divided into Y and Z.",
+    "en": "We divide X into Y and Z.",
+    "zh": "我们将 X 划分为 Y 和 Z 两部分。"
+  },
+  {
+    "src": "We do not consider X and Y.",
+    "en": "We exclude both X and Y from the analysis.",
+    "zh": "本次分析不考虑 X 和 Y。"
+  },
+  {
+    "src": "X and Y are sensitive to Z.",
+    "en": "Both X and Y are sensitive to changes in Z.",
+    "zh": "X 和 Y 都对 Z 的变化敏感。"
+  },
+  {
+    "src": "X could be estimated via Y.",
+    "en": "We could use Y to estimate X.",
+    "zh": "我们可以用 Y 估计 X。"
+  },
+  {
+    "src": "We build X based on Y and Z.",
+    "en": "We construct X on the basis of Y and Z.",
+    "zh": "我们以 Y 和 Z 为基础构建 X。"
+  },
+  {
+    "src": "The value of X depends on Y.",
+    "en": "The value of X depends on Y.",
+    "zh": "X 的取值取决于 Y。"
+  },
+  {
+    "src": "In this model, we set X at Y.",
+    "en": "In this model, we set X to Y.",
+    "zh": "在该模型中，我们将 X 设为 Y。"
+  },
+  {
+    "src": "Our model does not rely on X.",
+    "en": "Our model does not depend on X.",
+    "zh": "我们的模型不依赖 X。"
+  },
+  {
+    "src": "X represents the weight of Y.",
+    "en": "X denotes the weight assigned to Y.",
+    "zh": "X 表示赋给 Y 的权重。"
+  },
+  {
+    "src": "For X, we used Y to estimate Z.",
+    "en": "For X, we estimated Z using Y.",
+    "zh": "针对 X，我们用 Y 估计了 Z。"
+  },
+  {
+    "src": "First, we re-estimate X using Y.",
+    "en": "We first use Y to re-estimate X.",
+    "zh": "我们先用 Y 重新估计 X。"
+  },
+  {
+    "src": "We tested these two models on X.",
+    "en": "We tested both models on X.",
+    "zh": "我们在 X 上测试了这两个模型。"
+  },
+  {
+    "src": "X across Y indicates Z is robust.",
+    "en": "X across Y indicates that Z is robust.",
+    "zh": "在 Y 之间观察到的 X 表明，Z 具有稳健性。"
+  },
+  {
+    "src": "On average, X are required per Y.",
+    "en": "On average, each Y requires X.",
+    "zh": "每个 Y 平均需要 X。"
+  },
+  {
+    "src": "We employ X to simulate Y during Z.",
+    "en": "We use X to simulate Y during Z.",
+    "zh": "我们用 X 模拟 Z 期间的 Y。"
+  },
+  {
+    "src": "We extend X by integrating Y and Z.",
+    "en": "We extend X by incorporating Y and Z.",
+    "zh": "我们通过纳入 Y 和 Z 来扩展 X。"
+  },
+  {
+    "src": "X represents Y, and Z represents M.",
+    "en": "X denotes Y, while Z denotes M.",
+    "zh": "X 表示 Y，Z 表示 M。"
+  },
+  {
+    "src": "Use X to model how Y and Z affect M.",
+    "en": "Use X to model the effects of Y and Z on M.",
+    "zh": "利用 X 建模，描述 Y 和 Z 如何影响 M。"
+  },
+  {
+    "src": "Based on X, we decided to use Y for Z.",
+    "en": "On the basis of X, we chose Y for Z.",
+    "zh": "根据 X，我们决定将 Y 用于 Z。"
+  },
+  {
+    "src": "X are manually corrected for accuracy.",
+    "en": "We correct X manually to improve accuracy.",
+    "zh": "为提高准确性，我们对 X 进行人工校正。"
+  },
+  {
+    "src": "By the same method, we can derive X of Y.",
+    "en": "Using the same method, we can derive X for Y.",
+    "zh": "采用同样的方法，我们可以推导出 Y 对应的 X。"
+  },
+  {
+    "src": "We could introduce X to improve accuracy.",
+    "en": "One way to improve accuracy might be to incorporate X.",
+    "zh": "若要提高准确性，可以考虑引入 X。"
+  },
+  {
+    "src": "First, we calculate the weight of X in Y.",
+    "en": "We first calculate the weight assigned to X in Y.",
+    "zh": "我们先计算 X 在 Y 中的权重。"
+  },
+  {
+    "src": "We integrate X into Y to predict Z over M.",
+    "en": "We incorporate X into Y to forecast Z over M.",
+    "zh": "我们将 X 纳入 Y，用于预测 M 期间的 Z。"
+  },
+  {
+    "src": "To simplify our model, we narrowed X to Y.",
+    "en": "To simplify the model, we restricted X to Y.",
+    "zh": "为简化模型，我们将 X 的范围限定为 Y。"
+  },
+  {
+    "src": "Specifically, we selected X, Y, and Z as M.",
+    "en": "Specifically, we chose X, Y, and Z as M.",
+    "zh": "具体而言，我们选取 X、Y 和 Z 作为 M。"
+  },
+  {
+    "src": "The influence of X on Y was not considered.",
+    "en": "We did not account for the effect of X on Y.",
+    "zh": "我们没有考虑 X 对 Y 的影响。"
+  },
+  {
+    "src": "In X, we only considered the role of Y in Z.",
+    "en": "In X, we considered only the role of Y in Z.",
+    "zh": "在 X 中，我们只考虑了 Y 在 Z 中的作用。"
+  },
+  {
+    "src": "Parameters are adjusted as needed based on X.",
+    "en": "We adjust the parameters as needed based on X.",
+    "zh": "我们依据 X，在必要时调整参数。"
+  },
+  {
+    "src": "We use X to represent the influence of Y on Z",
+    "en": "We use X to denote the effect of Y on Z.",
+    "zh": "我们用 X 表示 Y 对 Z 的影响。"
+  },
+  {
+    "src": "The influence on X is greater than that on Y.",
+    "en": "The effect on X is greater than the effect on Y.",
+    "zh": "对 X 的影响大于对 Y 的影响。"
+  },
+  {
+    "src": "The model also accounts for X in Y, Z, and M.",
+    "en": "The model also takes X into account for Y, Z, and M.",
+    "zh": "模型还考虑了 Y、Z 和 M 中的 X。"
+  },
+  {
+    "src": "X defined above can be used to measure Y of Z.",
+    "en": "We can use X, as defined above, to measure Y for Z.",
+    "zh": "我们可以用上文定义的 X 衡量 Z 的 Y。"
+  },
+  {
+    "src": "For X, we keep Y and Z, then compare M with N.",
+    "en": "For X, we retain Y and Z and then compare M with N.",
+    "zh": "对于 X，我们保留 Y 和 Z，再将 M 与 N 进行比较。"
+  },
+  {
+    "src": "We further note that X depends on Y in Z and may not hold in M.",
+    "en": "We also note that X depends on Y in Z and may not hold in M.",
+    "zh": "我们还注意到，X 取决于 Z 中的 Y，在 M 中未必成立。"
+  },
+  {
+    "src": "At the end of X, Y is normalized by dividing by the number of Z.",
+    "en": "At the end of X, we normalize Y by dividing it by the number of Z.",
+    "zh": "X 结束时，我们将 Y 除以 Z 的数量，完成归一化。"
+  },
+  {
+    "src": "However, X of Y has not been identified and needs further study.",
+    "en": "However, X of Y remains unidentified and warrants further investigation.",
+    "zh": "不过，Y 的 X 仍未查明，有待进一步研究。"
+  },
+  {
+    "src": "We extended the study further by including the impact of X and Y.",
+    "en": "We extended the study to include the effects of X and Y.",
+    "zh": "我们扩大了研究范围，将 X 和 Y 的影响也纳入分析。"
+  },
+  {
+    "src": "When X were excluded, the model still maintained an accuracy of Y.",
+    "en": "Even after we excluded X, the model retained an accuracy of Y.",
+    "zh": "即使剔除 X，模型的准确率仍为 Y。"
+  },
+  {
+    "src": "First, we fixed X to Y, and studied the relationship between Z and M.",
+    "en": "We first held X fixed at Y and examined the relationship between Z and M.",
+    "zh": "我们先将 X 固定为 Y，再考察 Z 与 M 之间的关系。"
+  },
+  {
+    "src": "We obtain X by analyzing the value and correlation of key indicators.",
+    "en": "We obtain X by examining the values of key indicators and the correlations among them.",
+    "zh": "我们通过分析关键指标的取值及其相互之间的相关性得到 X。"
+  },
+  {
+    "src": "We can use X to study the sensitivity of the model to the number of Y.",
+    "en": "We can use X to assess how sensitive the model is to the number of Y.",
+    "zh": "我们可以用 X 评估模型对 Y 数量变化的敏感程度。"
+  },
+  {
+    "src": "After comparing our model with X and Y, we found that the results are not very different.",
+    "en": "After comparing our model with X and Y, we found little difference in the results.",
+    "zh": "将我们的模型与 X 和 Y 进行比较后，我们发现结果相差不大。"
+  },
+  {
+    "src": "This result suggests that we cannot reject X, indicating that Y may indeed be non-stationary.",
+    "en": "This result suggests that we cannot reject X and that Y may be nonstationary.",
+    "zh": "这一结果表明，我们尚不能拒绝 X，Y 可能具有非平稳性。"
+  }
+]

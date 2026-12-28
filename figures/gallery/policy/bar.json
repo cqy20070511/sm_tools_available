@@ -1,0 +1,41 @@
+{
+  "file": "bar.csv",
+  "sha256": "36a9ed25c858cf3d07c9f79c52428bd7a7ac0162997140827be770bf622211f6",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 10,
+  "mapping": {
+    "label": "country",
+    "y": "population_m"
+  },
+  "columns": [
+    "country",
+    "population_m"
+  ],
+  "ranges": {
+    "y": [
+      108.700891,
+      1318.683096
+    ]
+  },
+  "chart": "bar",
+  "style": "policy",
+  "title": "Ten largest populations in the 2007 sample",
+  "xlabel": "Population (millions)",
+  "ylabel": "",
+  "note": "Top 10 among 142 countries • Gapminder",
+  "dpi": 240,
+  "source_type": "历史数据统计",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "artifacts": {
+    "png": "1181cb31772b55b8d2808c2a1159764b58459042f34747dd7377d151a927b617",
+    "svg": "bfd2cc935fb6d5ec49763a3809fc4af965bed3fccaf7943a87e5d58e55683a5e",
+    "pdf": "076b786e6f581767c14165a07e21bf2ab82bd527dc216b99716332e1d653e00d"
+  }
+}

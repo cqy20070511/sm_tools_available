@@ -1,0 +1,70 @@
+{
+  "file": "route.csv",
+  "sha256": "d52eb244347c61b3797d4a78c1d737e0e54dba50cf34ce73d888353d3b09d81d",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 21,
+  "mapping": {
+    "x": "east_km",
+    "y": "north_km",
+    "step": "stop",
+    "group": "route"
+  },
+  "columns": [
+    "route",
+    "stop",
+    "east_km",
+    "north_km"
+  ],
+  "ranges": {
+    "x": [
+      -5.7,
+      5.2
+    ],
+    "y": [
+      -2.7,
+      4.1
+    ],
+    "step": [
+      0.0,
+      6.0
+    ]
+  },
+  "chart": "route",
+  "style": "night",
+  "title": "Three routes from a common depot",
+  "xlabel": "Easting (km)",
+  "ylabel": "Northing (km)",
+  "note": "Synthetic stop coordinates • Open routes • Segments show visit order",
+  "dpi": 240,
+  "source_type": "模拟实验",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "route": {
+    "North": {
+      "ordered_rows": 7,
+      "polyline_length": 12.661044038770344,
+      "closed": false
+    },
+    "East": {
+      "ordered_rows": 7,
+      "polyline_length": 11.535696291225646,
+      "closed": false
+    },
+    "West": {
+      "ordered_rows": 7,
+      "polyline_length": 12.31819189805012,
+      "closed": false
+    }
+  },
+  "artifacts": {
+    "png": "2f066158971d3c835cd4b7e071afb81fdb12719ccd9745922582129c8823af58",
+    "svg": "d43810e5382770cbd8e67a0bc80ff0847c87d22e24be5cfb35aa437268916e66",
+    "pdf": "afce7a81084566a3161672e5db3813a5b63775cefb3a48cadac58f34b1518d94"
+  }
+}

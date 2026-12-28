@@ -1,0 +1,248 @@
+[
+  {
+    "title": "离线读本 · 读懂赛题与算法",
+    "path": "guide/美赛读题与算法讲义.html",
+    "group": "赛题与算法",
+    "note": "148 道真题的中文导读，85 篇从算例到论文的中英文讲义。下载 HTML 即可离线打开。"
+  },
+  {
+    "title": "2027 赛程与提交核对表",
+    "group": "提交与写作",
+    "path": "writing/format.md",
+    "note": "北京时间、核对项目、官方原件差异和练习稿错误定位。"
+  },
+  {
+    "title": "LaTeX 论文模板",
+    "group": "提交与写作",
+    "path": "writing/starter.tex",
+    "note": "已调整 2027 首页，包含页眉、正文结构与报告位置。"
+  },
+  {
+    "title": "官方 Word 摘要页模板",
+    "group": "提交与写作",
+    "path": "writing/official/MCM-ICM_Summary.docx",
+    "note": "来自 COMAP 的 2027 Summary Sheet。"
+  },
+  {
+    "title": "官方 TeX 原件",
+    "group": "提交与写作",
+    "path": "writing/official/MCM-ICM_Summary.tex",
+    "note": "注意，原文件可见标题仍为 2026，需手动核对。"
+  },
+  {
+    "title": "备忘录与信件模板",
+    "group": "提交与写作",
+    "path": "writing/memo.md",
+    "note": "从决策人、执行条件和成本写起。"
+  },
+  {
+    "title": "英文表达与证据",
+    "group": "提交与写作",
+    "path": "writing/english.md",
+    "note": "30 组改写例句，连到数据和实验。"
+  },
+  {
+    "title": "AI 使用政策原件",
+    "group": "提交与写作",
+    "path": "writing/official/Contest_AI_Policy.pdf",
+    "note": "核对引用与使用报告示例。"
+  },
+  {
+    "title": "找错练习 PDF",
+    "group": "提交与写作",
+    "path": "writing/demo.pdf",
+    "note": "三页虚构稿，有意保留错误。配合格式检查使用。"
+  },
+  {
+    "title": "赛题拆解",
+    "group": "项目技能 Skill",
+    "path": "skills/mcm-problem/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。分离硬性要求、建议与交付。"
+  },
+  {
+    "title": "建模与验证",
+    "group": "项目技能 Skill",
+    "path": "methods/mcm-modeling/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。从题意选基线、方法与验证。"
+  },
+  {
+    "title": "实验与数据整理",
+    "group": "项目技能 Skill",
+    "path": "skills/mcm-results/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。复核预测和数据质量。"
+  },
+  {
+    "title": "科研绘图",
+    "group": "项目技能 Skill",
+    "path": "figures/mcm-figures/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。数据图、示意图与排版。"
+  },
+  {
+    "title": "论文比对",
+    "group": "项目技能 Skill",
+    "path": "skills/mcm-review/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。论证缺口和参考样本。"
+  },
+  {
+    "title": "英文修改",
+    "group": "项目技能 Skill",
+    "path": "skills/mcm-edit/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。保留数字与引用。"
+  },
+  {
+    "title": "排版审阅",
+    "group": "项目技能 Skill",
+    "path": "skills/mcm-layout/SKILL.md",
+    "note": "可在当前项目内按 SKILL.md 复用。生成 PDF 问题定位报告。"
+  },
+  {
+    "title": "算法手册与代码入口",
+    "group": "建模与实战",
+    "path": "methods/README.md",
+    "note": "45 个可运行模板与扩展方法。"
+  },
+  {
+    "title": "核心算法讲义",
+    "group": "建模与实战",
+    "path": "methods/guide.md",
+    "note": "通俗解释、原理、前提、检验与实践。"
+  },
+  {
+    "title": "扩展算法讲义",
+    "group": "建模与实战",
+    "path": "methods/extended.md",
+    "note": "另外 40 个常用算法和变体。"
+  },
+  {
+    "title": "算法参考来源",
+    "group": "建模与实战",
+    "path": "methods/sources.md",
+    "note": "查阅实现细节及方法出处。"
+  },
+  {
+    "title": "四题复现实验",
+    "group": "建模与实战",
+    "path": "methods/studies/README.md",
+    "note": "训练与验证切分、关键假设和复现实验。"
+  },
+  {
+    "title": "数据实验操作指南",
+    "group": "建模与实战",
+    "path": "lab/README.md",
+    "note": "实测、预测和基线如何对齐。"
+  },
+  {
+    "title": "实验报告样例",
+    "group": "建模与实战",
+    "path": "lab/example/results/report.md",
+    "note": "月水位的分组分析、时序诊断与误差。"
+  },
+  {
+    "title": "月水位 CSV",
+    "group": "建模与实战",
+    "path": "lab/example/lake_ontario.csv",
+    "note": "下载后可修改再导入实验数据模块。"
+  },
+  {
+    "title": "2023Y · 二手船估价",
+    "group": "建模与实战",
+    "path": "methods/studies/2023Y/README.md",
+    "note": "新船型泛化与区域匹配"
+  },
+  {
+    "title": "2024C · 网球势头",
+    "group": "建模与实战",
+    "path": "methods/studies/2024C/README.md",
+    "note": "时序防泄漏与随机化检验"
+  },
+  {
+    "title": "2025C · 奥运奖牌",
+    "group": "建模与实战",
+    "path": "methods/studies/2025C/README.md",
+    "note": "滚动预测与范围核验"
+  },
+  {
+    "title": "2026C · 投票反演",
+    "group": "建模与实战",
+    "path": "methods/studies/2026C/README.md",
+    "note": "可辨识性与上下界"
+  },
+  {
+    "title": "科研图表画廊",
+    "group": "绘图与示意图",
+    "path": "figures/gallery/index.html",
+    "note": "19 类图与 7 套风格的离线样图。"
+  },
+  {
+    "title": "科研图表手册",
+    "group": "绘图与示意图",
+    "path": "figures/guide.md",
+    "note": "列映射、视觉选择和输出。"
+  },
+  {
+    "title": "风格与提示词库",
+    "group": "绘图与示意图",
+    "path": "figures/prompts.json",
+    "note": "不同图型和风格的可复用绘图指令。"
+  },
+  {
+    "title": "示意图设计语法",
+    "group": "绘图与示意图",
+    "path": "artwork/README.md",
+    "note": "原文步骤、箭头、条件、反馈与 JSON 修改。"
+  },
+  {
+    "title": "选图练习",
+    "group": "绘图与示意图",
+    "path": "figures/cases.md",
+    "note": "按问题、证据与误读风险选图。"
+  },
+  {
+    "title": "绘图参考与来源",
+    "group": "绘图与示意图",
+    "path": "figures/research.md",
+    "note": "科研图表资源与样式依据。"
+  },
+  {
+    "title": "图表排版复核册",
+    "group": "绘图与示意图",
+    "path": "figures/qa/index.md",
+    "note": "同一套样例在导出后应复查哪些细节。"
+  },
+  {
+    "title": "本地工作台手册",
+    "group": "工作台与索引",
+    "path": "README.md",
+    "note": "启动、数据位置与使用限制。"
+  },
+  {
+    "title": "赛题训练与验证",
+    "group": "工作台与索引",
+    "path": "docs/validation.md",
+    "note": "检索盲测和逐句分类的误差。"
+  },
+  {
+    "title": "历史题解标签",
+    "group": "工作台与索引",
+    "path": "corpus/lessons.txt",
+    "note": "逐题主题、任务标签、方法与提醒。"
+  },
+  {
+    "title": "历年获奖论文索引",
+    "group": "工作台与索引",
+    "path": "library/index.html",
+    "note": "赛果、来源、早年线索和公开全文。"
+  },
+  {
+    "title": "优秀论文精读笔记",
+    "group": "工作台与索引",
+    "path": "library/close_reading.md",
+    "note": "对照具体页码提问，附英文表达与复核练习。"
+  },
+  {
+    "title": "论文库数据说明",
+    "group": "工作台与索引",
+    "path": "library/README.md",
+    "note": "收录与验证条件、对照偏差和局限。"
+  }
+]

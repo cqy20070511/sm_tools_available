@@ -1,0 +1,57 @@
+#赛题与建模|提供题面、附件目录、目标和限制。|每一问都要列出输入、假设、求解依据和交付物，核对变量单位与约束。
+Lupynow math-modeling-solver 数模求解全流程 从逐问拆解到模型选择、代码模板和验证，支持 Python 与 MATLAB。
+K-Dense-AI scientific-brainstorming 拓展候选思路 对同一现象提出可检验的替代解释，标出区分这些解释需要的数据。
+K-Dense-AI experimental-design 设计对照实验 在开始计算前明确对照、重复次数、评价指标和潜在混杂因素。
+K-Dense-AI sympy 符号推导与求解 化简表达式、解析求导、解方程，并用代回检查推导。
+K-Dense-AI uncertainty-and-units 量纲与误差传播 处理混合单位和带测量误差的输入，给出传播后的不确定度。
+#数据与空间|提供原始表、字段释义和数据来源。|保留原件，交付清洗日志、缺失率、单位、前后行数与可重跑脚本。
+K-Dense-AI exploratory-data-analysis 探索性分析 EDA，检查字段类型、分布、异常和缺失，建立数据质量报告。
+K-Dense-AI polars 大表清洗与合并 用惰性计算完成多表关联、分组聚合与窗口计算。
+K-Dense-AI dask 分块与并行计算 处理超过内存容量的表格和数组，检查分区与计算开销。
+K-Dense-AI geopandas 地理数据与投影 核对坐标系，完成空间连接、缓冲区和区域统计。
+jaakla spatial-sql 空间查询 用空间数据库求相交、包含、距离与区域汇总，核对几何有效性。
+jaakla geospatial-data-discovery 地理数据检索 联网查找可用的边界、道路、地形和栅格数据，核对覆盖范围与许可。
+openai pdf PDF 读取与版面核对 提取题面文本或渲染页面，检查表格、裁切和图文错位。
+#优化与仿真|提供决策变量、目标方向、可行域、参数和计算预算。|报告基准方案与可行性，保留随机种子、重复运行结果和求解日志。
+K-Dense-AI pymoo 多目标优化 用 NSGA-II、NSGA-III 或 MOEA/D 求带约束的 Pareto 前沿。
+K-Dense-AI networkx 图论与网络计算 道路、运输、传播网络的最短路、连通性、中心性与社群。
+K-Dense-AI simpy 离散事件仿真 用到达、排队、服务和资源竞争模拟拥堵及调度。
+K-Dense-AI matlab MATLAB 数值实验 矩阵计算、常微分方程、数值优化和绘图，需要相应运行环境。
+K-Dense-AI pybamm 电池动力学仿真 构造电池放电工况，对比不同物理模型和参数的影响。
+#预测与统计|提供样本表、目标变量、预测时点和可用特征。|给出训练与验证划分、基准误差、区间和局限，排查数据泄漏。
+K-Dense-AI statsmodels 回归与时间序列 估计线性或广义线性模型，诊断残差，开展 ARIMA 等时序分析。
+K-Dense-AI scikit-learn 机器学习与交叉验证 对分类、回归、聚类任务建立预处理管道和验证基线。
+K-Dense-AI aeon 时间序列分类与聚类 比较整段轨迹的形状，完成时序分类、相似性检索和聚类。
+K-Dense-AI pymc 贝叶斯推断 构建分层模型，检查采样收敛与后验预测。
+K-Dense-AI statistical-analysis 统计检验选择 按变量类型和样本设计选择检验，报告假设、效应量和置信区间。
+K-Dense-AI statistical-power 样本量与功效分析 判断样本能否分辨目标效应，量化检验功效。
+K-Dense-AI scikit-survival 生存与失效时间 处理删失数据，比较风险、寿命或事件发生时间。
+K-Dense-AI shap 模型解释 将预测分解为特征贡献，识别局部和全局影响。
+K-Dense-AI umap-learn 非线性降维 把高维特征映射到低维空间，检查邻域与参数稳定性。
+#代码与复现|提供代码、环境、输入样例、失败日志或预期输出。|交付最小复现、依赖版本、运行命令与实测输出，区分已跑和未跑。
+openai jupyter-notebook 实验笔记本 从模板组织 Jupyter 实验、参数、代码和结果，便于队友重跑。
+obra systematic-debugging 定位程序错误 复现异常，隔离根因，设计回归验证后再修改实现。
+obra verification-before-completion 交付前重跑 核对实际运行记录，发现未经验证的成功声明和遗漏测试。
+#图表与呈现|提供真实数据、图意、目标版宽和可选的风格参考。|交付可编辑源文件和成图，复核数据映射、图例、单位与缩印可读性。
+Alto-R chart-type-chooser 按数据选图 根据比较、变化、分布或关系的表达目标，比较候选图的利弊。
+Alto-R nature-figure-production 多面板科研制图 组织分面、字体与色板，控制实际版宽并检查导出规格。
+K-Dense-AI matplotlib 精细控制图形 用 Python 控制轴、图例、标注和子图，导出矢量文件。
+K-Dense-AI seaborn 统计绘图 根据表格变量与分组绘制分布、关系图或分类比较。
+K-Dense-AI scientific-visualization 论文图形规范 统一图层、可读配色和印刷输出，整理可复用的绘图参数。
+DELONG-L paper-figures-tables 论文图表与三线表 制作 LaTeX 表格、结果对照表、图注和多面板插图，检查最终版面。
+#论文与英文|提供题目要求、已有稿件、公式和已验证的结果。|每个数值都能回溯到输出，统一术语、符号和引用，标出缺证据的论断。
+Lupynow math-modeling-paper 美赛论文写作 按 MCM/ICM 结构整理摘要、假设、模型推导、结果与参考文献。
+Boom5426 results-analysis 结果解读 把实验对照、统计证据和局限组织成可核查的结果段落。
+EricssonResearch abstract 摘要精修 核对问题、方法、量化结果和意义是否在摘要中形成闭环。
+EricssonResearch introduction 引言与动机 从问题背景引出待解决的缺口，核对贡献与后文章节。
+EricssonResearch readability 英文可读性 定位复杂长句、指代不清和阅读阻力，按位置给修改建议。
+EricssonResearch elegant-variation 术语漂移排查 查找同一概念的不必要同义替换，减少专业词歧义。
+EricssonResearch forward-reference 章节衔接 查找先使用后定义、提前引用结果和阅读顺序问题。
+EricssonResearch ai-disclosure AI 使用声明 对照实际使用记录审查披露是否完整，具体要求以当届规则为准。
+#验证与审稿|提供论文、模型说明、图表和实验记录。|逐条给出原文位置、证据、严重程度、修改建议和复查方法。
+K-Dense-AI scientific-critical-thinking 论证可靠性 区分相关和因果，查找偏差、混杂和证据不足的结论。
+EricssonResearch experimental-rigor 实验严谨性 检查基线公平性、误差范围、消融与复现条件。
+EricssonResearch notation-reconciliation 公式符号一致性 对照符号表与全文，查找一符多义和变量定义冲突。
+EricssonResearch color-audit 色彩与可辨性 检查色彩编码、对比和灰阶下的辨识度。
+EricssonResearch latex-audit LaTeX 排版审查 查找交叉引用、浮动体、排版和编译风险。
+EricssonResearch type-consistency 数学对象类型检查 检查集合、标量、向量和矩阵的记号与运算是否一致。

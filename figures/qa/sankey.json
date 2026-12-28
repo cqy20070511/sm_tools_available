@@ -1,0 +1,66 @@
+{
+  "file": "sankey.csv",
+  "sha256": "f29326af423d4c84240e6c07070a285c49bb247c7f6a64b0171c42eb1f68cefd",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 8,
+  "mapping": {
+    "source": "origin",
+    "target": "destination",
+    "weight": "parcels"
+  },
+  "columns": [
+    "origin",
+    "destination",
+    "parcels"
+  ],
+  "ranges": {
+    "weight": [
+      30.0,
+      120.0
+    ]
+  },
+  "chart": "sankey",
+  "style": "journal",
+  "title": "How parcels move from hubs to districts",
+  "xlabel": "",
+  "ylabel": "",
+  "note": "Simulated parcel counts for one shift • Band width is proportional to volume",
+  "dpi": 160,
+  "source_type": "模拟实验",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "sankey": {
+    "total": 590.0,
+    "by_source": {
+      "Hub A": 230.0,
+      "Hub B": 200.0,
+      "Hub C": 160.0
+    },
+    "by_target": {
+      "North": 120.0,
+      "West": 150.0,
+      "Central": 170.0,
+      "South": 150.0
+    },
+    "unique_links": 8,
+    "zero_weight_rows": 0
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "ece6f83eb09609bbb12880b5c02ea769f126e728cef2e88bf30982b154ffebb1",
+    "svg": "329ffbd17aab7a706e2f0ca5955def38f4ff81285479b8e526e5bd575b2848c2",
+    "pdf": "da6aec72b0bb24bd9a09d63de60564fff1fe4b7e6be303d95cc1dde8bbc2dc49"
+  }
+}

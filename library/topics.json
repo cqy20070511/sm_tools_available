@@ -1,0 +1,1483 @@
+[
+  {
+    "year": 1985,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Strategic Reserve Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-strategic-reserve-problem",
+    "commentaries": 0,
+    "paper_count": 1,
+    "topic_zh": "战略石油储备"
+  },
+  {
+    "year": 1985,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Animal Population Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-animal-population-problem",
+    "commentaries": 0,
+    "paper_count": 1,
+    "topic_zh": "动物种群"
+  },
+  {
+    "year": 1986,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Hydrographic Data Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hydrographic-data-problem",
+    "commentaries": 1,
+    "paper_count": 1,
+    "topic_zh": "水文数据"
+  },
+  {
+    "year": 1986,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Emergency-Facilities Location Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-emergency-facilities-location-problem",
+    "commentaries": 1,
+    "paper_count": 1,
+    "topic_zh": "应急设施选址"
+  },
+  {
+    "year": 1987,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Salt Storage Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-salt-storage-problem",
+    "commentaries": 1,
+    "paper_count": 1,
+    "topic_zh": "盐堆储存"
+  },
+  {
+    "year": 1987,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Parking Lot Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-parking-lot-problem",
+    "commentaries": 2,
+    "paper_count": 1,
+    "topic_zh": "停车场"
+  },
+  {
+    "year": 1988,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Drug Runner Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-drug-runner-problem",
+    "commentaries": 1,
+    "paper_count": 1,
+    "topic_zh": "海上追踪"
+  },
+  {
+    "year": 1988,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Railroad Flatcar Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-railroad-flatcar-problem",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "铁路平车配载"
+  },
+  {
+    "year": 1989,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Midge Classification Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-midge-classification-problem",
+    "commentaries": 1,
+    "paper_count": 1,
+    "topic_zh": "蠓虫分类"
+  },
+  {
+    "year": 1989,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Aircraft Queueing Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aircraft-queueing-problem",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "飞机起飞排队"
+  },
+  {
+    "year": 1990,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Brain-Drug Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-brain-drug-problem",
+    "commentaries": 2,
+    "paper_count": 1,
+    "topic_zh": "药物在大脑中的分布"
+  },
+  {
+    "year": 1990,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Snowplow Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-snowplow-problem",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "扫雪车调度"
+  },
+  {
+    "year": 1991,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Steiner Tree Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-steiner-tree-problem",
+    "commentaries": 2,
+    "paper_count": 1,
+    "topic_zh": "斯坦纳树"
+  },
+  {
+    "year": 1991,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Water Tank Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-water-tank-problem",
+    "commentaries": 2,
+    "paper_count": 3,
+    "topic_zh": "水箱流量"
+  },
+  {
+    "year": 1992,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Emergency Power-Restoration Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-emergency-power-restoration-problem",
+    "commentaries": 2,
+    "paper_count": 1,
+    "topic_zh": "紧急供电恢复"
+  },
+  {
+    "year": 1992,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Air-Traffic-Control Radar Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-air-traffic-control-radar-problem",
+    "commentaries": 2,
+    "paper_count": 2,
+    "topic_zh": "空管雷达"
+  },
+  {
+    "year": 1993,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Coal-Tipple Operations Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-coal-tipple-operations-problem",
+    "commentaries": 2,
+    "paper_count": 1,
+    "topic_zh": "煤炭装卸"
+  },
+  {
+    "year": 1993,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Optimal Composting Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-optimal-composting-problem",
+    "commentaries": 2,
+    "paper_count": 2,
+    "topic_zh": "堆肥优化"
+  },
+  {
+    "year": 1994,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Communications Network Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-communications-network-problem",
+    "commentaries": 2,
+    "paper_count": 1,
+    "topic_zh": "通信网络"
+  },
+  {
+    "year": 1994,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Concrete Slab Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-concrete-slab-problem",
+    "commentaries": 1,
+    "paper_count": 1,
+    "topic_zh": "混凝土板"
+  },
+  {
+    "year": 1995,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Single Helix",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-single-helix-problem",
+    "commentaries": 3,
+    "paper_count": 3,
+    "topic_zh": "螺旋线"
+  },
+  {
+    "year": 1995,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Aluacha Balaclava College",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-aluacha-balaclava-college-problem",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "大学薪酬分配"
+  },
+  {
+    "year": 1996,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Submarine Detection Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-submarine-detection-problem",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "潜艇探测"
+  },
+  {
+    "year": 1996,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Contest Judging Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-contest-judging-problem",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "竞赛评审"
+  },
+  {
+    "year": 1997,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Velociraptor Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-velociraptor-problem",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "迅猛龙追逐"
+  },
+  {
+    "year": 1997,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Mix Well For Fruitful Discussions",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/mix-well-for-fruitful-discussions",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "讨论小组优化"
+  },
+  {
+    "year": 1998,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Scanner Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-scanner-problem",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "扫描成像"
+  },
+  {
+    "year": 1998,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Grade Inflation Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-grade-inflation-problem",
+    "commentaries": 2,
+    "paper_count": 3,
+    "topic_zh": "成绩膨胀"
+  },
+  {
+    "year": 1999,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Deep Impact",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/deep-impact",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "小行星撞击"
+  },
+  {
+    "year": 1999,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Unlawful Assembly",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/unlawful-assembly",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "非法集会"
+  },
+  {
+    "year": 1999,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Ground Pollution",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/ground-pollution",
+    "commentaries": 2,
+    "paper_count": 2,
+    "topic_zh": "土壤污染"
+  },
+  {
+    "year": 2000,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Air Traffic Control",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/air-traffic-control",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "空中交通管制"
+  },
+  {
+    "year": 2000,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Radio Channel Assignments",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/radio-channel-assignments",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "无线电频率分配"
+  },
+  {
+    "year": 2000,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Elephants: When is Enough, Enough?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/elephants-when-is-enough-enough",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "大象种群"
+  },
+  {
+    "year": 2001,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Bicycle Wheel Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-bicycle-wheel-problem",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "自行车车轮"
+  },
+  {
+    "year": 2001,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Hurricane Evacuation Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-hurricane-evacuation-problem",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "飓风疏散"
+  },
+  {
+    "year": 2001,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "The Zebra Mussel Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-zebra-mussel-problem",
+    "commentaries": 2,
+    "paper_count": 3,
+    "topic_zh": "斑马贻贝"
+  },
+  {
+    "year": 2002,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Wind and Waterspray",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wind-and-waterspray",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "风与水雾"
+  },
+  {
+    "year": 2002,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Airline Overbooking",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/airline-overbooking",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "机票超售"
+  },
+  {
+    "year": 2002,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "If we SCRUB our land too much, we may lose the LIZARDs",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/if-we-scrub-our-land-too-much-we-may-lose-the-lizards",
+    "commentaries": 2,
+    "paper_count": 2,
+    "topic_zh": "土地开发与蜥蜴保护"
+  },
+  {
+    "year": 2003,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Stunt Person",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-stunt-person",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "特技表演"
+  },
+  {
+    "year": 2003,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Gamma Knife Treatment Planning",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gamma-knife-treatment-planning",
+    "commentaries": 0,
+    "paper_count": 5,
+    "topic_zh": "伽马刀治疗规划"
+  },
+  {
+    "year": 2003,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Aviation Baggage Screening Strategies: To Screen or Not to Screen, that is the Question",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/aviation-baggage-screening-strategies-to-screen-or-not-to-screen-that-is-the-question",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "航空行李安检"
+  },
+  {
+    "year": 2004,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Are Fingerprints Unique?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-fingerprints-unique",
+    "commentaries": 3,
+    "paper_count": 3,
+    "topic_zh": "指纹识别"
+  },
+  {
+    "year": 2004,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "A Faster QuickPass System",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-faster-quickpass-system",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "快速通行排队"
+  },
+  {
+    "year": 2004,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "To Be Secure or Not to Be?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/to-be-secure-or-not-to-be",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "安全防护"
+  },
+  {
+    "year": 2005,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Flood Planning",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/flood-planning",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "洪水规划"
+  },
+  {
+    "year": 2005,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Tollbooths",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/tollbooths",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "收费站排队"
+  },
+  {
+    "year": 2005,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Nonrenewable Resources",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/nonrenewable-resources",
+    "commentaries": 2,
+    "paper_count": 3,
+    "topic_zh": "不可再生资源"
+  },
+  {
+    "year": 2006,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Positioning and Moving Sprinkler Systems for Irrigation",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/positioning-and-moving-sprinkler-systems-for-irrigation",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "灌溉喷头布置"
+  },
+  {
+    "year": 2006,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Wheel Chair Access at Airports",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/wheel-chair-access-at-airports",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "机场轮椅调度"
+  },
+  {
+    "year": 2006,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Trade-offs in the fight against HIV/AIDS",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/trade-offs-in-the-fight-against-hiv-aids",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "公共健康资源分配"
+  },
+  {
+    "year": 2007,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Gerrymandering",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/gerrymandering",
+    "commentaries": 0,
+    "paper_count": 5,
+    "topic_zh": "选区划分"
+  },
+  {
+    "year": 2007,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Airplane Seating Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-airplane-seating-problem",
+    "commentaries": 1,
+    "paper_count": 8,
+    "topic_zh": "飞机登机"
+  },
+  {
+    "year": 2007,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Organ Transplant: The Kidney Exchange Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/organ-transplant-the-kidney-exchange-problem",
+    "commentaries": 3,
+    "paper_count": 2,
+    "topic_zh": "肾脏交换"
+  },
+  {
+    "year": 2008,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Take a Bath",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/take-a-bath",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "海平面上升"
+  },
+  {
+    "year": 2008,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Creating Sudoku Puzzles",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/creating-sudoku-puzzles",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "数独生成"
+  },
+  {
+    "year": 2008,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Finding the Good in Health Care Systems",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/finding-the-good-in-health-care-systems",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "医疗体系比较"
+  },
+  {
+    "year": 2009,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Designing a Traffic Circle",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/designing-a-traffic-circle",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "交通环岛"
+  },
+  {
+    "year": 2009,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Energy and the Cell Phone",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/energy-and-the-cell-phone",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "手机能源"
+  },
+  {
+    "year": 2009,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Creating Food Systems: Re-Balancing Human-Influenced Ecosystems",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/creating-food-systems-re-balancing-human-influenced-ecosystems",
+    "commentaries": 2,
+    "paper_count": 2,
+    "topic_zh": "食品系统"
+  },
+  {
+    "year": 2010,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Sweet Spot",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-sweet-spot",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "击球甜点"
+  },
+  {
+    "year": 2010,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Criminology",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/criminology",
+    "commentaries": 2,
+    "paper_count": 6,
+    "topic_zh": "犯罪学"
+  },
+  {
+    "year": 2010,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "The Great Pacific Ocean Garbage Patch",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-great-pacific-ocean-garbage-patch",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "海洋垃圾"
+  },
+  {
+    "year": 2011,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Snowboard Course",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/snowboard-course",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "单板滑雪场"
+  },
+  {
+    "year": 2011,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Repeater Coordination",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/repeater-coordination",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "中继站协调"
+  },
+  {
+    "year": 2011,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "How environmentally and economically sound are electric vehicles? Is their widespread use feasible and practical?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/how-environmentally-and-economically-sound-are-electric-vehicles-is-their-widespread-use-feasible-and-practical",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "电动车推广"
+  },
+  {
+    "year": 2012,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Leaves of a Tree",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-leaves-of-a-tree",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "树叶形态"
+  },
+  {
+    "year": 2012,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Camping along the Big Long River",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/camping-along-the-big-long-river",
+    "commentaries": 3,
+    "paper_count": 6,
+    "topic_zh": "河道露营"
+  },
+  {
+    "year": 2012,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Modeling for Crime Busting",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/modeling-for-crime-busting",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "犯罪治理"
+  },
+  {
+    "year": 2013,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Ultimate Brownie Pan",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-ultimate-brownie-pan",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "布朗尼烤盘"
+  },
+  {
+    "year": 2013,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Water, Water, Everywhere",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/water-water-everywhere",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "水资源配置"
+  },
+  {
+    "year": 2013,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Network Modeling of Earth's Health",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/network-modeling-of-earths-health",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "地球健康网络"
+  },
+  {
+    "year": 2014,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "The Keep-Right-Except-To-Pass Rule",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-keep-right-except-to-pass-rule",
+    "commentaries": 3,
+    "paper_count": 6,
+    "topic_zh": "高速公路通行规则"
+  },
+  {
+    "year": 2014,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "College Coaching Legends",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/college-coaching-legends-rule",
+    "commentaries": 3,
+    "paper_count": 7,
+    "topic_zh": "教练评价"
+  },
+  {
+    "year": 2014,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Using Networks to Measure Influence and Impact",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/using-networks-to-measure-influence-and-impact",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "网络影响力"
+  },
+  {
+    "year": 2015,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Eradicating Ebola",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/eradicating-ebola",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "公共卫生资源配置"
+  },
+  {
+    "year": 2015,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Searching for a lost plane",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/searching-for-a-lost-plane",
+    "commentaries": 2,
+    "paper_count": 5,
+    "topic_zh": "失联飞机搜寻"
+  },
+  {
+    "year": 2015,
+    "contest": "ICM",
+    "problem": "C",
+    "problem_title": "Managing Human Capital in Organizations",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/managing-human-capital-in-organizations",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "人力资本管理"
+  },
+  {
+    "year": 2015,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Is it sustainable?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/is-it-sustainable",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "可持续性"
+  },
+  {
+    "year": 2016,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Hot Bath",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-hot-bath",
+    "commentaries": 1,
+    "paper_count": 6,
+    "portal_title": "A Hot Bath",
+    "topic_zh": "浴缸热水"
+  },
+  {
+    "year": 2016,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Space Junk",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/space-junk",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "空间碎片"
+  },
+  {
+    "year": 2016,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "The Goodgrant Challenge",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-goodgrant-challenge",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "教育捐赠"
+  },
+  {
+    "year": 2016,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Measuring the Evolution and Influence in Society’s Information Networks",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/measuring-the-evolution-and-influence-in-societys-information-networks",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "信息网络影响力"
+  },
+  {
+    "year": 2016,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Are we heading towards a thirsty planet?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/are-we-heading-towards-a-thirsty-planet",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "水资源短缺"
+  },
+  {
+    "year": 2016,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Modeling Refugee Immigration Policies",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/modeling-refugee-immigration-policies",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "难民迁移政策"
+  },
+  {
+    "year": 2017,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Managing The Zambezi River",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/managing-the-zambezi-river",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "赞比西河管理"
+  },
+  {
+    "year": 2017,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Merge After Toll",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/merge-after-toll",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "收费站汇流"
+  },
+  {
+    "year": 2017,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "“Cooperate and navigate”",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/cooperate-and-navigate",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "自动驾驶协同"
+  },
+  {
+    "year": 2017,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Optimizing the Passenger Throughput at an Airport Security Checkpoint",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/optimizing-the-passenger-throughput-at-an-airport-security-checkpoint",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "机场安检"
+  },
+  {
+    "year": 2017,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Sustainable Cities Needed!",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/sustainable-cities-needed",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "可持续城市"
+  },
+  {
+    "year": 2017,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Migration to Mars: Utopian Workforce of the 2100 Urban Society",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/migration-to-mars-utopian-workforce-of-the-2100-urban-society",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "火星移民"
+  },
+  {
+    "year": 2018,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Multi-hop HF Radio Propagation",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/multi-hop-hf-radio-propagation",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "高频无线电传播"
+  },
+  {
+    "year": 2018,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "How Many Languages?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/how-many-languages",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "语言分布"
+  },
+  {
+    "year": 2018,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Energy Production",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/energy-production",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "能源生产"
+  },
+  {
+    "year": 2018,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Out of Gas and Driving on E (for electric, not empty)",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/out-of-gas-and-driving-on-e-for-electric-not-empty",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "电动车基础设施"
+  },
+  {
+    "year": 2018,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "How does climate change influence regional instability?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/how-does-climate-change-influence-regional-instability",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "气候与地区稳定"
+  },
+  {
+    "year": 2018,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Cost of Privacy",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/cost-of-privacy",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "隐私价值"
+  },
+  {
+    "year": 2019,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Game of Ecology",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/game-of-ecology",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "生态系统"
+  },
+  {
+    "year": 2019,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Send in the Drones: Developing an Aerial Disaster Relief Response System",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/send-in-the-drones-developing-an-aerial-disaster-relief-response-system",
+    "commentaries": 0,
+    "paper_count": 5,
+    "topic_zh": "无人机救灾"
+  },
+  {
+    "year": 2019,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "The Opioid Crisis",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-opioid-crisis",
+    "commentaries": 0,
+    "paper_count": 6,
+    "topic_zh": "阿片类危机"
+  },
+  {
+    "year": 2019,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Time to leave the Louvre",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/time-to-leave-the-louvre",
+    "commentaries": 2,
+    "paper_count": 7,
+    "topic_zh": "卢浮宫疏散"
+  },
+  {
+    "year": 2019,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "What is the Cost of Environmental Degradation?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/what-is-the-cost-of-environmental-degradation",
+    "commentaries": 1,
+    "paper_count": 8,
+    "topic_zh": "环境退化成本"
+  },
+  {
+    "year": 2019,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Universal, Decentralized, Digital Currency: Is it possible?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/universal-decentralized-digital-currency-is-it-possible",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "数字货币"
+  },
+  {
+    "year": 2020,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Moving North",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/moving-north",
+    "commentaries": 1,
+    "paper_count": 8,
+    "topic_zh": "鱼群迁徙"
+  },
+  {
+    "year": 2020,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "The Longest Lasting Sandcastle(s)",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-longest-lasting-sandcastle-s",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "沙堡寿命"
+  },
+  {
+    "year": 2020,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "A Wealth of Data",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-wealth-of-data",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "电商评论"
+  },
+  {
+    "year": 2020,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Teaming Strategies",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/teaming-strategies",
+    "commentaries": 2,
+    "paper_count": 7,
+    "topic_zh": "足球团队协作"
+  },
+  {
+    "year": 2020,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Drowning in Plastic",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/drowning-in-plastic",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "塑料污染"
+  },
+  {
+    "year": 2020,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "The Place I Called Home",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-place-i-called-home",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "环境迁移与文化保护"
+  },
+  {
+    "year": 2021,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Fungi",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/fungi",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "真菌分解"
+  },
+  {
+    "year": 2021,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Fighting Wildfires",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/fighting-wildfires",
+    "commentaries": 0,
+    "paper_count": 5,
+    "topic_zh": "野火应急"
+  },
+  {
+    "year": 2021,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Confirming the Buzz about Hornets",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/confirming-the-buzz-about-hornets",
+    "commentaries": 0,
+    "paper_count": 6,
+    "topic_zh": "大黄蜂报告"
+  },
+  {
+    "year": 2021,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "The Influence of Music",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-influence-of-music",
+    "commentaries": 2,
+    "paper_count": 8,
+    "topic_zh": "音乐影响力网络"
+  },
+  {
+    "year": 2021,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Re-Optimizing Food Systems",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/re-optimizing-food-systems",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "食物系统优化"
+  },
+  {
+    "year": 2021,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Checking the Pulse and Temperature of Higher Education",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/checking-the-pulse-and-temperature-of-higher-education",
+    "commentaries": 2,
+    "paper_count": 6,
+    "topic_zh": "高等教育政策"
+  },
+  {
+    "year": 2022,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Power Profile of a Cyclist",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/power-profile-of-a-cyclist",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "自行车功率"
+  },
+  {
+    "year": 2022,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Water and Hydroelectric Power Sharing",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/water-and-hydroelectric-power-sharing",
+    "commentaries": 1,
+    "paper_count": 6,
+    "topic_zh": "水电分配"
+  },
+  {
+    "year": 2022,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Trading Strategies",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/trading-strategies",
+    "commentaries": 1,
+    "paper_count": 10,
+    "topic_zh": "交易策略"
+  },
+  {
+    "year": 2022,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Data Paralysis? Use Our Analysis!",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/data-paralysis-use-our-analysis",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "数据分析体系"
+  },
+  {
+    "year": 2022,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Forestry for Carbon Sequestration",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/forestry-for-carbon-sequestration",
+    "commentaries": 1,
+    "paper_count": 10,
+    "topic_zh": "森林碳汇"
+  },
+  {
+    "year": 2022,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "All for One and One (Space) for All!",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/all-for-one-and-one-space-for-all",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "太空资源公平"
+  },
+  {
+    "year": 2023,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Drought-Stricken Plant Communities",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/drought-stricken-plant-communities",
+    "commentaries": 1,
+    "paper_count": 7,
+    "topic_zh": "干旱植物群落"
+  },
+  {
+    "year": 2023,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Reimagining Maasai Mara",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/reimagining-maasai-mara",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "马赛马拉保护区"
+  },
+  {
+    "year": 2023,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Predicting Wordle Results",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+    "commentaries": 1,
+    "paper_count": 12,
+    "topic_zh": "Wordle 词谜"
+  },
+  {
+    "year": 2023,
+    "contest": "MCM",
+    "problem": "Y",
+    "problem_title": "Understanding Used Sailboat Prices",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/understanding-used-sailboat-prices",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "二手帆船价格"
+  },
+  {
+    "year": 2023,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Prioritizing the UN Sustainability Goals",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/prioritizing-the-un-sustainability-goals",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "联合国可持续发展目标"
+  },
+  {
+    "year": 2023,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Light Pollution",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/light-pollution",
+    "commentaries": 2,
+    "paper_count": 8,
+    "topic_zh": "光污染"
+  },
+  {
+    "year": 2023,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Green GDP",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/green-gdp",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "绿色 GDP"
+  },
+  {
+    "year": 2023,
+    "contest": "ICM",
+    "problem": "Z",
+    "problem_title": "The Future of the Olympics",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/the-future-of-the-olympics",
+    "commentaries": 0,
+    "paper_count": 2,
+    "topic_zh": "奥运会未来"
+  },
+  {
+    "year": 2024,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Resource Availability and Sex Ratios",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/resource-availability-and-sex-ratios",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "性别比例与资源"
+  },
+  {
+    "year": 2024,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Searching for Submersibles",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/searching-for-submersibles",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "潜水器搜寻"
+  },
+  {
+    "year": 2024,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Momentum in Tennis",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/momentum-in-tennis",
+    "commentaries": 1,
+    "paper_count": 11,
+    "topic_zh": "网球势头"
+  },
+  {
+    "year": 2024,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Great Lakes Water Problem",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/great-lakes-water-problem",
+    "commentaries": 3,
+    "paper_count": 4,
+    "topic_zh": "五大湖水位"
+  },
+  {
+    "year": 2024,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Sustainability of Property Insurance",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/sustainability-of-property-insurance",
+    "commentaries": 2,
+    "paper_count": 6,
+    "topic_zh": "财产保险可持续性"
+  },
+  {
+    "year": 2024,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Reducing Illegal Wildlife Trade",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/reducing-illegal-wildlife-trade",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "野生动物非法贸易"
+  },
+  {
+    "year": 2025,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Testing Time: The Constant Wear On Stairs",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/testing-time-the-constant-wear-on-stairs",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "楼梯磨损"
+  },
+  {
+    "year": 2025,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Managing Sustainable Tourism",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/managing-sustainable-tourism",
+    "commentaries": 2,
+    "paper_count": 7,
+    "topic_zh": "可持续旅游"
+  },
+  {
+    "year": 2025,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Models for Olympic Medal Tables",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/models-for-olympic-medal-tables",
+    "commentaries": 1,
+    "paper_count": 18,
+    "topic_zh": "奥运奖牌预测"
+  },
+  {
+    "year": 2025,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "A Roadmap to a Better City",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/a-roadmap-to-a-better-city",
+    "commentaries": 3,
+    "paper_count": 4,
+    "topic_zh": "城市道路交通"
+  },
+  {
+    "year": 2025,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Making Room for Agriculture",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/making-room-for-agriculture",
+    "commentaries": 2,
+    "paper_count": 4,
+    "topic_zh": "农业与生态系统"
+  },
+  {
+    "year": 2025,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "Cyber Strong?",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/cyber-strong",
+    "commentaries": 1,
+    "paper_count": 5,
+    "topic_zh": "网络安全政策"
+  },
+  {
+    "year": 2026,
+    "contest": "MCM",
+    "problem": "A",
+    "problem_title": "Modeling Smartphone Battery Drain",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/modeling-smartphone-battery-drain",
+    "commentaries": 0,
+    "paper_count": 6,
+    "topic_zh": "手机耗电"
+  },
+  {
+    "year": 2026,
+    "contest": "MCM",
+    "problem": "B",
+    "problem_title": "Creating a Moon Colony Using a Space Elevator System",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/creating-a-moon-colony-using-a-space-elevator-system",
+    "commentaries": 0,
+    "paper_count": 6,
+    "topic_zh": "月球殖民地运输"
+  },
+  {
+    "year": 2026,
+    "contest": "MCM",
+    "problem": "C",
+    "problem_title": "Data With The Stars",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/data-with-the-stars",
+    "commentaries": 0,
+    "paper_count": 19,
+    "topic_zh": "舞星节目投票"
+  },
+  {
+    "year": 2026,
+    "contest": "ICM",
+    "problem": "D",
+    "problem_title": "Managing Sports for Success",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/managing-sports-for-success",
+    "commentaries": 1,
+    "paper_count": 3,
+    "topic_zh": "体育俱乐部经营"
+  },
+  {
+    "year": 2026,
+    "contest": "ICM",
+    "problem": "E",
+    "problem_title": "Passive Solar Shading",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/passive-solar-shading",
+    "commentaries": 2,
+    "paper_count": 3,
+    "topic_zh": "被动式太阳遮阳"
+  },
+  {
+    "year": 2026,
+    "contest": "ICM",
+    "problem": "F",
+    "problem_title": "To Gen-AI, or Not To Gen-AI (or how to Gen-AI)? That is the Question!",
+    "portal_url": "https://www.comap.org/membership/member-resources/item/to-gen-ai-or-not-to-gen-ai-or-how-to-gen-ai-that-is-the-question",
+    "commentaries": 1,
+    "paper_count": 4,
+    "topic_zh": "生成式 AI 与教育"
+  }
+]

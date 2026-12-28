@@ -1,0 +1,123 @@
+# 仅收录可迁移到其他建模论文的连续表达，提示写明搭配与含义。
+@摘要与任务
+(?:faces?|faced) (?:a|an) (?:critical|major|difficult|important|urgent) (?:decision|choice|challenge|problem)|面临一项重要决策或难题，后文列出谁需要在什么条件下作选择
+(?:the )?(?:central|key|core|main|primary) (?:task|focus|concern|goal|objective|purpose) of|指出某项工作最关注的对象，of 后接研究或模型的名称
+(?:to )?(?:determine|determining|assess|assessing|test|testing|examine|check|verify|predict) whether|判断是否满足某个条件，whether 后接完整的待检验命题
+(?:to )?(?:distinguish|differentiate|discriminate) between|区分两类对象或竞争性解释，通常用 and 并列两者
+(?:the )?(?:focus|emphasis) (?:is |was )?on|把讨论重点放在某一对象或步骤上，on 后接名词或动名词
+(?:the )?(?:proposed|proposed hybrid|overall) (?:approach|solution|strategy|method|framework|system|model)|指本研究提出的方案或整体框架，便于与已有做法对照
+(?:provides?|offers?) (?:a |an )?(?:basis|reference|foundation|guidance|insight|insights|support) for|为后续分析或决策提供依据，for 后接受支持的工作
+(?:with a view to|aimed at|aims? at|aiming at)|旨在实现某个目标，介词后接名词或动名词
+(?:we |the model )?(?:rely|relies|relied|relying) (?:primarily |heavily |solely |mainly )?on|依靠某类数据或前提，补明其可用范围和依赖程度
+@假设与定义
+(?:is|are|was|were) (?:also |generally )?assumed to be|假定某个量具有指定性质，后接数值、类别或形容词
+(?:is|are|was|were) (?:simply |initially )?set (?:equal to|at|to|as)|将参数设为特定值，交代该值来自观测还是人工设定
+(?:is|are|was|were) (?:generally |usually |often )?considered (?:as|to be)|在当前讨论中将对象视作某一类或认为其具备某种性质
+(?:can|could|may) (?:also )?be (?:decomposed|broken down|separated|partitioned) (?:into|as)|可将整体拆成几部分，into 后列举组成项，as 后可接分解式
+(?:is|are|was|were) also (?:referred to as|known as|called)|用另一种名称指代同一概念，方便读者对照前文
+(?:is|are|was|were) (?:simply |therefore )?(?:ignored|neglected|omitted|excluded)|明确哪些因素在分析中被忽略或排除，应交代原因和可能影响
+(?:does|do|did|will) not (?:change|vary)(?: with| over time)?|量保持不变，若接 with 要写清是相对于哪个变量而言
+(?:is|are|was|were) (?:uniformly |randomly |evenly )?distributed (?:over|across|within|among|in)|说明对象或取值分布的区域，区分随机分布与均匀分布
+(?:is|are|was|were) (?:held|kept|fixed) at|将某个量固定在给定水平，以便单独考察其他变量
+(?:under|on) (?:the )?(?:premise|condition) (?:of|that)|说明结论所需前提，of 后接名词，that 后接完整命题
+(?:if and only if|only if|only when)|指出必要条件，只有 if and only if 表示充要条件
+(?:regardless of|irrespective of|independent of whether)|无论某因素如何取值，主句结论均成立，须交代适用范围
+(?:is|are) (?:a |an )?(?:measure|indicator|proxy) of|用某个可计算的量衡量另一概念，交代指标能反映的具体含义
+@数据处理
+(?:is|are|was|were) recorded (?:as|in|at|by)|说明观测值如何记录，as 后给出记录形式，at 可说明记录时点
+(?:the )?(?:official website|official records?|public database|annual report) of|明确原始资料的发布机构，正文仍需给出可追溯的出处
+(?:the )?(?:original|given|available|full|raw|historical|entire|complete) (?:dataset|data set|sample)|注明所用数据是给定样本、原始样本还是全部样本，避免误作独立检验集
+(?:two|three|several|different) groups of (?:data|observations|samples)|区分多组观测，随后说明分组标准与各组样本量
+(?:is|are|was|were) (?:manually |randomly )?(?:selected|sampled|drawn|extracted) from|说明选取样本的来源，只有明确随机抽取时才能据此描述随机性
+(?:is|are|was|were) (?:manually )?(?:corrected|adjusted|updated) (?:for|according to|based on|using)|交代校正、调整或更新所依据的信息，for 可引出校正目的
+(?:data|samples?|observations?) (?:obtained|collected|derived|drawn|taken|extracted) from|后置修饰数据或样本，指出它们取自何处
+(?:is|are|was|were) (?:changed|translated|converted|transformed) into|将原始记录或表示形式转为另一种形式，应列明转换规则
+(?:the )?(?:frequency|duration|magnitude|intensity|density|distribution) of|明确统计的是某现象的频率、持续时间、幅度、密度或分布
+(?:the )?(?:total |average |annual |mean )?(?:growth|decline|decay|failure|success|error|conversion|recovery|return) rate(?: of)?|给出增长率或事件发生率等指标，需说明分母和时间单位
+(?:the )?(?:difference|gap|ratio|distance) (?:in|of) (?:the )?(?:values?|scores?|rates?|means?|averages?)|说明比较的是读数、分数或均值等具体统计量
+(?:the )?(?:standard deviation|sample variance|interquartile range|coefficient of variation)(?: of)?|用离散程度描述样本波动，不宜直接解释为均值的估计误差
+(?:the )?(?:weighted sum|weighted mean|weighted average|moving average|arithmetic mean)(?: of)?|说明采用加权、滑动或算术平均等汇总方式，写清权重或窗口
+(?:at|by|from) the (?:beginning|end|start) of|给出统计或更新的时间边界，by 表示截至该时点
+(?:during|throughout|over) (?:the |a )?(?:entire |whole |same |past |next )?(?:period of|study period|observation period|simulation period|course of)|标明观测或计算所覆盖的时段，区分全程与某个时点
+(?:on average|per unit (?:of|time|area|volume|distance)|per capita)|说明平均或单位口径，注意区分人均、单位面积和按时间计算
+@建模与求解
+(?:is|are|was|were|be) (?:primarily |mainly |largely |greatly |strongly |highly |directly |significantly |also |jointly )?(?:influenced|affected|determined|governed|driven) by|先说被解释的量，再给出影响或决定它的因素，决定性表述需要机制支持
+(?:is|are|was|were|be) (?:widely |commonly |often |usually )?(?:applied|used) (?:in|for)|说明工具用于哪个领域或任务，for 后可接动名词
+(?:is|are|was|were) (?:mainly |primarily |directly )?(?:given|specified|provided) by|指出公式、条件或取值的给出方式，常接方程编号或来源
+(?:as |is |are )?(?:shown|illustrated|expressed|written|given) (?:as|in|by) (?:eqn|equation)|指向对应公式，后续给出编号并核对指向
+(?:can|could|may) (?:also )?be (?:achieved|accomplished|implemented|realized) (?:by|through|using|with)|说明一个目标可以通过何种步骤实现，尚未表示已经完成
+(?:is|are|was|were) (?:performed|conducted|carried out) (?:on|using|with|for)|交代执行分析的对象、工具或条件
+(?:is|are|was|were) (?:incorporated|integrated|included|introduced|embedded) (?:in|into)|说明某个因素被纳入模型、算法或分析过程
+(?:is|are|was|were) (?:also )?taken into (?:account|consideration)|说明已考虑某个条件，后文应交代如何在模型中体现
+(?:be |is |are |was |were )?involved in (?:the )?(?:model|process|calculation|analysis|simulation|optimization|decomposition)|明确哪些组成项实际参与了模型中的某个过程
+(?:allows?|enables?) (?:us|the model|the algorithm) to|说明某项设计让后续计算或决策成为可能，后接动词原形
+(?:to |we )?(?:satisfy|meet|fulfill) (?:all |the |these )?(?:constraints?|requirements?|conditions?|criteria)|满足约束或要求，交代是否逐条核验
+(?:the )?(?:optimal|minimum|maximum|best) (?:path|route|allocation|configuration|combination|policy|decision|design|value|result|plan|strategy)|标明搜索的目标结果，声称最优时需有证明或明确搜索范围
+(?:the )?(?:initial|boundary|starting|current|previous|final|updated) (?:state|position|values?|parameters?|conditions?)|区分迭代、动态模型中的初值、当前值、前一步值或边界条件
+(?:the )?(?:next|previous|first|last|current) (?:iteration|time step|round|cycle|stage)|指明算法更新或动态演化中的具体一步，避免混淆时间下标
+(?:do|does|did) not change (?:any more|anymore|further)|更新后不再变化，可作为停止现象，不能单凭这一点证明全局最优
+(?:the )?(?:input|output|response|dependent|independent|explanatory|predictor|control|target) variables?|区分模型的输入、输出、解释变量或响应变量，说明量纲和取值
+(?:the )?(?:weight|weights|score|scores) (?:assigned|given) to|交代权重或评分分配给哪项指标，说明赋值依据
+(?:a |the )?directed edge (?:from|between)|描述有向网络中的边，from 后接起点，再用 to 指出终点
+(?:the )?(?:degree|betweenness|closeness|eigenvector) centrality(?: of)?|说明使用哪类网络中心性，不同中心性衡量的节点作用不同
+(?:a |the )?(?:linear|logistic|multiple linear|nonlinear|geographically weighted) regression(?: model)?|点明回归模型类型，交代解释变量、因变量及选型理由
+(?:monte carlo simulations?|random forest model|neural network model)|点明采用的模拟或预测方法，紧接着说明输入与输出
+(?:the |a )?cellular automata model|元胞自动机模型，适合说明局部规则如何驱动整体变化
+principal component analysis|主成分分析，用于引出变量降维或综合指标构造，不等于筛选原始指标
+@结果与图表
+(?:is|are|was|were) (?:mainly |primarily |directly |also )?reflected in|说明某个现象具体体现在哪项指标或观测中
+(?:is|are|was|were) (?:shown|plotted|illustrated|listed|displayed|presented|given) (?:below|above|as follows)|指向紧邻正文的图表、数据或公式，排版后检查相对位置
+(?:is |are |as )?shown in (?:tab|fig|eq|eqn)\.? ?\d+|引出图、表或公式编号，注意缩写、标点和编号对应
+(?:can|could) be (?:seen|observed|inferred|concluded) from|从给出的材料中可以观察到或推断出某事，from 后接证据来源
+(?:indicating|suggesting|implying|showing|revealing|confirming) that|用分词短语解释刚报告的发现，suggesting 比 confirming 更审慎
+(?:shows?|showed|reveals?|revealed|indicates?|indicated|demonstrates?|suggests?) that|以证据为主语引出判断，suggest 的语气比 demonstrate 更审慎
+(?:is|are|was|were) (?:approximately|roughly|about|around) \d+(?:\.\d+)?%?|报告近似数值，后面补全单位，避免把估计写成精确值
+(?:has|have|had) (?:a |an )?(?:direct |indirect |major |considerable |important |strong |great |large |little |no )?(?:impact|effect|influence) on|主动交代对什么产生影响，影响大小及因果关系需要另有证据
+(?:impact|influence|effect)s? on|对某一对象的影响，on 后接受影响对象，影响来源常用 of 引出
+(?:is|are|was|were) (?:found|observed|shown) to (?:be|have|increase|decrease|follow)|报告分析中观察到的性质或变化，后面接实际发现
+(?:is|are|was|were) (?:predicted|projected|estimated|expected|forecast) to (?:be|reach|rise|fall|increase|decrease|grow|remain)|报告模型预期的水平或变化方向，区别于已发生的结果
+(?:the )?(?:increasing|decreasing|upward|downward|overall|general|long-term) trend(?: in| of)?|概括一段观测中的趋势，不要求每个点都同向变化
+the (?:larger|smaller|greater|higher|lower|longer|shorter|faster|slower|more|less) the|用成对的比较级表达越怎样就越怎样，后面补齐对应的另一半
+(?:by a factor of|times (?:as much as|as many as|that of|the value of))|按倍数比较变化，注明倍数对应的基准值
+(?:a |the )?(?:high|low|higher|lower|strong|weak) degree of|描述某种属性或联系的程度，最好用可核查的数值补充
+(?:the )?(?:dominant|main|primary|leading|major|most important|most influential) (?:factor|driver|source|cause|indicator|feature|component|reason|variable)s?(?: of| for)?|指出主导因素或主要成分，需说明重要性按何种标准判断
+@验证与比较
+(?:higher|lower|larger|smaller|greater|less|more) than (?:that|those) of|将同一指标在两个对象间对照，that 代单数，those 代复数
+(?:is|are|was|were) (?:much |significantly |slightly |even )?(?:closer|more similar|more accurate|more effective|more efficient) (?:to|than|in)|指出更接近的参照对象或表现更好的维度，需给出比较依据
+(?:matches|aligns?|agrees?) (?:more |most )?(?:closely |well |better )?(?:with|against)|说明与基准或观测的吻合程度，补充误差或一致性指标
+(?:is|are|was|were) (?:exactly |nearly |almost |essentially |roughly )?the same as|表示与参照值相同或近似相同，修饰词区分精确相等和近似
+(?:the )?(?:correlation coefficient|coefficient of determination|coefficient of correlation)(?: of| between)?|报告相关或拟合统计量，相关系数和决定系数不可混用
+(?:the )?(?:similarity|discrepancy|deviation|agreement|consistency|disagreement) (?:of|between|with)|明确比较的是相似程度、偏离或一致程度，补足参照对象
+(?:as |is |are )?(?:supported|confirmed|validated|verified) by|指出判断的证据来源，supported 仅表示得到支持
+(?:the )?(?:baseline|benchmark|reference) (?:scenario|model|method|case|value|strategy|solution|approach)|明确比较基准，保证各方案使用相同评价口径
+(?:is|are|was|were) (?:more |less )?(?:accurate|reliable|efficient|effective) (?:than|in|for|at)|比较精度、效率或适用对象，后续需给出可比的指标
+@敏感性与不确定性
+(?:is|are|was|were|be) (?:much |far |significantly )?(?:more|less|very|highly|most|least) likely to|表达相对可能性或高低程度，明确比较对象和事件
+(?:the )?(?:conditional |joint |estimated |predicted |posterior |prior )?probability of|说明哪一事件的概率，必要时给出条件与估计方法
+(?:the )?(?:level|degree|source|range) of (?:risk|uncertainty|variation|variability|confidence)|说明风险或不确定性的程度、来源或取值范围
+(?:the )?(?:effect|impact|influence) of (?:changes|variations|fluctuations|uncertainty|errors) in|说明哪个输入的扰动或误差会向后续输出传递
+(?:random|systematic|measurement|sampling|estimation|model|observational) (?:noise|errors?|uncertainty|variation)|交代随机性、测量或抽样误差的来源，注意与预测偏差区分
+(?:is|are|was|were) (?:particularly |more |less |highly )?susceptible to|说明容易受到哪类扰动影响，未给出幅度时不宜直接称为高度敏感
+(?:the )?(?:worst|best|most likely|extreme|alternative|base)[ -]case(?: scenario)?|限定判断所属的极端或参照情形，不自动代表真实发生概率
+(?:the )?(?:parameters|weights|inputs|assumptions) (?:vary|change|are varied|are changed|are adjusted)|交代考察哪些设定的变化，最好一并报告扰动范围
+@局限与建议
+(?:is|are|was|were|be) (?:particularly |more |less |well |also )?(?:suitable|appropriate|applicable) for|说明方法适用于哪类对象或情形，注意限制使用范围
+(?:is|are|was|were) (?:well |particularly |widely |also )?(?:suited|applicable) to|交代方法可适用的环境或任务，需要代表性实例支持
+(?:should|must|need to) (?:also |first |further )?(?:consider|account for|pay attention to|focus on|prioritize)|建议优先考虑某个因素，must 的要求强于 should
+(?:pay|paid|paying) (?:more |special |particular |close )?attention to|强调需要特别关注的对象或风险，宜说明如何监测或处理
+(?:does|do|did) not (?:rely|depend) on|明确说明方法不依赖哪项输入或假设
+(?:to )?(?:extend|generalize|adapt|transfer) (?:the |our |this )?(?:model|approach|method|results?) to|讨论把模型迁移到其他场景，需要说明重新校准的内容
+(?:may|might|could|can) (?:also |still )?(?:affect|influence|alter|change|lead to|result in|cause)|陈述某种潜在影响，情态动词保留可能性
+(?:the )?(?:risk|possibility|likelihood|chance) of|明确风险对应的具体事件或结果，后接名词或动名词
+(?:is|are|was|were) (?:mainly |partly |primarily |largely )?caused by|指出原因或机制，需有超出单纯相关性的证据
+@衔接与总结
+(?:the )?(?:remainder|rest) of (?:this|the|our) (?:paper|report|section) is organized as follows|概述后文安排，随后按顺序交代各部分用途
+(?:is|are|was|were|can be) (?:summarized |described |organized |expressed |written |listed |stated |given )?as follows|引出紧接其后的步骤、表达式或分项说明
+(?:is|are|was|were) (?:also )?(?:introduced|discussed|explained|presented|described|analyzed) in (?:section|chapter|part|appendix)|指向详细说明所在章节，后面接编号或标题
+(?:as an example|by way of example|as an illustration|as a case study)|以一个具体对象说明一般方法，不能用单例代替全面检验
+(?:to some extent|to a certain extent|to a lesser extent|to a large extent)|限定论断的适用程度，避免将局部支持写成完全解释
+(?:along with|together with|coupled with|combined with|in conjunction with)|把补充因素与前文对象合并考虑，留意主句主语的单复数
+(?:stems?|stemmed|arises?|arose|originates?) (?:mainly |primarily |largely |directly )?from|交代上一个现象主要来自何处，后接原因或机制
+(?:resulting in|leading to|giving rise to|contributing to)|用分词短语接续前文产生的后果，须有合理的作用机制
+(?:as much as possible|as far as possible|as little as possible)|表示在可行范围内尽量达到某个目标，建模时还应说明具体优化标准
+(?:at the same time|in the meantime|in parallel with|simultaneously with)|说明步骤或事件同时发生，注意区分时间并行与逻辑递进

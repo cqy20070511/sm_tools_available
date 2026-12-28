@@ -1,0 +1,178 @@
+多元线性回归 多元回归 多重线性回归|multiple linear regression
+线性回归 一元线性回归|linear regression
+普通最小二乘法 最小二乘 最小二乘法 OLS|ordinary least squares
+加权最小二乘 WLS|weighted least squares
+逻辑回归 逻辑斯蒂回归 Logistic回归|logistic regression
+泊松回归|Poisson regression
+岭回归|ridge regression
+随机森林 随机森林算法|random forests
+随机森林回归|random forest regression
+决策树|decision trees
+支持向量机 SVM|support vector machines
+神经网络|neural networks
+长短期记忆网络 LSTM|an LSTM network
+主成分分析 主成分分析法 PCA|principal component analysis
+层次分析法 层次分析 AHP|the analytic hierarchy process
+熵权法 熵权赋值法 熵权|the entropy weight method
+优劣解距离法 TOPSIS法 TOPSIS|TOPSIS
+遗传算法 GA|a genetic algorithm
+蚁群算法|ant colony optimization
+模拟退火 模拟退火算法|simulated annealing
+粒子群算法 粒子群优化|particle swarm optimization
+动态规划|dynamic programming
+线性规划|linear programming
+混合整数线性规划|mixed-integer linear programming
+蒙特卡洛模拟 蒙特卡洛方法 蒙特卡洛法 蒙特卡洛|Monte Carlo simulation
+灰色预测 灰色预测模型|a grey forecasting model
+双重差分 双重差分法 DID|difference-in-differences
+时间序列分析|time series analysis
+聚类分析|cluster analysis
+K均值聚类 K-means聚类|k-means clustering
+ARIMA模型|an ARIMA model
+交叉验证|cross-validation
+五折交叉验证 5折交叉验证|five-fold cross-validation
+十折交叉验证 10折交叉验证|ten-fold cross-validation
+留一法 留一交叉验证|leave-one-out cross-validation
+线性插值 线性插值法|linear interpolation
+均值 均值填补 均值法|the sample mean
+中位数|the median
+最大值|the maximum
+最小值|the minimum
+标准差|the standard deviation
+训练集均值 训练集的均值|the training-set mean
+异常值 离群值|outliers
+重复记录|duplicate records
+缺失值 缺失数据|missing values
+训练集 训练数据|the training set
+验证集|the validation set
+测试集 测试数据|the test set
+时间 日期|date
+年份 年份顺序|year
+模型参数 参数|the model parameters
+回归系数|the regression coefficients
+权重 各指标权重 指标权重|the indicator weights
+综合得分|the overall score
+原始数据|the raw data
+历史数据|historical data
+观测值|observed values
+观测数据|observational data
+预测值|the predicted values
+预测结果|the forecasts
+真实值 实际值|the actual values
+收入|income
+年龄|age
+价格|price
+房价|housing prices
+销量 销售量|sales volume
+销售额|sales revenue
+需求 总需求 需求量 市场需求|demand
+未来需求 未来需求量|future demand
+温度 气温|temperature
+平均气温 平均温度|mean temperature
+湿度|humidity
+降水量 降雨量|rainfall
+风速|wind speed
+用电量 用电 电力消耗 耗电量|electricity consumption
+电力需求 用电需求|electricity demand
+负荷 用电负荷 电力负荷|electricity load
+人口 人口数量|population size
+人口增长率|the population growth rate
+客流量 客流|passenger volume
+车流量 交通流量 交通量|traffic volume
+奖牌数 奖牌数量 奖牌总数|the medal count
+金牌数|the gold medal count
+电池寿命|battery life
+电池电量 剩余电量|the remaining battery charge
+功耗|power consumption
+能耗 能源消耗|energy consumption
+碳排放 碳排放量|carbon emissions
+排放量|emissions
+水资源消耗 用水量|water consumption
+满意度|satisfaction
+可靠性|reliability
+服务水平|the level of service
+效率|efficiency
+运输成本|transportation cost
+总运输成本|total transportation cost
+总成本 总费用|total cost
+成本 费用|cost
+平均成本|average cost
+预算|the budget
+预算约束 预算限制|the budget constraint
+容量约束 容量限制|capacity constraints
+时间约束 时间限制|time constraints
+资源约束 资源限制|resource constraints
+收益 总收益|total revenue
+利润 总利润|total profit
+风险|risk
+速度|speed
+距离|distance
+总距离 总路程|total distance
+总时间|total time
+平均等待时间|the mean waiting time
+等待时间|waiting time
+时间成本|time cost
+运行时间 计算时间|runtime
+模型性能|model performance
+预测精度 预测准确率|prediction accuracy
+准确率 精确度 准确度 模型准确率|accuracy
+误差|the error
+预测误差|the prediction error
+平均误差|the mean error
+相对误差|the relative error
+均方根误差 RMSE|RMSE
+均方误差 MSE|MSE
+平均绝对误差 MAE|MAE
+平均绝对百分比误差 MAPE|MAPE
+决定系数 拟合优度 R方 R平方|R²
+基准 基准模型 基线 基线模型|the baseline model
+原模型 原始模型|the original model
+现有模型|the existing model
+改进模型 改进后的模型 新模型|the revised model
+本文模型 我们的模型 本模型|our model
+线性回归模型|a linear regression model
+多元线性回归模型|a multiple linear regression model
+逻辑回归模型|a logistic regression model
+随机森林模型|a random forest model
+神经网络模型|a neural network model
+预测模型|a forecasting model
+优化模型|an optimization model
+最优方案|the optimal solution
+原方案|the original plan
+新方案|the revised plan
+基准方案|the baseline scenario
+现有方案|the current plan
+基准情景|the baseline scenario
+置信区间|the confidence interval
+预测区间|the prediction interval
+样本量|the sample size
+影响因素|the contributing factors
+相关性|the correlation
+无显著差异|there was no statistically significant difference
+模型表现稳定|model performance remained stable
+模型具有较好的鲁棒性 模型具有良好的鲁棒性|the model was robust under the conditions tested
+结果稳定|the results remained stable
+排名不变 排序不变|the ranking remained unchanged
+价格上涨|prices increased
+需求增加|demand increased
+误差降低 误差减小|the error decreased
+蓝线 这张图上蓝线 图中蓝线 图中的蓝线|the blue curve
+红线 这张图上红线 图中红线 图中的红线|the red curve
+数量|the quantity
+原始方案|the original plan
+缺失样本|incomplete records
+预测模型的精度|prediction accuracy
+错误率|the error rate
+增长率|the growth rate
+前一阶段的输出|the output of the preceding stage
+第一问的结果|the results from the first task
+这个模块 该模块 该组件|this component
+交叉验证结果|the cross-validation results
+性能|performance
+总体准确率|overall accuracy
+模型的准确率|model accuracy
+均方根误差值|RMSE
+五|five
+十|ten
+七|seven
+三|three

@@ -1,0 +1,53 @@
+{
+  "file": "ecdf.csv",
+  "sha256": "3ea3cc604f344b06cc55037efbc75a16708dbedca9af0e4d03fcf6e984ec0cc8",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 1800,
+  "mapping": {
+    "y": "minutes",
+    "group": "dispatch"
+  },
+  "columns": [
+    "dispatch",
+    "minutes"
+  ],
+  "ranges": {
+    "y": [
+      12.90390737,
+      114.5018078
+    ]
+  },
+  "chart": "ecdf",
+  "style": "policy",
+  "title": "Distribution of delivery times",
+  "xlabel": "Delivery time (min)",
+  "ylabel": "Share completed by time t",
+  "note": "Simulated deliveries • 600 per dispatch rule • Fixed random seed",
+  "dpi": 155,
+  "source_type": "模拟实验",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "ecdf": {
+    "Nearest": {
+      "n": 600,
+      "median": 28.02770413
+    },
+    "Pooled": {
+      "n": 600,
+      "median": 33.370928864999996
+    },
+    "Fixed zones": {
+      "n": 600,
+      "median": 41.016653945
+    }
+  },
+  "artifacts": {
+    "png": "6758b97bbe6cae0cdca7a0f4854dd5552322188b6ebe8bfce8baea5d0705df6f"
+  }
+}

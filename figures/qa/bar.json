@@ -1,0 +1,48 @@
+{
+  "file": "bar.csv",
+  "sha256": "36a9ed25c858cf3d07c9f79c52428bd7a7ac0162997140827be770bf622211f6",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 10,
+  "mapping": {
+    "label": "country",
+    "y": "population_m"
+  },
+  "columns": [
+    "country",
+    "population_m"
+  ],
+  "ranges": {
+    "y": [
+      108.700891,
+      1318.683096
+    ]
+  },
+  "chart": "bar",
+  "style": "policy",
+  "title": "Ten largest populations in the 2007 sample",
+  "xlabel": "Population (millions)",
+  "ylabel": "",
+  "note": "Top 10 among 142 countries • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据统计",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.678971,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "9c77247f59cf2a7356a1bef496da4089cf9b34c8cc52d2067da2858910496d8a",
+    "svg": "deaebeea54d6e4cd8f67c7112f6073113fdf3f3af6cb68dcc2cfdf2a4d46e582",
+    "pdf": "59cd469d9251060ec89d68a83c53c629f3be7de715cadbf8e58541098d110f6d"
+  }
+}

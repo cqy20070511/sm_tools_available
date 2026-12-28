@@ -1,0 +1,62 @@
+{
+  "file": "ecdf.csv",
+  "sha256": "3ea3cc604f344b06cc55037efbc75a16708dbedca9af0e4d03fcf6e984ec0cc8",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 1800,
+  "mapping": {
+    "y": "minutes",
+    "group": "dispatch"
+  },
+  "columns": [
+    "dispatch",
+    "minutes"
+  ],
+  "ranges": {
+    "y": [
+      12.90390737,
+      114.5018078
+    ]
+  },
+  "chart": "ecdf",
+  "style": "engineering",
+  "title": "Distribution of delivery times",
+  "xlabel": "Delivery time (min)",
+  "ylabel": "Share completed by time t",
+  "note": "Simulated deliveries • 600 per dispatch rule • Fixed random seed",
+  "dpi": 160,
+  "source_type": "模拟实验",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "ecdf": {
+    "Nearest": {
+      "n": 600,
+      "median": 28.02770413
+    },
+    "Pooled": {
+      "n": 600,
+      "median": 33.370928864999996
+    },
+    "Fixed zones": {
+      "n": 600,
+      "median": 41.016653945
+    }
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "14b4f0d01354163a91c4d71b72cd1bf061fe132c56a8279c13abe0b8242e0f32",
+    "svg": "c6d506088ae528bac47cf71e482fd8fbc5f2411f27f8017081e7462409384f34",
+    "pdf": "28173912d281d6df2e26b9d50880c876a3c92ebde9819cb412c6ebac34dadfa7"
+  }
+}

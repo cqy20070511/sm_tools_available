@@ -1,0 +1,61 @@
+@pso
+? 一群候选解怎样借助各自的搜索经验共同改进？
+> 当连续变量之间相互影响，目标函数需要通过模拟才能算出，逐维调节容易错过只有同时改变多个变量才会出现的改进。粒子群优化让一批候选点在同一空间内移动。每个点保留部分原有速度，记住自己找到的最好位置，同时参考整个群体的最好位置。随机调整两种吸引力的大小可以让粒子尝试不同方向。方法需要可计算的目标和约束，以及能覆盖合理解的有限搜索范围。
+: 设目标为最小化 $f(x)$，决策向量 $x$ 有 $d$ 个连续分量，边界为 $\ell_j<u_j$。不等式写成 $g_k(x)\le0$，等式写成 $h_m(x)=0$。用 $i=1,\ldots,N$ 标记粒子，$t$ 标记迭代次数。$z_i^t$ 和 $v_i^t$ 分别为无量纲位置和每轮的位移向量。
+# 在同一尺度上初始化各维
+先用边界把每个自由变量映射到单位区间。若等式允许由其他分量唯一求出某个变量，先消去它，恢复原变量后仍要核对被消去变量的边界。
+= z_{ij}=\frac{x_{ij}-\ell_j}{u_j-\ell_j},\qquad x_{ij}=\ell_j+(u_j-\ell_j)z_{ij}
+固定分量先从自由变量中移除，直接取其给定值。其余分量独立均匀抽取初始位置，初速度在 $[-v_{\max},v_{\max}]$ 内逐维抽取。这样相同的速度代表相同的搜索跨度比例。每次评价前用反变换恢复原单位。
+# 规定怎样比较两个位置
+对保留的不等式和等式给出同单位的正尺度 $a_k,b_m$，以测量精度或可接受误差确定等式容差 $\epsilon_m$。把超出允许范围的部分除以尺度再相加。
+= V(x)=\sum_k\frac{\max(0,g_k(x))}{a_k}+\sum_m\frac{\max(0,|h_m(x)|-\epsilon_m)}{b_m}
+按字典序比较以下二元组，先看第一项，第一项相同时再比较第二项。
+= B(x)=\begin{cases}(0,f(x)),&V(x)=0\\(1,V(x)),&V(x)>0\end{cases}
+任何可行点都优于不可行点。若两点都不可行，违反量较小者优先。用初始位置作为各粒子的个人记录 $p_i^0$，从中选出群体记录 $q^0$。记录保存位置，比较时按还原后的变量算分。
+# 用记忆和惯性更新速度
+在同一轮内固定全部旧记录。对每个粒子的每个分量重新独立抽取 $r_{1ij}^t,r_{2ij}^t\sim U(0,1)$，用两个位置差确定吸引的方向和距离。
+= \begin{aligned}w_{ij}^{t+1}={}&\omega v_{ij}^t+c_1r_{1ij}^t(p_{ij}^t-z_{ij}^t)\\&+c_2r_{2ij}^t(q_j^t-z_{ij}^t)\end{aligned}
+惯性权重 $\omega$ 控制保留多少原有位移，正系数 $c_1,c_2$ 控制个人和群体经验的影响。若某项对应的记录正好在当前位置，该项就不再拉动粒子。较强的群体吸引可能使所有粒子过早聚集。
+# 限制步幅并修复越界
+逐维把候选速度截到允许范围，再把试探位置投影回单位区间。记 $C_{a,b}(s)=\min(b,\max(a,s))$。
+= \begin{aligned}\tilde v_{ij}^{t+1}&=C_{-v_{\max},v_{\max}}(w_{ij}^{t+1})\\y_{ij}&=z_{ij}^t+\tilde v_{ij}^{t+1},\qquad z_{ij}^{t+1}=C_{0,1}(y_{ij})\\v_{ij}^{t+1}&=\tilde v_{ij}^{t+1}\mathbf{1}_{\{0\le y_{ij}\le1\}}\end{aligned}
+指示函数在条件成立时取一。试探位置越界时清零该维的速度，减少下一轮继续向外冲出的机会。投影只处理边界，其他约束仍需逐项评价。
+# 同步刷新记录并决定是否继续
+令 $\prec$ 表示按上述二元组严格优于，平局保留旧记录。先完成全体粒子的评价，再统一更新个人与群体记录。
+= p_i^{t+1}=\begin{cases}z_i^{t+1},&z_i^{t+1}\prec p_i^t\\p_i^t,&\text{otherwise}\end{cases},\qquad q^{t+1}\in\arg\min_{z\in\{p_i^{t+1}\}} B(x(z))
+达到评价预算时停止。已有可行解时，也可在连续多轮的最佳目标改进和群体位置离散度均低于预设阈值后提前停止。若仍无可行解，只报告未找到与最小违反量。
+! 独立重算原单位下的目标和每条约束，按相同评价预算比较不同随机种子的可行率、目标分布和收敛轨迹。模拟输出含噪时用独立重复试验复评入选点。群体聚集可能源于探索不足，不能据此宣称全局最优。
++ 我们将有界连续变量缩放至单位区间，采用同步粒子群算法搜索。依据可行性、归一化约束违反量和目标值更新个人及群体记录，逐维限制速度并修复越界位置。我们在相等的评价预算下重复独立搜索，并在原变量尺度上复核候选解的可行性与目标值。
+~ We rescaled the bounded continuous variables to the unit interval and ran synchronous particle swarm optimization. Feasible candidates were ranked by objective value and took precedence over infeasible candidates, which were ranked by normalized constraint violation. We capped each velocity component and projected positions back into the search box. We repeated the search under equal evaluation budgets and verified feasibility and objective values in the original units.
+% 哪些变量已消去，各维的边界和约束容差如何确定？ | 粒子数、惯性权重、吸引系数、速度上限及停止规则是什么？ | 能否提供各次搜索的可行率、目标轨迹和入选解的逐项约束余量？
+
+@aco
+? 怎样让一次次选路积累的经验引导下一轮搜索？
+> 在离散组合问题中，一个完整方案常由一连串局部选择组成。每一步都选眼下代价最低的动作，可能使后面只剩代价很高的选择，甚至无法完成方案。蚁群算法让多条搜索轨迹分别构造完整方案，把当前动作的吸引力和历轮优质方案留下的经验合在一起决定选择概率。它适用于能逐步列出合法动作、判定完成条件并评价整个方案的任务。
+: 设有向图为 $G=(V,E)$，节点 $i,j$ 表示选择对象，弧 $(i,j)$ 的局部代价为 $c_{ij}\ge0$。每轮有 $M$ 只蚂蚁，$k$ 标记蚂蚁，$t$ 标记轮次。$\tau_{ij}^t>0$ 为弧上的无量纲信息素，初始统一取 $\tau_0$。以最小化完整路径的非负总代价为目标，终点和是否返回起点由原问题指定。
+# 从当前状态列出允许的下一步
+对每只蚂蚁单独记录已选序列、当前位置、访问限制与剩余资源，合并记为状态 $s$。用 $T(s,j)$ 表示选择下一节点后的新状态，$\mathcal S$ 表示满足阶段约束的状态集合。
+= A(s)=\{j:(i,j)\in E,\ j\notin F(s),\ T(s,j)\in\mathcal S\}
+集合 $F(s)$ 收集当前禁止访问的节点。若要求各节点只访问一次，就在移动后更新禁访集合，最后的返程按终止规则单独检查。局部合法仍可能走入死路，只有能证明某步必定无法完成时才提前剔除它。
+# 把历史经验与局部代价转成概率
+取有代表性的正代价尺度 $c_*$，用与代价同单位的正数 $\epsilon$ 避免零代价导致除零。小代价对应较大的启发值 $\eta_{ij}$，但其他允许动作仍有被选中的机会。
+= \eta_{ij}=\frac{c_*}{c_{ij}+\epsilon},\qquad w_{ij}^t=(\tau_{ij}^t)^\alpha\eta_{ij}^{\beta}
+对当前允许集合归一化，各动作的概率之和为一。非负指数 $\alpha$ 和 $\beta$ 分别调节历史经验与局部代价的作用。
+= P_t(j\mid s)=\frac{w_{ij}^t}{\sum_{u\in A(s)}w_{iu}^t},\qquad j\in A(s)
+将概率依序累加，抽取一个均匀随机数，取累计概率首次超过该数的动作。更新状态后重新计算允许集合。同一轮的所有蚂蚁使用同一份信息素，避免先完成的轨迹改变后来者的选择规则。
+# 验证完整方案并计算代价
+若尚未完成且允许集合为空，记录一次失败并终止该次构造。可能重复访问的图还要规定最大构造长度。对完成的序列 $P_k=(i_0,\ldots,i_{L_k})$ 重查全局约束，令 $\mathcal K_t$ 为通过检查的蚂蚁集合。
+= C_k=\sum_{r=0}^{L_k-1}c_{i_ri_{r+1}},\qquad k\in\mathcal K_t
+要求回到起点时，最后一条返回弧也必须存在并计入总成本。若目标另含全程共同决定的费用，应在评价完整方案时一并加入。保留历轮经过复核且总代价最低的路径。
+# 按整条路径的质量强化经过的弧
+令 $n_{ij}(P_k)$ 为路径通过弧 $(i,j)$ 的次数，$Q$ 为正的代价尺度，$\delta$ 为与总代价同单位的正偏移量。每条有效路径对经过的弧提供非负增量。
+= \Delta\tau_{ij}^t=\sum_{k\in\mathcal K_t}\frac{Q\,n_{ij}(P_k)}{C_k+\delta}
+较低的总代价带来较大的单次增量。失败的轨迹不参与强化。该更新把整条路径的评价分配到局部动作，因此某条弧被频繁强化只能说明它经常出现在好的组合中。
+# 让旧经验逐渐衰减
+先按比例挥发旧信息素，再加入本轮增量。选择挥发率 $0<\rho<1$，用正下界与有限上界限制过早集中的程度，并令初值落在两者之间。
+= \tau_{ij}^{t+1}=\min\{\tau_{\max},\max\{\tau_{\min},(1-\rho)\tau_{ij}^t+\Delta\tau_{ij}^t\}\}
+若本轮无人完成，增量为零。连续失败应检查可行性和构造规则。以构造次数或运行时间为预算，也可在已有可行记录且多轮改进低于阈值时停止。最终输出历史最佳完整方案，逐步选取信息素最大的弧可能拼不出合法路径。
+! 用小规模精确解或可证明的下界校准质量，比较多次独立运行的完成率、最佳代价和路径差异。核对禁访集合与返程条件，检查双向弧是否确实对称。信息素集中和长期停滞都不能证明已经找到全局最优解。
++ 我们将可行方案表示为按状态扩展的路径，根据当前约束生成候选动作，按信息素强度与局部启发值联合确定转移概率。每轮仅用满足全部约束的完整路径更新信息素，并通过挥发及上下界控制历史经验的影响。我们在统一预算下比较独立运行的完成率和最优可行代价。
+~ We represented feasible solutions as paths and generated admissible moves from each partial state. Transition probabilities depended on pheromone levels and a local cost heuristic. Only complete paths satisfying all constraints contributed to pheromone updates. Evaporation and explicit bounds controlled the influence of past solutions. We compared completion rates and the best feasible costs across independent runs with a common search budget.
+% 状态中保存了哪些资源和访问限制，返程与死路怎样处理？ | 局部代价、信息素初值、两个指数、挥发率及增量比例怎样设定？ | 能否提供多次运行的失败记录、最佳完整路径、分项代价及可比的下界或基准解？

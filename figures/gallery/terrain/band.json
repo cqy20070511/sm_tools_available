@@ -1,0 +1,60 @@
+{
+  "file": "band.csv",
+  "sha256": "bb18007eb9b9e9598e0dff5a8fdcbab3e87495ce11c445e470f6b44749dcc067",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 12,
+  "mapping": {
+    "x": "year",
+    "y": "median",
+    "low": "p10",
+    "high": "p90",
+    "group": "region"
+  },
+  "columns": [
+    "year",
+    "median",
+    "p10",
+    "p90",
+    "region"
+  ],
+  "ranges": {
+    "x": [
+      1952.0,
+      2007.0
+    ],
+    "y": [
+      45.1355,
+      71.9355
+    ],
+    "low": [
+      35.5095,
+      48.1734
+    ],
+    "high": [
+      66.906,
+      79.8223
+    ]
+  },
+  "chart": "band",
+  "style": "terrain",
+  "title": "The middle 80% of countries shifted upward",
+  "xlabel": "Year",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "Median and 10th–90th percentiles across 142 countries • Gapminder",
+  "dpi": 240,
+  "source_type": "历史数据统计",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "band": "Bounds supplied by user. No distribution assumed.",
+  "artifacts": {
+    "png": "9eb2fff4539f571b1a69dcd0d2028ca10fbfc716f0a027bbf7128873b68a918c",
+    "svg": "f3bbafe93fbbc63dfe0e540df80e5ad0a3885dac80c1b02e4dd063cd41d11982",
+    "pdf": "bd2129b138fda2781ba671f62bdb13d9af925f2989f49df2f518e7853dee1f40"
+  }
+}

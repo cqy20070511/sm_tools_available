@@ -1,0 +1,123 @@
+/* Study pages use the shared workbench palette and adapt to the narrow rail layout. */
+.st-problem > *, .st-report > *, .st-detail > *, .st-pane, .st-tabs, .st-report .grid > * {min-width:0}
+#st-form, .st-task, .st-tabs {scroll-margin-top:82px}
+#st-form {padding-top:12px}
+.st-pickers {display:grid; grid-template-columns:minmax(100px,.36fr) minmax(0,1fr); gap:12px}
+.st-pickers label, .st-inputs label, .st-scalars label, .st-steps li {min-width:0}
+.st-focus {margin:19px 0; padding:18px; border:1px solid #dbe6f8; border-radius:13px; background:linear-gradient(115deg,#f2f6ff,#f7fbfd)}
+.st-focus h2 {margin:10px 0 3px; color:var(--navy)}
+.st-focus .st-english-title {font-size:13px; color:var(--muted); margin:3px 0; line-height:1.5}
+.st-focus .buttons, .st-files {margin-top:14px}
+.st-files {display:flex; align-items:baseline; flex-wrap:wrap; gap:5px 13px; font-size:12px; overflow-wrap:anywhere}
+.st-inputs {display:flex; gap:12px; margin-top:16px}
+.st-inputs label:first-child {max-width:132px}
+.st-go {margin-top:18px}
+.st-go .primary {min-width:130px}
+.st-go small {margin-left:3px}
+.st-outline {background:linear-gradient(140deg,#fff 48%,#f2f8fc)}
+.st-outline .eyebrow {margin-bottom:7px; color:#466a9c}
+.st-point {display:grid; grid-template-columns:33px minmax(0,1fr); gap:12px; align-items:start; margin:16px 0}
+.st-point b {padding:5px 0; text-align:center; background:#e8f0ff; color:#2854af; border-radius:9px; font-size:13px; font-variant-numeric:tabular-nums}
+.st-point:nth-of-type(3) b {background:#e1f5f0; color:#11735b}
+.st-point:nth-of-type(4) b {background:#f0ecfa; color:#72519e}
+.st-point .st-field {margin-top:0}
+.st-point .st-field p {color:var(--muted);font-size:13px}
+.st-practice {display:flex; align-items:center; gap:13px; margin-top:12px}
+.st-practice a {font-size:13px}
+.st-case-item .head, .st-method .head {width:100%}
+.st-case-item .end {margin-top:auto}
+.st-case-item small[lang] {line-height:1.45}
+.st-raw {max-height:57vh; line-height:1.8; font-family:"Segoe UI","Microsoft Yahei UI",sans-serif; font-size:14px}
+.st-breadcrumb {margin-bottom:17px; font-size:13px; color:var(--muted)}
+.st-breadcrumb span {margin:0 7px; color:#b0bdd0}
+.st-type-switch {margin:0 0 21px}
+.st-type-card .row {gap:13px}
+.st-type-card .eyebrow {margin-bottom:4px}
+.st-type-card .iconbox {font-size:20px; font-weight:650; width:48px; height:48px; border-radius:13px}
+.st-type-card .st-field {margin-top:1px; padding-top:12px; border-top:1px solid #e7edf4; width:100%}
+.st-type-card .st-field p {font-size:13px; color:var(--muted)}
+.st-steps {display:grid; gap:13px; padding:0; margin:17px 0; list-style:none; counter-reset:step}
+.st-steps li {position:relative; padding:2px 0 2px 39px; counter-increment:step}
+.st-steps li::before {content:counter(step); display:grid; place-items:center; position:absolute; top:0; left:0; width:26px; height:26px; font-weight:650; background:var(--sky); border-radius:50%; color:var(--blue); font-size:13px}
+.st-steps li:not(:last-child)::after {content:""; position:absolute; top:29px; bottom:-10px; left:12px; width:2px; background:#e8effa}
+.st-list {margin:9px 0 0; padding-left:1.35em}
+.st-list li+li {margin-top:7px}
+.st-list li::marker {color:#6a8ac3}
+.st-divider, .st-field {margin-top:14px}
+.st-field p {color:#40536e; margin-top:4px; line-height:1.75}
+.st-count {margin:16px 2px 12px; color:var(--muted); font-size:13px}
+.st-filters .bar {margin-bottom:13px}
+.st-method {line-height:1.65}
+.st-method .muted {font-size:13px}
+.st-method .end {gap:8px}
+.st-detail .card > .twocol .st-field {margin-top:0}
+.st-equation {padding:14px 16px; margin-top:14px; background:#f2f7ff; border:1px solid #deebfa; border-radius:10px; font-size:15px; color:#234572; line-height:1.82}
+.st-ref {display:block; padding:10px 0 0; overflow-wrap:anywhere}
+.st-trial {border-color:#d8e2f5}
+.st-param-help {margin:12px 0; line-height:1.75}
+.st-scalars {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr)); gap:10px 12px; margin:12px 0}
+.st-scalars:empty {margin-top:0}
+.st-scalars label {display:flex; flex-direction:column; justify-content:flex-end; font-size:12px; font-weight:530; color:#4f6380}
+.st-editor {border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:12px}
+.st-editor .buttons, .st-editor .error {margin-top:12px}
+.st-editor textarea {margin-top:6px; overflow-wrap:normal; white-space:pre; tab-size:2; max-height:65vh}
+.st-trial > .buttons {justify-content:space-between; font-size:12px}
+.st-report {margin-top:16px; overflow-wrap:anywhere}
+.st-report .tabs {margin:0 0 16px}
+.st-report .tabs button {padding:11px 16px}
+.st-report .metric strong {font-size:clamp(19px,1.8vw,24px); letter-spacing:-.02em}
+.st-report .error .st-list {margin:0}
+.st-report .error .st-list li::marker {color:#c48338}
+.st-boundary .stack {gap:9px}
+.st-boundary details {background:#fafcff}
+.st-task {padding:16px 20px; border-radius:14px}
+.st-task summary {font-size:13px}
+.st-task summary small {font-weight:400; margin-left:7px}
+.st-task summary span[dir] {display:block; margin-top:10px; font-weight:500; font-size:15px; line-height:1.65}
+.st-task[open] {border-color:#bcd1f9}
+.st-task[open] summary {border-bottom:1px solid #e5eaf2; padding-bottom:12px; margin-bottom:0}
+.st-task .twocol .st-field p {font-size:13px}
+.st-task .twocol .st-field h4 {color:var(--blue)}
+.st-task .twocol .st-field:last-child h4 {color:var(--green)}
+.st-report .st-ch a:has(.art) {display:block; text-align:center; margin:13px 0}
+.st-report .st-ch .art {aspect-ratio:1.8; object-fit:contain; background:#fafafa}
+.st-report .st-ch .st-field p {font-size:13px}
+.st-why {font-size:12px; color:#60789d; margin:5px 0 11px}
+.st-snippet, .st-resource {margin:14px 0 0; padding:14px 0 0; border-top:1px solid #e6ecf4}
+.st-snippet:first-of-type {border:0; padding-top:0}
+.st-snippet p, .st-resource p {margin-top:7px; color:#354962; line-height:1.75}
+.st-snippet p {white-space:pre-wrap}
+.st-snippet[data-st-kind=task] p {color:var(--navy)}
+.st-resource p {font-size:13px}
+.st-plot {display:block; width:100%; height:auto; max-height:340px; margin:10px 0; font-size:14px; fill:#526782; font-variant-numeric:tabular-nums}
+.st-report .grid pre {max-height:560px}
+@media(max-width:1050px){
+ .st-focus {padding:15px}
+ .st-scalars {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .st-report .tabs button {padding:10px 12px}
+}
+@media(max-width:850px){
+ .st-problem,.st-detail,.st-report .grid {grid-template-columns:minmax(0,1fr)}
+ .st-scalars {grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr))}
+}
+@media(max-width:605px){
+ .st-pickers, .st-inputs {display:grid; grid-template-columns:minmax(0,1fr)}
+ .st-inputs label:first-child {max-width:none}
+ #st-form {padding-top:6px}
+ #st-form .tabs button {padding:11px 9px}
+ .st-go small {margin-left:0}
+ .st-task {padding:13px 14px}
+ .st-report .tabs button {padding:10px}
+ .st-task .twocol {gap:0}
+ .st-report .metric {padding:13px 14px}
+ .st-report .card > .three {gap:0}
+ .st-report .grid pre {max-height:390px}
+ .st-scalars {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .st-plot {font-size:16px}
+}
+@media print{
+ .st-report .st-pane[hidden] {display:block!important}
+ .st-report details {break-inside:auto}
+ .st-report .tabs, .st-report button {display:none}
+ .st-report .st-snippet[hidden] {display:block!important}
+}

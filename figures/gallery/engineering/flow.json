@@ -1,0 +1,58 @@
+{
+  "file": "flow.csv",
+  "sha256": "d8271bf9ed831b1867f5f3928de7b3f4ad9f19463fe3082b0c7174cdcf46902c",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 6,
+  "mapping": {
+    "source": "source",
+    "target": "target"
+  },
+  "columns": [
+    "source",
+    "target"
+  ],
+  "ranges": {},
+  "chart": "flow",
+  "style": "engineering",
+  "title": "A validation-first modeling workflow",
+  "xlabel": "",
+  "ylabel": "",
+  "note": "Arrows indicate dependencies • All transformations use training data only",
+  "dpi": 240,
+  "source_type": "示意流程",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "flow": {
+    "edges": 6,
+    "nodes": 6,
+    "layers": [
+      [
+        "Fix data splits"
+      ],
+      [
+        "Fit baseline",
+        "Fit candidate"
+      ],
+      [
+        "Compare on validation set"
+      ],
+      [
+        "Freeze model and thresholds"
+      ],
+      [
+        "Evaluate once on holdout"
+      ]
+    ]
+  },
+  "artifacts": {
+    "png": "2b993f37256a3462e75c718cd8496457afd7b58488c2478283f08d52b4f3d2af",
+    "svg": "c8fa48ae46f840cfb4d029ae2040150e299554601d532f7caf1186288b2fc58c",
+    "pdf": "b8f125c3c4cfc8d07fcc48def35714265532c8111aea4fcc799564782f9b6185"
+  }
+}

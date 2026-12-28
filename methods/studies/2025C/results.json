@@ -1,0 +1,167 @@
+{
+  "sources": [
+    {
+      "path": "corpus/raw/2025_2025_Problem_C_Data.zip",
+      "sha256": "7aa96d640cc7f47ffc9bd5ba30631498949d63aec4942b7642d49b33af176a99"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "backtest": [
+    {
+      "target": "Gold",
+      "year": 2008,
+      "n": 101,
+      "last_mae": 1.4059405940594059,
+      "blend_mae": 1.3435643564356436,
+      "blend_total": 294.7,
+      "actual_in_scope": 301.0,
+      "out_of_scope_count": 1,
+      "out_of_scope_medals": 1.0
+    },
+    {
+      "target": "Gold",
+      "year": 2012,
+      "n": 103,
+      "last_mae": 1.2621359223300972,
+      "blend_mae": 1.2650485436893204,
+      "blend_total": 301.3,
+      "actual_in_scope": 300.0,
+      "out_of_scope_count": 3,
+      "out_of_scope_medals": 3.0,
+      "empirical_band_coverage": 0.912621359223301,
+      "high_count_coverage": 0.8695652173913043,
+      "mean_band_width": 4.87378640776699
+    },
+    {
+      "target": "Gold",
+      "year": 2016,
+      "n": 105,
+      "last_mae": 1.1238095238095238,
+      "blend_mae": 1.119047619047619,
+      "blend_total": 302.29999999999995,
+      "actual_in_scope": 301.0,
+      "out_of_scope_count": 5,
+      "out_of_scope_medals": 5.0,
+      "empirical_band_coverage": 0.9619047619047619,
+      "high_count_coverage": 0.9583333333333334,
+      "mean_band_width": 5.580952380952381
+    },
+    {
+      "target": "Gold",
+      "year": 2020,
+      "n": 109,
+      "last_mae": 1.5504587155963303,
+      "blend_mae": 1.4688073394495413,
+      "blend_total": 304.3,
+      "actual_in_scope": 319.0,
+      "out_of_scope_count": 2,
+      "out_of_scope_medals": 21.0,
+      "empirical_band_coverage": 0.944954128440367,
+      "high_count_coverage": 0.8636363636363636,
+      "mean_band_width": 4.5963302752293576
+    },
+    {
+      "target": "Gold",
+      "year": 2024,
+      "n": 110,
+      "last_mae": 1.2545454545454546,
+      "blend_mae": 1.3400000000000003,
+      "blend_total": 322.40000000000003,
+      "actual_in_scope": 324.0,
+      "out_of_scope_count": 4,
+      "out_of_scope_medals": 4.0,
+      "empirical_band_coverage": 0.9545454545454546,
+      "high_count_coverage": 0.875,
+      "mean_band_width": 5.254545454545455
+    },
+    {
+      "target": "Total",
+      "year": 2008,
+      "n": 101,
+      "last_mae": 3.1485148514851486,
+      "blend_mae": 2.9990099009900986,
+      "blend_total": 909.5,
+      "actual_in_scope": 946.0,
+      "out_of_scope_count": 9,
+      "out_of_scope_medals": 12.0
+    },
+    {
+      "target": "Total",
+      "year": 2012,
+      "n": 103,
+      "last_mae": 2.3883495145631066,
+      "blend_mae": 2.6155339805825246,
+      "blend_total": 942.2,
+      "actual_in_scope": 950.0,
+      "out_of_scope_count": 9,
+      "out_of_scope_medals": 10.0,
+      "empirical_band_coverage": 0.8932038834951457,
+      "high_count_coverage": 1.0,
+      "mean_band_width": 13.495145631067961
+    },
+    {
+      "target": "Total",
+      "year": 2016,
+      "n": 105,
+      "last_mae": 2.3047619047619046,
+      "blend_mae": 2.5847619047619044,
+      "blend_total": 952.5999999999999,
+      "actual_in_scope": 962.0,
+      "out_of_scope_count": 8,
+      "out_of_scope_medals": 10.0,
+      "empirical_band_coverage": 0.9333333333333333,
+      "high_count_coverage": 0.9565217391304348,
+      "mean_band_width": 11.295238095238096
+    },
+    {
+      "target": "Total",
+      "year": 2020,
+      "n": 109,
+      "last_mae": 3.477064220183486,
+      "blend_mae": 3.1357798165137623,
+      "blend_total": 965.6000000000001,
+      "actual_in_scope": 999.0,
+      "out_of_scope_count": 9,
+      "out_of_scope_medals": 81.0,
+      "empirical_band_coverage": 0.9174311926605505,
+      "high_count_coverage": 0.88,
+      "mean_band_width": 11.412844036697248
+    },
+    {
+      "target": "Total",
+      "year": 2024,
+      "n": 110,
+      "last_mae": 3.1818181818181817,
+      "blend_mae": 3.0254545454545454,
+      "blend_total": 1023.6,
+      "actual_in_scope": 1026.0,
+      "out_of_scope_count": 10,
+      "out_of_scope_medals": 13.0,
+      "empirical_band_coverage": 0.9545454545454546,
+      "high_count_coverage": 0.8846153846153846,
+      "mean_band_width": 11.745454545454546
+    }
+  ],
+  "mean_over_editions": {
+    "Gold": {
+      "last_mae": 1.3193780420681622,
+      "blend_mae": 1.307293571724425
+    },
+    "Total": {
+      "last_mae": 2.900101734562365,
+      "blend_mae": 2.872108029660567
+    }
+  },
+  "candidate_labels_2028": 116,
+  "projected_mass": {
+    "Gold": 327.20000000000005,
+    "Total": 1037.9
+  }
+}

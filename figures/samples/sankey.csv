@@ -1,0 +1,9 @@
+﻿origin,destination,parcels
+Hub A,North,120
+Hub A,West,80
+Hub A,Central,30
+Hub B,West,70
+Hub B,Central,100
+Hub B,South,30
+Hub C,Central,40
+Hub C,South,120

@@ -1,0 +1,1574 @@
+{
+  "p2021-C-2108654-13-1": [
+    [
+      "The figure illustrates that",
+      "图中显示，后接可从图里直接读出的结论。"
+    ],
+    [
+      "have a weak correlation",
+      "呈弱相关，补报相关系数和样本量。"
+    ]
+  ],
+  "p2021-C-2108654-13-3": [
+    [
+      "is continuously differentiable",
+      "连续可微，说明导数存在且连续。"
+    ],
+    [
+      "map every value into [0, 1]",
+      "将所有取值映射到闭区间，须交代映射规则。"
+    ]
+  ],
+  "p2021-C-2108654-14-7": [
+    [
+      "the expressions for the function",
+      "函数的表达式，可用来引出分段公式。"
+    ]
+  ],
+  "p2021-C-2108654-17-1": [
+    [
+      "There are two ways of",
+      "有两种做法，of 后接名词或动名词，再分别列举。"
+    ],
+    [
+      "static updating and dynamic updating",
+      "静态更新与动态更新，并列对照两种更新机制。"
+    ]
+  ],
+  "p2021-C-2108654-18-4": [
+    [
+      "even if the recall is reduced",
+      "即使召回率下降，说明愿意承受的代价，未断言下降已经发生。"
+    ]
+  ],
+  "p2021-C-2108654-18-5": [
+    [
+      "there is no reasonable doubt that",
+      "有充分把握作出判断，后接完整命题，证据要求很高。"
+    ]
+  ],
+  "p2021-C-2108654-18-6": [
+    [
+      "at appropriate times",
+      "在适宜的时间观测，可在后面交代日内或季节窗口。"
+    ],
+    [
+      "have failed to record an individual",
+      "未记录到任何个体，表述观测结果时保留检出能力的限制。"
+    ]
+  ],
+  "p2021-C-2108654-18-12": [
+    [
+      "There is no newly confirmed positive sample",
+      "没有新增的已确认阳性样本，强调确认时间与数量口径。"
+    ]
+  ],
+  "p2021-C-2108654-19-3": [
+    [
+      "take years as the time unit",
+      "以年为时间单位，可替换时间尺度并统一各速率。"
+    ]
+  ],
+  "p2021-C-2108654-20-6": [
+    [
+      "mistake some negative samples as positive ones",
+      "指把部分负样本错判为正样本，规范搭配用 mistake A for B 或 misclassify A as B。"
+    ]
+  ],
+  "p2021-C-2108654-22-7": [
+    [
+      "Their main problems are",
+      "列举主要缺陷，后接并列名词短语。"
+    ]
+  ],
+  "p2021-C-2108654-22-11": [
+    [
+      "are concentrated in about 1,000 square kilometers",
+      "集中在约一千平方公里的区域内，可替换面积和单位。"
+    ]
+  ],
+  "p2021-C-2108654-23-10": [
+    [
+      "lacks knowledge of",
+      "缺乏对某事物的了解，接具体知识领域。"
+    ]
+  ],
+  "p2021-C-2108654-23-14": [
+    [
+      "We noticed that",
+      "我们注意到，后接实际观察到的现象。"
+    ]
+  ],
+  "p2021-D-2106028-1-1": [
+    [
+      "has developed rapidly since",
+      "自某时点以来发展迅速，since 后接起点，宜补充增长数据。"
+    ]
+  ],
+  "p2021-D-2106028-1-9": [
+    [
+      "might lead the trend of",
+      "可能引领某种趋势，might 表示推测。"
+    ]
+  ],
+  "p2021-D-2106028-4-1": [
+    [
+      "has witnessed an unprecedented boom",
+      "经历空前增长，使用 unprecedented 前应有足够长的历史对照。"
+    ]
+  ],
+  "p2021-D-2106028-5-4": [
+    [
+      "we design a Music Similarity Metric",
+      "我们设计一项相似度量，可替换比较对象并说明量纲。"
+    ]
+  ],
+  "p2021-D-2106028-6-2": [
+    [
+      "the calculation methods of these indicators",
+      "这些指标的计算方法，可用来引出各指标公式。"
+    ]
+  ],
+  "p2021-D-2106028-7-9": [
+    [
+      "a set consisting of",
+      "由哪些元素组成的集合，of 后列明成员。"
+    ],
+    [
+      "the immediate successor nodes of",
+      "某节点的直接后继节点，用于说明有向图上的一步邻接关系。"
+    ]
+  ],
+  "p2021-D-2106028-7-11": [
+    [
+      "may be different from that of",
+      "可能不同于另一对象的同一属性，that 代替前文单数属性。"
+    ]
+  ],
+  "p2021-D-2106028-8-3": [
+    [
+      "the entropy weight method",
+      "熵权法，说明权重来自指标信息差异时可用。"
+    ]
+  ],
+  "p2021-D-2106028-8-6": [
+    [
+      "in Equation (1)",
+      "指向编号公式，核对公式编号与括号格式。"
+    ]
+  ],
+  "p2021-D-2106028-12-8": [
+    [
+      "To be specific",
+      "具体来说，用于把概述落到具体操作。"
+    ]
+  ],
+  "p2021-D-2106028-13-7": [
+    [
+      "has developed rapidly since 1940",
+      "从指定年份以来发展迅速，起点可替换为研究期起始年。"
+    ]
+  ],
+  "p2021-D-2106028-13-9": [
+    [
+      "peaked in 1990-2000 and declined in 2000-2010",
+      "在前一时段达到峰值，随后在另一时段下降，交代两个时间窗。"
+    ]
+  ],
+  "p2021-D-2106028-15-3": [
+    [
+      "not completely influenced by",
+      "并非完全受某个因素影响，区别于完全不受影响。"
+    ]
+  ],
+  "p2021-D-2106028-15-15": [
+    [
+      "considerably higher Spearman correlation coefficients",
+      "斯皮尔曼秩相关系数明显更高，幅度描述不等同统计显著。"
+    ],
+    [
+      "in Group 1 than in Group2",
+      "用两个 in 并列比较同一指标，正式写作在组名和编号间留空格。"
+    ]
+  ],
+  "p2021-D-2106028-16-5": [
+    [
+      "the period of dramatic change",
+      "剧烈变化的时段，说明判断剧变的阈值。"
+    ]
+  ],
+  "p2021-D-2106028-17-1": [
+    [
+      "We claim that",
+      "提出明确主张，后接完整命题和支持证据。"
+    ],
+    [
+      "broke through the Bollinger Bands",
+      "突破布林带，需说明突破方向、窗口及带宽。"
+    ]
+  ],
+  "p2021-D-2106028-17-7": [
+    [
+      "we trace the source of",
+      "我们追溯某一现象的来源，后接待追溯对象。"
+    ]
+  ],
+  "p2021-D-2106028-17-11": [
+    [
+      "the two time series have similar trends",
+      "两条时间序列走势相近，补充观测窗口和相似性指标。"
+    ],
+    [
+      "rise or fall simultaneously",
+      "同步上升或下降，强调发生时点一致。"
+    ]
+  ],
+  "p2021-D-2106028-17-13": [
+    [
+      "pseudo-code in Algorithm 1",
+      "指向编号算法中的伪代码，便于核对实现步骤。"
+    ]
+  ],
+  "p2021-D-2106028-20-1": [
+    [
+      "in sync with that of",
+      "与另一对象的同类变化同步，that 代替前面的单数过程。"
+    ]
+  ],
+  "p2021-D-2106028-20-9": [
+    [
+      "which we can also observe from",
+      "这一现象也能从另一证据中看到，from 后接图表或数据。"
+    ]
+  ],
+  "p2021-D-2106028-20-10": [
+    [
+      "It was in this era that",
+      "用强调句突出事件发生时期，可替换具体时段。"
+    ]
+  ],
+  "p2021-D-2106028-23-4": [
+    [
+      "we only consider the nodes",
+      "限定所考虑的节点范围，后接筛选条件。"
+    ]
+  ],
+  "p2021-D-2107091-3-1": [
+    [
+      "that people use to express their emotions",
+      "用定语从句说明某类对象的具体用途，use 后接不定式。"
+    ]
+  ],
+  "p2021-D-2107091-7-6": [
+    [
+      "are usually called scale-free networks",
+      "通常称为无标度网络，用于引出已有术语。"
+    ]
+  ],
+  "p2021-D-2107091-8-5": [
+    [
+      "will be analyzed in detail",
+      "后文将详细分析，可接具体章节编号。"
+    ]
+  ],
+  "p2021-D-2107091-8-8": [
+    [
+      "are all subsets of",
+      "均为某集合的子集，不表示各子集互斥。"
+    ]
+  ],
+  "p2021-D-2107091-9-2": [
+    [
+      "is first calculated",
+      "首先计算该量，适合按求解顺序说明中间变量。"
+    ]
+  ],
+  "p2021-D-2107091-10-7": [
+    [
+      "We randomly select two, three, and four features",
+      "分别随机选取不同数量的特征，注明是否重复抽取。"
+    ],
+    [
+      "to form different feature vectors",
+      "用于构造不同的特征向量，说明选取特征的目的。"
+    ]
+  ],
+  "p2021-D-2107091-10-8": [
+    [
+      "There are a total of N",
+      "合计有 N 个，后接可数对象的复数形式。"
+    ],
+    [
+      "composed of the extracted features",
+      "由提取出的特征组成，作后置修饰说明向量构成。"
+    ]
+  ],
+  "p2021-D-2107091-12-6": [
+    [
+      "can be distinguished from",
+      "可以与另一类别区分，后面可用 by 补充判别依据。"
+    ],
+    [
+      "by a combination of several features",
+      "通过多个特征的组合完成判别。"
+    ]
+  ],
+  "p2021-D-2107091-14-7": [
+    [
+      "which coincide with",
+      "与另一组属性或现象吻合，which 回指前文复数对象。"
+    ]
+  ],
+  "p2021-D-2107091-16-9": [
+    [
+      "as the window slides along the time line",
+      "随着窗口沿时间轴滑动，引出滑动窗口的更新操作。"
+    ],
+    [
+      "are added continuously on the right side",
+      "从右端持续加入新记录，可与左端移除旧记录对照。"
+    ]
+  ],
+  "p2021-D-2107091-17-6": [
+    [
+      "the short-term impact is greater",
+      "短期影响更大，交代与哪一时间尺度比较。"
+    ]
+  ],
+  "p2021-D-2107091-18-8": [
+    [
+      "the variance of",
+      "某组数值的方差，说明对哪组观测计算。"
+    ]
+  ],
+  "p2021-D-2107091-19-1": [
+    [
+      "can be recognized as",
+      "可以判定为某类事件，需给出识别准则。"
+    ]
+  ],
+  "p2021-D-2107091-20-12": [
+    [
+      "ranking in the top 20%",
+      "排名位于前五分之一，交代排名总体和并列处理规则。"
+    ],
+    [
+      "are then identified as",
+      "随后被识别为某类别，承接前面的筛选规则。"
+    ]
+  ],
+  "p2021-D-2107091-21-1": [
+    [
+      "above this threshold",
+      "高于此阈值，严格大于，不包括相等。"
+    ],
+    [
+      "can be identified as",
+      "满足条件后可归入某一类别。"
+    ]
+  ],
+  "p2021-D-2107091-22-12": [
+    [
+      "has a larger weight",
+      "所占权重更高，需明确相对于哪项指标。"
+    ]
+  ],
+  "p2021-D-2100888-1-7": [
+    [
+      "we have obtained 5 indicators",
+      "得到了五项指标，可紧接着列出名称。"
+    ]
+  ],
+  "p2021-D-2100888-3-18": [
+    [
+      "is directional",
+      "具有方向性，可用来解释为何区分从甲到乙和从乙到甲。"
+    ]
+  ],
+  "p2021-D-2100888-8-2": [
+    [
+      "to cluster all indicators",
+      "对所有指标进行聚类，强调聚类对象为指标。"
+    ]
+  ],
+  "p2021-D-2100888-8-3": [
+    [
+      "the covariance of X and Y",
+      "X 与 Y 的协方差，交代联合变动的方向和尺度。"
+    ],
+    [
+      "the variance of X",
+      "X 的方差，可与协方差并列说明统计符号。"
+    ]
+  ],
+  "p2021-D-2100888-9-6": [
+    [
+      "Define p and q to be two vectors",
+      "将两个符号定义为向量，后面补充维数与坐标。"
+    ]
+  ],
+  "p2021-D-2100888-10-2": [
+    [
+      "the value of the jth index of the ith sample",
+      "第 i 个样本的第 j 项指标值，说明双下标对应的行列。"
+    ]
+  ],
+  "p2021-D-2100888-13-4": [
+    [
+      "a kernel function over a set of graphs",
+      "定义在图集合上的核函数，over 引出定义域。"
+    ]
+  ],
+  "p2021-D-2100888-20-2": [
+    [
+      "the degree of fit between",
+      "两者的拟合程度，后接对象并说明拟合指标。"
+    ]
+  ],
+  "p2021-D-2100888-20-4": [
+    [
+      "has gradually improved",
+      "逐渐改善，适合描述一段时期内的缓慢变化。"
+    ]
+  ],
+  "p2021-D-2105298-3-7": [
+    [
+      "tell apart two music genres with similar features",
+      "区分特征相近的两类对象，正式论文也可用 distinguish between。"
+    ]
+  ],
+  "p2021-D-2105298-3-12": [
+    [
+      "there may be multiple declines and re-emergences",
+      "可能多次衰退与恢复，适合描述非单调演化。"
+    ]
+  ],
+  "p2021-D-2105298-4-7": [
+    [
+      "Here is an example to show",
+      "举例说明某个过程，后接要展示的步骤。"
+    ]
+  ],
+  "p2021-D-2105298-4-18": [
+    [
+      "outlier points in duration",
+      "时长变量中的离群点，in 后可替换待检查变量。"
+    ]
+  ],
+  "p2021-D-2105298-5-3": [
+    [
+      "can interfere with our judgment of",
+      "可能干扰对某项内容的判断，交代潜在偏差。"
+    ],
+    [
+      "the category to which the song belongs",
+      "某对象所属类别，to which 引出说明归属的从句。"
+    ]
+  ],
+  "p2021-D-2105298-5-6": [
+    [
+      "The same is done for other similar data",
+      "其余同类数据采用相同处理，前文需明确该步骤。"
+    ]
+  ],
+  "p2021-D-2105298-6-5": [
+    [
+      "are combined into one node",
+      "合并为单个节点，用于描述网络聚合。"
+    ]
+  ],
+  "p2021-D-2105298-7-1": [
+    [
+      "deviated from its original style",
+      "偏离初始状态，from 后指明参照对象。"
+    ]
+  ],
+  "p2021-D-2105298-15-10": [
+    [
+      "we wanted to know whether",
+      "引出想要判断的问题，正式论文可用 we examined whether。"
+    ]
+  ],
+  "p2021-D-2105298-17-7": [
+    [
+      "both influenced over 300 musicians",
+      "两者各自影响超过三百名对象，over 表示严格大于。"
+    ]
+  ],
+  "p2021-D-2105298-17-8": [
+    [
+      "It is also worth noting that",
+      "还值得注意的是，引出前文之外的重要发现。"
+    ]
+  ],
+  "p2021-D-2105298-19-1": [
+    [
+      "occurred around 1964",
+      "发生在某年左右，around 保留时间估计的不确定性。"
+    ]
+  ],
+  "p2021-D-2105298-19-6": [
+    [
+      "The p-value of this test is 0.0148",
+      "报告检验的 p 值，需同时指明原假设和显著性水平。"
+    ],
+    [
+      "a stationary series",
+      "平稳序列，描述所做检验针对的时间序列性质。"
+    ]
+  ],
+  "p2021-D-2105298-20-5": [
+    [
+      "no sequential correlation of residuals",
+      "指残差没有序列相关，正式写作常用 no serial correlation in the residuals。"
+    ]
+  ],
+  "p2021-D-2105298-21-10": [
+    [
+      "the process is exactly the same",
+      "处理过程完全相同，适合省略已经说明的重复步骤。"
+    ]
+  ],
+  "p2021-D-2105298-23-4": [
+    [
+      "in the mid-to-late 1960s",
+      "在某年代中后期，表达比具体年份更宽的时间范围。"
+    ]
+  ],
+  "p2021-E-2102362-1-18": [
+    [
+      "closer to 0",
+      "更接近零，用来解释指标数值的方向。"
+    ]
+  ],
+  "p2021-E-2102362-3-1": [
+    [
+      "is conceived as a set of",
+      "将某一系统理解为一组相互关联的对象，of 后列出组成要素。"
+    ],
+    [
+      "from food production to processing, distribution, and consumption",
+      "从起始环节到后续环节，按顺序界定研究流程范围。"
+    ]
+  ],
+  "p2021-E-2102362-3-6": [
+    [
+      "vulnerable groups",
+      "脆弱群体，讨论分配结果时说明哪些群体更容易受影响。"
+    ]
+  ],
+  "p2021-E-2102362-5-10": [
+    [
+      "are from major websites including",
+      "交代数据来自哪些主要网站，including 引出非穷尽清单。"
+    ]
+  ],
+  "p2021-E-2102362-7-2": [
+    [
+      "Fit the parameters",
+      "拟合模型参数，后面补充拟合准则和观测数据。"
+    ]
+  ],
+  "p2021-E-2102362-9-5": [
+    [
+      "making full use of the outcomes of",
+      "充分利用前一步的结果，of 后指明具体章节或过程。"
+    ]
+  ],
+  "p2021-E-2102362-13-13": [
+    [
+      "loses some accuracy",
+      "精度有所下降，需报告损失幅度与比较基准。"
+    ]
+  ],
+  "p2021-E-2102362-15-9": [
+    [
+      "To satisfy the food demand of",
+      "为满足某一群体的需求，可替换需求类型和对象。"
+    ],
+    [
+      "a slight drop",
+      "小幅下降，补报变化值或百分比。"
+    ]
+  ],
+  "p2021-E-2102362-19-1": [
+    [
+      "will exceed 0.5",
+      "预测将超过指定阈值，严格大于，不含等于。"
+    ]
+  ],
+  "p2021-E-2102362-19-2": [
+    [
+      "a sudden drop",
+      "突然下降，强调变化速度而非一定下降很多。"
+    ]
+  ],
+  "p2021-E-2102362-19-7": [
+    [
+      "will fit better with",
+      "预计与某一参照更吻合，说明吻合程度如何量化。"
+    ]
+  ],
+  "p2021-E-2102362-19-10": [
+    [
+      "The data processing may be revised",
+      "数据处理办法可能需要调整，后接触发变化的条件。"
+    ]
+  ],
+  "p2021-E-2102362-21-1": [
+    [
+      "will approach 1",
+      "将趋近于一，表示极限行为，不等于达到一。"
+    ]
+  ],
+  "p2021-E-2102362-22-6": [
+    [
+      "could be more comprehensive",
+      "覆盖面仍可扩大，宜具体指出缺少的指标或维度。"
+    ]
+  ],
+  "p2020-A-2008996-1-9": [
+    [
+      "in a reasonable range",
+      "在合理范围内，需说明区间端点和来源。"
+    ]
+  ],
+  "p2020-A-2008996-4-8": [
+    [
+      "Under the assumed conditions",
+      "在所设条件下，限定后文结论的适用范围。"
+    ]
+  ],
+  "p2020-A-2008996-5-4": [
+    [
+      "Suppose we have a sequence of length t whose period is s",
+      "引入长度为 t、周期为 s 的序列，区分样本长度与重复周期。"
+    ]
+  ],
+  "p2020-A-2008996-6-6": [
+    [
+      "in which T is SST, x is latitude, and y is longitude",
+      "在从句中依次说明函数与各变量的含义，按公式出现顺序介绍。"
+    ]
+  ],
+  "p2020-A-2008996-7-3": [
+    [
+      "the parameters to be determined",
+      "待确定的参数，可与已知量对照说明。"
+    ],
+    [
+      "a known set of linearly independent functions",
+      "一组已知的线性无关函数，用于描述拟合所用的基函数。"
+    ]
+  ],
+  "p2020-A-2008996-7-5": [
+    [
+      "The χ2 value",
+      "卡方统计量的取值，单独报告该值不足以判定拟合有效。"
+    ]
+  ],
+  "p2020-A-2008996-8-3": [
+    [
+      "The most likely migration location",
+      "最可能的迁移地点，most likely 后接需要预测的对象。"
+    ]
+  ],
+  "p2020-A-2008996-10-6": [
+    [
+      "for a period of time before",
+      "在某事件发生前持续一段时间，before 后接事件或从句。"
+    ]
+  ],
+  "p2020-A-2008996-11-3": [
+    [
+      "too far away from the port to rush back",
+      "距离过远以致无法及时返回，too…to 表示可行性限制。"
+    ]
+  ],
+  "p2020-A-2008996-12-13": [
+    [
+      "consumes 1 liter of diesel every 372 seconds",
+      "每隔指定时长消耗给定数量，写清消耗单位与时间分母。"
+    ]
+  ],
+  "p2020-A-2008996-13-4": [
+    [
+      "the numerator will be greater than the denominator",
+      "分子将大于分母，只有分母为正时才能据此判定比值大于一。"
+    ]
+  ],
+  "p2020-A-2008996-14-2": [
+    [
+      "Suppose the prices of herring and mackerel are Ph and Pm",
+      "并列给两项价格设定符号，建议用 respectively 明确对应关系。"
+    ]
+  ],
+  "p2020-A-2008996-14-3": [
+    [
+      "can catch up to W(kg) fish a day",
+      "每天最多可捕获给定重量，up to 表示含上限的单位时间容量。"
+    ]
+  ],
+  "p2020-A-2008996-14-5": [
+    [
+      "to represent the monthly cost",
+      "用前述量表示月度成本，注意统一计费周期。"
+    ]
+  ],
+  "p2020-A-2008996-14-6": [
+    [
+      "is about Pv",
+      "近似等于给定数值，适用于估价或数量级说明。"
+    ]
+  ],
+  "p2020-A-2008996-15-2": [
+    [
+      "are predicted to enter",
+      "预计将进入某个区域，后接预测地点和时间。"
+    ]
+  ],
+  "p2020-A-2008996-16-7": [
+    [
+      "the area available for fishing",
+      "可供特定用途的区域，available for 后接活动。"
+    ]
+  ],
+  "p2020-A-2008996-18-1": [
+    [
+      "confirmed our inference",
+      "结果支持并证实此前推断，证据不足时用 supported。"
+    ]
+  ],
+  "p2020-A-2008996-18-6": [
+    [
+      "may be advanced or delayed by one year",
+      "可能提前或推迟一年，by 后接时间偏差。"
+    ]
+  ],
+  "p2020-A-2008996-19-3": [
+    [
+      "corresponding to any longitude and latitude",
+      "对应任意经纬度，说明空间函数的查询位置。"
+    ]
+  ],
+  "p2020-A-2008996-20-8": [
+    [
+      "in the next 50 years",
+      "在未来五十年内，用于限定预测窗口，需给出起算点。"
+    ]
+  ],
+  "p2020-A-2008996-20-9": [
+    [
+      "What impact will it have on",
+      "直接询问对谁或什么会产生影响，后接受影响对象。"
+    ]
+  ],
+  "p2020-A-2008996-20-10": [
+    [
+      "In the next 50 years",
+      "在未来五十年内，数值可替换为研究所需的预测跨度。"
+    ]
+  ],
+  "p2020-D-2008495-1-7": [
+    [
+      "Static indicators include",
+      "列出静态指标，可与动态指标逐类对照。"
+    ],
+    [
+      "while the dynamic indicators include",
+      "以 while 对照另一组动态指标。"
+    ]
+  ],
+  "p2020-D-2008495-7-5": [
+    [
+      "There are many indicators for",
+      "用于介绍评价某项表现的多项指标，后文应给出具体筛选标准。"
+    ]
+  ],
+  "p2020-D-2008495-8-5": [
+    [
+      "as the new abscissa",
+      "作为新的横坐标，交代坐标变换后横轴的含义。"
+    ],
+    [
+      "as the new ordinate",
+      "作为新的纵坐标，可搭配横轴定义共同说明绘图坐标。"
+    ]
+  ],
+  "p2020-D-2008495-14-2": [
+    [
+      "is the largest contributor, followed by",
+      "贡献最大，其次是，后接按贡献度排序的其他因素。"
+    ]
+  ],
+  "p2020-D-2008495-14-5": [
+    [
+      "the redder the color is, the more suitable the position is",
+      "颜色越红，位置越合适，用成对比较级解释热图颜色与指标的关系。"
+    ],
+    [
+      "the bluer it is, the less suitable it is",
+      "颜色越蓝，适宜度越低，可用来说明反向色阶。"
+    ]
+  ],
+  "p2020-D-2008495-17-1": [
+    [
+      "mainly includes 5 aspects",
+      "主要包括五个方面，数字与后面的分项需一致。"
+    ]
+  ],
+  "p2020-D-2008495-17-13": [
+    [
+      "There is a huge gap between",
+      "两类对象差距很大，使用强程度词时应给出量化对照。"
+    ]
+  ],
+  "p2020-D-2008495-18-8": [
+    [
+      "There is also a need for",
+      "还需要满足某一条件，for 后接名词短语。"
+    ]
+  ],
+  "p2020-D-2008495-18-14": [
+    [
+      "can cope with",
+      "能够应对特定困难，需有针对该困难的验证。"
+    ],
+    [
+      "sparse coordinate data",
+      "稀疏的坐标数据，说明空间观测点覆盖不足。"
+    ]
+  ],
+  "p2020-F-2000376-3-14": [
+    [
+      "were caught in the dilemma of",
+      "面临两难选择，后接相互冲突的目标。"
+    ]
+  ],
+  "p2020-F-2000376-11-7": [
+    [
+      "Four high-risk countries, namely",
+      "选取四个高风险对象，用 namely 引出确切名单。"
+    ],
+    [
+      "with the target cities including",
+      "引出目标城市清单，including 后可列非穷尽样本。"
+    ]
+  ],
+  "p2020-F-2000376-12-8": [
+    [
+      "with 0 items of",
+      "附带报告某一类的数量为零，注意区分真实零值和缺失记录。"
+    ]
+  ],
+  "p2020-F-2000376-15-1": [
+    [
+      "only exists between",
+      "仅存在于指定两类对象之间，明确网络允许的连接范围。"
+    ]
+  ],
+  "p2020-F-2000376-15-3": [
+    [
+      "does not interfere with",
+      "不干扰另一过程，交代模型对相互作用的限制。"
+    ]
+  ],
+  "p2020-F-2000376-20-17": [
+    [
+      "if all the evaluation objects are zero",
+      "若所有评价对象取值均为零，提示需单独处理的极端输入。"
+    ]
+  ],
+  "p2019-F-1901692-1-1": [
+    [
+      "The transition from traditional currency to digital currency",
+      "从一种制度过渡到另一种制度，from 和 to 分别标明原状态与目标状态。"
+    ],
+    [
+      "is of particular interest in",
+      "在某领域尤其值得关注，后续指出具体研究价值。"
+    ]
+  ],
+  "p2019-F-1901692-3-1": [
+    [
+      "can currently be divided into two types",
+      "目前可分为两类，用于概述分类框架。"
+    ]
+  ],
+  "p2019-F-1901692-3-15": [
+    [
+      "studied whether",
+      "考察某项条件是否成立，用于概述前人的研究问题。"
+    ],
+    [
+      "represented by Bitcoin",
+      "以某一对象为代表，作为插入语解释研究对象的选取。"
+    ]
+  ],
+  "p2019-F-1901692-3-19": [
+    [
+      "is considered more like a speculative product than a currency",
+      "更接近前一类而非后一类，比较分类特征时可替换两个名词。"
+    ]
+  ],
+  "p2019-F-1901692-5-10": [
+    [
+      "is a by-product of",
+      "是另一过程的附带结果，用于区分主要目标和次生影响。"
+    ]
+  ],
+  "p2019-F-1901692-6-4": [
+    [
+      "a convenient source of income for",
+      "对指定主体而言较便利的收入来源，for 后接受益主体。"
+    ]
+  ],
+  "p2019-F-1901692-6-13": [
+    [
+      "will be more willing to",
+      "将更愿意采取某种行动，表达相对意愿，未必等同实际行动。"
+    ]
+  ],
+  "p2019-F-1901692-9-4": [
+    [
+      "can be assigned in descending order",
+      "可按降序赋值，说明评分次序以及分值高低的含义。"
+    ]
+  ],
+  "p2019-F-1901692-13-8": [
+    [
+      "at the time of currency issuance",
+      "在特定事件发生时，at the time of 后接事件名词。"
+    ]
+  ],
+  "p2019-F-1901692-13-11": [
+    [
+      "meets this requirement",
+      "满足这一要求，前文须给出可核验的条件。"
+    ]
+  ],
+  "p2019-F-1901692-13-14": [
+    [
+      "There are two situations in which",
+      "存在两种情况，在这些情况下可发生后面描述的行为。"
+    ]
+  ],
+  "p2019-F-1901692-13-17": [
+    [
+      "If triggered",
+      "若触发该条件，后接对应调整规则，需明确触发对象。"
+    ]
+  ],
+  "p2019-F-1901692-15-5": [
+    [
+      "The second layer is the hidden layer",
+      "第二层为隐藏层，用序数词说明网络分层和各层功能。"
+    ]
+  ],
+  "p2019-F-1901692-16-2": [
+    [
+      "The former is the core of",
+      "前者是某系统的核心，须保证前文只有两个明确对照对象。"
+    ]
+  ],
+  "p2019-F-1901692-17-11": [
+    [
+      "vote to decide whether to",
+      "投票决定是否采取某个动作，whether to 后接动词原形。"
+    ]
+  ],
+  "p2019-F-1901692-17-12": [
+    [
+      "threshold is exceeded",
+      "超过阈值后触发相应动作，明确临界值是否计入。"
+    ]
+  ],
+  "p2019-F-1901692-20-2": [
+    [
+      "We assume there are two vendors",
+      "假定存在两个参与者，可替换数量与角色类型。"
+    ]
+  ],
+  "p2019-F-1901692-21-3": [
+    [
+      "does not pass through any",
+      "不经过任何指定中间环节，限定流程结构。"
+    ]
+  ],
+  "p2019-F-1901692-22-2": [
+    [
+      "Whether the participants are users, developers or investors",
+      "无论参与者属于哪一类，用 whether…or 枚举适用人群。"
+    ]
+  ],
+  "p2019-F-1901692-23-6": [
+    [
+      "the viability of",
+      "某一方案能否实际运行或持续，需定义可行性标准。"
+    ]
+  ],
+  "p2019-F-1901692-23-13": [
+    [
+      "at a fixed rate",
+      "按固定比率执行，补充比率、单位与适用时间段。"
+    ]
+  ],
+  "p2018-F-93036-1-1": [
+    [
+      "Contrary to the pervasive belief that",
+      "与普遍观点相反，that 后交代已有看法，并应提供来源。"
+    ],
+    [
+      "are not fully exploited yet",
+      "尚未充分利用，适合描述数据或资源的未开发价值。"
+    ]
+  ],
+  "p2018-F-93036-1-8": [
+    [
+      "We surveyed the existing",
+      "我们梳理了现有的材料，后接法规、研究或方法。"
+    ]
+  ],
+  "p2018-F-93036-6-1": [
+    [
+      "into one interconnected network",
+      "整合成一个相互连接的网络，说明节点与边的含义。"
+    ]
+  ],
+  "p2018-F-93036-6-5": [
+    [
+      "extract value from data",
+      "从数据中提取有用信息，用于说明数据分析目的。"
+    ],
+    [
+      "have been in widespread use in",
+      "已在某些领域广泛使用，应用范围需有文献依据。"
+    ]
+  ],
+  "p2018-F-93036-7-9": [
+    [
+      "are managed by a trusted third-party organization",
+      "由可信第三方机构管理，说明责任归属与信任前提。"
+    ]
+  ],
+  "p2018-F-93036-7-11": [
+    [
+      "which forms the basis of our model",
+      "这构成了模型的基础，which 回指前述假设或关系。"
+    ]
+  ],
+  "p2018-F-93036-8-1": [
+    [
+      "comes from two aspects",
+      "来源分为两方面，后面用并列结构列出。"
+    ],
+    [
+      "the potential risk from",
+      "某事件带来的潜在风险，from 后说明风险来源。"
+    ]
+  ],
+  "p2018-F-93036-11-1": [
+    [
+      "If a match is found",
+      "如果找到匹配项，后接条件成立时执行的操作。"
+    ],
+    [
+      "will be added to",
+      "会被加入另一对象中，适合说明向量累加或集合更新。"
+    ]
+  ],
+  "p2018-F-93036-11-8": [
+    [
+      "It is widely acknowledged that",
+      "普遍认为，后接有文献依据的共识，不用来代替证明。"
+    ],
+    [
+      "decays with time",
+      "随时间衰减，未指定为指数或线性形式。"
+    ]
+  ],
+  "p2018-F-93036-13-1": [
+    [
+      "a substantial amount of information about",
+      "拥有关于某对象的大量信息，amount of 后用不可数名词。"
+    ]
+  ],
+  "p2018-F-93036-13-7": [
+    [
+      "The backbone of the demand model is",
+      "需求模型的核心是，后接关键结构或原理。"
+    ],
+    [
+      "a finite mixture of",
+      "有限混合结构，of 后说明构成该混合的分量。"
+    ]
+  ],
+  "p2018-F-93036-13-16": [
+    [
+      "A recent study by",
+      "引出特定作者或机构的近期研究，接作者、年份与发现。"
+    ],
+    [
+      "is worth approximately $4",
+      "估值约为给定金额，需写明货币、单位和估值基准。"
+    ]
+  ],
+  "p2018-F-93036-16-1": [
+    [
+      "Let vertex m ∈V",
+      "令顶点属于给定顶点集，明确图变量的取值范围。"
+    ]
+  ],
+  "p2018-F-93036-17-1": [
+    [
+      "is described in Algorithm 2",
+      "完整步骤见编号算法，便于读者复现流程。"
+    ]
+  ],
+  "p2018-F-93036-17-5": [
+    [
+      "with an API provided by",
+      "通过某机构提供的接口获取数据，需注明版本与提取时间。"
+    ]
+  ],
+  "p2018-F-93036-20-7": [
+    [
+      "The assumptions and constraints of our model",
+      "模型的假设与约束，注意区分建模简化和必须满足的限制。"
+    ]
+  ],
+  "p2018-F-93036-21-2": [
+    [
+      "is prepared by",
+      "由某机构编制，后接报告或资料的编制单位。"
+    ]
+  ],
+  "p2018-F-93036-21-5": [
+    [
+      "after a two-year transition period",
+      "经过两年过渡期，数词与单数时间单位连写成定语。"
+    ]
+  ],
+  "p2018-F-93036-21-6": [
+    [
+      "will be under a legal obligation to",
+      "将负有采取某项行动的法定义务，需要准确法规依据。"
+    ],
+    [
+      "without undue delay",
+      "不得无故拖延，表示及时履行义务，不等于规定具体时限。"
+    ]
+  ],
+  "p2018-F-93036-21-8": [
+    [
+      "are encouraged to",
+      "鼓励采取某项行动，语气弱于必须执行。"
+    ]
+  ],
+  "p2018-F-93036-21-9": [
+    [
+      "relating to data privacy",
+      "与数据隐私有关，relating to 后接讨论主题。"
+    ]
+  ],
+  "p2018-F-93036-21-10": [
+    [
+      "It governs how",
+      "规定某一过程如何进行，后接主语和谓语。"
+    ],
+    [
+      "in the course of",
+      "在某项活动进行期间，后接名词短语。"
+    ]
+  ],
+  "p2018-F-93036-22-4": [
+    [
+      "variation by location",
+      "不同地点间的差异，by 后可替换其他分组维度。"
+    ]
+  ],
+  "p2018-F-93036-23-5": [
+    [
+      "It is the responsibility of the communities to",
+      "责任由谁承担，of 后接责任主体，to 后接应履行的动作。"
+    ]
+  ],
+  "p2018-F-93036-24-1": [
+    [
+      "will violate the assumption that",
+      "会违反某项假设，that 后写清原假设内容。"
+    ]
+  ],
+  "p2018-F-93036-24-2": [
+    [
+      "without permission",
+      "未经许可，说明数据使用或共享时的授权状态。"
+    ]
+  ],
+  "p2017-B-70545-1-4": [
+    [
+      "at their own discretion",
+      "由参与者自行决定，可用来区分自主决策和统一分配。"
+    ]
+  ],
+  "p2017-B-70545-1-10": [
+    [
+      "is only slightly smaller than",
+      "只是略小于对照值，注意补充差值与比较单位。"
+    ],
+    [
+      "per lane per hour",
+      "每车道每小时，展示按资源单位和时间双重标准化的口径。"
+    ],
+    [
+      "more likely to take place",
+      "发生的可能性更高，说明相对于哪个情景。"
+    ]
+  ],
+  "p2017-B-70545-4-1": [
+    [
+      "between the first vehicle and the second vehicle",
+      "相邻两个到达对象之间的间隔，可替换对象名称。"
+    ],
+    [
+      "uniform distribution",
+      "均匀分布，正式表述用 follows a uniform distribution 并写明区间。"
+    ]
+  ],
+  "p2017-B-70545-4-2": [
+    [
+      "follow either constant speed motion or constant acceleration motion",
+      "列举两类备选运动规则，用 either…or 表示择一。"
+    ]
+  ],
+  "p2017-B-70545-4-4": [
+    [
+      "one by one",
+      "逐个进入或依次处理，不能仅凭此短语判断服务顺序。"
+    ]
+  ],
+  "p2017-B-70545-4-5": [
+    [
+      "we further assume them to be stationary",
+      "进一步假定对象静止，stationary 用于时间序列时则指平稳。"
+    ]
+  ],
+  "p2017-B-70545-4-11": [
+    [
+      "deviates from the first one slightly",
+      "相对第一种方案仅略有不同，说明偏离的具体部分。"
+    ]
+  ],
+  "p2017-B-70545-5-1": [
+    [
+      "can be roughly divided into two types",
+      "大致分为两类，roughly 保留分类边界的弹性。"
+    ]
+  ],
+  "p2017-B-70545-5-2": [
+    [
+      "at their own discretion",
+      "按自身判断行动，用于解释未施加统一规则的基准情景。"
+    ]
+  ],
+  "p2017-B-70545-5-5": [
+    [
+      "this solution may be optimal",
+      "该方案可能最优，说明仍需核验的条件。"
+    ],
+    [
+      "their own efficiency is maximized",
+      "个体效率达到最大，不能直接推断系统效率也最大。"
+    ]
+  ],
+  "p2017-B-70545-5-13": [
+    [
+      "can arrive at the merging point simultaneously",
+      "可能同时到达汇合点，说明冲突或排队形成的条件。"
+    ],
+    [
+      "only one of them can get through at a time",
+      "每次只允许一个对象通过，描述容量为一的瓶颈。"
+    ]
+  ],
+  "p2017-B-70545-6-3": [
+    [
+      "two consecutive tangent circle arcs",
+      "两段连续相切的圆弧，正式数学表达可写 two successive tangent circular arcs。"
+    ]
+  ],
+  "p2017-B-70545-7-6": [
+    [
+      "the greater i is, the greater D is",
+      "i 越大，D 越大，用成对比较级表达同向变化。"
+    ]
+  ],
+  "p2017-B-70545-15-9": [
+    [
+      "one possible solution is to",
+      "一种可行思路是，后接行动方案，未声称最优或唯一。"
+    ]
+  ],
+  "p2017-B-70545-15-14": [
+    [
+      "the second longest service time",
+      "服务时长位列第二，说明次序指标与排序方向。"
+    ],
+    [
+      "we assume it to be around 8 seconds",
+      "假定其约为八秒，around 表明近似，区别于实测值。"
+    ]
+  ],
+  "p2017-B-70545-16-3": [
+    [
+      "to satisfy all demands",
+      "满足全部需求，说明模型要求需求是否必须完全覆盖。"
+    ]
+  ],
+  "p2017-B-70545-16-4": [
+    [
+      "with the algorithm we introduced before",
+      "使用前面介绍的算法，最好补充算法或章节编号。"
+    ]
+  ],
+  "p2017-B-70545-17-7": [
+    [
+      "point out the deficiencies of",
+      "指出某种方法的不足，后面宜给出具体证据。"
+    ]
+  ],
+  "p2017-B-70545-18-3": [
+    [
+      "Multiply it by a factor 2",
+      "将其乘以二，规范表述为 multiply it by a factor of two。"
+    ]
+  ],
+  "p2017-B-70545-18-4": [
+    [
+      "defined as the situation where",
+      "将某一情景定义为满足后续条件的状态。"
+    ],
+    [
+      "there is at least one car",
+      "至少有一个对象，at least 包括下界。"
+    ],
+    [
+      "is approximately 3600B/T vehicles per hour",
+      "用近似公式报告单位时间吞吐量，核对从秒到小时的换算。"
+    ]
+  ],
+  "p2017-B-70545-18-9": [
+    [
+      "construction (fixed cost) and operation (variable cost)",
+      "并列区分建设固定成本与运营可变成本，分类需有实际依据。"
+    ],
+    [
+      "are calculated respectively",
+      "分别计算，respectively 应与前面各项按顺序对应。"
+    ]
+  ],
+  "p2017-B-70545-19-5": [
+    [
+      "which may not be the real trajectory",
+      "可能与真实轨迹不符，说明理想化路径的局限。"
+    ]
+  ],
+  "p2014-C-28228-3-7": [
+    [
+      "a set of items, vertices or nodes, with connections between them",
+      "用对象集合及其连接关系构造网络，说明节点和边各代表什么。"
+    ]
+  ],
+  "p2014-C-28228-3-8": [
+    [
+      "are considered connected if",
+      "若满足后面的条件，则判定两个节点相连。"
+    ],
+    [
+      "one or more papers",
+      "至少一篇，one or more 后接复数名词。"
+    ]
+  ],
+  "p2014-C-28228-3-12": [
+    [
+      "are acyclic because",
+      "说明图中不存在环及其原因，需要核对构图规则。"
+    ]
+  ],
+  "p2014-C-28228-4-5": [
+    [
+      "performs well in",
+      "在某类任务中表现良好，in 后接领域或动名词，并补充评价指标。"
+    ]
+  ],
+  "p2014-C-28228-4-6": [
+    [
+      "It is challenging and worthwhile to",
+      "某项工作有难度且值得开展，后接研究动作。"
+    ]
+  ],
+  "p2014-C-28228-4-10": [
+    [
+      "In section 5, we propose",
+      "指定章节中提出某种方法，用于概述论文结构。"
+    ]
+  ],
+  "p2014-C-28228-6-12": [
+    [
+      "are undirected as",
+      "边为无向边，因为后文所述的关系具有对称性。"
+    ]
+  ],
+  "p2014-C-28228-7-1": [
+    [
+      "A is more influential than B",
+      "A 的影响力高于 B，应给出衡量影响力的依据。"
+    ]
+  ],
+  "p2014-C-28228-7-3": [
+    [
+      "The following is a concise introduction to",
+      "下文简要介绍某个概念，to 后接名词。"
+    ]
+  ],
+  "p2014-C-28228-7-4": [
+    [
+      "By definition",
+      "根据定义直接推出某项性质，区别于实验发现。"
+    ]
+  ],
+  "p2014-C-28228-7-10": [
+    [
+      "is assigned the rational Erdös number 1/5",
+      "被赋予某一指标值，is assigned 后可接指标名称和数值。"
+    ]
+  ],
+  "p2014-C-28228-7-12": [
+    [
+      "into a weighted graph",
+      "转换为加权图，说明如何由原始边得到权重。"
+    ]
+  ],
+  "p2014-C-28228-7-17": [
+    [
+      "know whether two Erdös1 authors have collaborated",
+      "仅知道两个对象是否发生联系，可用来描述二元关系数据。"
+    ]
+  ],
+  "p2014-C-28228-7-20": [
+    [
+      "it does not emphasize",
+      "模型未重点刻画某项关系，不等于完全未考虑。"
+    ]
+  ],
+  "p2014-C-28228-7-23": [
+    [
+      "That inspires us to develop",
+      "前述观察促使我们开发新方法，用于从局限引出改进。"
+    ]
+  ],
+  "p2014-C-28228-8-9": [
+    [
+      "are both modeled as",
+      "两个对象都建模为同一种结构，后接相应表示形式。"
+    ]
+  ],
+  "p2014-C-28228-9-3": [
+    [
+      "we set d to 1",
+      "将参数 d 设为一，说明这一取值对应的模型假设。"
+    ]
+  ],
+  "p2014-C-28228-9-14": [
+    [
+      "while that of paper B is very small",
+      "而另一对象的同一指标很小，that of 避免重复单数指标名。"
+    ]
+  ],
+  "p2014-C-28228-10-17": [
+    [
+      "We revise our WPR model",
+      "我们修订原有模型，后续说明具体改动和理由。"
+    ]
+  ],
+  "p2014-C-28228-11-11": [
+    [
+      "Considering the distinction between",
+      "考虑到两者之间的区别，between 后并列两个对象。"
+    ],
+    [
+      "the relative importance among authors in the same field",
+      "同一领域内各对象的相对重要性，明确排序所在的比较集合。"
+    ]
+  ],
+  "p2014-C-28228-13-6": [
+    [
+      "It is very likely that",
+      "很有可能，后接完整判断，需有相应证据支持可能性程度。"
+    ],
+    [
+      "which is not reflected in",
+      "前述差异未体现在某种表示中，用于解释模型遗漏。"
+    ]
+  ],
+  "p2014-C-28228-13-7": [
+    [
+      "only one un-weighted edge from A to B",
+      "从 A 指向 B 仅保留一条无权边，规范拼写用 unweighted。"
+    ]
+  ],
+  "p2014-C-28228-13-8": [
+    [
+      "T edges from A to B are added to the network",
+      "向网络加入 T 条从 A 到 B 的边，明确数量和方向。"
+    ]
+  ],
+  "p2014-C-28228-14-2": [
+    [
+      "The maximum and minimum of the degree are 52 and 0 respectively",
+      "按顺序报告最大值与最小值，respectively 确保数字一一对应。"
+    ]
+  ],
+  "p2014-C-28228-14-9": [
+    [
+      "Authors who rank higher",
+      "排名靠前的对象，用定语从句限定比较群体。"
+    ]
+  ],
+  "p2014-C-28228-14-12": [
+    [
+      "rank 6th and 11th respectively",
+      "两个对象分别排第六和第十一，序数与对象出现的次序一致。"
+    ]
+  ],
+  "p2014-C-28228-18-3": [
+    [
+      "in reverse chronological order",
+      "按时间从新到旧排列，说明记录展示或处理次序。"
+    ]
+  ],
+  "p2014-C-28228-19-5": [
+    [
+      "236 nodes and 2478 edges in this network",
+      "用节点数和边数说明网络规模，另交代是否有向及是否保留重边。"
+    ]
+  ],
+  "p2014-C-28228-19-11": [
+    [
+      "the more influence it will distribute to its neighbors",
+      "向邻居传递的影响越多，可与前半句比较级组成联动关系。"
+    ]
+  ],
+  "p2014-C-28228-20-4": [
+    [
+      "another desirable extension of",
+      "另一种有价值的扩展，of 后接基础模型，需说明扩展的收益。"
+    ]
+  ],
+  "p2014-C-28228-20-5": [
+    [
+      "performs well in discovering",
+      "擅长识别某类对象，补充识别质量或对照测试。"
+    ]
+  ]
+}

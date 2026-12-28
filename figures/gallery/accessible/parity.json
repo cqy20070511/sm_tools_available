@@ -1,0 +1,54 @@
+{
+  "file": "parity.csv",
+  "sha256": "95bece4de0c37d234d769b3cbd3932d0dd59b45696de0e54fe3e0be09b6075d4",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "actual": "observed",
+    "pred": "predicted",
+    "group": "continent"
+  },
+  "columns": [
+    "country",
+    "continent",
+    "observed",
+    "predicted"
+  ],
+  "ranges": {
+    "actual": [
+      39.613,
+      82.603
+    ],
+    "pred": [
+      39.193,
+      82.0
+    ]
+  },
+  "chart": "parity",
+  "style": "accessible",
+  "title": "Five-year forecasts versus observed values",
+  "xlabel": "Observed life expectancy (years)",
+  "ylabel": "Predicted life expectancy (years)",
+  "note": "Holdout year 2007 • Forecast equals the 2002 value • Gapminder",
+  "dpi": 240,
+  "source_type": "历史数据回测",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "metrics": {
+    "MAE": 1.4850774647887321,
+    "RMSE": 1.6888298661799563,
+    "mean_observed_minus_predicted": 1.3124999999999996,
+    "n": 142
+  },
+  "artifacts": {
+    "png": "3545358e161af66317018340456c2863453bf2aab90570ad402975e582aca4a1",
+    "svg": "e0a018ab2a6f2c22bc780f532c7da90081917c572628b7264875eef4d6bb3953",
+    "pdf": "624c895d1a165349a3ebfd3f18a8d5d761fea2cc8f80dff012df221dc2bd928c"
+  }
+}

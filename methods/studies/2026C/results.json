@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "path": "corpus/raw/2026_2026_MCM_Problem_C_Data.csv",
+      "sha256": "ea99caec6ea243bdb450a1971a95ba8a95701a93be7ff29f0ba3c57d72ddff52"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "excluded_and_kept": {
+    "no_exit": 50,
+    "multiple_exit": 24,
+    "withdrawal_overlap": 13,
+    "accepted": 161
+  },
+  "contestant_weeks": 1282,
+  "equal_votes_compatible": 75,
+  "median_eliminated_upper": 0.13740079365079363,
+  "strict_feasible_weeks": 161,
+  "median_strict_upper": 0.13651190476190475,
+  "prior_exit_or_first_week_count": 139,
+  "restricted_upper_median": 0.1468253968253968,
+  "season5_week9_eliminated_bounds": [
+    0.0,
+    0.25213675213675213
+  ],
+  "median_survivor_width": 0.9962406015037594
+}

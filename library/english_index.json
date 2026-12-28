@@ -1,0 +1,2660 @@
+{
+  "2026-B-2600039": {
+    "title": "Reaching for the Stars: A Multi-Objective Optimization Framework for Lunar Colony Transportation",
+    "pdf": "library/output/pdf/2026-B-2600039.pdf",
+    "summary": [
+      "action",
+      "baseline",
+      "quantity",
+      "sensitivity",
+      "validation"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 9,
+        "count": 94,
+        "locator": "74%"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 9,
+        "count": 24,
+        "locator": "outperforming"
+      },
+      "validation": {
+        "page": 4,
+        "sentence": 12,
+        "count": 8,
+        "locator": "validation"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 13,
+        "count": 12,
+        "locator": "sensitivity"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 14,
+        "count": 13,
+        "locator": "recommend"
+      },
+      "limitation": {
+        "page": 3,
+        "sentence": 9,
+        "count": 2,
+        "locator": "limitations"
+      },
+      "uncertainty": {
+        "page": 4,
+        "sentence": 1,
+        "count": 5,
+        "locator": "uncertainties"
+      },
+      "aim": {
+        "page": 4,
+        "sentence": 3,
+        "count": 8,
+        "locator": "we analyze"
+      },
+      "figure": {
+        "page": 8,
+        "sentence": 8,
+        "count": 10,
+        "locator": "in Figure 3"
+      }
+    },
+    "sentences": 254,
+    "median_length": 19.0,
+    "sha256": "35d3f1c7b0836f489bddd1bca09e6ab0a4b6aca4dc1359bfdfc9b802628d49ef"
+  },
+  "2026-C-2619541": {
+    "title": "PAGS: Auditing DWTS Voting Aggregation Rules via Inverse Reconstruction and Counterfactual Simulation",
+    "pdf": "library/output/pdf/2026-C-2619541.pdf",
+    "summary": [
+      "action",
+      "baseline",
+      "quantity",
+      "sensitivity",
+      "validation"
+    ],
+    "markers": {
+      "action": {
+        "page": 1,
+        "sentence": 5,
+        "count": 8,
+        "locator": "we propose"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 6,
+        "count": 42,
+        "locator": "Predictive Consistency (PPC) of"
+      },
+      "validation": {
+        "page": 1,
+        "sentence": 6,
+        "count": 6,
+        "locator": "validated"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 14,
+        "count": 24,
+        "locator": "baseline"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 14,
+        "count": 14,
+        "locator": "stress test"
+      },
+      "uncertainty": {
+        "page": 3,
+        "sentence": 7,
+        "count": 20,
+        "locator": "uncertainty"
+      },
+      "aim": {
+        "page": 3,
+        "sentence": 11,
+        "count": 9,
+        "locator": "This paper examines"
+      },
+      "limitation": {
+        "page": 5,
+        "sentence": 9,
+        "count": 4,
+        "locator": "restricted to"
+      },
+      "figure": {
+        "page": 12,
+        "sentence": 11,
+        "count": 2,
+        "locator": "As shown in"
+      }
+    },
+    "sentences": 347,
+    "median_length": 22.0,
+    "sha256": "a8f064ac4204d2f9113ce394f049c9ed684289e63689b6b5c497ab3368241292"
+  },
+  "2026-C-2627351": {
+    "title": "Behind the Ballroom Scores: Reconstructing Fan Voting and Designing Fairer Rules for DWTS",
+    "pdf": "library/output/pdf/2026-C-2627351.pdf",
+    "summary": [
+      "aim",
+      "baseline",
+      "quantity",
+      "uncertainty",
+      "validation"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 5,
+        "count": 1,
+        "locator": "To address"
+      },
+      "uncertainty": {
+        "page": 1,
+        "sentence": 7,
+        "count": 2,
+        "locator": "uncertainty"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 10,
+        "count": 6,
+        "locator": "yields hit rates of"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 13,
+        "count": 1,
+        "locator": "versus"
+      },
+      "validation": {
+        "page": 1,
+        "sentence": 20,
+        "count": 1,
+        "locator": "held-out"
+      }
+    },
+    "sentences": 22,
+    "median_length": 17.0,
+    "sha256": "ab837f28944fce38f7677fe833ed89360ff38da754e47f7f406273dfae31bf55"
+  },
+  "2026-D-2608869": {
+    "title": "From Wins to Worth: A Quantitative Model of Performance, Attendance, Revenue, and Valuation for Sports Teams",
+    "pdf": "library/output/pdf/2026-D-2608869.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "baseline",
+      "quantity",
+      "sensitivity",
+      "uncertainty"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 4,
+        "count": 3,
+        "locator": "to estimate"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 9,
+        "count": 20,
+        "locator": "baseline"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 9,
+        "count": 48,
+        "locator": "5.15%"
+      },
+      "uncertainty": {
+        "page": 20,
+        "sentence": 13,
+        "count": 2,
+        "locator": "Uncertainty"
+      },
+      "sensitivity": {
+        "page": 20,
+        "sentence": 13,
+        "count": 13,
+        "locator": "Sensitivity"
+      },
+      "action": {
+        "page": 17,
+        "sentence": 3,
+        "count": 7,
+        "locator": "Recommended"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 2,
+        "count": 6,
+        "locator": "Assumption 1"
+      },
+      "validation": {
+        "page": 9,
+        "sentence": 8,
+        "count": 6,
+        "locator": "backtesting"
+      },
+      "limitation": {
+        "page": 25,
+        "sentence": 7,
+        "count": 1,
+        "locator": "may not"
+      }
+    },
+    "sentences": 259,
+    "median_length": 27.0,
+    "sha256": "af57e494a2cb0713b881c64ebd02b16686f9df0992b33562a7919cd1981fd161"
+  },
+  "2025-A-2524491": {
+    "title": "Knowledge’s Power: Unveiling the Imprints of History through Staircase Relics",
+    "pdf": "library/output/pdf/2025-A-2524491.pdf",
+    "summary": [
+      "sensitivity"
+    ],
+    "markers": {
+      "sensitivity": {
+        "page": 1,
+        "sentence": 17,
+        "count": 10,
+        "locator": "sensitivity"
+      },
+      "quantity": {
+        "page": 4,
+        "sentence": 13,
+        "count": 14,
+        "locator": "estimated age of the"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 16,
+        "count": 8,
+        "locator": "assume that"
+      },
+      "aim": {
+        "page": 5,
+        "sentence": 2,
+        "count": 13,
+        "locator": "to estimate"
+      },
+      "figure": {
+        "page": 7,
+        "sentence": 1,
+        "count": 3,
+        "locator": "as shown in"
+      },
+      "baseline": {
+        "page": 7,
+        "sentence": 8,
+        "count": 1,
+        "locator": "relative to"
+      },
+      "action": {
+        "page": 11,
+        "sentence": 4,
+        "count": 1,
+        "locator": "we propose"
+      },
+      "limitation": {
+        "page": 25,
+        "sentence": 1,
+        "count": 1,
+        "locator": "may not"
+      }
+    },
+    "sentences": 255,
+    "median_length": 21,
+    "sha256": "b7cb6adee120c43d494e7f56543e2695892606745359740d43fc200da6e68573"
+  },
+  "2025-B-2524607": {
+    "title": "Building a Balanced Future: Sustainable Tourism Development in Juneau’s Wilderness",
+    "pdf": "library/output/pdf/2025-B-2524607.pdf",
+    "summary": [],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 10,
+        "count": 10,
+        "locator": "To assess"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 12,
+        "count": 13,
+        "locator": "sensitivity"
+      },
+      "quantity": {
+        "page": 9,
+        "sentence": 4,
+        "count": 26,
+        "locator": "improvement level. ➢ Measures"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 6,
+        "count": 3,
+        "locator": "assumed that"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 7,
+        "count": 4,
+        "locator": "in Table 1"
+      },
+      "baseline": {
+        "page": 10,
+        "sentence": 6,
+        "count": 7,
+        "locator": "relative to"
+      },
+      "action": {
+        "page": 14,
+        "sentence": 2,
+        "count": 7,
+        "locator": "recommendations"
+      }
+    },
+    "sentences": 229,
+    "median_length": 23,
+    "sha256": "e8096c6e020e1c0baf7c2d3a96e0a96a09f8ccebf88814fc948a4ebdebfe598e"
+  },
+  "2025-C-2510006": {
+    "title": "2028 LA Olympics: Who Will Dominate the Medal Count?",
+    "pdf": "library/output/pdf/2025-C-2510006.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "quantity",
+      "uncertainty"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 4,
+        "count": 21,
+        "locator": "This paper aims"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 4,
+        "count": 51,
+        "locator": "predicted values and confidence"
+      },
+      "uncertainty": {
+        "page": 1,
+        "sentence": 4,
+        "count": 21,
+        "locator": "confidence intervals"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 14,
+        "count": 3,
+        "locator": "recommended"
+      },
+      "limitation": {
+        "page": 4,
+        "sentence": 1,
+        "count": 1,
+        "locator": "limitations"
+      },
+      "assumption": {
+        "page": 6,
+        "sentence": 4,
+        "count": 2,
+        "locator": "We assume"
+      },
+      "sensitivity": {
+        "page": 8,
+        "sentence": 7,
+        "count": 2,
+        "locator": "sensitivity"
+      },
+      "figure": {
+        "page": 9,
+        "sentence": 2,
+        "count": 4,
+        "locator": "as shown in"
+      },
+      "validation": {
+        "page": 13,
+        "sentence": 6,
+        "count": 1,
+        "locator": "validate"
+      },
+      "baseline": {
+        "page": 17,
+        "sentence": 2,
+        "count": 1,
+        "locator": "compared to"
+      }
+    },
+    "sentences": 243,
+    "median_length": 21,
+    "sha256": "3c7c68e78b5609905656bfd8fc094db69090c388193e4008244a7e62eea88b5d"
+  },
+  "2025-C-2522127": {
+    "title": "One Model to Rule Them All: Olympic Medal Prediction and Strategy",
+    "pdf": "library/output/pdf/2025-C-2522127.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "baseline",
+      "quantity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 8,
+        "count": 49,
+        "locator": "predict the count for"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 9,
+        "count": 16,
+        "locator": "to estimate"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 11,
+        "count": 9,
+        "locator": "We propose"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 15,
+        "count": 6,
+        "locator": "control group"
+      },
+      "figure": {
+        "page": 3,
+        "sentence": 2,
+        "count": 13,
+        "locator": "As shown in"
+      },
+      "uncertainty": {
+        "page": 11,
+        "sentence": 10,
+        "count": 6,
+        "locator": "uncertainty"
+      },
+      "sensitivity": {
+        "page": 4,
+        "sentence": 7,
+        "count": 5,
+        "locator": "sensitivity"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 1,
+        "count": 5,
+        "locator": "Assumption 1"
+      },
+      "validation": {
+        "page": 11,
+        "sentence": 14,
+        "count": 4,
+        "locator": "validate"
+      }
+    },
+    "sentences": 277,
+    "median_length": 24,
+    "sha256": "2409cffaa3975b2dfbf2d7651c692806e0d1e16f012ff257b14ce04f9cf45239"
+  },
+  "2025-C-2511431": {
+    "title": "DGBIF-OMF: Olympic Medals & Strategy",
+    "pdf": "library/output/pdf/2025-C-2511431.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "quantity",
+      "sensitivity",
+      "uncertainty"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 3,
+        "count": 43,
+        "locator": "prediction model to analyze"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 6,
+        "count": 14,
+        "locator": "sensitivity"
+      },
+      "uncertainty": {
+        "page": 1,
+        "sentence": 7,
+        "count": 6,
+        "locator": "prediction intervals"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 12,
+        "count": 15,
+        "locator": "to estimate"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 13,
+        "count": 14,
+        "locator": "recommend"
+      },
+      "figure": {
+        "page": 7,
+        "sentence": 2,
+        "count": 3,
+        "locator": "As shown in"
+      },
+      "baseline": {
+        "page": 12,
+        "sentence": 2,
+        "count": 4,
+        "locator": "naïve"
+      },
+      "validation": {
+        "page": 21,
+        "sentence": 10,
+        "count": 3,
+        "locator": "validating"
+      },
+      "limitation": {
+        "page": 24,
+        "sentence": 12,
+        "count": 3,
+        "locator": "limitations"
+      }
+    },
+    "sentences": 243,
+    "median_length": 24.0,
+    "sha256": "e52afbb26664f821a06e9884e929c4f21234d071050e974761a90fe481fb7138"
+  },
+  "2025-E-2508861": {
+    "title": "Symphony of Eco-Agriculture: A New Music of Harmonious Coexistence",
+    "pdf": "library/output/pdf/2025-E-2508861.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "assumption",
+      "baseline",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 3,
+        "count": 20,
+        "locator": "To address"
+      },
+      "assumption": {
+        "page": 1,
+        "sentence": 6,
+        "count": 13,
+        "locator": "Assumption 1"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 12,
+        "count": 16,
+        "locator": "achieving a system stability"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 12,
+        "count": 8,
+        "locator": "compared to"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 17,
+        "count": 14,
+        "locator": "sensitivity"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 18,
+        "count": 3,
+        "locator": "we propose"
+      },
+      "limitation": {
+        "page": 4,
+        "sentence": 9,
+        "count": 2,
+        "locator": "limitations"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 9,
+        "count": 10,
+        "locator": "in Figure 2"
+      },
+      "uncertainty": {
+        "page": 22,
+        "sentence": 14,
+        "count": 1,
+        "locator": "uncertainties"
+      }
+    },
+    "sentences": 279,
+    "median_length": 21,
+    "sha256": "999640c7df5481343cda254b3f62dff6e4fe76ca3aab9d1c4a37849094779019"
+  },
+  "2025-E-2515324": {
+    "title": "From Forest to Farm: Modeling Nitrogen Dynamics for Sustainable Agriculture",
+    "pdf": "library/output/pdf/2025-E-2515324.pdf",
+    "summary": [
+      "action",
+      "aim"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 5,
+        "count": 6,
+        "locator": "This study investigates"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 21,
+        "count": 2,
+        "locator": "recommendations"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 3,
+        "count": 10,
+        "locator": "Assumption 1"
+      },
+      "quantity": {
+        "page": 4,
+        "sentence": 7,
+        "count": 14,
+        "locator": "changes in population dynamics"
+      },
+      "sensitivity": {
+        "page": 8,
+        "sentence": 9,
+        "count": 6,
+        "locator": "varying"
+      },
+      "baseline": {
+        "page": 9,
+        "sentence": 6,
+        "count": 3,
+        "locator": "Compared to"
+      },
+      "figure": {
+        "page": 11,
+        "sentence": 9,
+        "count": 10,
+        "locator": "As shown in"
+      },
+      "limitation": {
+        "page": 23,
+        "sentence": 10,
+        "count": 1,
+        "locator": "may not"
+      }
+    },
+    "sentences": 274,
+    "median_length": 21.0,
+    "sha256": "2c566c95c1d4a1b4292176805253ad4f09ccfe9154e8809beb86f399347a8cdc"
+  },
+  "2024-B-2404311": {
+    "title": "Submersible Prediction and Search in the Ionian Sea",
+    "pdf": "library/output/pdf/2024-B-2404311.pdf",
+    "summary": [
+      "aim",
+      "assumption",
+      "quantity",
+      "sensitivity",
+      "uncertainty"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 6,
+        "count": 4,
+        "locator": "prediction model for the"
+      },
+      "uncertainty": {
+        "page": 1,
+        "sentence": 9,
+        "count": 2,
+        "locator": "uncertainties"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 12,
+        "count": 1,
+        "locator": "to solve"
+      },
+      "assumption": {
+        "page": 1,
+        "sentence": 14,
+        "count": 1,
+        "locator": "Assuming that"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 20,
+        "count": 1,
+        "locator": "sensitivity"
+      }
+    },
+    "sentences": 21,
+    "median_length": 20,
+    "sha256": "c8b9880a27e274d3a7dad7c2838adc03ed863d51d8d6afa9ec26a3580c02dfd5"
+  },
+  "2024-B-2420391": {
+    "title": "Lost Submersible: We Search in Uncertainty",
+    "pdf": "library/output/pdf/2024-B-2420391.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "quantity",
+      "sensitivity",
+      "uncertainty"
+    ],
+    "markers": {
+      "uncertainty": {
+        "page": 12,
+        "sentence": 8,
+        "count": 10,
+        "locator": "Uncertainties"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 9,
+        "count": 10,
+        "locator": "we predict"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 19,
+        "count": 11,
+        "locator": "recommended"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 16,
+        "count": 18,
+        "locator": "achieves an initial success"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 21,
+        "count": 12,
+        "locator": "robustness"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 4,
+        "count": 12,
+        "locator": "Assumption 1"
+      },
+      "baseline": {
+        "page": 19,
+        "sentence": 10,
+        "count": 2,
+        "locator": "versus"
+      },
+      "figure": {
+        "page": 8,
+        "sentence": 3,
+        "count": 12,
+        "locator": "As illustrated in"
+      },
+      "limitation": {
+        "page": 14,
+        "sentence": 13,
+        "count": 2,
+        "locator": "limitations"
+      }
+    },
+    "sentences": 229,
+    "median_length": 23,
+    "sha256": "7d5029076d0af13f316fa6c960ff27897af2d5473edbcc98d95b7863f4cb40ab"
+  },
+  "2024-C-2416613": {
+    "title": "MM-LSTM: A Momentum LSTM Model for Tennis Match Prediction and Analysis",
+    "pdf": "library/output/pdf/2024-C-2416613.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "quantity",
+      "validation"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 5,
+        "count": 12,
+        "locator": "we analyze"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 8,
+        "count": 40,
+        "locator": "achieving a loss value"
+      },
+      "validation": {
+        "page": 1,
+        "sentence": 8,
+        "count": 4,
+        "locator": "validated"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 18,
+        "count": 6,
+        "locator": "recommendations"
+      },
+      "baseline": {
+        "page": 5,
+        "sentence": 4,
+        "count": 6,
+        "locator": "in contrast to"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 12,
+        "count": 7,
+        "locator": "Assumption 1"
+      },
+      "sensitivity": {
+        "page": 5,
+        "sentence": 18,
+        "count": 4,
+        "locator": "varying"
+      },
+      "figure": {
+        "page": 8,
+        "sentence": 5,
+        "count": 8,
+        "locator": "in Figure 3"
+      },
+      "limitation": {
+        "page": 16,
+        "sentence": 1,
+        "count": 1,
+        "locator": "may not"
+      },
+      "uncertainty": {
+        "page": 18,
+        "sentence": 5,
+        "count": 1,
+        "locator": "uncertainty"
+      }
+    },
+    "sentences": 276,
+    "median_length": 22.5,
+    "sha256": "499bde326ecdbc7aa4538abd3c6910fce6d48ae0aa9121b89207d4e4676a6862"
+  },
+  "2024-E-2413552": {
+    "title": "Sustainability Study of the Property Insurance Industry Under Extreme Weather Conditions",
+    "pdf": "library/output/pdf/2024-E-2413552.pdf",
+    "summary": [
+      "aim",
+      "quantity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 10,
+        "count": 39,
+        "locator": "predicted insurance amounts for"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 15,
+        "count": 21,
+        "locator": "we assessed"
+      },
+      "action": {
+        "page": 4,
+        "sentence": 6,
+        "count": 10,
+        "locator": "recommended"
+      },
+      "figure": {
+        "page": 6,
+        "sentence": 1,
+        "count": 10,
+        "locator": "in Table 1"
+      },
+      "baseline": {
+        "page": 8,
+        "sentence": 5,
+        "count": 3,
+        "locator": "benchmarks"
+      },
+      "sensitivity": {
+        "page": 9,
+        "sentence": 5,
+        "count": 4,
+        "locator": "varying"
+      },
+      "validation": {
+        "page": 10,
+        "sentence": 8,
+        "count": 1,
+        "locator": "Validation"
+      },
+      "limitation": {
+        "page": 13,
+        "sentence": 14,
+        "count": 1,
+        "locator": "may not"
+      },
+      "uncertainty": {
+        "page": 23,
+        "sentence": 8,
+        "count": 1,
+        "locator": "uncertainties"
+      }
+    },
+    "sentences": 286,
+    "median_length": 23,
+    "sha256": "aab9a5ec617c971b4ea556c004dd3080fbcdabbd94b53ceedc856f9e793d1fd5"
+  },
+  "2024-F-2426291": {
+    "title": "",
+    "pdf": "library/output/pdf/2024-F-2426291.pdf",
+    "summary": [
+      "aim",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 6,
+        "count": 1,
+        "locator": "to quantify"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 18,
+        "count": 4,
+        "locator": "sensitivity"
+      },
+      "quantity": {
+        "page": 3,
+        "sentence": 2,
+        "count": 24,
+        "locator": "Estimation has it that"
+      },
+      "baseline": {
+        "page": 6,
+        "sentence": 3,
+        "count": 1,
+        "locator": "compared with"
+      },
+      "figure": {
+        "page": 7,
+        "sentence": 4,
+        "count": 10,
+        "locator": "see Figure 3"
+      },
+      "assumption": {
+        "page": 15,
+        "sentence": 2,
+        "count": 4,
+        "locator": "Assumption 1"
+      },
+      "limitation": {
+        "page": 10,
+        "sentence": 1,
+        "count": 2,
+        "locator": "may not"
+      },
+      "action": {
+        "page": 21,
+        "sentence": 8,
+        "count": 1,
+        "locator": "recommend"
+      }
+    },
+    "sentences": 178,
+    "median_length": 29.0,
+    "sha256": "919906c3fb0a744b2c0dcc3b828d1257aa3bb6b59f0d33f0f19860533e81f30e"
+  },
+  "2023-B-2307381": {
+    "title": "Brand New Maasai Mara“s”",
+    "pdf": "library/output/pdf/2023-B-2307381.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 4,
+        "sentence": 12,
+        "count": 10,
+        "locator": "we predict"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 14,
+        "count": 33,
+        "locator": "83.08%"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 8,
+        "count": 4,
+        "locator": "recommended"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 13,
+        "count": 1,
+        "locator": "varying"
+      },
+      "baseline": {
+        "page": 4,
+        "sentence": 10,
+        "count": 3,
+        "locator": "compared to"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 3,
+        "count": 7,
+        "locator": "Assumption 1"
+      }
+    },
+    "sentences": 196,
+    "median_length": 22.0,
+    "sha256": "d47cda21e6895d07044c49bde1b887841323cdfd31225efa018f14fbd216723e"
+  },
+  "2023-B-2316192": {
+    "title": "Reshape the Crowning Glory of Maasai Mara",
+    "pdf": "library/output/pdf/2023-B-2316192.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "figure",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 4,
+        "count": 14,
+        "locator": "This paper aims"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 9,
+        "count": 23,
+        "locator": "8.75km"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 11,
+        "count": 6,
+        "locator": "we suggest"
+      },
+      "figure": {
+        "page": 1,
+        "sentence": 13,
+        "count": 14,
+        "locator": "in Table 4"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 21,
+        "count": 10,
+        "locator": "sensitivity"
+      },
+      "assumption": {
+        "page": 6,
+        "sentence": 2,
+        "count": 2,
+        "locator": "Assumption 1"
+      },
+      "baseline": {
+        "page": 18,
+        "sentence": 7,
+        "count": 3,
+        "locator": "baseline"
+      }
+    },
+    "sentences": 306,
+    "median_length": 20,
+    "sha256": "a4e150c00d936cfe43834b17a8c27a200bfe179e440265512bb4056438caf4c7"
+  },
+  "2023-C-2308357": {
+    "title": "Busting the Myths: A Quest for Predicting Wordle Results",
+    "pdf": "library/output/pdf/2023-C-2308357.pdf",
+    "summary": [
+      "aim",
+      "quantity",
+      "uncertainty"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 4,
+        "count": 49,
+        "locator": "prediction, as the ARIMA"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 12,
+        "count": 10,
+        "locator": "we predict"
+      },
+      "uncertainty": {
+        "page": 1,
+        "sentence": 13,
+        "count": 8,
+        "locator": "confidence intervals"
+      },
+      "sensitivity": {
+        "page": 5,
+        "sentence": 6,
+        "count": 6,
+        "locator": "varying"
+      },
+      "figure": {
+        "page": 6,
+        "sentence": 7,
+        "count": 22,
+        "locator": "Figure 2 shows"
+      },
+      "assumption": {
+        "page": 13,
+        "sentence": 2,
+        "count": 3,
+        "locator": "assume that"
+      },
+      "validation": {
+        "page": 15,
+        "sentence": 7,
+        "count": 1,
+        "locator": "prediction error"
+      },
+      "baseline": {
+        "page": 19,
+        "sentence": 1,
+        "count": 1,
+        "locator": "versus"
+      },
+      "action": {
+        "page": 24,
+        "sentence": 1,
+        "count": 1,
+        "locator": "Recommendations"
+      }
+    },
+    "sentences": 205,
+    "median_length": 29.0,
+    "sha256": "dcea23a4c06109669d4662725f0431f11bc2a18931a11b3f9291bcfb7d6f67fa"
+  },
+  "2023-D-2315167": {
+    "title": "Prioritizing the UN Sustainability Goals",
+    "pdf": "library/output/pdf/2023-D-2315167.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "baseline",
+      "quantity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 4,
+        "count": 4,
+        "locator": "we analyze"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 14,
+        "count": 43,
+        "locator": "change in total resources,"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 15,
+        "count": 6,
+        "locator": "compared to"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 20,
+        "count": 2,
+        "locator": "we propose"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 3,
+        "count": 3,
+        "locator": "we assume"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 1,
+        "count": 3,
+        "locator": "in Table 1"
+      },
+      "validation": {
+        "page": 10,
+        "sentence": 1,
+        "count": 2,
+        "locator": "cross-validation"
+      },
+      "sensitivity": {
+        "page": 23,
+        "sentence": 14,
+        "count": 1,
+        "locator": "perturbations"
+      }
+    },
+    "sentences": 218,
+    "median_length": 21,
+    "sha256": "af0d1dc2709f020287ecff851d847c7c52fa444592ec6f44df9c33261e831452"
+  },
+  "2022-A-2209383": {
+    "title": "Strategy of Cycling Time Trial",
+    "pdf": "library/output/pdf/2022-A-2209383.pdf",
+    "summary": [
+      "aim"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 8,
+        "count": 8,
+        "locator": "We aim"
+      },
+      "sensitivity": {
+        "page": 3,
+        "sentence": 9,
+        "count": 1,
+        "locator": "sensitivity"
+      },
+      "quantity": {
+        "page": 6,
+        "sentence": 5,
+        "count": 26,
+        "locator": "1.2224kg"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 6,
+        "count": 3,
+        "locator": "in Table 1"
+      },
+      "baseline": {
+        "page": 7,
+        "sentence": 12,
+        "count": 6,
+        "locator": "compared to"
+      },
+      "limitation": {
+        "page": 9,
+        "sentence": 7,
+        "count": 1,
+        "locator": "does not include"
+      },
+      "action": {
+        "page": 16,
+        "sentence": 8,
+        "count": 8,
+        "locator": "recommend"
+      },
+      "assumption": {
+        "page": 15,
+        "sentence": 4,
+        "count": 2,
+        "locator": "Assuming that"
+      }
+    },
+    "sentences": 225,
+    "median_length": 21.0,
+    "sha256": "472ffd211751dd2591a9e9bd638c6de94de55a8db67a270159c7e779e228fbbf"
+  },
+  "2022-A-2211470": {
+    "title": "How to Win Before Start",
+    "pdf": "library/output/pdf/2022-A-2211470.pdf",
+    "summary": [
+      "aim",
+      "assumption",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 8,
+        "count": 39,
+        "locator": "different types but the"
+      },
+      "assumption": {
+        "page": 1,
+        "sentence": 8,
+        "count": 22,
+        "locator": "We assume"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 19,
+        "count": 18,
+        "locator": "we examine"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 19,
+        "count": 16,
+        "locator": "sensitivity"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 7,
+        "count": 12,
+        "locator": "in Fig.1"
+      },
+      "baseline": {
+        "page": 11,
+        "sentence": 3,
+        "count": 7,
+        "locator": "relative to"
+      },
+      "validation": {
+        "page": 13,
+        "sentence": 8,
+        "count": 1,
+        "locator": "validation"
+      },
+      "action": {
+        "page": 22,
+        "sentence": 9,
+        "count": 1,
+        "locator": "should choose"
+      }
+    },
+    "sentences": 274,
+    "median_length": 24.0,
+    "sha256": "66bdbcc6aa98c2eceabebcd9a2696e1e7b5d3f6c0d59b57b2e95a5fccfd7f044"
+  },
+  "2022-C-2205329": {
+    "title": "Quantitative Investment Strategy for Gold and Bitcoin",
+    "pdf": "library/output/pdf/2022-C-2205329.pdf",
+    "summary": [
+      "aim",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 9,
+        "count": 14,
+        "locator": "to determine"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 12,
+        "count": 24,
+        "locator": "perturbation"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 14,
+        "count": 38,
+        "locator": "Meantime, the most appropriate"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 2,
+        "count": 14,
+        "locator": "in Table 1"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 4,
+        "count": 1,
+        "locator": "assume that"
+      },
+      "limitation": {
+        "page": 19,
+        "sentence": 3,
+        "count": 1,
+        "locator": "limitation"
+      }
+    },
+    "sentences": 232,
+    "median_length": 22.0,
+    "sha256": "922f65e60b4df3cd66e29eb3fc6a348ec7d30795d13092c64853263428ac150d"
+  },
+  "2022-C-2214713": {
+    "title": "Certainty amidst Uncertainty: Educated Guesses of Asset Prices and Investment Decisions",
+    "pdf": "library/output/pdf/2022-C-2214713.pdf",
+    "summary": [
+      "aim",
+      "baseline",
+      "quantity",
+      "sensitivity",
+      "uncertainty"
+    ],
+    "markers": {
+      "uncertainty": {
+        "page": 1,
+        "sentence": 2,
+        "count": 3,
+        "locator": "Uncertainty"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 5,
+        "count": 9,
+        "locator": "sensitivity"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 7,
+        "count": 53,
+        "locator": "10%"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 19,
+        "count": 8,
+        "locator": "we compare"
+      },
+      "baseline": {
+        "page": 1,
+        "sentence": 19,
+        "count": 9,
+        "locator": "relative to"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 1,
+        "count": 2,
+        "locator": "Assumption 1"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 3,
+        "count": 2,
+        "locator": "in Figure 2"
+      },
+      "action": {
+        "page": 21,
+        "sentence": 8,
+        "count": 1,
+        "locator": "recommend"
+      }
+    },
+    "sentences": 231,
+    "median_length": 21,
+    "sha256": "6973c8ec4d1282dec8bf32a75195bc4b4ced01d67b0bee4247a49071b6946760"
+  },
+  "2022-C-2215557": {
+    "title": "",
+    "pdf": "library/output/pdf/2022-C-2215557.pdf",
+    "summary": [
+      "aim",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 3,
+        "count": 20,
+        "locator": "achieve with an initial"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 10,
+        "count": 9,
+        "locator": "we analyze"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 14,
+        "count": 9,
+        "locator": "sensitivity"
+      },
+      "baseline": {
+        "page": 3,
+        "sentence": 5,
+        "count": 2,
+        "locator": "Compared to"
+      },
+      "action": {
+        "page": 17,
+        "sentence": 8,
+        "count": 3,
+        "locator": "recommendation"
+      },
+      "figure": {
+        "page": 15,
+        "sentence": 5,
+        "count": 2,
+        "locator": "as shown in"
+      }
+    },
+    "sentences": 168,
+    "median_length": 28,
+    "sha256": "38ad9f7c1c814b0c61863a1e277df71189cf169ecacd4295df21ad12368d19cb"
+  },
+  "2022-D-2210771": {
+    "title": "Data Paralysis? Use Our Analysis!",
+    "pdf": "library/output/pdf/2022-D-2210771.pdf",
+    "summary": [
+      "quantity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 18,
+        "count": 11,
+        "locator": "reaches its peak at"
+      },
+      "aim": {
+        "page": 15,
+        "sentence": 1,
+        "count": 6,
+        "locator": "we assess"
+      },
+      "action": {
+        "page": 4,
+        "sentence": 9,
+        "count": 13,
+        "locator": "recommended"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 10,
+        "count": 9,
+        "locator": "in Table 1"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 1,
+        "count": 4,
+        "locator": "assume that"
+      },
+      "sensitivity": {
+        "page": 20,
+        "sentence": 2,
+        "count": 1,
+        "locator": "Sensitivity"
+      },
+      "validation": {
+        "page": 20,
+        "sentence": 3,
+        "count": 1,
+        "locator": "validate"
+      },
+      "baseline": {
+        "page": 20,
+        "sentence": 6,
+        "count": 1,
+        "locator": "compared to"
+      }
+    },
+    "sentences": 266,
+    "median_length": 20.0,
+    "sha256": "64b53505b81b56b282a1d9a88d3a714faa562fdaa4c1e7418b4f80207be66ce2"
+  },
+  "2022-D-2209617": {
+    "title": "The Evaluation Model of Data and Analysis System",
+    "pdf": "library/output/pdf/2022-D-2209617.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 7,
+        "count": 2,
+        "locator": "we study"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 17,
+        "count": 1,
+        "locator": "we propose"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 22,
+        "count": 1,
+        "locator": "sensitivity"
+      }
+    },
+    "sentences": 26,
+    "median_length": 19.0,
+    "sha256": "fa411d357980278f691b96924d1e44f005e820023dfb05257b06a5456916891a"
+  },
+  "2022-E-2209563": {
+    "title": "Trees Fade, Carbon Retains",
+    "pdf": "library/output/pdf/2022-E-2209563.pdf",
+    "summary": [
+      "quantity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 24,
+        "count": 38,
+        "locator": "predictions show that the"
+      },
+      "aim": {
+        "page": 3,
+        "sentence": 11,
+        "count": 4,
+        "locator": "we studied"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 7,
+        "count": 8,
+        "locator": "Assumption 1"
+      },
+      "baseline": {
+        "page": 4,
+        "sentence": 9,
+        "count": 2,
+        "locator": "compared to"
+      },
+      "limitation": {
+        "page": 6,
+        "sentence": 4,
+        "count": 1,
+        "locator": "limitation"
+      },
+      "figure": {
+        "page": 8,
+        "sentence": 6,
+        "count": 7,
+        "locator": "in Fig.4"
+      },
+      "action": {
+        "page": 21,
+        "sentence": 20,
+        "count": 1,
+        "locator": "recommends"
+      }
+    },
+    "sentences": 240,
+    "median_length": 22,
+    "sha256": "c859c83f214124b10f49727746defd74db4b17d4a768e0fa87f709929ea10fd4"
+  },
+  "2021-A-2122025": {
+    "title": "Fungal Decomposition Modeling via Stochastic Gradient Descent and Cellular Automata",
+    "pdf": "library/output/pdf/2021-A-2122025.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 10,
+        "count": 26,
+        "locator": "To estimate"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 15,
+        "count": 48,
+        "locator": "different species of fungi"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 19,
+        "count": 7,
+        "locator": "we propose"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 26,
+        "count": 18,
+        "locator": "sensitivity"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 7,
+        "count": 13,
+        "locator": "Assumption 1"
+      },
+      "limitation": {
+        "page": 5,
+        "sentence": 17,
+        "count": 2,
+        "locator": "limitation"
+      },
+      "figure": {
+        "page": 6,
+        "sentence": 1,
+        "count": 9,
+        "locator": "in Table 1"
+      },
+      "baseline": {
+        "page": 15,
+        "sentence": 15,
+        "count": 2,
+        "locator": "compared with"
+      }
+    },
+    "sentences": 479,
+    "median_length": 16.0,
+    "sha256": "2123a4ff3ad5110f7741447351a7a719949b834f72a93d63192883c5f2119185"
+  },
+  "2021-B-2104673": {
+    "title": "‘Rapid Bushfire Response’ UAV System",
+    "pdf": "library/output/pdf/2021-B-2104673.pdf",
+    "summary": [
+      "aim",
+      "quantity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 4,
+        "count": 7,
+        "locator": "to address"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 7,
+        "count": 10,
+        "locator": "obtained from model 2"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 1,
+        "count": 3,
+        "locator": "in figure 1"
+      },
+      "limitation": {
+        "page": 5,
+        "sentence": 11,
+        "count": 2,
+        "locator": "limitation"
+      },
+      "sensitivity": {
+        "page": 17,
+        "sentence": 4,
+        "count": 7,
+        "locator": "sensitivity"
+      }
+    },
+    "sentences": 220,
+    "median_length": 18,
+    "sha256": "265181358049618bf93d70a3159bbf8118dea0ee54f69e9dd6bfe57251c7d4fa"
+  },
+  "2021-B-2100059": {
+    "title": "Race Against Fire",
+    "pdf": "library/output/pdf/2021-B-2100059.pdf",
+    "summary": [
+      "aim",
+      "limitation",
+      "quantity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 18,
+        "count": 40,
+        "locator": "obtain the total number"
+      },
+      "limitation": {
+        "page": 1,
+        "sentence": 18,
+        "count": 3,
+        "locator": "limitation"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 31,
+        "count": 9,
+        "locator": "we analyze"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 7,
+        "count": 10,
+        "locator": "we assume"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 10,
+        "count": 27,
+        "locator": "in figure 5"
+      },
+      "baseline": {
+        "page": 7,
+        "sentence": 2,
+        "count": 1,
+        "locator": "baseline"
+      },
+      "action": {
+        "page": 17,
+        "sentence": 12,
+        "count": 1,
+        "locator": "should increase"
+      },
+      "sensitivity": {
+        "page": 22,
+        "sentence": 11,
+        "count": 4,
+        "locator": "Sensitivity"
+      }
+    },
+    "sentences": 339,
+    "median_length": 20.0,
+    "sha256": "f9996bcc9346dffe197858d9e1bfe6c154ef14353a5e04f0d32f62c182bb7f1d"
+  },
+  "2021-C-2108654": {
+    "title": "Prediction of Asian Giant Hornets spread and investigation strategies for public reports",
+    "pdf": "library/output/pdf/2021-C-2108654.pdf",
+    "summary": [
+      "aim",
+      "quantity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 10,
+        "count": 4,
+        "locator": "to solve"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 12,
+        "count": 33,
+        "locator": "98%"
+      },
+      "action": {
+        "page": 3,
+        "sentence": 10,
+        "count": 1,
+        "locator": "should prioritize"
+      },
+      "assumption": {
+        "page": 6,
+        "sentence": 1,
+        "count": 6,
+        "locator": "assumption 1"
+      },
+      "figure": {
+        "page": 6,
+        "sentence": 5,
+        "count": 17,
+        "locator": "in Figure 3"
+      },
+      "validation": {
+        "page": 11,
+        "sentence": 1,
+        "count": 4,
+        "locator": "Validation"
+      },
+      "sensitivity": {
+        "page": 17,
+        "sentence": 14,
+        "count": 5,
+        "locator": "robustness"
+      }
+    },
+    "sentences": 271,
+    "median_length": 19,
+    "sha256": "49278509d96ca211070f44e5873b4d419bd2cc5f3040cc7722ea73d332d791af"
+  },
+  "2021-D-2106028": {
+    "title": "Mining the Influence of Music Based on Social Network Analysis and Statistical Methods",
+    "pdf": "library/output/pdf/2021-D-2106028.pdf",
+    "summary": [
+      "aim",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 4,
+        "sentence": 4,
+        "count": 13,
+        "locator": "to quantify"
+      },
+      "quantity": {
+        "page": 5,
+        "sentence": 6,
+        "count": 15,
+        "locator": "reduce dimensions, we obtain"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 10,
+        "count": 3,
+        "locator": "sensitivity"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 16,
+        "count": 26,
+        "locator": "as shown in"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 18,
+        "count": 4,
+        "locator": "for simplicity"
+      },
+      "baseline": {
+        "page": 7,
+        "sentence": 6,
+        "count": 3,
+        "locator": "compared with"
+      },
+      "action": {
+        "page": 12,
+        "sentence": 7,
+        "count": 1,
+        "locator": "we propose"
+      },
+      "uncertainty": {
+        "page": 16,
+        "sentence": 6,
+        "count": 1,
+        "locator": "confidence interval"
+      },
+      "limitation": {
+        "page": 20,
+        "sentence": 13,
+        "count": 1,
+        "locator": "limitation"
+      }
+    },
+    "sentences": 327,
+    "median_length": 20,
+    "sha256": "6c0bcdc657ca27b8eb477a40a455c139cba18cb672562b9ade925ee81ee34215"
+  },
+  "2021-D-2107091": {
+    "title": "How Does Musical Influence Lead to Musical Revolution?",
+    "pdf": "library/output/pdf/2021-D-2107091.pdf",
+    "summary": [
+      "aim",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 20,
+        "count": 16,
+        "locator": "we analyze"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 21,
+        "count": 4,
+        "locator": "sensitivity"
+      },
+      "assumption": {
+        "page": 13,
+        "sentence": 4,
+        "count": 5,
+        "locator": "assume that"
+      },
+      "quantity": {
+        "page": 4,
+        "sentence": 4,
+        "count": 27,
+        "locator": "4.4%"
+      },
+      "limitation": {
+        "page": 24,
+        "sentence": 4,
+        "count": 2,
+        "locator": "limitations"
+      },
+      "figure": {
+        "page": 4,
+        "sentence": 2,
+        "count": 12,
+        "locator": "in Table 1"
+      },
+      "baseline": {
+        "page": 5,
+        "sentence": 14,
+        "count": 2,
+        "locator": "Compared to"
+      },
+      "validation": {
+        "page": 8,
+        "sentence": 3,
+        "count": 1,
+        "locator": "goodness of fit"
+      },
+      "uncertainty": {
+        "page": 8,
+        "sentence": 3,
+        "count": 1,
+        "locator": "Confidence interval"
+      }
+    },
+    "sentences": 285,
+    "median_length": 25,
+    "sha256": "61fcd22c4a8a61468db4a733ac5581dd919606aceb99d4ab801afe6feab55e30"
+  },
+  "2021-D-2100888": {
+    "title": "Clarify music’s magic: Analysis on Network",
+    "pdf": "library/output/pdf/2021-D-2100888.pdf",
+    "summary": [
+      "aim",
+      "quantity"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 9,
+        "count": 8,
+        "locator": "obtained 5"
+      },
+      "aim": {
+        "page": 3,
+        "sentence": 12,
+        "count": 12,
+        "locator": "to explore"
+      },
+      "baseline": {
+        "page": 3,
+        "sentence": 6,
+        "count": 2,
+        "locator": "Compared with"
+      },
+      "assumption": {
+        "page": 3,
+        "sentence": 18,
+        "count": 5,
+        "locator": "Assumption 1"
+      },
+      "figure": {
+        "page": 3,
+        "sentence": 22,
+        "count": 7,
+        "locator": "in Table 1"
+      },
+      "sensitivity": {
+        "page": 21,
+        "sentence": 23,
+        "count": 5,
+        "locator": "sensitive to"
+      }
+    },
+    "sentences": 259,
+    "median_length": 21.0,
+    "sha256": "ed92076525c2506941841b06ab8cef671df4a888af90efcc0ac467a732bb2844"
+  },
+  "2021-D-2105298": {
+    "title": "Overall analysis on music classification, influences and prediction",
+    "pdf": "library/output/pdf/2021-D-2105298.pdf",
+    "summary": [
+      "aim",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 5,
+        "count": 16,
+        "locator": "to quantify"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 13,
+        "count": 35,
+        "locator": "80%"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 20,
+        "count": 1,
+        "locator": "robustness"
+      },
+      "action": {
+        "page": 3,
+        "sentence": 6,
+        "count": 2,
+        "locator": "recommendations"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 1,
+        "count": 8,
+        "locator": "assumed that"
+      },
+      "figure": {
+        "page": 8,
+        "sentence": 11,
+        "count": 29,
+        "locator": "Figure 6 shows"
+      },
+      "baseline": {
+        "page": 9,
+        "sentence": 4,
+        "count": 4,
+        "locator": "Compared with"
+      },
+      "limitation": {
+        "page": 16,
+        "sentence": 7,
+        "count": 2,
+        "locator": "may not"
+      }
+    },
+    "sentences": 354,
+    "median_length": 19.0,
+    "sha256": "9d43fc1ecbbc5dffa55a8cb3ae3a436efc1da5624a2a1036b8376d3294d9f76b"
+  },
+  "2021-E-2102362": {
+    "title": "Prior Factors of a Food System: Money or Balance? Case Studies on China, USA, and Ethiopia",
+    "pdf": "library/output/pdf/2021-E-2102362.pdf",
+    "summary": [
+      "aim"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 19,
+        "count": 11,
+        "locator": "We assess"
+      },
+      "quantity": {
+        "page": 3,
+        "sentence": 8,
+        "count": 41,
+        "locator": "10.7%"
+      },
+      "baseline": {
+        "page": 6,
+        "sentence": 3,
+        "count": 2,
+        "locator": "compared with"
+      },
+      "assumption": {
+        "page": 5,
+        "sentence": 5,
+        "count": 8,
+        "locator": "We assume"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 15,
+        "count": 13,
+        "locator": "in Table 1"
+      },
+      "action": {
+        "page": 6,
+        "sentence": 3,
+        "count": 2,
+        "locator": "should consider"
+      },
+      "sensitivity": {
+        "page": 7,
+        "sentence": 2,
+        "count": 8,
+        "locator": "varying"
+      }
+    },
+    "sentences": 329,
+    "median_length": 18.0,
+    "sha256": "61660404bdf20655351b4df228b627e21a9aa90de090e7cc02df69e89b0ce04e"
+  },
+  "2020-A-2008996": {
+    "title": "Migration of herring and mackerel and Countermeasures for fishery",
+    "pdf": "library/output/pdf/2020-A-2008996.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "assumption",
+      "quantity",
+      "sensitivity"
+    ],
+    "markers": {
+      "sensitivity": {
+        "page": 1,
+        "sentence": 4,
+        "count": 2,
+        "locator": "varying"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 7,
+        "count": 30,
+        "locator": "difference model) to predict"
+      },
+      "assumption": {
+        "page": 1,
+        "sentence": 8,
+        "count": 7,
+        "locator": "For simplicity"
+      },
+      "aim": {
+        "page": 1,
+        "sentence": 15,
+        "count": 5,
+        "locator": "we analysed"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 20,
+        "count": 2,
+        "locator": "recommendations"
+      },
+      "uncertainty": {
+        "page": 3,
+        "sentence": 9,
+        "count": 1,
+        "locator": "uncertainty"
+      },
+      "figure": {
+        "page": 6,
+        "sentence": 5,
+        "count": 1,
+        "locator": "see Figure 1"
+      },
+      "baseline": {
+        "page": 16,
+        "sentence": 4,
+        "count": 2,
+        "locator": "compared with"
+      }
+    },
+    "sentences": 158,
+    "median_length": 20.0,
+    "sha256": "df651e8ec015b3907818e6977f83a1ab19b0687afc2a31bd1b53d408897c1c9a"
+  },
+  "2020-D-2008495": {
+    "title": "Soccer Teamwork Evaluation Models",
+    "pdf": "library/output/pdf/2020-D-2008495.pdf",
+    "summary": [
+      "quantity",
+      "validation"
+    ],
+    "markers": {
+      "quantity": {
+        "page": 1,
+        "sentence": 11,
+        "count": 8,
+        "locator": "accuracy of the model"
+      },
+      "validation": {
+        "page": 1,
+        "sentence": 11,
+        "count": 2,
+        "locator": "cross-validation"
+      },
+      "aim": {
+        "page": 3,
+        "sentence": 10,
+        "count": 4,
+        "locator": "to solve"
+      },
+      "uncertainty": {
+        "page": 13,
+        "sentence": 2,
+        "count": 1,
+        "locator": "Bootstrap"
+      },
+      "action": {
+        "page": 16,
+        "sentence": 7,
+        "count": 1,
+        "locator": "our advice"
+      },
+      "sensitivity": {
+        "page": 17,
+        "sentence": 9,
+        "count": 1,
+        "locator": "varying"
+      }
+    },
+    "sentences": 212,
+    "median_length": 21.0,
+    "sha256": "2756d61b80a7326a9c75856a02c29bebcd5b7d3c1d1788e4f39797e915090d09"
+  },
+  "2020-F-2000376": {
+    "title": "EDP prediction based on GA-BP and cultural preservation model based on SEIR",
+    "pdf": "library/output/pdf/2020-F-2000376.pdf",
+    "summary": [
+      "aim",
+      "quantity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 3,
+        "sentence": 11,
+        "count": 10,
+        "locator": "we investigated"
+      },
+      "quantity": {
+        "page": 5,
+        "sentence": 2,
+        "count": 18,
+        "locator": "rise of 1.4 °Cto5.8"
+      },
+      "action": {
+        "page": 4,
+        "sentence": 1,
+        "count": 6,
+        "locator": "recommendations"
+      },
+      "sensitivity": {
+        "page": 20,
+        "sentence": 3,
+        "count": 3,
+        "locator": "sensitivity"
+      },
+      "uncertainty": {
+        "page": 5,
+        "sentence": 2,
+        "count": 1,
+        "locator": "uncertainty"
+      },
+      "baseline": {
+        "page": 5,
+        "sentence": 5,
+        "count": 2,
+        "locator": "benchmark"
+      },
+      "figure": {
+        "page": 8,
+        "sentence": 4,
+        "count": 8,
+        "locator": "as shown in"
+      },
+      "assumption": {
+        "page": 14,
+        "sentence": 3,
+        "count": 3,
+        "locator": "We assume"
+      }
+    },
+    "sentences": 187,
+    "median_length": 27.0,
+    "sha256": "7aa5a86b81f36f1f685304b683b5b1f77a18e3fbd1f2a67a2f5b702abe9267b6"
+  },
+  "2019-F-1901692": {
+    "title": "Study on the Viability and Effects of Digital Currency",
+    "pdf": "library/output/pdf/2019-F-1901692.pdf",
+    "summary": [
+      "action",
+      "aim"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 5,
+        "count": 7,
+        "locator": "to quantify"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 16,
+        "count": 8,
+        "locator": "we propose"
+      },
+      "uncertainty": {
+        "page": 3,
+        "sentence": 23,
+        "count": 1,
+        "locator": "uncertainty"
+      },
+      "assumption": {
+        "page": 4,
+        "sentence": 17,
+        "count": 6,
+        "locator": "We assume"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 7,
+        "count": 20,
+        "locator": "in Table 4"
+      },
+      "quantity": {
+        "page": 7,
+        "sentence": 5,
+        "count": 17,
+        "locator": "obtained, as shown in"
+      },
+      "baseline": {
+        "page": 13,
+        "sentence": 4,
+        "count": 3,
+        "locator": "benchmark"
+      },
+      "validation": {
+        "page": 18,
+        "sentence": 6,
+        "count": 2,
+        "locator": "validation"
+      }
+    },
+    "sentences": 375,
+    "median_length": 19.0,
+    "sha256": "8ed4f60e8a828e2800fe67198ef668a723b6d87da4c197c0befc9cda5866d9c5"
+  },
+  "2018-F-93036": {
+    "title": "PIPE: Estimate the Value of Private Information",
+    "pdf": "library/output/pdf/2018-F-93036.pdf",
+    "summary": [
+      "action",
+      "aim",
+      "sensitivity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 6,
+        "count": 19,
+        "locator": "To address"
+      },
+      "action": {
+        "page": 1,
+        "sentence": 21,
+        "count": 5,
+        "locator": "recommendations"
+      },
+      "sensitivity": {
+        "page": 1,
+        "sentence": 20,
+        "count": 7,
+        "locator": "sensitivity"
+      },
+      "quantity": {
+        "page": 2,
+        "sentence": 4,
+        "count": 13,
+        "locator": "estimates that the global"
+      },
+      "assumption": {
+        "page": 7,
+        "sentence": 10,
+        "count": 5,
+        "locator": "Assumption 1"
+      },
+      "figure": {
+        "page": 7,
+        "sentence": 13,
+        "count": 6,
+        "locator": "in Table 1"
+      },
+      "uncertainty": {
+        "page": 14,
+        "sentence": 1,
+        "count": 1,
+        "locator": "uncertainty"
+      },
+      "baseline": {
+        "page": 20,
+        "sentence": 6,
+        "count": 2,
+        "locator": "compared with"
+      },
+      "limitation": {
+        "page": 23,
+        "sentence": 9,
+        "count": 2,
+        "locator": "does not include"
+      }
+    },
+    "sentences": 356,
+    "median_length": 19.0,
+    "sha256": "a5437518c5f4ec36451bf2d39c3e738bf4bbbafdba77356eaa78dea358817f1b"
+  },
+  "2017-B-70545": {
+    "title": "Control Time Model: Wait One Second and Start Your Journey",
+    "pdf": "library/output/pdf/2017-B-70545.pdf",
+    "summary": [],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 9,
+        "count": 6,
+        "locator": "to solve"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 14,
+        "count": 30,
+        "locator": "risk of car crashes"
+      },
+      "baseline": {
+        "page": 19,
+        "sentence": 4,
+        "count": 3,
+        "locator": "compared with"
+      },
+      "assumption": {
+        "page": 3,
+        "sentence": 19,
+        "count": 6,
+        "locator": "this assumption"
+      },
+      "action": {
+        "page": 5,
+        "sentence": 16,
+        "count": 1,
+        "locator": "we propose"
+      },
+      "figure": {
+        "page": 5,
+        "sentence": 20,
+        "count": 12,
+        "locator": "as shown in"
+      },
+      "uncertainty": {
+        "page": 12,
+        "sentence": 4,
+        "count": 1,
+        "locator": "standard error"
+      },
+      "limitation": {
+        "page": 18,
+        "sentence": 10,
+        "count": 3,
+        "locator": "does not include"
+      },
+      "sensitivity": {
+        "page": 16,
+        "sentence": 7,
+        "count": 11,
+        "locator": "sensitivity"
+      }
+    },
+    "sentences": 219,
+    "median_length": 22.0,
+    "sha256": "b9f13b00e1e09c3edcbec66385198d2ffbb61e5d51793b465e1286a79c54eb4d"
+  },
+  "2014-C-28228": {
+    "title": "Centrality, Rational Erdös Number, PageRank: Assessment in Research Network",
+    "pdf": "library/output/pdf/2014-C-28228.pdf",
+    "summary": [
+      "aim",
+      "quantity"
+    ],
+    "markers": {
+      "aim": {
+        "page": 1,
+        "sentence": 3,
+        "count": 14,
+        "locator": "Our goal"
+      },
+      "quantity": {
+        "page": 1,
+        "sentence": 7,
+        "count": 2,
+        "locator": "estimate influence of authors"
+      },
+      "action": {
+        "page": 4,
+        "sentence": 14,
+        "count": 6,
+        "locator": "we propose"
+      },
+      "assumption": {
+        "page": 7,
+        "sentence": 23,
+        "count": 7,
+        "locator": "assume that"
+      },
+      "baseline": {
+        "page": 7,
+        "sentence": 26,
+        "count": 1,
+        "locator": "Compared to"
+      },
+      "sensitivity": {
+        "page": 10,
+        "sentence": 3,
+        "count": 3,
+        "locator": "robustness"
+      },
+      "limitation": {
+        "page": 12,
+        "sentence": 7,
+        "count": 2,
+        "locator": "may not"
+      },
+      "figure": {
+        "page": 14,
+        "sentence": 22,
+        "count": 2,
+        "locator": "In table 6"
+      }
+    },
+    "sentences": 335,
+    "median_length": 17,
+    "sha256": "9925535914b140df2189d2aff6892a7a108ec726dd0dc04b4130c705ebd48b48"
+  }
+}

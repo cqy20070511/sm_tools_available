@@ -1,0 +1,52 @@
+{
+  "file": "heatmap.csv",
+  "sha256": "6152ab4589135bee490878d47c6d3693bf5b50453245a07991ad6b8505600e3a",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 35,
+  "mapping": {
+    "x": "year",
+    "y": "continent",
+    "z": "median"
+  },
+  "columns": [
+    "continent",
+    "year",
+    "median"
+  ],
+  "ranges": {
+    "z": [
+      38.833,
+      80.7195
+    ]
+  },
+  "chart": "heatmap",
+  "style": "engineering",
+  "title": "Median life expectancy by year and continent",
+  "xlabel": "Year",
+  "ylabel": "",
+  "note": "Unweighted country medians in years • Selected dates • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据统计",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 154.8 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "scale": "sequential",
+  "missing_cells": 0,
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.159099,
+    "min_width_mm_for_12pt": 154.82
+  },
+  "artifacts": {
+    "png": "174d859de356a5d6b316d4086c132cdc716ee3d4c9de88a5243f01c673cec312",
+    "svg": "75b1f7b99d5e151b592a979fc50c3833770bf619e87e3877a6796a2e0d827448",
+    "pdf": "f6e399139273e2d51148ac921a10ffde3342225f76040108b1e691e4ae783c95"
+  }
+}

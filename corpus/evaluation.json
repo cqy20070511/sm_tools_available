@@ -1,0 +1,1157 @@
+{
+  "train_size": 110,
+  "dev_size": 20,
+  "test_size": 18,
+  "final_size": 148,
+  "labels": {
+    "tasks": [
+      "optimize",
+      "simulate",
+      "estimate",
+      "predict",
+      "compare",
+      "network",
+      "policy",
+      "classify",
+      "spatial"
+    ],
+    "methods": [
+      "ode",
+      "pde",
+      "monte_carlo",
+      "markov",
+      "agent_based",
+      "system_dynamics",
+      "queue",
+      "lp",
+      "milp",
+      "nonlinear",
+      "multiobjective",
+      "heuristic",
+      "dynamic_programming",
+      "shortest_path",
+      "flow",
+      "facility",
+      "network",
+      "regression",
+      "glm",
+      "mixed_effects",
+      "tree",
+      "clustering",
+      "pca",
+      "time_series",
+      "state_space",
+      "survival",
+      "bayesian",
+      "bootstrap",
+      "causal",
+      "ahp",
+      "entropy",
+      "topsis",
+      "fuzzy",
+      "game_theory",
+      "robust",
+      "sensitivity",
+      "spatial",
+      "simulation_optimization",
+      "inverse",
+      "interpolation",
+      "hypothesis",
+      "ranking",
+      "route",
+      "grey",
+      "logistic"
+    ]
+  },
+  "hyperparams": {
+    "lam": 0.65,
+    "mix": 0.35,
+    "weight": 0.24
+  },
+  "dev": {
+    "task_top3": {
+      "hit_rate": 1.0,
+      "recall": 0.75,
+      "precision": 0.5,
+      "all_covered": 0.5
+    },
+    "method_top5": {
+      "hit_rate": 0.9,
+      "recall": 0.5333,
+      "precision": 0.32,
+      "all_covered": 0.1
+    }
+  },
+  "holdout": {
+    "task_top3": {
+      "hit_rate": 0.9444,
+      "recall": 0.7222,
+      "precision": 0.463,
+      "all_covered": 0.5
+    },
+    "method_top5": {
+      "hit_rate": 0.8889,
+      "recall": 0.5556,
+      "precision": 0.3667,
+      "all_covered": 0.1111
+    }
+  },
+  "frequency_baseline": {
+    "task_top3": {
+      "hit_rate": 0.7778,
+      "recall": 0.5278,
+      "precision": 0.3519,
+      "all_covered": 0.2778
+    },
+    "method_top5": {
+      "hit_rate": 0.7778,
+      "recall": 0.2917,
+      "precision": 0.1889,
+      "all_covered": 0.0
+    }
+  },
+  "per_problem": [
+    {
+      "id": "2024A",
+      "label_tasks": [
+        "simulate",
+        "estimate"
+      ],
+      "tasks": [
+        "simulate",
+        "predict",
+        "policy"
+      ],
+      "label_methods": [
+        "ode",
+        "system_dynamics",
+        "sensitivity"
+      ],
+      "methods": [
+        "sensitivity",
+        "spatial",
+        "multiobjective",
+        "system_dynamics",
+        "ode"
+      ],
+      "missed": []
+    },
+    {
+      "id": "2024B",
+      "label_tasks": [
+        "predict",
+        "optimize"
+      ],
+      "tasks": [
+        "optimize",
+        "predict",
+        "simulate"
+      ],
+      "label_methods": [
+        "state_space",
+        "monte_carlo",
+        "bayesian",
+        "route"
+      ],
+      "methods": [
+        "time_series",
+        "regression",
+        "monte_carlo",
+        "spatial",
+        "multiobjective"
+      ],
+      "missed": [
+        "state_space",
+        "bayesian",
+        "route"
+      ]
+    },
+    {
+      "id": "2024C",
+      "label_tasks": [
+        "estimate",
+        "predict"
+      ],
+      "tasks": [
+        "compare",
+        "estimate",
+        "simulate"
+      ],
+      "label_methods": [
+        "state_space",
+        "hypothesis",
+        "logistic"
+      ],
+      "methods": [
+        "logistic",
+        "state_space",
+        "regression",
+        "sensitivity",
+        "ode"
+      ],
+      "missed": [
+        "hypothesis"
+      ]
+    },
+    {
+      "id": "2024D",
+      "label_tasks": [
+        "network",
+        "optimize"
+      ],
+      "tasks": [
+        "simulate",
+        "policy",
+        "network"
+      ],
+      "label_methods": [
+        "flow",
+        "state_space",
+        "robust"
+      ],
+      "methods": [
+        "system_dynamics",
+        "flow",
+        "robust",
+        "sensitivity",
+        "time_series"
+      ],
+      "missed": [
+        "state_space"
+      ]
+    },
+    {
+      "id": "2024E",
+      "label_tasks": [
+        "estimate",
+        "policy"
+      ],
+      "tasks": [
+        "policy",
+        "compare",
+        "predict"
+      ],
+      "label_methods": [
+        "glm",
+        "monte_carlo",
+        "robust"
+      ],
+      "methods": [
+        "robust",
+        "multiobjective",
+        "sensitivity",
+        "spatial",
+        "network"
+      ],
+      "missed": [
+        "glm",
+        "monte_carlo"
+      ]
+    },
+    {
+      "id": "2024F",
+      "label_tasks": [
+        "policy",
+        "estimate"
+      ],
+      "tasks": [
+        "simulate",
+        "policy",
+        "network"
+      ],
+      "label_methods": [
+        "causal",
+        "network",
+        "sensitivity"
+      ],
+      "methods": [
+        "sensitivity",
+        "multiobjective",
+        "robust",
+        "system_dynamics",
+        "network"
+      ],
+      "missed": [
+        "causal"
+      ]
+    },
+    {
+      "id": "2025A",
+      "label_tasks": [
+        "estimate"
+      ],
+      "tasks": [
+        "simulate",
+        "estimate",
+        "network"
+      ],
+      "label_methods": [
+        "inverse",
+        "spatial",
+        "bayesian"
+      ],
+      "methods": [
+        "time_series",
+        "regression",
+        "sensitivity",
+        "network",
+        "ode"
+      ],
+      "missed": [
+        "inverse",
+        "spatial",
+        "bayesian"
+      ]
+    },
+    {
+      "id": "2025B",
+      "label_tasks": [
+        "optimize",
+        "policy"
+      ],
+      "tasks": [
+        "optimize",
+        "simulate",
+        "policy"
+      ],
+      "label_methods": [
+        "multiobjective",
+        "nonlinear",
+        "system_dynamics"
+      ],
+      "methods": [
+        "robust",
+        "time_series",
+        "sensitivity",
+        "system_dynamics",
+        "multiobjective"
+      ],
+      "missed": [
+        "nonlinear"
+      ]
+    },
+    {
+      "id": "2025C",
+      "label_tasks": [
+        "predict",
+        "estimate"
+      ],
+      "tasks": [
+        "estimate",
+        "predict",
+        "optimize"
+      ],
+      "label_methods": [
+        "glm",
+        "mixed_effects",
+        "bootstrap",
+        "causal"
+      ],
+      "methods": [
+        "regression",
+        "glm",
+        "monte_carlo",
+        "logistic",
+        "robust"
+      ],
+      "missed": [
+        "mixed_effects",
+        "bootstrap",
+        "causal"
+      ]
+    },
+    {
+      "id": "2025D",
+      "label_tasks": [
+        "network",
+        "policy"
+      ],
+      "tasks": [
+        "network",
+        "simulate",
+        "policy"
+      ],
+      "label_methods": [
+        "network",
+        "shortest_path",
+        "flow",
+        "spatial"
+      ],
+      "methods": [
+        "flow",
+        "milp",
+        "spatial",
+        "network",
+        "clustering"
+      ],
+      "missed": [
+        "shortest_path"
+      ]
+    },
+    {
+      "id": "2025E",
+      "label_tasks": [
+        "simulate",
+        "policy"
+      ],
+      "tasks": [
+        "policy",
+        "simulate",
+        "optimize"
+      ],
+      "label_methods": [
+        "ode",
+        "system_dynamics",
+        "sensitivity"
+      ],
+      "methods": [
+        "multiobjective",
+        "system_dynamics",
+        "ode",
+        "sensitivity",
+        "time_series"
+      ],
+      "missed": []
+    },
+    {
+      "id": "2025F",
+      "label_tasks": [
+        "policy",
+        "estimate"
+      ],
+      "tasks": [
+        "policy",
+        "compare",
+        "optimize"
+      ],
+      "label_methods": [
+        "causal",
+        "regression",
+        "mixed_effects"
+      ],
+      "methods": [
+        "robust",
+        "multiobjective",
+        "monte_carlo",
+        "network",
+        "spatial"
+      ],
+      "missed": [
+        "causal",
+        "regression",
+        "mixed_effects"
+      ]
+    },
+    {
+      "id": "2026A",
+      "label_tasks": [
+        "simulate",
+        "predict"
+      ],
+      "tasks": [
+        "compare",
+        "estimate",
+        "policy"
+      ],
+      "label_methods": [
+        "ode",
+        "inverse",
+        "sensitivity",
+        "monte_carlo"
+      ],
+      "methods": [
+        "ode",
+        "sensitivity",
+        "monte_carlo",
+        "survival",
+        "system_dynamics"
+      ],
+      "missed": [
+        "inverse"
+      ]
+    },
+    {
+      "id": "2026B",
+      "label_tasks": [
+        "optimize",
+        "simulate"
+      ],
+      "tasks": [
+        "optimize",
+        "simulate",
+        "predict"
+      ],
+      "label_methods": [
+        "milp",
+        "flow",
+        "monte_carlo",
+        "multiobjective"
+      ],
+      "methods": [
+        "milp",
+        "monte_carlo",
+        "time_series",
+        "multiobjective",
+        "robust"
+      ],
+      "missed": [
+        "flow"
+      ]
+    },
+    {
+      "id": "2026C",
+      "label_tasks": [
+        "estimate",
+        "compare"
+      ],
+      "tasks": [
+        "compare",
+        "estimate",
+        "simulate"
+      ],
+      "label_methods": [
+        "inverse",
+        "ranking",
+        "milp",
+        "bootstrap"
+      ],
+      "methods": [
+        "ranking",
+        "spatial",
+        "monte_carlo",
+        "clustering",
+        "pca"
+      ],
+      "missed": [
+        "inverse",
+        "milp",
+        "bootstrap"
+      ]
+    },
+    {
+      "id": "2026D",
+      "label_tasks": [
+        "optimize",
+        "policy"
+      ],
+      "tasks": [
+        "optimize",
+        "simulate",
+        "predict"
+      ],
+      "label_methods": [
+        "dynamic_programming",
+        "milp",
+        "robust"
+      ],
+      "methods": [
+        "multiobjective",
+        "milp",
+        "time_series",
+        "ode",
+        "robust"
+      ],
+      "missed": [
+        "dynamic_programming"
+      ]
+    },
+    {
+      "id": "2026E",
+      "label_tasks": [
+        "simulate",
+        "optimize"
+      ],
+      "tasks": [
+        "optimize",
+        "compare",
+        "simulate"
+      ],
+      "label_methods": [
+        "nonlinear",
+        "multiobjective",
+        "sensitivity"
+      ],
+      "methods": [
+        "multiobjective",
+        "milp",
+        "time_series",
+        "nonlinear",
+        "pde"
+      ],
+      "missed": [
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "2026F",
+      "label_tasks": [
+        "predict",
+        "policy"
+      ],
+      "tasks": [
+        "policy",
+        "optimize",
+        "compare"
+      ],
+      "label_methods": [
+        "time_series",
+        "regression",
+        "multiobjective"
+      ],
+      "methods": [
+        "time_series",
+        "multiobjective",
+        "robust",
+        "milp",
+        "sensitivity"
+      ],
+      "missed": [
+        "regression"
+      ]
+    }
+  ],
+  "grid": [
+    [
+      0.6,
+      0.18,
+      0.35,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.7,
+          "precision": 0.4667,
+          "all_covered": 0.4
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5,
+          "precision": 0.3,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.60835,
+      0.18,
+      0.35,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.7,
+          "precision": 0.4667,
+          "all_covered": 0.4
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.60835,
+      0.18,
+      0.35,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.7,
+          "precision": 0.4667,
+          "all_covered": 0.4
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.55835,
+      0.18,
+      0.75,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.4667,
+          "precision": 0.28,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.56665,
+      0.18,
+      0.75,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.4833,
+          "precision": 0.29,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.56665,
+      0.18,
+      0.75,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.4833,
+          "precision": 0.29,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.52915,
+      0.18,
+      1.0,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.625,
+          "precision": 0.4167,
+          "all_covered": 0.25
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.4333,
+          "precision": 0.26,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.52085,
+      0.18,
+      1.0,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.625,
+          "precision": 0.4167,
+          "all_covered": 0.25
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.4167,
+          "precision": 0.25,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.52085,
+      0.18,
+      1.0,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.625,
+          "precision": 0.4167,
+          "all_covered": 0.25
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.4167,
+          "precision": 0.25,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.6333500000000001,
+      0.65,
+      0.35,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.75,
+          "precision": 0.5,
+          "all_covered": 0.5
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.05
+        }
+      }
+    ],
+    [
+      0.64165,
+      0.65,
+      0.35,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.75,
+          "precision": 0.5,
+          "all_covered": 0.5
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5333,
+          "precision": 0.32,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.64165,
+      0.65,
+      0.35,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.75,
+          "precision": 0.5,
+          "all_covered": 0.5
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5333,
+          "precision": 0.32,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.58335,
+      0.65,
+      0.75,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.9,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.58335,
+      0.65,
+      0.75,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.2
+        }
+      }
+    ],
+    [
+      0.58335,
+      0.65,
+      0.75,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.2
+        }
+      }
+    ],
+    [
+      0.56665,
+      0.65,
+      1.0,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.4833,
+          "precision": 0.29,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.575,
+      0.65,
+      1.0,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5,
+          "precision": 0.3,
+          "all_covered": 0.2
+        }
+      }
+    ],
+    [
+      0.56665,
+      0.65,
+      1.0,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 1.0,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.3
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.4833,
+          "precision": 0.29,
+          "all_covered": 0.2
+        }
+      }
+    ],
+    [
+      0.6,
+      1.8,
+      0.35,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.7,
+          "precision": 0.4667,
+          "all_covered": 0.45
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5,
+          "precision": 0.3,
+          "all_covered": 0.05
+        }
+      }
+    ],
+    [
+      0.60835,
+      1.8,
+      0.35,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.7,
+          "precision": 0.4667,
+          "all_covered": 0.45
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.6,
+      1.8,
+      0.35,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.7,
+          "precision": 0.4667,
+          "all_covered": 0.45
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5,
+          "precision": 0.3,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.58335,
+      1.8,
+      0.75,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.35
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.1
+        }
+      }
+    ],
+    [
+      0.59165,
+      1.8,
+      0.75,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.35
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5333,
+          "precision": 0.32,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.59165,
+      1.8,
+      0.75,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.35
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5333,
+          "precision": 0.32,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.58335,
+      1.8,
+      1.0,
+      0.13,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.35
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5167,
+          "precision": 0.31,
+          "all_covered": 0.15
+        }
+      }
+    ],
+    [
+      0.59165,
+      1.8,
+      1.0,
+      0.24,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.35
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5333,
+          "precision": 0.32,
+          "all_covered": 0.2
+        }
+      }
+    ],
+    [
+      0.59165,
+      1.8,
+      1.0,
+      0.4,
+      {
+        "task_top3": {
+          "hit_rate": 0.95,
+          "recall": 0.65,
+          "precision": 0.4333,
+          "all_covered": 0.35
+        },
+        "method_top5": {
+          "hit_rate": 0.85,
+          "recall": 0.5333,
+          "precision": 0.32,
+          "all_covered": 0.2
+        }
+      }
+    ]
+  ],
+  "lesson_hash": "d39cfa628fb843816c3805b2926ef6d370e5974268fc8a0276efb6e5834fe08c",
+  "text_hash": "7d19351387dc68e749ea08f5b86af8738cfb9d13bab182d7c0394035c483441c"
+}

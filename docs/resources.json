@@ -1,0 +1,1300 @@
+[
+  {
+    "id": "L001",
+    "group": "官方",
+    "title": "COMAP 2027 赛程与完整规则",
+    "purpose": "选题和交卷前核对",
+    "types": "ABCDEF",
+    "tags": [
+      "contest",
+      "submission",
+      "AI",
+      "summary"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.html",
+    "note": "临赛再看更新。记录停笔和交卷两个时间，核查匿名、大小、页眉和 AI 报告。",
+    "status": 200,
+    "site_title": "Contest Rules, Registration and Instructions",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L002",
+    "group": "官方",
+    "title": "COMAP 1985 年以来赛题矩阵",
+    "purpose": "查找赛题和赛果",
+    "types": "ABCDEF",
+    "tags": [
+      "contest",
+      "historical",
+      "papers"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/matrix/index.html",
+    "note": "先按年份再按题目查，旧 C 题及 2023 Y/Z 不能直接套近年分类。",
+    "status": 200,
+    "site_title": "COMAP: Mathematics Instructional Resources for Innovative Educators",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L003",
+    "group": "官方",
+    "title": "COMAP 历年比赛入口",
+    "purpose": "核验原题与题目附件",
+    "types": "ABCDEF",
+    "tags": [
+      "contest",
+      "data",
+      "worksheet"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/mcm/previous-contests.php",
+    "note": "按年打开 Problems 及 Results，部分入口跳转会员页。",
+    "status": 200,
+    "site_title": "MCM: The Mathematical Contest in Modeling",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L004",
+    "group": "官方",
+    "title": "COMAP AI 政策及示例",
+    "purpose": "文内引用与使用记录",
+    "types": "ABCDEF",
+    "tags": [
+      "AI",
+      "policy",
+      "disclosure"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/mcm/flyer/Contest_AI_Policy.pdf",
+    "note": "按实际工具保留模型、版本、用途、输入和输出。正式提交前逐项核对当年例子。",
+    "status": 200,
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L005",
+    "group": "官方",
+    "title": "官方 Word 首页",
+    "purpose": "替换题号与控制号",
+    "types": "ABCDEF",
+    "tags": [
+      "summary",
+      "sheet",
+      "word"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/mcm/flyer/MCM-ICM_Summary.docx",
+    "note": "核验年份并删除模板提示，另在 PDF 复查页码和标识。",
+    "status": 200,
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L006",
+    "group": "官方",
+    "title": "官方 LaTeX 首页",
+    "purpose": "排版与样张",
+    "types": "ABCDEF",
+    "tags": [
+      "summary",
+      "sheet",
+      "latex"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/mcm/flyer/MCM-ICM_Summary.tex",
+    "note": "下载时文件注释和首页年份不一致。先编译再对照报名年度。",
+    "status": 200,
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L007",
+    "group": "官方",
+    "title": "提交步骤图解",
+    "purpose": "检查表单字段",
+    "types": "ABCDEF",
+    "tags": [
+      "submission"
+    ],
+    "url": "https://www.contest.comap.com/undergraduate/contests/mcm/flyer/MCM-ICM_SubProcess.pdf",
+    "note": "只对照字段。报名和截止时间以本届规则网页为准。",
+    "status": 200,
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L008",
+    "group": "官方",
+    "title": "COMAP 赛前说明会与 FAQ",
+    "purpose": "组织演练",
+    "types": "ABCDEF",
+    "tags": [
+      "summary",
+      "workflow",
+      "question"
+    ],
+    "url": "https://www.comap.org/blog/item/mcm-icm-info-session-recording-resources-faqs",
+    "note": "查找往年常见问题与时间分配建议，旧年度信息勿直接沿用。",
+    "status": 200,
+    "site_title": "MCM/ICM Information Session: Recording, Resources, and FAQs - COMAP",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L009",
+    "group": "模型",
+    "title": "ModSimPy",
+    "purpose": "连续模型、仿真与参数校准",
+    "types": "AE",
+    "tags": [
+      "dynamic",
+      "equation",
+      "energy",
+      "battery",
+      "ode",
+      "simulate"
+    ],
+    "url": "https://github.com/AllenDowney/ModSimPy",
+    "note": "用教科书案例练习单位检查、时步选择和验证。",
+    "status": 200,
+    "site_title": "GitHub - AllenDowney/ModSimPy: Text and supporting code for Modeling and Simulation in Python · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L010",
+    "group": "模型",
+    "title": "PyBaMM",
+    "purpose": "电池动力学与放电模型",
+    "types": "A",
+    "tags": [
+      "smartphone",
+      "power",
+      "battery",
+      "drain",
+      "energy",
+      "SOC",
+      "ode",
+      "电池",
+      "电量"
+    ],
+    "url": "https://github.com/pybamm-team/PyBaMM",
+    "note": "从等效电路和输入条件入手。复杂参数必须有真实测量支持，不能直接套到手机。",
+    "status": 200,
+    "site_title": "GitHub - pybamm-team/PyBaMM: Fast and flexible physics-based battery models in Python · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L011",
+    "group": "模型",
+    "title": "pvlib Python",
+    "purpose": "太阳位置、日照和遮挡",
+    "types": "AE",
+    "tags": [
+      "solar",
+      "energy",
+      "heat",
+      "shading",
+      "radiation",
+      "temperature",
+      "日照",
+      "遮阳"
+    ],
+    "url": "https://github.com/pvlib/pvlib-python",
+    "note": "先统一时区、方位角和太阳高度定义，再核对遮阳几何。",
+    "status": 200,
+    "site_title": "GitHub - pvlib/pvlib-python: A set of documented functions for simulating the performance of photovoltaic energy systems. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L012",
+    "group": "模型",
+    "title": "SciPy solve_ivp",
+    "purpose": "微分方程和事件检测",
+    "types": "AE",
+    "tags": [
+      "continuous",
+      "time",
+      "ode",
+      "event",
+      "dynamics",
+      "trajectory",
+      "连续",
+      "方程"
+    ],
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html",
+    "note": "以事件值过零给出首次耗尽时间，用收紧容差复核。",
+    "status": 200,
+    "site_title": "solve_ivp — SciPy v1.18.0 Manual",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L013",
+    "group": "模型",
+    "title": "OR-Tools",
+    "purpose": "路径、排班和分配",
+    "types": "BD",
+    "tags": [
+      "route",
+      "routing",
+      "scheduling",
+      "facility",
+      "assignment",
+      "milp",
+      "选址",
+      "调度",
+      "路径"
+    ],
+    "url": "https://developers.google.com/optimization/introduction",
+    "note": "先做可行解，给出容量、时间窗和不可行证据。限制计算时长时注明停止状态。",
+    "status": 200,
+    "site_title": "About OR-Tools  |  Google for Developers",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L014",
+    "group": "模型",
+    "title": "Pyomo",
+    "purpose": "自定义线性与混合整数模型",
+    "types": "BD",
+    "tags": [
+      "integer",
+      "optimization",
+      "allocation",
+      "constraint",
+      "milp",
+      "lp",
+      "规划"
+    ],
+    "url": "https://github.com/Pyomo/pyomo",
+    "note": "核对单位、约束方向和求解器可用性。先用自带小案例。",
+    "status": 200,
+    "site_title": "GitHub - Pyomo/pyomo: An object-oriented algebraic modeling language in Python for structured optimization problems. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L015",
+    "group": "模型",
+    "title": "SimPy",
+    "purpose": "离散事件排队与瓶颈",
+    "types": "BD",
+    "tags": [
+      "queue",
+      "waiting",
+      "service",
+      "simulation",
+      "throughput",
+      "排队",
+      "通道"
+    ],
+    "url": "https://simpy.readthedocs.io/en/latest/",
+    "note": "记录热身期、随机种子与等待上分位，比较重复试验。",
+    "status": 200,
+    "site_title": "Overview — SimPy 4.1.2.dev16+gf43816490 documentation",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L016",
+    "group": "模型",
+    "title": "NetworkX",
+    "purpose": "最短路、流量与影响网络",
+    "types": "BD",
+    "tags": [
+      "network",
+      "route",
+      "edge",
+      "node",
+      "centrality",
+      "flow",
+      "connection",
+      "graph",
+      "图",
+      "网络"
+    ],
+    "url": "https://github.com/networkx/networkx",
+    "note": "明确边方向、连通分量、权重是成本还是强度。用小图校正结果。",
+    "status": 200,
+    "site_title": "GitHub - networkx/networkx: Network Analysis in Python · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L017",
+    "group": "模型",
+    "title": "OSMnx",
+    "purpose": "真实城市道路与设施",
+    "types": "BD",
+    "tags": [
+      "transport",
+      "roads",
+      "city",
+      "street",
+      "bus",
+      "road",
+      "map",
+      "traffic",
+      "accessibility",
+      "道路",
+      "城市"
+    ],
+    "url": "https://github.com/gboeing/osmnx",
+    "note": "核查路网方向、投影和抓取日期。仅在题面允许时使用外部网络数据。",
+    "status": 200,
+    "site_title": "GitHub - gboeing/osmnx: Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L018",
+    "group": "模型",
+    "title": "SALib",
+    "purpose": "全局敏感性",
+    "types": "ABDEF",
+    "tags": [
+      "sobol",
+      "morris",
+      "sensitivity",
+      "uncertainty",
+      "robustness",
+      "validation",
+      "敏感性"
+    ],
+    "url": "https://github.com/SALib/SALib",
+    "note": "高维先筛选，再分解方差。检查参数相关性与采样量，不能把独立假设省略。",
+    "status": 200,
+    "site_title": "GitHub - SALib/SALib: Sensitivity Analysis Library in Python. Contains Sobol, Morris, FAST, and other methods. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L019",
+    "group": "模型",
+    "title": "Statsmodels GLM",
+    "purpose": "计数、概率与暴露",
+    "types": "CEF",
+    "tags": [
+      "count",
+      "probability",
+      "medal",
+      "event",
+      "poisson",
+      "glm",
+      "logistic",
+      "奖牌",
+      "计数"
+    ],
+    "url": "https://www.statsmodels.org/stable/glm.html",
+    "note": "对非负计数先查零值、暴露量和过度离散，再决定是否换分布。",
+    "status": 200,
+    "site_title": "Generalized Linear Models — statsmodels 0.15.0",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L020",
+    "group": "模型",
+    "title": "Forecasting Principles and Practice",
+    "purpose": "时间序列滚动验证",
+    "types": "BCDE",
+    "tags": [
+      "forecast",
+      "predict",
+      "time_series",
+      "backtest",
+      "future",
+      "time",
+      "series",
+      "预测",
+      "时间",
+      "回测"
+    ],
+    "url": "https://otexts.com/fpp3/tscv.html",
+    "note": "按预测日期向前滚动，每轮只用当时可得特征；与季节朴素基线比较。",
+    "status": 200,
+    "site_title": "5  The forecaster’s toolbox – Forecasting: Principles and Practice",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L021",
+    "group": "模型",
+    "title": "scikit-learn 常见陷阱",
+    "purpose": "防止训练与验证泄漏",
+    "types": "ACDEF",
+    "tags": [
+      "validation",
+      "classification",
+      "regression",
+      "data",
+      "leakage",
+      "test",
+      "train",
+      "验证",
+      "分类"
+    ],
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "note": "划分在前，插补、标准化和特征筛选只在训练折拟合。",
+    "status": 200,
+    "site_title": "12. Common pitfalls and recommended practices — scikit-learn 1.10.0 documentation",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L022",
+    "group": "模型",
+    "title": "scikit-learn 交叉验证",
+    "purpose": "按组、按时间拆分",
+    "types": "ACDF",
+    "tags": [
+      "group",
+      "cross",
+      "validation",
+      "folds",
+      "season",
+      "time",
+      "model",
+      "比赛",
+      "分组"
+    ],
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "note": "同一球员、同一赛事或同一设备的相关记录不能任意拆到训练和验证两边。",
+    "status": 200,
+    "site_title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.10.0 documentation",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L023",
+    "group": "模型",
+    "title": "因果推断公开教材",
+    "purpose": "政策识别与反事实",
+    "types": "CDEF",
+    "tags": [
+      "causal",
+      "effect",
+      "treatment",
+      "policy",
+      "intervention",
+      "因果",
+      "政策"
+    ],
+    "url": "https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/",
+    "note": "先明确可识别性、选择偏差和混杂路径。无识别设计时只写关联。",
+    "status": 200,
+    "site_title": "Miguel Hernan | Harvard T.H. Chan School of Public Health",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L024",
+    "group": "模型",
+    "title": "SciPy Bootstrap",
+    "purpose": "区间估计",
+    "types": "ACDEF",
+    "tags": [
+      "bootstrap",
+      "uncertainty",
+      "interval",
+      "prediction",
+      "resample",
+      "区间"
+    ],
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+    "note": "说明抽样单位。时间序列和面板按块或按组重采样。",
+    "status": 200,
+    "site_title": "bootstrap — SciPy v1.18.0 Manual",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L025",
+    "group": "模型",
+    "title": "SciPy MILP",
+    "purpose": "本地整数规划基线",
+    "types": "BD",
+    "tags": [
+      "integer",
+      "allocation",
+      "milp",
+      "optimize",
+      "scheduling",
+      "配置",
+      "优化"
+    ],
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html",
+    "note": "求解后回代验证每条约束，保留 MIP gap、耗时和状态。",
+    "status": 200,
+    "site_title": "milp — SciPy v1.18.0 Manual",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L026",
+    "group": "模型",
+    "title": "GeoPandas",
+    "purpose": "空间数据和投影",
+    "types": "ABDE",
+    "tags": [
+      "spatial",
+      "location",
+      "map",
+      "region",
+      "geography",
+      "空间",
+      "地图"
+    ],
+    "url": "https://geopandas.org/en/stable/",
+    "note": "经纬度先转合适的投影再计算面积与距离，保留坐标参考系。",
+    "status": 200,
+    "site_title": "GeoPandas 1.2.1 — GeoPandas 1.2.1 documentation",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L027",
+    "group": "数据",
+    "title": "世界银行指标 API",
+    "purpose": "跨国人口与经济面板",
+    "types": "CEF",
+    "tags": [
+      "national",
+      "countries",
+      "population",
+      "income",
+      "GDP",
+      "economic",
+      "trade",
+      "跨国",
+      "国家",
+      "经济"
+    ],
+    "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
+    "note": "先确定单位、现价或不变价、分母和缺失年份。排除世界合计等非国家行。",
+    "status": 200,
+    "site_title": "About the Indicators API Documentation – World Bank Data Help Desk",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L028",
+    "group": "数据",
+    "title": "联合国可持续发展指标",
+    "purpose": "公共政策和跨国对照",
+    "types": "DEF",
+    "tags": [
+      "policy",
+      "SDG",
+      "indicators",
+      "development",
+      "poverty",
+      "sustainable",
+      "country",
+      "联合国",
+      "发展"
+    ],
+    "url": "https://unstats.un.org/sdgs/indicators/en/",
+    "note": "把目标拆到指标代码。检查元数据定义和地理可比性。",
+    "status": 200,
+    "site_title": "SDG",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L029",
+    "group": "数据",
+    "title": "NASA POWER 逐小时接口",
+    "purpose": "气象、太阳辐射和温度",
+    "types": "AE",
+    "tags": [
+      "solar",
+      "climate",
+      "radiation",
+      "temperature",
+      "weather",
+      "building",
+      "energy",
+      "shading",
+      "气象",
+      "日照"
+    ],
+    "url": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/",
+    "note": "保存坐标、时制、辐射单位和请求参数。避免以多年平均替代峰值负荷。",
+    "status": 200,
+    "site_title": "NASA POWER | Docs | Data Services | Hourly API - NASA POWER | Docs",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L030",
+    "group": "数据",
+    "title": "USGS Water Data",
+    "purpose": "湖泊、河流与监测站",
+    "types": "ADE",
+    "tags": [
+      "water",
+      "lake",
+      "river",
+      "dam",
+      "streamflow",
+      "discharge",
+      "reservoir",
+      "flow",
+      "水库",
+      "河流",
+      "水位"
+    ],
+    "url": "https://api.waterdata.usgs.gov/",
+    "note": "辨认水位基准面、时区和临时质量标志，按站点核对流量单位。",
+    "status": 200,
+    "site_title": "USGS Water Data APIs",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L031",
+    "group": "数据",
+    "title": "NOAA Climate Data Online",
+    "purpose": "历史气象与极端事件",
+    "types": "ABE",
+    "tags": [
+      "weather",
+      "storm",
+      "temperature",
+      "precipitation",
+      "climate",
+      "extreme",
+      "气候",
+      "降雨",
+      "极端"
+    ],
+    "url": "https://www.ncei.noaa.gov/cdo-web/",
+    "note": "站点和时间窗先对齐。部分接口需申请令牌。",
+    "status": 200,
+    "site_title": "Climate Data Online (CDO) - The National Climatic Data\n\tCenter's (NCDC) Climate Data Online (CDO) provides free access to\n\tNCDC's archive of",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L032",
+    "group": "数据",
+    "title": "Natural Earth",
+    "purpose": "地图底图",
+    "types": "ABDEF",
+    "tags": [
+      "map",
+      "boundary",
+      "location",
+      "geographic",
+      "country",
+      "spatial",
+      "底图",
+      "地图"
+    ],
+    "url": "https://www.naturalearthdata.com/downloads/",
+    "note": "按目标尺度选图层，投影后叠加分析数据。行政边界与统计口径另核对。",
+    "status": 200,
+    "site_title": "Natural Earth   » Downloads - Free vector and raster map data at 1:10m, 1:50m, and 1:110m scales",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L033",
+    "group": "数据",
+    "title": "美国 O*NET 职业数据库",
+    "purpose": "职业任务、技能与技术采用",
+    "types": "DF",
+    "tags": [
+      "career",
+      "education",
+      "profession",
+      "skill",
+      "Gen-AI",
+      "jobs",
+      "employment",
+      "task",
+      "职业",
+      "教育",
+      "就业"
+    ],
+    "url": "https://www.onetcenter.org/database.html",
+    "note": "用职业代码连接任务与技能；美国样本不可直接推广到其他国家。",
+    "status": 200,
+    "site_title": "O*NET Database at O*NET Resource Center",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L034",
+    "group": "数据",
+    "title": "美国劳工统计局职业展望",
+    "purpose": "职业发展与基线预测",
+    "types": "F",
+    "tags": [
+      "career",
+      "employment",
+      "labor",
+      "occupation",
+      "education",
+      "职业",
+      "人力",
+      "就业"
+    ],
+    "url": "https://www.bls.gov/ooh/",
+    "note": "区分预测区间、年度新增岗位和就业总量。保留发布日期。",
+    "status": 403,
+    "site_title": "Access Denied",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L035",
+    "group": "数据",
+    "title": "OWID Energy",
+    "purpose": "能源、行业与排放",
+    "types": "AE",
+    "tags": [
+      "energy",
+      "electricity",
+      "fuel",
+      "emissions",
+      "consumption",
+      "能源",
+      "用电",
+      "排放"
+    ],
+    "url": "https://github.com/owid/energy-data",
+    "note": "读 codebook，对照人均与总量，确认每个原始来源的许可。",
+    "status": 200,
+    "site_title": "GitHub - owid/energy-data: Data on energy by Our World in Data · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L036",
+    "group": "数据",
+    "title": "OpenStreetMap",
+    "purpose": "街道、设施与路网",
+    "types": "BD",
+    "tags": [
+      "street",
+      "traffic",
+      "network",
+      "route",
+      "transport",
+      "station",
+      "路网",
+      "交通"
+    ],
+    "url": "https://www.openstreetmap.org/copyright",
+    "note": "按许可要求署名。提取范围、时间、交通方式和标签决定完整性。",
+    "status": 200,
+    "site_title": "Copyright and License | OpenStreetMap",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L037",
+    "group": "数据",
+    "title": "UCI 机器学习库",
+    "purpose": "用开放数据练分类回归",
+    "types": "C",
+    "tags": [
+      "classification",
+      "regression",
+      "data",
+      "test",
+      "分类",
+      "回归",
+      "练习"
+    ],
+    "url": "https://archive.ics.uci.edu/",
+    "note": "逐数据集查许可和原论文。赛题限定数据时只用于赛前演习。",
+    "status": 200,
+    "site_title": "UCI Machine Learning Repository",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L038",
+    "group": "数据",
+    "title": "美国人口普查局数据服务",
+    "purpose": "县区统计与人口分层",
+    "types": "BCDF",
+    "tags": [
+      "county",
+      "city",
+      "population",
+      "demographics",
+      "census",
+      "housing",
+      "urban",
+      "社区",
+      "城市",
+      "人口"
+    ],
+    "url": "https://www.census.gov/data/developers/data-sets.html",
+    "note": "拼接前保留有前导零的地区代码，核对不同年份边界变更。",
+    "status": 403,
+    "site_title": "Attention Required! | Cloudflare",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L039",
+    "group": "数据",
+    "title": "国际电信联盟 GCI",
+    "purpose": "比较国家政策",
+    "types": "F",
+    "tags": [
+      "cybersecurity",
+      "country",
+      "policy",
+      "GCI",
+      "internet",
+      "网络安全",
+      "政策"
+    ],
+    "url": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx",
+    "note": "按版本和支柱解释公开指标，考虑报告偏差。注意 2025 F 要求研究政策模式。",
+    "status": 200,
+    "site_title": "Global Cybersecurity Index",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L040",
+    "group": "数据",
+    "title": "FAOSTAT",
+    "purpose": "粮食产量与土地利用",
+    "types": "EF",
+    "tags": [
+      "agriculture",
+      "food",
+      "farm",
+      "land",
+      "forest",
+      "species",
+      "crop",
+      "粮食",
+      "农业"
+    ],
+    "url": "https://www.fao.org/faostat/en/",
+    "note": "核对面积、年份、物种、产量与单产，不要混淆产地和消费地。",
+    "status": 200,
+    "site_title": "FAOSTAT",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L041",
+    "group": "数据",
+    "title": "Our World in Data",
+    "purpose": "主题指标和出处",
+    "types": "CEF",
+    "tags": [
+      "world",
+      "population",
+      "climate",
+      "education",
+      "international",
+      "全球",
+      "社会"
+    ],
+    "url": "https://ourworldindata.org/faqs",
+    "note": "沿图表追溯到原始数据和处理说明。每个第三方数据源单独查许可。",
+    "status": 200,
+    "site_title": "FAQs and User Guidelines | Our World in Data",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L042",
+    "group": "复现",
+    "title": "2024 C 网球动量",
+    "purpose": "阅读分析代码与正文",
+    "types": "C",
+    "tags": [
+      "tennis",
+      "momentum",
+      "swing",
+      "2024C",
+      "网球",
+      "势头"
+    ],
+    "url": "https://github.com/XiaoyanHe0713/MCM_Problem_C_2024",
+    "note": "重点对照发球方修正、动量定义和整场验证。先阅读，运行前审查脚本。",
+    "status": 200,
+    "site_title": "GitHub - XiaoyanHe0713/MCM_Problem_C_2024: The repo is about the code and report of Problem C in MCM/ICM 2024: Problem of Momentum of Tennis",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L043",
+    "group": "复现",
+    "title": "2024 C 代码案例",
+    "purpose": "对比不同实现",
+    "types": "C",
+    "tags": [
+      "tennis",
+      "match",
+      "2024C",
+      "网球"
+    ],
+    "url": "https://github.com/JinChicheng/2024MCM_C",
+    "note": "在同一场上比较指标响应时延，留意未来信息。",
+    "status": 200,
+    "site_title": "GitHub - JinChicheng/2024MCM_C: These are the original codes for 2024MCM_C problem. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L044",
+    "group": "复现",
+    "title": "2025 C 奖牌榜",
+    "purpose": "看数据拼接和预测",
+    "types": "C",
+    "tags": [
+      "medal",
+      "olympic",
+      "games",
+      "2025C",
+      "奖牌",
+      "奥运"
+    ],
+    "url": "https://github.com/cityu-lm/2025_MCM_Problem_C",
+    "note": "先核实是否遵守题给数据限制和国家更名映射，复核预测区间。",
+    "status": 200,
+    "site_title": "GitHub - cityu-lm/2025_MCM_Problem_C: 2025年美赛C题：奥运奖牌榜模型，题目数据、数学模型、代码 · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L045",
+    "group": "复现",
+    "title": "2025 C 另一种建模路线",
+    "purpose": "模型选择与复现实验",
+    "types": "C",
+    "tags": [
+      "olympic",
+      "medals",
+      "2025C",
+      "奖牌"
+    ],
+    "url": "https://github.com/Jiaye2027/2025-MCM-C-Models-for-Olympic-Medal-Tables",
+    "note": "比较按届留出与随机划分对误差的影响。复现实验前核对路径。",
+    "status": 200,
+    "site_title": "GitHub - Jiaye2027/2025-MCM-C-Models-for-Olympic-Medal-Tables · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L046",
+    "group": "复现",
+    "title": "2026 A 电量模型",
+    "purpose": "连续模型和代码",
+    "types": "A",
+    "tags": [
+      "battery",
+      "smartphone",
+      "2026A",
+      "电池",
+      "手机"
+    ],
+    "url": "https://github.com/MCM-Team-2625227/MCM-2026-A",
+    "note": "检查连续机理、参数出处、能量单位及可验证场景，不直接采用仓库结论。",
+    "status": 200,
+    "site_title": "GitHub - MCM-Team-2625227/MCM-2026-A: This project addresses Problem A of the American Mathematical Modeling Competition for Undergraduates,",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L047",
+    "group": "复现",
+    "title": "2026 B 运输方案",
+    "purpose": "物流情景实验",
+    "types": "B",
+    "tags": [
+      "moon",
+      "launch",
+      "transport",
+      "space",
+      "elevator",
+      "2026B",
+      "月球"
+    ],
+    "url": "https://github.com/lyingloong/2026-mcm-b-solution",
+    "note": "对照运力约束、时间线和非理想情景，检查是否把建造与补给分开。",
+    "status": 200,
+    "site_title": "GitHub - lyingloong/2026-MCM-b-solution: Our 2026 MCM Problem B solution implemented in Python. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L048",
+    "group": "复现",
+    "title": "2022 C 交易回测",
+    "purpose": "按交易日回放策略",
+    "types": "C",
+    "tags": [
+      "trading",
+      "bitcoin",
+      "gold",
+      "backtest",
+      "2022C",
+      "交易"
+    ],
+    "url": "https://github.com/jishengpeng/2022MCM-C-problem",
+    "note": "核查当日可用数据、手续费和市场开放日。只作建模复盘。",
+    "status": 200,
+    "site_title": "GitHub - jishengpeng/2022MCM-C-problem: 2022美赛C题（MCM/ICM）F奖源码数据公开 · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L049",
+    "group": "复现",
+    "title": "2020 D 球队配合",
+    "purpose": "传球图与团队协作",
+    "types": "D",
+    "tags": [
+      "team",
+      "sports",
+      "passes",
+      "football",
+      "network",
+      "2020D",
+      "足球"
+    ],
+    "url": "https://github.com/GZNGroup/2020MCM-ICM",
+    "note": "区分传球机会、成功次数和比赛时间，核验赛题所在周末。",
+    "status": 200,
+    "site_title": "GitHub - GZNGroup/2020MCM-ICM: 2020年美国大学生数学建模竞赛 Finalist奖 · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L050",
+    "group": "复现",
+    "title": "CQULeaf 备赛资料",
+    "purpose": "模拟赛到论文",
+    "types": "ABCDEF",
+    "tags": [
+      "practice",
+      "workflow",
+      "sample"
+    ],
+    "url": "https://github.com/CQULeaf/MCM-ICM_Study_Resources",
+    "note": "先挑同题的原始数据、代码、终稿逐层核对，勿批量执行不明项目。",
+    "status": 200,
+    "site_title": "GitHub - CQULeaf/MCM-ICM_Study_Resources: 整合了数学建模美赛（MCM/ICM）备赛与比赛过程中使用到的所有关于模型建立，代码实现以及论文撰写相关的资料文件。包括但不限于论文模版、数据处理分析基础、绘图可视化技巧以及常见的模型与算法，同时还",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L051",
+    "group": "复现",
+    "title": "doubleZ0108 参赛回顾",
+    "purpose": "团队训练素材",
+    "types": "ABCDEF",
+    "tags": [
+      "practice",
+      "modeling",
+      "experience"
+    ],
+    "url": "https://github.com/doubleZ0108/Mathematical-Contest-in-Modeling",
+    "note": "区分不同比赛的写作规范；页数和模板须按当届 COMAP 重核。",
+    "status": 200,
+    "site_title": "GitHub - doubleZ0108/Mathematical-Contest-in-Modeling: Mathematical Contest in Modeling | MCM(2020) Finalist, CUMCM(2019) 2nd · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L052",
+    "group": "写作",
+    "title": "Manchester Academic Phrasebank · Results",
+    "purpose": "报告数值与比较",
+    "types": "ABCDEF",
+    "tags": [
+      "writing",
+      "results",
+      "table",
+      "reporting"
+    ],
+    "url": "https://www.phrasebank.manchester.ac.uk/reporting-results/",
+    "note": "按比较、趋势、异常等目的学习动词，回到自己的图表重写。",
+    "status": 200,
+    "site_title": "Academic Phrasebank | Reporting results",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L053",
+    "group": "写作",
+    "title": "Manchester Academic Phrasebank · Discussion",
+    "purpose": "解释机制和范围",
+    "types": "ABCDEF",
+    "tags": [
+      "writing",
+      "discuss",
+      "interpretation"
+    ],
+    "url": "https://www.phrasebank.manchester.ac.uk/discussing-findings/",
+    "note": "用基线解释差异，再指出替代解释和可检验条件。",
+    "status": 200,
+    "site_title": "Academic Phrasebank | Discussing findings",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L054",
+    "group": "写作",
+    "title": "Manchester Academic Phrasebank · Caution",
+    "purpose": "控制推断强度",
+    "types": "ABCDEF",
+    "tags": [
+      "writing",
+      "uncertainty",
+      "claims"
+    ],
+    "url": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+    "note": "区分观察、推断和预测，删掉没有证据的绝对判断。",
+    "status": 200,
+    "site_title": "Academic Phrasebank | Being cautious",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L055",
+    "group": "写作",
+    "title": "Purdue OWL · Style",
+    "purpose": "明确主语与简洁表述",
+    "types": "ABCDEF",
+    "tags": [
+      "writing",
+      "style",
+      "active"
+    ],
+    "url": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/apa_stylistics_basics.html",
+    "note": "用具体动词替代抽象名词串。APA 风格并非比赛强制格式。",
+    "status": 200,
+    "site_title": "APA Stylistics: Basics - \n\t\t\t Purdue OWL® -  Purdue University",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L056",
+    "group": "写作",
+    "title": "mcmthesis",
+    "purpose": "社区 LaTeX 宏包",
+    "types": "ABCDEF",
+    "tags": [
+      "writing",
+      "latex",
+      "template"
+    ],
+    "url": "https://github.com/latexstudio-org/mcmthesis",
+    "note": "核查实际首页、年份、字号、页边和编译后页码。不是官方模板。",
+    "status": 200,
+    "site_title": "GitHub - latexstudio-org/mcmthesis: LaTeX2e Template designed for MCM/ICM · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L057",
+    "group": "写作",
+    "title": "Typst 社区模板",
+    "purpose": "排版备选路线",
+    "types": "ABCDEF",
+    "tags": [
+      "typst",
+      "template"
+    ],
+    "url": "https://github.com/sxdl/MCM-Typst-template",
+    "note": "适合已用 Typst 的团队。确认页数及匿名字段再用。",
+    "status": 200,
+    "site_title": "GitHub - sxdl/MCM-Typst-template: A Typst template for COMAP's Mathematical Contest in MCM/ICM. · GitHub",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L058",
+    "group": "写作",
+    "title": "zh-scientific-humanizer",
+    "purpose": "中文底稿编辑技能",
+    "types": "ABCDEF",
+    "tags": [
+      "editing",
+      "skill",
+      "scientific",
+      "writing"
+    ],
+    "url": "https://github.com/XuanjinZhu/zh-scientific-humanizer",
+    "note": "参考术语与证据保护做法；润色后保留修改记录、AI 披露和全部引用。",
+    "status": 200,
+    "site_title": "GitHub - XuanjinZhu/zh-scientific-humanizer: Codex skill for Chinese scientific manuscript humanizing, terminology protection, and evidence-",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L059",
+    "group": "写作",
+    "title": "paper-expression-editor-skill",
+    "purpose": "中文表达审校方法",
+    "types": "ABCDEF",
+    "tags": [
+      "editing",
+      "skill",
+      "revision"
+    ],
+    "url": "https://github.com/M1kasaYU/paper-expression-editor-skill",
+    "note": "适合先定位空话，再按具体证据改写。英文终稿以原始推导和数据为准。",
+    "status": 200,
+    "site_title": "GitHub - M1kasaYU/paper-expression-editor-skill: 论文去AI化表述（论文去AI味、学术论文润色）：面向中文论文与开题报告的表达评阅和去模板化改写 | Chinese academic writing editor for Codex",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L060",
+    "group": "工具",
+    "title": "Zotero",
+    "purpose": "文献元数据与引用管理",
+    "types": "ABCDEF",
+    "tags": [
+      "citation",
+      "bibliography",
+      "DOI"
+    ],
+    "url": "https://www.zotero.org/support/quick_start_guide",
+    "note": "建一个队内文献库，生成后逐条核对标题、日期、作者和 DOI。",
+    "status": 200,
+    "site_title": "The Basics | Zotero Documentation",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L061",
+    "group": "工具",
+    "title": "Crossref REST",
+    "purpose": "出版元数据查询",
+    "types": "ABCDEF",
+    "tags": [
+      "citation",
+      "metadata",
+      "DOI"
+    ],
+    "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+    "note": "按准确标题或 DOI 查原文，题名相似不意味着结论可用。",
+    "status": 200,
+    "site_title": "REST API - Crossref",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L062",
+    "group": "工具",
+    "title": "Ollama 结构化输出",
+    "purpose": "本地 AI 接口",
+    "types": "ABCDEF",
+    "tags": [
+      "local",
+      "model",
+      "JSON"
+    ],
+    "url": "https://docs.ollama.com/capabilities/structured-outputs",
+    "note": "模型输出需继续做数值和证据校验。随附程序只认本地服务。",
+    "status": 200,
+    "site_title": "Structured Outputs - Ollama",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L063",
+    "group": "工具",
+    "title": "多语 E5 模型说明",
+    "purpose": "语义检索",
+    "types": "ABCDEF",
+    "tags": [
+      "embedding",
+      "classification"
+    ],
+    "url": "https://huggingface.co/intfloat/multilingual-e5-small",
+    "note": "本项目使用归一化的平均池化向量，作为检索和训练特征。",
+    "status": 200,
+    "site_title": "intfloat/multilingual-e5-small · Hugging Face",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L064",
+    "group": "工具",
+    "title": "多语 E5 量化 ONNX",
+    "purpose": "本地模型权重",
+    "types": "ABCDEF",
+    "tags": [
+      "embedding",
+      "multilingual"
+    ],
+    "url": "https://huggingface.co/Xenova/multilingual-e5-small/tree/main/onnx",
+    "note": "加载固定版本并核对哈希。新题分析无需访问外部推理接口。",
+    "status": 200,
+    "site_title": "onnx/ · Xenova/multilingual-e5-small at main",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "L065",
+    "group": "工具",
+    "title": "Tesseract OCR 语言数据",
+    "purpose": "扫描件识别",
+    "types": "ABCDEF",
+    "tags": [
+      "ocr",
+      "tesseract"
+    ],
+    "url": "https://github.com/tesseract-ocr/tessdata_fast",
+    "note": "本地英文、简体中文识别，数学符号及上下标需复核。",
+    "status": 200,
+    "site_title": "GitHub - tesseract-ocr/tessdata_fast: Fast integer versions of trained LSTM models · GitHub",
+    "checked": "2026-12-28"
+  }
+]

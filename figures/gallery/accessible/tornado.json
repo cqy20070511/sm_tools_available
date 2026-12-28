@@ -1,0 +1,54 @@
+{
+  "file": "tornado.csv",
+  "sha256": "698a0cfb1b676bc6b45972b67b920969e2ecb7c39959f28ec150033848cc6f63",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 7,
+  "mapping": {
+    "label": "parameter",
+    "low": "low_delta",
+    "high": "high_delta"
+  },
+  "columns": [
+    "parameter",
+    "low_delta",
+    "high_delta"
+  ],
+  "ranges": {
+    "low": [
+      -39.2,
+      8.75
+    ],
+    "high": [
+      -7.159090909,
+      39.2
+    ]
+  },
+  "chart": "tornado",
+  "style": "accessible",
+  "title": "Response of daily cost to one-at-a-time changes",
+  "xlabel": "Change from baseline (USD per day)",
+  "ylabel": "",
+  "note": "Each input varied by ±10% • Other inputs fixed • Simulated cost model",
+  "dpi": 155,
+  "source_type": "模拟实验",
+  "warnings": [],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "differences": {
+    "Tolls": 9.2,
+    "Distance": 15.75,
+    "Fuel price": 15.75,
+    "Fuel economy": -15.909090909,
+    "Lease": 19.0,
+    "Labor hours": 78.4,
+    "Hourly wage": 78.4
+  },
+  "artifacts": {
+    "png": "3fa01e5819ad7e6d475b0a15de9c6068c0a69d734620ff5087cd2270e8c92c35"
+  }
+}

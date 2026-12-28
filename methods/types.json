@@ -1,0 +1,251 @@
+[
+  {
+    "id": "A",
+    "title": "连续数学 · Continuous Math",
+    "plain": "从物理量、作用机制和守恒关系预测一个系统怎样随时间或空间改变。",
+    "focus": "先画系统边界，把可观测量、未知参数、外部输入分开。每条假设都要对应一个方程项或边界条件。",
+    "difficulty": "短期数据常能拟合出多组参数。若磨损量只识别“频次 × 单次损耗”，独立估计二者需要额外测量。",
+    "workflow": [
+      "给出量纲、正负号和状态上下界",
+      "建立常率、平衡态或解析解基线",
+      "列微分或差分方程，再用独立测量约束参数",
+      "更改时间步和边界条件，检查守恒及预测误差",
+      "把不确定性传到实际关心的阈值时刻"
+    ],
+    "methods": [
+      "ode",
+      "pde",
+      "nonlinear",
+      "state_space",
+      "monte_carlo",
+      "sensitivity"
+    ],
+    "algorithm": "需要能写出变化率、数值积分并区分离散误差和参数误差。若不可辨识，就报告可辨识的参数组合或范围。",
+    "deliverables": [
+      "系统示意图与变量单位表",
+      "实测与模拟轨迹、残差",
+      "极端工况与适用范围"
+    ],
+    "examples": [
+      "2024 A 资源条件与性别比例，比较反馈强弱",
+      "2025 A 台阶磨损，从空间剖面反推使用行为",
+      "2026 A 手机电量，按功耗分解比较耗尽时间"
+    ],
+    "sources": [
+      "https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=13",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/problems/",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/",
+      "https://contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/index.html"
+    ]
+  },
+  {
+    "id": "B",
+    "title": "离散数学 · Discrete Math",
+    "plain": "在有限资源和大量组合中选择位置、顺序、数量或行动时刻。",
+    "focus": "区分决策与外部情景，列出不可违反的约束。先构造一份可行方案，再讨论它有多好。",
+    "difficulty": "模型规模可能随地点、时段、车辆数量同时增长。启发式算法很快，但很难证明结果距离最优有多远。",
+    "workflow": [
+      "定义决策单位、时间粒度和资源总量",
+      "手算极小实例并写一个先到先得的基线",
+      "优先检查是否可化为流、动态规划或整数规划",
+      "独立重算每条约束并记录求解时间与界",
+      "在需求冲击、延误和容量下降下复验"
+    ],
+    "methods": [
+      "milp",
+      "dynamic_programming",
+      "shortest_path",
+      "flow",
+      "facility",
+      "heuristic",
+      "simulation_optimization",
+      "robust"
+    ],
+    "algorithm": "会构造二元变量、连接约束和松弛下界。需求可分割时尝试线性规划，必须整件分配时保留整数性。",
+    "deliverables": [
+      "可执行的时间表、路线或分配表",
+      "基线与求解结果的同口径成本",
+      "可行性、最优性差距和压力测试"
+    ],
+    "examples": [
+      "2024 B 潜水器搜索，将位置不确定性接入搜索计划",
+      "2025 B 可持续旅游，评估客流政策及资金回投",
+      "2026 B 月球运输，比较不同运力和可靠性情景"
+    ],
+    "sources": [
+      "https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=13",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/problems/",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/",
+      "https://contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/index.html"
+    ]
+  },
+  {
+    "id": "C",
+    "title": "数据洞察 · Data Insights",
+    "plain": "通过题给数据解释规律、检验主张或预测尚未观测的结果。",
+    "focus": "确定一行代表谁、目标何时可见、允许哪些外部信息。把评估方式写在特征工程之前。",
+    "difficulty": "重复个体、跨年规则变化和赛后统计都可能造成泄漏。只有名次或淘汰结果时，潜在分数往往无法唯一反推。",
+    "workflow": [
+      "逐字段检查单位、键、缺失机制和题面数据限制",
+      "冻结按时间或对象划分的验证集",
+      "建立均值、上期值或简单回归基线",
+      "同一划分比较候选，分析最大误差分组",
+      "报告区间、校准和不能由数据支持的推断"
+    ],
+    "methods": [
+      "regression",
+      "glm",
+      "mixed_effects",
+      "tree",
+      "clustering",
+      "pca",
+      "time_series",
+      "state_space",
+      "survival",
+      "bayesian",
+      "bootstrap"
+    ],
+    "algorithm": "熟悉按组和滚动验证、校准及误差分解。计数、比例、排名使用不同损失与约束，少样本先降低自由度。",
+    "deliverables": [
+      "数据处理与排除记录",
+      "样本外对照表及误差分布",
+      "预测区间或可行解范围"
+    ],
+    "examples": [
+      "2024 C 网球势头，按比赛留出并构造无势头对照",
+      "2025 C 奥运奖牌，按届回测并检查总量",
+      "2026 C 综艺投票，反推可行分布并比较规则"
+    ],
+    "sources": [
+      "https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=13",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/problems/",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/",
+      "https://contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/index.html"
+    ]
+  },
+  {
+    "id": "D",
+    "title": "网络科学或运筹学 · Network Science or Operations Research",
+    "plain": "把相互依赖的节点、资源和参与者连接到可执行的决策。",
+    "focus": "先证明图中的边代表真实关系。若核心是运营调度，直接描述状态转移、预算和资源配置。",
+    "difficulty": "局部最短路可能导致全网拥堵，中心性靠前也不一定意味着干预收益最高。多个部门的目标经常冲突。",
+    "workflow": [
+      "定义节点、边、方向、成本、通量或可控动作",
+      "复原现状并核对总流量、预算和时间",
+      "求候选方案和资源瓶颈",
+      "模拟故障与替代路径，分群体看服务损失",
+      "给出实施顺序和触发阈值"
+    ],
+    "methods": [
+      "network",
+      "shortest_path",
+      "flow",
+      "lp",
+      "milp",
+      "queue",
+      "facility",
+      "dynamic_programming",
+      "multiobjective",
+      "robust"
+    ],
+    "algorithm": "需要选择正确的路径、流、图指标或调度模型。用删边、重路由或策略回放验证实际效果。",
+    "deliverables": [
+      "网络图或运营流程图",
+      "流量守恒、预算核对与瓶颈",
+      "按群体分列的收益和损失"
+    ],
+    "examples": [
+      "2024 D 五大湖水位，连接库存、流量与调度",
+      "2025 D 城市道路，评估中断和改线",
+      "2026 D 体育经营，把运营动作与长期绩效相连"
+    ],
+    "sources": [
+      "https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=13",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/problems/",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/",
+      "https://contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/index.html"
+    ]
+  },
+  {
+    "id": "E",
+    "title": "环境科学 · Environmental Science",
+    "plain": "跨时间和空间尺度衡量环境过程、工程干预和人类活动之间的影响。",
+    "focus": "先定功能单位、地理边界、时间跨度和无干预情景，保持各方案口径一致。",
+    "difficulty": "阈值、时滞和季节性会改变长期结论。单一综合分数会掩盖极端损失和区域差异。",
+    "workflow": [
+      "梳理输入、存量、输出和反馈",
+      "按地区、季节或设施校准基线",
+      "评估多个情景与物理边界",
+      "同时报告环境量、成本与尾部损失",
+      "更换气候、尺度或偏好，列出决策翻转点"
+    ],
+    "methods": [
+      "system_dynamics",
+      "ode",
+      "pde",
+      "spatial",
+      "monte_carlo",
+      "multiobjective",
+      "robust",
+      "sensitivity"
+    ],
+    "algorithm": "需要过程建模、单位换算和情景分析。空间数据要检查邻接结构，存在阈值时需报告跨阈概率或范围。",
+    "deliverables": [
+      "系统边界与反馈图",
+      "情景轨迹及极端结果",
+      "成本与环境影响的权衡图"
+    ],
+    "examples": [
+      "2024 E 财产保险，关注情景损失尾部",
+      "2025 E 农业生态，比较土地利用反馈",
+      "2026 E 被动遮阳，对比季节和朝向"
+    ],
+    "sources": [
+      "https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=13",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/problems/",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/",
+      "https://contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/index.html"
+    ]
+  },
+  {
+    "id": "F",
+    "title": "政策分析 · Policy",
+    "plain": "为具体决策者在不确定条件下比较可执行政策，并说明谁受益、谁承担成本。",
+    "focus": "从政策杠杆、资源、实施责任人和评价时点出发，分清事实证据、行为假设与价值判断。",
+    "difficulty": "政策相关性可能来自选择偏差。不同群体的接受程度会反过来改变实际效果，权重没有唯一正确答案。",
+    "workflow": [
+      "写清现状、利益相关者和反事实问题",
+      "用数据或文献确定可核验证据与参数范围",
+      "先筛预算和公平底线，再比较净收益、分布和风险",
+      "更换政策权重及参与率，找出结论变化条件",
+      "给出试点、监测指标和退出机制"
+    ],
+    "methods": [
+      "causal",
+      "game_theory",
+      "agent_based",
+      "multiobjective",
+      "ahp",
+      "topsis",
+      "robust",
+      "sensitivity"
+    ],
+    "algorithm": "只有存在可信比较组及识别假设时才给因果解释。资料不足可用区间情景和稳健排序，报告不确定项的影响。",
+    "deliverables": [
+      "政策备忘录或题面要求的目标材料",
+      "分群体影响与实施成本",
+      "风险触发条件、监测和复评安排"
+    ],
+    "examples": [
+      "2024 F 野生动物贸易治理，比较干预与资源约束",
+      "2025 F 数字安全政策，检查指标及报告偏差",
+      "2026 F 生成式 AI 与教育，对专业和人群分组评估"
+    ],
+    "sources": [
+      "https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=13",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/problems/",
+      "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/",
+      "https://contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/index.html"
+    ]
+  }
+]

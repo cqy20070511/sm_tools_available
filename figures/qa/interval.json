@@ -1,0 +1,60 @@
+{
+  "file": "interval.csv",
+  "sha256": "1a19f7fd680be4fc27fc37d11aa2380f874fa0b86d91ae2fafc5d316bb323c68",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 5,
+  "mapping": {
+    "label": "continent",
+    "y": "median",
+    "low": "p25",
+    "high": "p75"
+  },
+  "columns": [
+    "continent",
+    "median",
+    "p25",
+    "p75"
+  ],
+  "ranges": {
+    "y": [
+      52.9265,
+      80.7195
+    ],
+    "low": [
+      47.834,
+      80.46175
+    ],
+    "high": [
+      59.44425,
+      80.97725
+    ]
+  },
+  "chart": "interval",
+  "style": "journal",
+  "title": "Country distributions differ by continent",
+  "xlabel": "Life expectancy at birth (years)",
+  "ylabel": "",
+  "note": "Median and interquartile range in 2007 • 142 countries • Gapminder",
+  "dpi": 160,
+  "source_type": "历史数据统计",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "282fae6f45db2b7e58bd1563204f4205213482b484ff4cdfbf46f2cef1bab22e",
+    "svg": "2873db8967e14e906eb7c9bdf870ac43c344aaf3f759b21c7c7f42f366461e68",
+    "pdf": "f1e34b0ab8bf2d885584ebbf60a3638c0f79a59345fae035ad2c7970322483a0"
+  }
+}

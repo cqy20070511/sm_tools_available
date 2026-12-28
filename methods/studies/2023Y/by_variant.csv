@@ -1,0 +1,572 @@
+﻿key,hull,fold,n,ridge_mae_usd,median_ape_pct,interval_all_covered,median_interval_width_usd
+catamaran / alliaura / feeling 39 di,catamaran,1,2,35557.7203,15.6922,True,363743.5713
+catamaran / antares / 44gs,catamaran,0,1,100944.0757,11.0928,True,803827.9340
+catamaran / antares / 44i,catamaran,3,3,87334.7794,7.5278,True,475326.2997
+catamaran / bali / 4.0,catamaran,0,8,52778.5051,12.9279,True,387437.2001
+catamaran / bali / 4.1,catamaran,0,16,39020.0036,5.6017,True,503010.7411
+catamaran / bali / 4.3,catamaran,2,14,47897.5664,11.4130,True,1123743.7328
+catamaran / bali / 4.3 loft,catamaran,1,1,62992.4592,11.4740,True,865836.3674
+catamaran / bali / 4.5,catamaran,0,12,65066.9246,8.7521,True,550562.9138
+catamaran / bali / 4.6,catamaran,0,1,301818.9715,96.1051,False,627496.5050
+catamaran / bali / 5.4,catamaran,2,2,217591.0000,23.6119,True,3033518.9238
+catamaran / broadblue / 385,catamaran,3,11,31388.8396,18.5358,True,205765.5431
+catamaran / broadblue / 415,catamaran,4,3,83622.0305,20.5848,True,423066.0430
+catamaran / broadblue / 435,catamaran,2,1,34868.5460,13.0293,True,912756.2343
+catamaran / catana / 47,catamaran,1,2,53610.7789,9.8146,True,582596.2191
+catamaran / catana / 47 ocean class,catamaran,1,1,89490.6145,17.3173,True,509929.1140
+catamaran / catana / 50,catamaran,2,3,110358.0947,18.7007,True,1545010.2037
+catamaran / chris white / atlantic 48,catamaran,1,1,56924.5656,10.0751,True,725510.4165
+catamaran / chris white / atlantic 49mf,catamaran,1,1,182069.6591,18.3909,True,1144368.7940
+catamaran / chris white / mastfoil 40,catamaran,3,1,173118.8660,58.6844,False,471818.0227
+catamaran / dix harvey / dh550,catamaran,1,3,94356.2770,11.1655,True,1319850.4233
+catamaran / dolphin ocema / ocema 42,catamaran,0,2,108379.3763,44.5548,True,362333.3847
+catamaran / fountaine pajot / astrea 42,catamaran,3,3,121473.2463,25.2174,True,655350.0939
+catamaran / fountaine pajot / athena 38,catamaran,1,5,58643.0005,39.5617,True,293771.5082
+catamaran / fountaine pajot / bahia 46,catamaran,2,6,75397.6910,24.7636,True,891041.8067
+catamaran / fountaine pajot / belize 43,catamaran,4,1,70777.1572,25.7371,True,491022.6055
+catamaran / fountaine pajot / helia 44,catamaran,2,28,77027.5315,11.7614,True,1194703.1381
+catamaran / fountaine pajot / helia 44 evolution,catamaran,3,1,117005.0224,20.1040,True,472579.4399
+catamaran / fountaine pajot / helia 44 maestro,catamaran,3,1,86176.4650,15.8129,True,469577.7320
+catamaran / fountaine pajot / lavezzi 40,catamaran,4,12,35536.8044,19.8406,True,344216.4338
+catamaran / fountaine pajot / lipari 41,catamaran,4,22,44701.1846,16.4431,True,401763.8823
+catamaran / fountaine pajot / lucia 40,catamaran,3,11,46744.9544,9.8268,True,387757.8950
+catamaran / fountaine pajot / lucia 40 owner's version,catamaran,2,1,37130.5207,7.5011,True,1188392.9459
+catamaran / fountaine pajot / orana 44,catamaran,4,17,38581.6882,8.3986,True,449635.2444
+catamaran / fountaine pajot / pajot bahia 46,catamaran,0,1,100894.5116,41.5308,True,354047.7255
+catamaran / fountaine pajot / saba 50,catamaran,1,19,102019.1893,6.0936,True,906615.7451
+catamaran / fountaine pajot / saba 50 maestro,catamaran,2,2,335744.9690,33.4967,True,1764485.9324
+catamaran / fountaine pajot / salina 48,catamaran,3,18,69682.9575,13.6381,False,405424.8702
+catamaran / fountaine pajot / salina 48 evolution,catamaran,0,1,74141.1737,13.1214,True,487396.2861
+catamaran / fountaine pajot / saona 47,catamaran,0,11,111162.6748,19.1590,True,621984.4475
+catamaran / hh catamarans / hh55 catamaran,catamaran,0,1,1581234.7574,54.7140,False,1252469.8999
+catamaran / knysna / 440,catamaran,0,2,63094.1809,28.2051,True,295313.4638
+catamaran / lagoon / 380,catamaran,3,20,53661.8441,22.1002,False,276187.1683
+catamaran / lagoon / 380 owners version,catamaran,1,1,30189.8804,9.9591,True,395724.3029
+catamaran / lagoon / 380 s2,catamaran,4,3,33711.0350,11.1552,True,358030.8570
+catamaran / lagoon / 39,catamaran,0,34,35873.7903,10.3287,True,323916.5528
+catamaran / lagoon / 40,catamaran,0,17,42060.8332,9.4924,True,399696.0742
+catamaran / lagoon / 400,catamaran,2,75,33346.3093,9.1337,True,811935.3230
+catamaran / lagoon / 400 owners version,catamaran,2,1,47475.5622,16.6581,True,635304.5537
+catamaran / lagoon / 400 s2,catamaran,3,17,20803.6723,5.3286,True,307438.3269
+catamaran / lagoon / 410,catamaran,2,2,28684.9304,12.2451,True,677204.6808
+catamaran / lagoon / 410-s2,catamaran,4,3,51137.4963,22.5359,True,318213.0017
+catamaran / lagoon / 42,catamaran,4,85,56463.5330,10.5655,True,698852.9093
+catamaran / lagoon / 42 owners version,catamaran,4,5,28519.2818,3.1699,True,683110.4891
+catamaran / lagoon / 420,catamaran,4,28,72081.2281,21.3706,True,377158.1873
+catamaran / lagoon / 421,catamaran,4,20,39916.8417,8.9991,True,534797.5709
+catamaran / lagoon / 440,catamaran,0,58,38405.3640,9.9537,True,347187.5543
+catamaran / lagoon / 450,catamaran,0,146,49009.1843,10.0069,True,471930.5013
+catamaran / lagoon / 450 owners version,catamaran,3,2,75551.5122,15.1046,True,543319.4344
+catamaran / lagoon / 450f,catamaran,3,55,68461.2760,12.4838,True,569652.0261
+catamaran / lagoon / 450s,catamaran,1,13,39696.7528,2.1816,True,856885.3616
+catamaran / lagoon / 45f,catamaran,3,1,95388.6868,20.1712,True,569652.0261
+catamaran / lagoon / 46,catamaran,1,2,60396.0090,8.4331,True,953922.3980
+catamaran / lagoon / 50,catamaran,4,8,61417.4859,5.9929,True,1081013.2147
+catamaran / lagoon / 50 owners version,catamaran,0,1,90606.9890,20.1349,True,372365.3490
+catamaran / lagoon / 500,catamaran,2,33,65437.5551,11.0075,True,1382561.2270
+catamaran / lagoon / 50f,catamaran,0,3,190795.4077,11.8797,True,768926.9460
+catamaran / lagoon / 52,catamaran,0,29,179091.0443,17.6414,True,737465.2036
+catamaran / lagoon / 52 sport,catamaran,0,2,338886.9715,28.3535,True,823418.5780
+catamaran / lagoon / 52f,catamaran,2,17,246087.6212,26.7093,True,2081374.2849
+catamaran / lagoon / 570,catamaran,1,1,71764.3515,10.1759,True,931545.5952
+catamaran / leopard / 38,catamaran,0,1,6337.7800,3.4258,True,177744.7929
+catamaran / leopard / 39,catamaran,2,8,94821.2281,34.5723,True,609016.4730
+catamaran / leopard / 40,catamaran,3,11,65727.8380,14.5012,True,291364.1119
+catamaran / leopard / 43,catamaran,3,1,32976.9693,15.9534,True,231954.8300
+catamaran / leopard / 44,catamaran,1,29,66551.7009,14.3072,True,452797.4808
+catamaran / leopard / 45,catamaran,1,4,28341.8520,4.2620,True,774404.9172
+catamaran / leopard / 46,catamaran,4,8,59386.8874,7.5501,False,470725.8039
+catamaran / leopard / 47,catamaran,3,3,109129.8720,26.7130,False,294311.0824
+catamaran / leopard / 48,catamaran,3,21,87233.2245,6.9438,False,505992.9515
+catamaran / leopard / 48 crewed version,catamaran,3,2,71885.2715,16.7251,True,507985.0776
+catamaran / leopard / sunsail 404,catamaran,2,1,163741.9235,172.3599,True,729376.3087
+catamaran / maine cat / 41,catamaran,2,2,23845.3758,6.0259,True,1114812.8070
+catamaran / manta / 42 mk ii,catamaran,3,4,24127.3840,10.1819,True,272306.4665
+catamaran / manta / 42 mk iv,catamaran,1,2,36462.5186,13.5046,True,437946.8810
+catamaran / nautitech / 40,catamaran,1,12,25891.1628,10.0060,True,333595.9013
+catamaran / nautitech / 40 open,catamaran,1,20,43229.8420,7.5851,True,523895.2905
+catamaran / nautitech / 40.2,catamaran,4,3,20916.3547,15.9083,True,328682.1161
+catamaran / nautitech / 402,catamaran,2,1,87343.8014,43.6741,True,735499.2862
+catamaran / nautitech / 44,catamaran,2,1,16649.1234,5.3278,True,859242.0472
+catamaran / nautitech / 441,catamaran,4,9,54661.8299,18.4914,True,481397.9023
+catamaran / nautitech / 442 owners version,catamaran,1,2,82309.2119,18.8143,True,518702.9107
+catamaran / nautitech / 46 fly,catamaran,3,9,62794.8171,8.0124,True,584786.2497
+catamaran / nautitech / 46 open,catamaran,3,11,59060.4243,9.3365,True,584786.2497
+catamaran / nautitech / 47,catamaran,1,8,72614.9784,24.9051,True,567883.7895
+catamaran / nautitech / 542,catamaran,4,3,199070.5763,13.3703,True,1003517.8208
+catamaran / nautitech / open 40,catamaran,2,1,23455.0453,6.4362,True,875862.7258
+catamaran / outremer / 45,catamaran,1,3,66926.0948,1.5918,True,1220841.9677
+catamaran / outremer / 49,catamaran,0,4,130085.6522,21.1148,True,500317.4771
+catamaran / privilege / 435,catamaran,4,4,58314.7665,19.0430,True,404010.9862
+catamaran / privilege / 495,catamaran,1,5,43344.5115,8.7882,True,596106.3884
+catamaran / privilege / series 5,catamaran,4,5,107613.4070,5.3075,True,1808241.1400
+catamaran / seawind / 1160,catamaran,2,2,103489.0447,30.0247,True,627016.6551
+catamaran / seawind / 1190 sport,catamaran,4,2,180169.2363,45.0423,True,845821.9918
+catamaran / seawind / 1250,catamaran,2,1,108698.2490,23.8897,True,940616.6305
+catamaran / seawind / 1260,catamaran,4,2,124967.1735,21.0029,True,1037824.8692
+catamaran / voyage yachts / 500,catamaran,3,3,86630.3733,4.8840,False,447127.8081
+catamaran / voyage yachts / 500 owner's version,catamaran,4,1,28468.0082,4.7845,True,883383.7487
+catamaran / voyage yachts / voyage 480,catamaran,2,1,8994.0957,1.4577,True,1761194.3684
+catamaran / voyage yachts / voyage 520 dc,catamaran,0,1,116507.4892,17.2604,True,558679.2076
+monohull / alliage / 44,monohull,4,1,120443.7943,33.6166,True,263301.6202
+monohull / alliage / azzuro 53,monohull,1,1,48999.6209,8.1490,True,678134.8121
+monohull / allures / 44,monohull,3,3,94152.6400,19.4610,False,252644.2170
+monohull / alubat / cigale 16,monohull,2,1,56403.8720,16.0119,True,561991.4711
+monohull / alubat / ovni 395,monohull,2,3,61174.2965,19.8764,True,245861.0994
+monohull / amel / 54,monohull,4,3,86017.7606,17.0423,True,471936.7622
+monohull / archambault / 40 rc,monohull,0,6,42286.8333,36.5942,True,214013.3873
+monohull / azuree / 40,monohull,1,1,92542.6109,72.5580,True,263169.5561
+monohull / azuree / 46,monohull,2,1,91360.3802,19.0363,True,513813.1982
+monohull / b-yachts / 38,monohull,4,1,15956.2604,7.6910,True,217042.5176
+monohull / b-yachts / brenta b42,monohull,1,1,142031.3338,25.9839,True,484192.6348
+monohull / bavaria / 38 cruiser,monohull,4,11,12306.9406,17.0222,True,88077.9646
+monohull / bavaria / 39 cruiser,monohull,1,23,14825.4565,17.2524,True,100255.7203
+monohull / bavaria / 40 cruiser,monohull,1,28,16908.9023,13.5142,True,129841.3705
+monohull / bavaria / 40s cruiser,monohull,0,10,19275.6079,16.0040,True,141198.3441
+monohull / bavaria / 41 cruiser,monohull,3,23,41238.3361,20.7973,False,153604.5932
+monohull / bavaria / 42 cruiser,monohull,1,11,15881.4180,12.5068,True,118780.6517
+monohull / bavaria / 42 match,monohull,1,4,24900.6954,52.1528,True,109246.9862
+monohull / bavaria / 42 vision,monohull,4,1,68658.3297,31.4104,True,178800.3877
+monohull / bavaria / 44 vision,monohull,3,3,37778.1898,23.5925,True,127449.4577
+monohull / bavaria / 45 cruiser,monohull,2,20,23739.7207,10.6226,True,200174.0398
+monohull / bavaria / 46 cruiser,monohull,4,1,32166.0629,24.7622,True,185344.0002
+monohull / bavaria / 47 cruiser,monohull,0,4,59337.2965,35.3498,True,180459.6945
+monohull / bavaria / 49 cruiser,monohull,3,2,25842.6842,24.3806,True,159324.4702
+monohull / bavaria / 50 cruiser,monohull,2,40,30230.3529,18.6730,True,206819.8685
+monohull / bavaria / 51 cruiser,monohull,4,30,41521.2249,17.3870,False,286451.4174
+monohull / bavaria / 51 cruiser style,monohull,2,1,47409.7491,14.5242,True,359367.2067
+monohull / bavaria / 56 cruiser,monohull,1,29,50200.8391,10.2759,False,317402.1181
+monohull / bavaria / c45 holiday,monohull,2,3,69554.8244,20.2957,True,323855.9271
+monohull / bavaria / cruiser 46,monohull,0,76,26632.9450,18.4431,True,162424.5825
+monohull / bavaria / cruiser 46 style,monohull,4,1,58399.5903,20.8779,True,259750.6864
+monohull / bavaria / cruiser 46s,monohull,1,1,65835.5125,21.9668,True,286112.5382
+monohull / bavaria / cruiser 50,monohull,3,3,77888.3862,27.5175,False,153046.0124
+monohull / bavaria / vision 46,monohull,2,8,61169.5693,20.0010,True,268001.5382
+monohull / beneteau / 40,monohull,1,1,21683.1612,13.6372,True,172434.5612
+monohull / beneteau / 41.1,monohull,0,1,32624.8313,20.8233,True,227112.0483
+monohull / beneteau / 423,monohull,1,4,18398.2994,11.8587,True,149262.1098
+monohull / beneteau / 43,monohull,4,7,15408.2837,3.2733,True,182344.3442
+monohull / beneteau / 523,monohull,0,2,42379.4845,12.8066,True,303473.0171
+monohull / beneteau / 56,monohull,4,2,155425.9640,36.5031,False,277166.1671
+monohull / beneteau / america 50,monohull,2,2,107825.9491,155.3121,False,271823.0267
+monohull / beneteau / cyclades 39.3,monohull,0,25,17126.6300,16.2954,True,110936.0069
+monohull / beneteau / cyclades 43,monohull,2,1,35972.4066,39.5123,True,166256.2163
+monohull / beneteau / cyclades 43.3,monohull,1,6,13021.1883,10.7238,True,146353.6237
+monohull / beneteau / cyclades 43.4,monohull,2,10,27145.8653,26.5392,True,166256.2163
+monohull / beneteau / cyclades 50.5,monohull,2,21,71148.0595,47.6385,False,288747.3103
+monohull / beneteau / first 40,monohull,0,11,35431.9157,23.4465,False,140943.7891
+monohull / beneteau / first 40 cr,monohull,4,2,57713.4859,32.6028,True,137714.2283
+monohull / beneteau / first 40.7,monohull,1,4,36111.0085,21.4196,True,132873.2709
+monohull / beneteau / first 44.7,monohull,2,9,12149.6948,5.7789,True,204103.2251
+monohull / beneteau / first 45,monohull,4,8,35833.1068,17.8752,True,184356.8462
+monohull / beneteau / first 47.7,monohull,4,1,17609.4659,13.8067,True,161805.4413
+monohull / beneteau / first 50,monohull,1,11,79644.4381,27.3853,True,226027.7820
+monohull / beneteau / first 50 sport,monohull,1,1,113354.2322,38.0878,True,235506.1284
+monohull / beneteau / moorings 42.3,monohull,2,1,115395.0312,164.8500,False,241302.1162
+monohull / beneteau / moorings 43.5,monohull,2,1,132618.2551,167.8712,False,277464.0960
+monohull / beneteau / oceanis 38,monohull,0,14,16785.2746,8.2796,True,197529.2794
+monohull / beneteau / oceanis 38.1,monohull,1,5,46668.0053,16.7189,True,224563.5665
+monohull / beneteau / oceanis 40,monohull,1,35,16236.8053,14.4250,True,146894.6701
+monohull / beneteau / oceanis 41,monohull,3,24,35574.4890,18.2526,False,174887.3616
+monohull / beneteau / oceanis 41 owners version,monohull,3,1,51808.4497,23.5493,True,180580.2226
+monohull / beneteau / oceanis 41.1,monohull,2,5,40064.2140,17.3755,True,250388.6921
+monohull / beneteau / oceanis 423,monohull,1,12,6931.9502,4.6110,True,186510.1781
+monohull / beneteau / oceanis 43,monohull,1,33,21482.2455,13.7557,True,171135.3632
+monohull / beneteau / oceanis 43 family,monohull,0,2,26039.2060,23.3256,True,173618.9133
+monohull / beneteau / oceanis 43.4,monohull,2,1,1282.8259,0.9779,True,173014.5245
+monohull / beneteau / oceanis 45,monohull,1,44,37938.0588,12.2283,True,262841.2299
+monohull / beneteau / oceanis 46,monohull,0,23,23775.8108,9.7945,True,206229.7848
+monohull / beneteau / oceanis 46 family,monohull,1,2,46199.9717,34.1343,True,230326.6996
+monohull / beneteau / oceanis 46 owner version,monohull,3,1,1436.3562,0.8958,True,167396.8081
+monohull / beneteau / oceanis 46.1,monohull,0,4,54531.7056,11.8422,True,402366.0039
+monohull / beneteau / oceanis 473,monohull,0,9,24860.8019,2.4157,True,179079.2080
+monohull / beneteau / oceanis 48,monohull,0,23,42897.8195,14.6040,True,313414.0892
+monohull / beneteau / oceanis 49,monohull,2,7,27657.6042,10.3828,True,314496.8283
+monohull / beneteau / oceanis 50,monohull,1,38,25955.2200,9.8795,True,252533.0493
+monohull / beneteau / oceanis 50 f g5,monohull,4,1,23507.5753,13.1327,True,226660.3610
+monohull / beneteau / oceanis 50 family,monohull,2,4,37300.7552,20.8591,True,302677.6133
+monohull / beneteau / oceanis 50.5,monohull,3,4,53261.3624,30.2997,True,244914.7228
+monohull / beneteau / oceanis 51,monohull,1,1,38789.3168,27.9060,True,231469.7874
+monohull / beneteau / oceanis 51.1,monohull,0,6,46891.9399,10.9847,True,496205.2253
+monohull / beneteau / oceanis 523,monohull,2,6,67463.1873,15.3956,True,300290.5731
+monohull / beneteau / oceanis 523 a,monohull,0,1,18145.9350,9.3484,True,243758.9357
+monohull / beneteau / oceanis 54,monohull,0,22,39403.6650,17.6695,True,294510.9277
+monohull / beneteau / oceanis 55,monohull,3,17,81099.4319,15.4470,True,415798.1912
+monohull / beneteau / oceanis 55.1,monohull,0,3,195468.6127,26.4896,True,602314.9480
+monohull / beneteau / oceanis clipper 423,monohull,3,8,17484.4333,14.7795,True,121713.3850
+monohull / beneteau / oceanis clipper 473,monohull,3,4,8162.6667,5.6234,True,157395.4283
+monohull / beneteau / oceanis clipper 523,monohull,4,7,21692.5955,10.1181,True,232780.4575
+monohull / beneteau / sense 43,monohull,2,2,18787.9544,9.4844,True,233927.9300
+monohull / beneteau / sense 46,monohull,1,1,129867.4379,40.3447,True,242082.7522
+monohull / beneteau / sense 50,monohull,2,12,96407.3594,27.6968,True,349472.4209
+monohull / beneteau / sense 51,monohull,0,1,264582.3198,40.3350,True,457811.1085
+monohull / beneteau / sense 55,monohull,2,2,10098.0811,2.7621,True,492897.3555
+monohull / bestevaer / 49st,monohull,2,2,306511.9374,36.7465,False,691366.2455
+monohull / bestevaer / 53st,monohull,0,1,360210.2427,39.5391,True,636571.9080
+monohull / boreal / 44,monohull,2,1,202339.8488,33.6518,True,525922.7536
+monohull / boreal / 47,monohull,4,1,124578.3503,17.3242,True,654142.2532
+monohull / c&c / 115,monohull,2,5,41175.8493,34.1767,True,231773.7103
+monohull / c&c / 121,monohull,3,1,21193.8093,11.4623,True,172287.9471
+monohull / cabo rico / 42,monohull,4,3,37821.3554,12.0400,True,328076.8865
+monohull / caliber / 40 lrc se,monohull,0,1,51129.5019,19.7411,True,247209.5809
+monohull / caliber / 47 lrc se,monohull,3,2,75652.1704,23.6676,True,423209.3066
+monohull / caliber / 47lrc,monohull,2,1,33421.2645,8.5718,True,517316.6625
+monohull / catalina / 375,monohull,4,1,29969.7200,17.3141,True,167795.4047
+monohull / catalina / 385,monohull,1,3,13110.7568,6.6834,True,261271.5607
+monohull / catalina / 387,monohull,1,4,13553.6636,8.2368,True,172492.1406
+monohull / catalina / 400 mk ii,monohull,4,1,14938.5359,10.3024,True,179612.2150
+monohull / catalina / 42 mk ii,monohull,2,8,25107.4400,16.4336,True,250378.3203
+monohull / catalina / 425,monohull,1,1,54351.4329,17.2544,True,455091.5604
+monohull / catalina / 445,monohull,4,8,23476.8322,7.4995,True,324728.2803
+monohull / catalina / 470,monohull,3,4,14031.1907,3.5073,True,298738.5579
+monohull / catalina / morgan 440,monohull,3,6,23644.7114,12.3556,True,247289.2152
+monohull / catalina / morgan 440 ds sloop,monohull,2,1,15785.6639,7.8928,True,261965.6042
+monohull / comar / comet 41s,monohull,1,8,13158.3031,5.5998,True,175341.1029
+monohull / comar / comet 450,monohull,4,1,62737.3269,52.1702,True,204063.7037
+monohull / comar / comet 45s,monohull,1,6,41430.2816,19.9238,True,251827.6546
+monohull / comar / comet 51s,monohull,1,1,41635.6370,20.7737,True,300402.4588
+monohull / comar / comet 52 rs,monohull,0,4,18450.4411,7.7150,True,323064.6462
+monohull / contest / 42cs,monohull,0,2,219652.7867,32.1639,True,554298.6686
+monohull / contest / 45cs,monohull,0,2,168306.8294,33.3877,True,398197.6580
+monohull / contest / 50cs,monohull,0,1,238764.1171,40.9917,True,403037.1378
+monohull / contest / 55cs,monohull,3,1,56008.6009,9.5070,True,677463.8437
+monohull / dehler / 37,monohull,1,1,80254.0139,68.0119,True,235583.1891
+monohull / dehler / 38 competition,monohull,3,1,16969.0284,7.2517,True,233467.7960
+monohull / dehler / 39 sq,monohull,4,2,40015.4320,21.2797,True,159624.0862
+monohull / dehler / 41,monohull,1,5,17806.1188,8.9539,True,226130.9012
+monohull / dehler / 41 cr,monohull,2,2,24425.2832,13.8674,True,213195.1788
+monohull / dehler / 42,monohull,1,3,32912.6736,10.6146,True,338335.6994
+monohull / dehler / 44,monohull,0,1,6885.4044,3.5650,True,218913.4776
+monohull / dehler / 44 sq,monohull,0,1,19032.4044,9.2713,True,218913.4776
+monohull / dehler / 45,monohull,4,1,37374.0651,18.5266,True,266328.9941
+monohull / dehler / 46,monohull,4,5,50833.8056,11.1106,True,448402.4989
+monohull / dehler / 47,monohull,3,3,43098.9719,22.4842,True,254040.7587
+monohull / dehler / 47 sq,monohull,3,2,16553.6104,6.5684,True,259958.9692
+monohull / dehler / varianta 44,monohull,3,1,201918.5230,186.7748,False,331079.0935
+monohull / delphia / 40,monohull,3,5,42183.6720,71.6640,False,156693.2936
+monohull / delphia / 46 cc,monohull,2,1,43869.2354,13.9442,True,464330.7196
+monohull / discovery / 55,monohull,2,2,667500.8009,45.9712,False,893629.4590
+monohull / dufour / 380,monohull,3,1,23304.8534,23.3165,True,128308.1671
+monohull / dufour / 382 gl,monohull,0,3,8876.0530,4.5551,True,157459.4582
+monohull / dufour / 385,monohull,3,3,9502.7632,10.6268,True,91300.4897
+monohull / dufour / 385 gl,monohull,4,5,6641.7645,7.1207,True,110111.6837
+monohull / dufour / 390,monohull,2,2,6682.5000,3.1711,True,275096.3233
+monohull / dufour / 40,monohull,0,1,7148.3518,7.3653,True,120143.4236
+monohull / dufour / 40 performance,monohull,4,4,10824.9996,8.4167,True,126002.3604
+monohull / dufour / 405,monohull,0,1,38433.1252,42.1851,True,149020.3225
+monohull / dufour / 405 gl,monohull,4,6,21597.1272,14.6305,True,152600.0916
+monohull / dufour / 40e,monohull,4,1,33014.7418,20.9019,True,148170.5198
+monohull / dufour / 40e performance,monohull,2,3,45275.1344,21.6245,True,175733.1088
+monohull / dufour / 410,monohull,2,3,8357.2995,7.5828,True,208481.4554
+monohull / dufour / 410 gl,monohull,2,8,30329.3653,16.2024,True,222217.7196
+monohull / dufour / 412,monohull,1,7,18934.9042,7.7186,True,218329.7423
+monohull / dufour / 412 gl,monohull,2,6,13616.6493,7.2363,True,237671.2212
+monohull / dufour / 425,monohull,3,1,13032.1097,8.5830,True,145340.7864
+monohull / dufour / 425 gl,monohull,3,4,14659.5995,7.4655,True,149223.6955
+monohull / dufour / 430,monohull,2,1,10856.3984,4.0625,True,368782.9635
+monohull / dufour / 430 gl,monohull,0,4,39564.4284,13.9047,True,338593.0933
+monohull / dufour / 44,monohull,4,2,23384.2794,14.8560,True,146770.6178
+monohull / dufour / 44 performance,monohull,2,2,3004.2285,2.2679,True,185370.7431
+monohull / dufour / 445,monohull,2,1,35288.6095,15.3711,True,261272.4549
+monohull / dufour / 445 gl,monohull,1,6,45547.7638,25.8529,True,231777.9315
+monohull / dufour / 45 performance,monohull,3,1,5659.4631,3.1061,True,197524.0218
+monohull / dufour / 450 gl,monohull,0,4,38919.4152,19.1039,True,256296.7200
+monohull / dufour / 450 liberty version,monohull,4,1,5776.4496,2.9027,True,235528.4973
+monohull / dufour / 455,monohull,0,5,12707.8029,9.1549,True,169346.1391
+monohull / dufour / 455 gl,monohull,2,11,20881.2657,11.0021,True,217554.0181
+monohull / dufour / 45e performance,monohull,2,4,25199.3997,13.8564,True,239400.1156
+monohull / dufour / 460,monohull,3,8,59569.1244,32.3896,True,291426.6221
+monohull / dufour / 460 gl,monohull,0,19,53384.0778,23.3481,True,319072.8792
+monohull / dufour / 460 performance,monohull,0,1,81213.1239,37.1644,True,343733.0841
+monohull / dufour / 485,monohull,4,2,36796.5902,16.0090,True,208888.6804
+monohull / dufour / 485 gl,monohull,2,5,21835.5918,9.9232,True,253745.2171
+monohull / dufour / 500,monohull,3,2,101687.4965,49.2717,True,325644.3740
+monohull / dufour / 500 gl,monohull,4,5,53705.4543,7.0259,True,314759.4029
+monohull / dufour / 512 gl,monohull,1,3,88867.8843,25.0502,True,406816.5162
+monohull / dufour / 520,monohull,3,5,46803.9477,8.6348,True,432140.3291
+monohull / dufour / 520 gl,monohull,1,3,50101.4563,7.8512,True,476013.7376
+monohull / dufour / 520 gl owner version,monohull,4,1,86992.9369,18.1161,True,448577.1167
+monohull / dufour / 525 gl,monohull,1,8,89590.3013,22.7354,False,266630.1193
+monohull / dufour / 56 exclusive,monohull,0,1,51150.3576,12.1353,True,528624.5492
+monohull / elan / 394 impression,monohull,0,1,24755.3307,23.2853,True,152511.7267
+monohull / elan / 40 e5,monohull,2,1,53285.1525,25.7976,True,183291.5630
+monohull / elan / 40 impression,monohull,3,6,8372.0896,4.0402,True,177263.7271
+monohull / elan / 410,monohull,3,2,10585.3749,10.5450,True,102727.4848
+monohull / elan / 434 impression,monohull,2,2,22651.7122,25.6405,True,148804.3288
+monohull / elan / 444 impression,monohull,4,6,53588.0844,51.2827,True,212269.0518
+monohull / elan / 45 impression,monohull,4,9,47565.6642,31.9044,True,235024.0195
+monohull / elan / 450,monohull,3,9,73607.9539,33.8434,False,138389.6564
+monohull / elan / 494 impression,monohull,4,2,78316.1043,48.7042,False,282824.2644
+monohull / elan / 50,monohull,0,2,36959.8774,12.5585,True,388097.4542
+monohull / elan / 50 impression,monohull,3,6,41007.8535,16.6190,True,325521.2094
+monohull / elan / 514 impression,monohull,1,2,38801.3242,26.8706,True,238827.7509
+monohull / elan / gt5,monohull,2,1,121641.8029,35.7905,True,264606.0440
+monohull / elan / impression 384,monohull,3,5,16730.9930,21.9673,True,82972.5908
+monohull / elan / impression 394,monohull,1,1,34743.8018,24.0360,True,133949.9282
+monohull / elan / impression 40,monohull,3,4,54912.3010,25.8159,True,164202.0541
+monohull / elan / impression 434,monohull,1,16,34819.6046,20.3776,True,146800.1335
+monohull / elan / impression 444,monohull,0,1,59150.7859,48.7448,True,206272.0352
+monohull / elan / impression 45,monohull,2,7,27991.0140,8.6683,True,263268.4079
+monohull / elan / impression 494,monohull,3,2,41516.0146,24.8753,True,241860.6960
+monohull / elan / impression 50,monohull,0,4,53299.8872,21.7419,True,357497.0699
+monohull / grand soleil / 37 b&c,monohull,4,1,10978.3961,7.8591,True,184575.6235
+monohull / grand soleil / 39,monohull,4,5,55554.2295,28.5619,True,267521.1106
+monohull / grand soleil / 40,monohull,0,4,56147.9837,55.5226,False,201382.3049
+monohull / grand soleil / 40 b&c,monohull,4,1,33806.8480,22.2595,True,225373.7556
+monohull / grand soleil / 43,monohull,0,7,30893.2391,11.1894,True,243778.6190
+monohull / grand soleil / 43 bc,monohull,4,1,16012.2843,9.0911,True,229732.5411
+monohull / grand soleil / 43 maletto,monohull,4,1,18491.9917,4.9913,True,423265.5103
+monohull / grand soleil / 43 maletto - gs 43,monohull,3,1,41473.7351,11.7731,True,333668.7159
+monohull / grand soleil / 45,monohull,0,9,35510.5571,16.0742,True,250103.5741
+monohull / grand soleil / 45 racing,monohull,2,1,21567.8416,9.5977,True,263244.0629
+monohull / grand soleil / 46,monohull,3,3,33384.5847,10.7651,True,311637.4098
+monohull / grand soleil / 46 jezequel,monohull,1,1,70364.9411,36.2051,True,330341.9964
+monohull / grand soleil / 46 lc,monohull,3,3,134614.9577,26.4935,True,401676.6347
+monohull / grand soleil / 47,monohull,3,1,115606.0051,24.9064,True,373561.5682
+monohull / grand soleil / 48 ocean cruiser,monohull,2,1,121983.5516,66.9489,True,395931.1310
+monohull / grand soleil / 50,monohull,1,15,43417.4261,5.2119,True,340445.0267
+monohull / grand soleil / 54,monohull,0,5,63607.8514,10.5420,True,416920.9644
+monohull / grand soleil / 56,monohull,0,4,62716.6571,16.5674,True,447964.0855
+monohull / grand soleil / 56 extreme,monohull,1,1,46061.1597,9.2484,True,567023.3523
+monohull / hallberg-rassy / 40,monohull,4,4,87646.6424,24.7741,True,282058.2203
+monohull / hallberg-rassy / 412,monohull,3,2,54973.9190,9.6385,False,351540.3509
+monohull / hallberg-rassy / 43,monohull,3,2,69033.8885,18.1777,True,324538.0997
+monohull / hallberg-rassy / 44,monohull,4,1,1257.2828,0.1739,True,773321.7691
+monohull / hallberg-rassy / 48,monohull,0,1,32699.2095,4.6176,True,785586.4462
+monohull / hallberg-rassy / 54,monohull,4,5,301024.9159,31.1839,True,705377.2155
+monohull / hanse / 385,monohull,4,1,17986.1523,9.0383,True,207714.2236
+monohull / hanse / 388,monohull,3,1,8462.8076,4.7074,True,200334.0110
+monohull / hanse / 400,monohull,4,17,12050.5334,10.2082,True,136596.3814
+monohull / hanse / 400 epoxy,monohull,0,1,4263.1333,3.6944,True,142205.6621
+monohull / hanse / 400e,monohull,3,3,21482.2074,17.7407,True,112350.1913
+monohull / hanse / 411,monohull,4,6,10079.3730,9.9687,True,117579.7776
+monohull / hanse / 415,monohull,4,15,20337.3097,9.0433,True,203442.4051
+monohull / hanse / 418,monohull,3,3,46782.4759,16.1336,True,248472.4835
+monohull / hanse / 430,monohull,0,2,3959.9027,2.7069,True,171672.2495
+monohull / hanse / 430e,monohull,3,8,17865.1150,6.8706,True,147815.8482
+monohull / hanse / 445,monohull,4,19,34227.1258,20.2322,True,220467.8722
+monohull / hanse / 455,monohull,2,25,42777.6839,17.9524,True,340959.3337
+monohull / hanse / 461,monohull,4,9,36156.7389,14.7426,False,178105.4681
+monohull / hanse / 470,monohull,4,6,29958.4958,10.8056,True,232975.0285
+monohull / hanse / 470e,monohull,3,9,19152.8081,5.8201,True,186798.4928
+monohull / hanse / 495,monohull,1,8,53600.2070,30.4116,True,327567.8942
+monohull / hanse / 505,monohull,3,15,66968.9932,18.7936,True,352263.8456
+monohull / hanse / 508,monohull,1,2,118810.2376,35.5827,True,560095.1813
+monohull / hanse / 531,monohull,3,6,60344.1783,30.2947,True,243711.2768
+monohull / hanse / 540,monohull,3,3,14128.8631,6.3431,True,250194.0879
+monohull / hanse / 540e,monohull,3,11,28421.5887,7.0963,True,261851.2824
+monohull / hanse / 545,monohull,2,1,40994.3124,11.3250,True,433269.2989
+monohull / hanse / 548,monohull,1,4,104332.3470,19.3258,True,694195.7468
+monohull / hanse / 575,monohull,0,3,78759.9851,14.5452,True,446642.1392
+monohull / hanse / 588,monohull,4,1,197291.7749,27.3013,True,578484.2329
+monohull / harmony / 38,monohull,1,1,48185.2497,72.4057,True,138762.9609
+monohull / harmony / 42 elegance,monohull,4,1,30271.5635,36.3535,True,125313.7831
+monohull / harmony / 47,monohull,1,1,122157.4903,147.9119,False,251039.1802
+monohull / hunter / 38,monohull,1,23,12924.7117,11.6339,True,141230.1983
+monohull / hunter / 380,monohull,1,1,2568.9704,2.3569,True,131106.8221
+monohull / hunter / 39,monohull,2,2,5390.7853,3.5703,True,188651.5357
+monohull / hunter / 40,monohull,1,2,8037.3690,4.5556,True,229570.9532
+monohull / hunter / 41,monohull,0,1,6039.0825,5.0326,True,156416.8574
+monohull / hunter / 41 aft cockpit,monohull,4,1,2430.7630,1.9462,True,134773.6950
+monohull / hunter / 41 deck salon,monohull,2,2,6266.1212,6.6142,True,134616.2445
+monohull / hunter / 41 ds,monohull,0,14,14195.7079,8.8637,True,156416.8574
+monohull / hunter / 44,monohull,2,3,6819.0491,3.0892,True,216458.4863
+monohull / hunter / 44 deck salon,monohull,2,1,31367.2527,19.7278,True,175247.5307
+monohull / hunter / 44 ds,monohull,1,3,7561.3532,3.4727,True,205630.6825
+monohull / hunter / 45 center cockpit,monohull,0,6,22772.5031,10.0631,True,216385.9026
+monohull / hunter / 45 ds,monohull,4,2,33550.9680,17.2420,True,240729.4913
+monohull / hunter / 45cc,monohull,4,2,10213.3683,5.0043,True,203034.3427
+monohull / hunter / 466,monohull,3,1,20303.5936,12.0140,True,157047.4608
+monohull / hunter / 49,monohull,3,6,24467.8621,9.1384,True,270077.1135
+monohull / hunter / 50,monohull,4,2,24746.4704,9.7569,True,315029.8295
+monohull / hunter / 50 center cockpit,monohull,3,3,23840.4862,10.1293,True,330433.9828
+monohull / hunter / ac 50,monohull,4,1,5956.5467,2.1273,True,314199.4266
+monohull / hunter / m-h 40,monohull,0,1,10212.8777,5.9377,True,226900.9716
+monohull / hunter / ov,monohull,1,1,9472.5346,4.3254,True,262892.5411
+monohull / hunter / passage 456,monohull,1,1,43204.3299,30.3188,True,232771.9910
+monohull / hylas / 46,monohull,1,3,42513.8723,6.3735,True,396981.9540
+monohull / hylas / 49,monohull,2,1,130374.6221,28.0388,True,453422.2625
+monohull / island packet / 370,monohull,2,1,41176.5921,24.2358,True,270797.7435
+monohull / island packet / 420,monohull,3,2,23155.7304,7.9656,True,303470.6843
+monohull / island packet / 440,monohull,0,5,66480.2519,19.4342,True,336368.1110
+monohull / island packet / 445,monohull,2,2,6373.9768,2.2776,True,378565.5157
+monohull / island packet / 465,monohull,1,3,42121.2457,11.5517,True,470681.5838
+monohull / island packet / 485,monohull,1,3,96538.7769,20.7499,True,611300.0501
+monohull / island packet / sp cruiser,monohull,4,3,21097.7854,7.5001,True,304319.2006
+monohull / j boats / j 122,monohull,4,11,17758.3201,8.6699,True,216586.3169
+monohull / jeanneau / 39i,monohull,0,1,17446.3237,16.0058,True,107682.0322
+monohull / jeanneau / 409,monohull,3,1,48620.5886,22.2012,True,181814.3288
+monohull / jeanneau / 42 ds,monohull,2,1,20572.4906,12.1731,True,197178.6402
+monohull / jeanneau / 45 sun odyssey performance,monohull,1,1,840.6233,0.5789,True,187694.7243
+monohull / jeanneau / 469,monohull,1,1,7804.2354,2.6101,True,388905.9158
+monohull / jeanneau / 49i,monohull,0,1,22447.0612,11.2291,True,254152.8724
+monohull / jeanneau / 509,monohull,4,1,110163.0346,31.2651,True,265875.3173
+monohull / jeanneau / 51,monohull,0,4,83896.6358,16.5386,True,405123.1656
+monohull / jeanneau / 53,monohull,2,43,62383.2677,25.4867,True,386371.0825
+monohull / jeanneau / sun odyessy 41ds,monohull,1,1,52187.1975,20.8832,True,248031.1936
+monohull / jeanneau / sun odyssey 389,monohull,3,12,18779.1070,8.5469,True,180415.5237
+monohull / jeanneau / sun odyssey 39 ds,monohull,3,8,26412.7737,19.9813,True,97351.2273
+monohull / jeanneau / sun odyssey 39i,monohull,0,21,11764.0752,8.9950,True,116191.8161
+monohull / jeanneau / sun odyssey 39i performance,monohull,1,1,17151.4664,15.3439,True,120858.9522
+monohull / jeanneau / sun odyssey 40,monohull,1,1,9347.6139,9.0547,True,120893.3750
+monohull / jeanneau / sun odyssey 40.3,monohull,4,13,12801.4099,7.8015,True,106311.7603
+monohull / jeanneau / sun odyssey 40.9,monohull,1,1,12117.7984,9.5022,True,176066.7224
+monohull / jeanneau / sun odyssey 409,monohull,4,26,24975.8354,13.9201,True,160580.7463
+monohull / jeanneau / sun odyssey 410,monohull,3,1,22153.6586,8.8966,True,240879.2194
+monohull / jeanneau / sun odyssey 419,monohull,2,14,19095.8728,6.4385,True,279454.7136
+monohull / jeanneau / sun odyssey 41ds,monohull,1,2,62009.5854,26.4119,True,216702.0911
+monohull / jeanneau / sun odyssey 42,monohull,4,2,6757.4496,4.9138,True,144764.7782
+monohull / jeanneau / sun odyssey 42 ds,monohull,3,14,34565.8690,18.1322,False,129380.9777
+monohull / jeanneau / sun odyssey 42i,monohull,2,23,25759.1642,24.0574,True,174463.5564
+monohull / jeanneau / sun odyssey 42i performance,monohull,3,2,28534.9259,19.1440,True,126224.9360
+monohull / jeanneau / sun odyssey 43 ds,monohull,0,3,40565.2129,21.9716,True,149945.8844
+monohull / jeanneau / sun odyssey 439,monohull,2,27,28778.8684,16.8616,True,230362.6308
+monohull / jeanneau / sun odyssey 44 ds,monohull,4,8,48300.4017,14.7958,True,239719.2761
+monohull / jeanneau / sun odyssey 440,monohull,3,8,83361.9566,25.1141,False,240265.9772
+monohull / jeanneau / sun odyssey 449,monohull,1,9,54221.4013,24.7470,True,324402.5823
+monohull / jeanneau / sun odyssey 44i,monohull,0,15,29887.6357,22.6222,True,186000.8439
+monohull / jeanneau / sun odyssey 45,monohull,3,27,21070.6786,17.0182,True,147221.9929
+monohull / jeanneau / sun odyssey 45 ds,monohull,1,18,34097.8020,16.2250,True,206191.5009
+monohull / jeanneau / sun odyssey 45 performance,monohull,4,1,5458.4606,4.0841,True,152306.7013
+monohull / jeanneau / sun odyssey 469,monohull,3,25,41191.2982,19.5814,False,231051.0302
+monohull / jeanneau / sun odyssey 479,monohull,1,8,40135.6589,18.8586,True,319486.4309
+monohull / jeanneau / sun odyssey 48 ds,monohull,0,1,49603.8343,24.0204,True,180744.7596
+monohull / jeanneau / sun odyssey 49,monohull,4,14,26632.9935,11.0232,True,172739.5217
+monohull / jeanneau / sun odyssey 49 ds,monohull,0,16,56930.9180,24.8947,False,199141.6185
+monohull / jeanneau / sun odyssey 49 owners version,monohull,2,3,66703.0260,27.8595,True,265381.9695
+monohull / jeanneau / sun odyssey 490,monohull,4,4,56346.3397,15.4886,True,384949.4705
+monohull / jeanneau / sun odyssey 49ds,monohull,1,1,29038.6429,14.1456,True,228433.7317
+monohull / jeanneau / sun odyssey 49i,monohull,2,18,58521.3876,46.7865,False,265381.9695
+monohull / jeanneau / sun odyssey 49i performance,monohull,1,2,36031.6220,28.9221,True,238012.9702
+monohull / jeanneau / sun odyssey 50 ds,monohull,2,28,37163.2153,14.6937,True,290362.6290
+monohull / jeanneau / sun odyssey 509,monohull,3,23,54195.7507,25.1444,True,295556.5765
+monohull / jeanneau / sun odyssey 519,monohull,2,13,59197.6632,20.4718,True,499649.8353
+monohull / jeanneau / sun odyssey 53,monohull,0,4,25923.2255,5.8355,True,439471.7885
+monohull / jeanneau / sun odyssey 54 ds,monohull,0,42,77809.8777,18.7472,True,280769.8933
+monohull / malo / 40,monohull,0,2,56302.0461,17.1625,True,277146.3899
+monohull / malo / 40 classic,monohull,1,1,52482.1513,15.2366,True,349814.0197
+monohull / malo / 40 classic mk il,monohull,0,1,181260.6053,42.6351,False,250771.0444
+monohull / malo / 43 classic,monohull,1,1,31246.1111,8.9008,True,390253.3925
+monohull / malo / 46,monohull,2,1,20332.8070,5.1721,True,504727.8012
+monohull / maxi / 1200,monohull,0,1,151790.1200,56.8007,True,498840.4909
+monohull / maxi / 1300,monohull,4,4,136453.4823,42.8198,False,213531.2823
+monohull / moody / 45 classic,monohull,3,2,158523.9969,55.4355,False,474116.1697
+monohull / moody / 45 ds,monohull,4,3,100181.2505,26.6454,True,346732.9786
+monohull / moody / 45 ds e,monohull,2,1,78745.2766,19.9468,True,462123.2958
+monohull / moody / 49,monohull,2,1,99258.5706,24.3915,True,459589.3266
+monohull / moody / 54,monohull,2,1,24262.9135,2.6401,True,1395017.1089
+monohull / morris / m42,monohull,4,2,137289.8238,27.6907,False,312226.2634
+monohull / morris / m42x,monohull,0,1,265410.6662,33.3850,True,627816.3437
+monohull / morris / ocean series 48,monohull,4,1,60923.9758,12.7190,True,349727.4182
+monohull / najad / 380,monohull,1,1,53723.5107,23.0419,True,191670.9801
+monohull / najad / 440 cc,monohull,2,1,146114.1633,35.3698,True,356708.6122
+monohull / najad / 505,monohull,4,1,29115.4646,3.8224,True,870675.6357
+monohull / nauticat / 385,monohull,3,1,92411.0886,30.1507,True,220659.8096
+monohull / nauticat / 42,monohull,3,1,58915.3346,12.2807,True,441112.7293
+monohull / nauticat / 44,monohull,4,1,3142.1659,0.9761,True,320200.5426
+monohull / nauticat / 441,monohull,0,2,129870.1332,24.2346,True,433909.2161
+monohull / nauticat / 441 ketch,monohull,1,1,85551.1371,17.6516,True,489852.1901
+monohull / nautor / swan 46,monohull,4,1,159360.5746,29.1542,True,430351.8423
+monohull / nautor / swan 50,monohull,4,1,419632.2881,31.9873,True,987152.7399
+monohull / nautor / swan 54,monohull,2,1,497436.8456,31.5012,True,1336913.3428
+monohull / nautor / swan clubswan 50,monohull,3,1,320456.5493,26.3852,True,778031.3368
+monohull / nordship / 380ds,monohull,3,1,177424.9479,48.8493,False,194623.9263
+monohull / nordship / dsc 38,monohull,2,1,11845.4903,5.9102,True,188717.8717
+monohull / oyster / 46,monohull,3,1,80119.7298,16.0561,True,441774.3184
+monohull / oyster / 475,monohull,0,2,42933.0395,5.0818,True,954466.8851
+monohull / oyster / 53,monohull,0,1,100986.0611,15.6283,True,590737.6269
+monohull / oyster / 54,monohull,1,4,156298.6280,22.3422,True,803755.6188
+monohull / oyster / 545,monohull,3,1,385981.4411,30.6568,True,927223.7397
+monohull / passport / 470,monohull,2,1,71923.9863,14.7084,True,543082.6825
+monohull / passport / 470 center cockpit,monohull,0,2,62256.4779,12.0762,True,525589.3132
+monohull / passport / 545 aft cockpit,monohull,3,1,129537.2752,14.4734,True,1097463.1918
+monohull / passport / vista 515 center cockpit,monohull,0,1,139284.9968,21.9346,True,576929.4607
+monohull / passport / vista 545 center cockpit,monohull,3,2,64901.0893,6.8052,True,963892.4508
+monohull / poncin / harmony 47,monohull,3,2,150951.7225,152.1805,False,280691.9499
+monohull / poncin / harmony 52,monohull,3,3,284819.0621,315.4109,False,391228.8959
+monohull / rm yachts / 1260,monohull,4,1,42451.3871,12.7084,True,363066.5047
+monohull / rm yachts / rm 12.60,monohull,3,2,87786.6128,27.9017,True,224960.3716
+monohull / rm yachts / rm 12.70,monohull,0,1,31306.3850,7.6945,True,523900.3868
+monohull / rm yachts / rm 1200,monohull,0,1,79848.5920,59.7678,True,251628.0580
+monohull / rm yachts / rm 1270,monohull,0,1,92501.8491,22.7320,True,593787.7908
+monohull / rustler / 42,monohull,0,2,121132.4251,29.6854,True,344833.2349
+monohull / rustler / 44,monohull,2,1,127215.7499,25.8362,True,483769.7430
+monohull / sabre / 386,monohull,3,1,11815.7036,6.0595,True,213624.1207
+monohull / sabre / 426,monohull,0,4,27646.9792,9.3061,True,318139.5123
+monohull / sabre / 456 mk ii,monohull,4,1,69016.0885,13.5592,True,444227.8611
+monohull / salona / 38,monohull,1,2,38377.7011,28.0851,True,206757.3513
+monohull / salona / 40,monohull,1,1,17959.2669,14.9306,True,123812.7589
+monohull / salona / 42,monohull,2,1,18340.7338,9.4369,True,231553.6029
+monohull / salona / 44,monohull,2,2,62229.7099,18.3409,True,299692.8028
+monohull / salona / 45,monohull,4,5,37163.0968,39.3268,True,166546.7112
+monohull / salona / s380,monohull,4,1,21360.5760,8.8791,True,247455.2051
+monohull / salona / s41,monohull,4,1,39327.9522,17.0991,True,299952.1286
+monohull / shearwater / 39,monohull,3,2,51346.3161,21.0279,False,184685.6418
+monohull / sly / 42,monohull,1,2,26426.2618,12.8343,True,220111.9205
+monohull / sly / 47,monohull,3,1,106835.2793,47.0333,True,355734.2736
+monohull / sly / 48c,monohull,2,1,17865.1542,5.8830,True,441655.5463
+monohull / sly / 53,monohull,0,4,33655.1664,8.7671,True,392875.4485
+monohull / solaris / 42,monohull,3,1,26029.8506,7.9367,True,319127.2317
+monohull / solaris / 44,monohull,0,2,88747.1213,19.3602,True,413491.0875
+monohull / solaris / 48,monohull,3,2,74236.8324,23.0203,True,441943.0773
+monohull / solaris / 48 one,monohull,1,1,3095.1039,0.7964,True,485436.0110
+monohull / solaris / 50,monohull,1,1,152859.7163,17.2386,True,898788.2741
+monohull / solaris / one 44,monohull,3,1,65989.5474,16.4624,True,352613.5938
+monohull / southerly / 135,monohull,1,1,125356.4906,42.4937,True,513300.9843
+monohull / southerly / 38,monohull,2,2,38059.1910,11.6561,True,340102.8750
+monohull / southerly / 42 rst,monohull,1,1,28144.2646,9.3655,True,398596.5780
+monohull / southerly / 420,monohull,0,2,147903.5018,28.3791,True,454741.7285
+monohull / southerly / 48,monohull,3,1,330821.0308,27.7436,True,915530.9520
+monohull / southerly / 535,monohull,4,1,4625.2733,0.4649,True,992403.8855
+monohull / sunbeam / 39,monohull,4,1,21191.8400,11.3631,True,184708.1517
+monohull / sunbeam / 42.1,monohull,2,1,67628.2550,17.8105,True,403307.7211
+monohull / sunbeam / 53,monohull,1,1,664.2547,0.1662,True,475885.2869
+monohull / sweden yachts / 42,monohull,4,1,77233.5887,46.3941,True,269736.9077
+monohull / sweden yachts / 45,monohull,2,1,67792.1439,19.3114,True,326656.0919
+monohull / sweden yachts / 54,monohull,3,1,277449.8299,38.1624,True,506034.7131
+monohull / tartan / 4000,monohull,0,1,45708.7920,12.7323,True,363554.6842
+monohull / tartan / 4300,monohull,4,6,69312.0197,17.7010,True,381957.3538
+monohull / tartan / 4400,monohull,1,3,30916.8420,11.4527,True,411795.9346
+monohull / tayana / 48,monohull,0,1,73184.8577,18.9598,True,377003.9297
+monohull / tayana / 52 ds,monohull,1,1,82976.7522,22.7334,True,551754.5285
+monohull / tayana / pilothouse,monohull,4,1,38140.5984,13.8693,True,328239.3246
+monohull / tofinou / 12,monohull,1,3,8046.5315,0.6361,True,275844.0576
+monohull / tofinou / 16,monohull,2,2,14294.2832,2.9419,True,665199.8514
+monohull / triplast / y 40,monohull,1,3,98524.7900,88.2067,False,296026.2157
+monohull / van de stadt / beluga 46,monohull,2,1,107799.7768,36.2279,True,255307.6753
+monohull / van de stadt / norman 41,monohull,4,1,148564.1838,128.7608,False,320556.2412
+monohull / van de stadt / stainless steel cutter,monohull,0,1,6508.0566,1.3738,True,554207.2850
+monohull / vismara / 52 carbon,monohull,0,1,6601.3085,1.5616,True,469927.9374
+monohull / vismara / 54,monohull,3,1,61309.7940,12.7781,True,573432.3060
+monohull / vismara / v50,monohull,2,2,20625.5061,4.3381,True,590651.2759
+monohull / vismara / v50 ds,monohull,1,1,83764.9564,12.5381,True,695316.8360
+monohull / vismara / v50 mills,monohull,3,1,123263.2895,16.3672,True,671761.5978
+monohull / vismara / v52,monohull,1,2,13343.0839,3.1384,True,500048.7850
+monohull / wauquiez / centurion 40s,monohull,1,8,25525.9446,17.1138,True,222907.2882
+monohull / wauquiez / opium 39,monohull,4,1,9325.3737,3.8578,True,265073.7968
+monohull / wauquiez / pilot saloon 40,monohull,0,1,12183.6599,7.2160,True,227751.9816
+monohull / wauquiez / pilot saloon 41,monohull,4,3,20261.8651,9.1511,True,217555.0030
+monohull / wauquiez / pilot saloon 42,monohull,3,1,181141.1168,31.0664,True,418725.0107
+monohull / wauquiez / pilot saloon 47,monohull,0,3,29049.1140,2.7272,True,369005.6452
+monohull / wauquiez / pilot saloon 48,monohull,4,3,166631.7698,21.3658,True,598510.8731
+monohull / x-yachts / 40,monohull,0,1,3672.4425,1.8319,True,235052.8199
+monohull / x-yachts / 41,monohull,2,2,19820.3629,9.3892,True,316930.6835
+monohull / x-yachts / 50,monohull,2,1,40062.5190,11.1841,True,554442.0660
+monohull / x-yachts / x 4.3,monohull,0,1,139442.9746,35.8725,True,611179.1788
+monohull / x-yachts / x-40,monohull,0,6,34002.7986,21.2903,True,255900.3833
+monohull / x-yachts / x-41 one design,monohull,0,1,30509.2587,13.9538,True,285778.3012
+monohull / x-yachts / x-43,monohull,4,1,35468.5946,16.9765,True,272528.1064
+monohull / x-yachts / x-46,monohull,3,2,93614.7486,40.3201,True,336011.2953
+monohull / x-yachts / x-50,monohull,2,4,34046.8264,8.9643,True,554442.0660
+monohull / x-yachts / x-50 modern,monohull,1,1,10067.8027,2.4024,True,514873.1266
+monohull / x-yachts / x-55,monohull,0,1,48346.7939,8.4684,True,579463.6150
+monohull / x-yachts / x4,monohull,3,1,21621.4046,3.9555,True,592075.7987
+monohull / x-yachts / x4.6,monohull,2,1,104640.9619,18.3289,True,905209.9470
+monohull / x-yachts / xc 38,monohull,2,1,10572.8505,3.0208,True,469051.3235
+monohull / x-yachts / xc 42,monohull,1,2,147474.0948,34.9935,True,339491.0374
+monohull / x-yachts / xc 50,monohull,4,3,98549.8570,16.8187,True,530717.1691
+monohull / x-yachts / xp 38,monohull,2,3,14367.6502,1.6322,True,337313.2223
+monohull / x-yachts / xp 44,monohull,0,5,63389.0249,12.3423,True,518559.7704
+monohull / x-yachts / xp50,monohull,4,5,125249.6692,17.0595,True,563588.9383
+monohull / zuanelli / 40,monohull,3,2,72605.9681,27.8093,True,190664.1104
+monohull / zuanelli / 52 dh,monohull,2,1,71446.0918,20.6379,True,483851.0151

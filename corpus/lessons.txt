@@ -1,0 +1,148 @@
+1985A|战略储备|optimize policy|dynamic_programming robust lp|把库存当状态，比较补库阈值与按年采购；记录缺货期数，单独压力测试供应中断。
+1985B|动物资源管理|simulate optimize|ode dynamic_programming robust|先核对种群收支，再把选择变量放入跨期目标。用资源衰减情景检验长期可行性。
+1986A|水深插值与航行区|estimate classify|interpolation spatial bootstrap|由测点估计等深线，再叠加误差缓冲区。留出测点比较漏判浅水的风险。
+1986B|双应急站选址|optimize network|facility milp shortest_path|明确呼叫权重与绕行距离。求和最优后另报最慢响应点，检查服务公平性。
+1987A|穹顶储盐上限|estimate optimize|nonlinear robust sensitivity|从截面几何推出可行高度区间。改变几何参数与安全余量，记录最先失效的约束。
+1987B|停车场布局|optimize|milp heuristic multiobjective|把车位、通道和转弯包络同时画到比例平面，逐格检查进出可达性。
+1988A|移动目标搜索|estimate optimize|spatial monte_carlo route|区别可达区域与高概率区域。模拟初始偏差，按搜索时间分布比较路线。
+1988B|铁路平板车装载|optimize|milp heuristic|用整数变量分配货件，逐车核查重量和空间。与放松约束的理论界比较。
+1989A|小样本昆虫分类|classify|logistic bootstrap hypothesis|先画两特征散点并做留一法。改变误判代价后重新选阈值，列出会翻转的样本。
+1989B|客机排队与体验|simulate compare|queue simulation_optimization multiobjective|用同一组到达序列比较调度方案，分别报告旅客等待和航司成本，避免合并过早。
+1990A|稀疏观测下的空间场|estimate|interpolation inverse spatial|明确观测覆盖和插值边界。用留点误差和等值线的不确定范围呈现估计。
+1990B|双车道路清扫|network optimize|route shortest_path milp|把必须走过的路段当任务。检查回库、重复行驶和最晚完成时间，比较两车工作量。
+1991A|低成本树形网络|network optimize|network heuristic milp|先算仅用既有站点的生成树，再检查加入中间点的节约是否抵消额外成本。
+1991B|水箱流量反演|estimate simulate|inverse state_space ode|由水量平衡分离泵开关状态和流出量。把估计流量积回水位曲线，报告闭合误差。
+1992A|灾后电力恢复调度|optimize network|milp route heuristic|分离抢修先后与队伍移动，比较累计停电户时和最晚恢复时刻。用新增工单回放。
+1992B|民航雷达功率估算|estimate|nonlinear sensitivity robust|先写量纲和阈值关系，区分输入功率与接收功率。对题意歧义作并行情景。
+1993A|煤场装运排队|simulate optimize|queue monte_carlo simulation_optimization|从列车到达和装载时长构建事件表，比较运能上限、年成本及积压尾部风险。
+1993B|混合比例数据的统计辨识|estimate|regression hypothesis bootstrap|识别总和固定造成的共线性，区分相关与因果。用抽象配比数据练习残差诊断。
+1994A|通信网络调度|network optimize|network milp heuristic|画出先后依赖和资源互斥，求完工时间下界。用可执行时间表说明离最优界还有多远。
+1994B|混凝土板设计成本|simulate optimize|pde multiobjective sensitivity|先核实边界热通量，再把建造成本和长期费用放在同一期限比较。改变折现与负荷。
+1995A|螺旋曲面几何相交|estimate|nonlinear interpolation sensitivity|用参数化曲线和几何残差验证交点。单测相切、无交和多交情形，防止漏根。
+1995B|薪酬调整方案|policy optimize|lp multiobjective robust|先定预算、底薪与可解释的公平指标，列改革前后分布及极端个案的变化。
+1996A|噪声中的运动估计|estimate|inverse state_space monte_carlo|用合成信号分析哪些参数可被观测区分。改变噪声强度并报告估计误差范围。
+1996B|竞赛评审与筛选|compare optimize|ranking monte_carlo robust|模拟评分员偏差，比较入围稳定性、误淘汰与工作量，检验规模扩展。
+1997A|追逃运动几何|simulate optimize|ode game_theory nonlinear|以相对位置建立运动方程，比较单体和协作策略。检查速度极限下的解析结果。
+1997B|多轮讨论分组|optimize network|milp heuristic network|将每对成员同组次数写成矩阵。由计数界判断完全均衡能否达到，再最小化偏差。
+1998A|三维扫描截面重建|estimate|interpolation spatial sensitivity|用已知解析场测试任意切面的重建误差，分别评估边缘和内部点。
+1998B|成绩通胀与跨课比较|estimate compare|mixed_effects ranking simulation_optimization|模拟不同课程难度与选课差异，再比较原始排名与校准结果。检查交叠不足的班级。
+1999A|撞击事件后果情景|simulate predict|spatial monte_carlo sensitivity|分开危险范围、人口暴露和间接后果，列出情景区间及主要不确定输入。
+1999B|公共空间核定容量|optimize policy|flow queue robust|把出口吞吐和疏散时限转为容量上界。模拟部分出口关闭，说明建议余量。
+1999C|边界观测与污染溯源|estimate|inverse pde spatial|先用无新增源的假设预测边界，再以残差讨论新增源的可辨识范围。用留出测点复核。
+2000A|民航飞行冲突判断|classify simulate|nonlinear monte_carlo robust|从相对运动求最近接近时间，区分垂直与水平间隔。注入观测误差并统计误报和漏报。
+2000B|无线信道分配|network optimize|network milp heuristic|画冲突图，用颜色表示频道。先找团大小下界，再比较分配方案的冲突数与频道总数。
+2000C|公园象群规模管理|simulate policy|markov system_dynamics robust|用年龄结构追踪数量，比较不同园区规模下的管理成本和超出承载量的风险。
+2001A|自行车赛轮组选型|compare policy|nonlinear multiobjective robust|把风况、地形转为分段行驶成本，比较既有决策表与模型推荐。检查何时两者结论相反。
+2001B|飓风疏散交通|network simulate|flow queue agent_based|从分区出发时间建道路流量，比较分批放行与单向通行。另报最晚撤离分区的等待时间。
+2001C|斑马贻贝与水域监测|estimate predict|spatial glm mixed_effects|按湖区和年份组织重复观测，保留未检出记录。跨湖留出检验迁移误差，区分背景变量与因果。
+2002A|风速与喷泉控制|simulate optimize|ode robust nonlinear|以落水范围决定流量上界，加入测风滞后与平滑控制。用阵风回放检查超界时长。
+2002B|航班超售|optimize predict|monte_carlo dynamic_programming robust|由未登机人数分布推导超售收益和拒载代价。把均值策略与尾部风险受限策略并列。
+2002C|灌丛蜥蜴栖息地|spatial simulate policy|spatial markov multiobjective|把栖息斑块、连通性和土地变化分开刻画。比较政策情景下的可用面积和碎片化。
+2003A|电影特技缓冲装置|simulate optimize|ode nonlinear sensitivity|用理想化功和能量约束检查数量级，展示参数不确定时方案的失效边界。模型仅用于习题分析。
+2003B|几何覆盖规划|optimize|milp heuristic multiobjective|把抽象体素覆盖率和越界率分开，比较不同网格与候选点精度。以几何仿真为限。
+2003C|机场行李检查流程|simulate optimize|queue monte_carlo multiobjective|由处理时间和客流峰值预测队列。固定需求比较通道组合，分别给出等待分位数和成本。
+2004A|指纹唯一性概率|estimate compare|monte_carlo bayesian sensitivity|区分总体至少一对相似和给定样本匹配的事件。变换特征独立性假设，检验概率量级。
+2004B|游乐园快速通道|simulate policy|queue agent_based simulation_optimization|比较预约配额与现场排队。用相同到达轨迹关注普通队列和极端等待，不只看平均体验。
+2004C|信息系统风险投入|policy compare|multiobjective robust monte_carlo|用损失分布和防护成本比较资源分配方案，写清估计来源和最坏情景，不推断未观测风险。
+2005A|水坝与下游洪水|simulate predict|pde spatial sensitivity|由地形和水量守恒建立淹没范围，报告到达时间区间。检验空间分辨率与边界假设。
+2005B|收费站规模|optimize simulate|queue simulation_optimization multiobjective|先估算保证队列稳定的最低通道数。用高峰回放比较加开一条车道的边际收益。
+2005C|不可再生资源替代|predict policy|system_dynamics time_series robust|分别计算库存和可开采量，设置需求、替代与技术进步情景。标出结论依赖的时间节点。
+2006A|灌溉喷头与移动布置|optimize spatial|facility nonlinear heuristic|先算覆盖盲区和重叠量，再比较喷头数量与移动次数。改变边界和风况检验均匀性。
+2006B|机场轮椅服务|optimize simulate|queue route milp|按航班时刻构造需求波峰，联合安排设备和人员。比较延误成本与乘客等待上分位数。
+2006C|公共服务经费分配|policy optimize|lp multiobjective robust|将地区预算、最小覆盖和单位服务费用列为约束。对投入效益取区间并检查公平性。
+2007A|选区划分|network optimize|spatial network milp|以邻接图约束连通，以人口偏差和形状紧凑程度作双目标。变更起始区检查边界稳定性。
+2007B|旅客登机和离机|simulate compare|agent_based queue monte_carlo|拆分行走、行李和座位干扰耗时，在相同随机旅客下比较不同机型的策略排名。
+2007C|交换匹配网络|network optimize|network milp flow|先枚举可行闭环，再选择互不重叠的环集合。对环长限制和参与退出做敏感性分析。
+2008A|海平面与佛罗里达海岸|predict spatial|spatial system_dynamics robust|按年代叠加高程与水位情景，剔除不连海的低地。报告受影响面积及其不确定性。
+2008B|数独生成与难度|optimize classify|milp heuristic|检验给定约束下是否存在第二个解。用求解路径复杂度检验难度，避免只按空格数分级。
+2008C|医疗体系评价|compare policy|topsis pca robust|先校正人口和统计口径，再比较效率与可及性。权重扰动和留指标检验名次是否可信。
+2009A|环岛交通控制|simulate optimize|queue agent_based simulation_optimization|按进口和转向分流，比较让行与信号控制。检查拥堵从哪个需求水平开始传播。
+2009B|移动通信能耗|predict compare|system_dynamics time_series sensitivity|按设备数量、活动时间、待机功率分解需求。对渗透率饱和和设备更新速度做情景预测。
+2009C|珊瑚礁与食物系统|simulate policy|system_dynamics ode multiobjective|区分生计收益与生态指标，用存量收支描述滞后。比较政策在慢恢复情景下的排序。
+2010A|棒球棒甜点位置|simulate estimate|ode nonlinear sensitivity|分清最大初速、最小手部冲击和振动节点。变更击球速度与材料参数比较三者的位置。
+2010B|空间热点推断|estimate spatial|spatial bayesian bootstrap|以几何中心为对照，估计空间概率面。留出位置检验搜索面积和覆盖率的权衡。
+2010C|太平洋漂浮垃圾|simulate predict|ode spatial monte_carlo|拆开流入、漂移与移除，核查质量守恒。比较初始投放位置与洋流误差的影响。
+2011A|单板滑雪半管设计|optimize simulate|ode nonlinear multiobjective|从滑行轨迹计算腾空高度和时间，加入场地限制。比较几何曲线并检验摩擦变化。
+2011B|中继站协调|network optimize|facility network milp|先检查覆盖，再分配频率与容量。用拥挤区域和地形变化检验站数是否足够。
+2011C|电动汽车全周期评价|compare policy|multiobjective sensitivity robust|以每公里统一比较购置、运维与排放。改变电网构成和使用年限，找成本交点。
+2012A|树叶总质量估计|estimate|regression bootstrap spatial|按树冠层和方向分层抽样，用尺度关系外推至整树。用独立枝条复核并报告抽样误差。
+2012B|河流露营排期|optimize|milp dynamic_programming heuristic|按天建立营地占用表，枚举不同时长的行程。用冲突扫描核验日程并测试延误。
+2012C|消息网络的群体识别|network classify|network clustering hypothesis|把发信、收信及时间转为加权图。对比随机重连与真实社区，报告删边后的稳定性。
+2013A|烤盘形状与受热|simulate optimize|pde nonlinear multiobjective|定义边缘温差与烤箱空间利用率。固定面积比较截面，检查网格收敛，另做短宣传页。
+2013B|长期水资源调度|optimize policy|flow lp robust|以地区供需缺口为起点，分期配置调水、节约与储备。比较干旱年和建设延期情景。
+2013C|地球环境健康网络|network simulate|network system_dynamics sensitivity|给节点定义可观测状态和反馈方向。删去关键连接，检查政策影响何时改变方向。
+2014A|靠右行驶规则|simulate compare|agent_based queue monte_carlo|按轻重交通与变道规则做交叉实验。固定车流输入比较吞吐、时耗和风险代理量。
+2014B|大学教练排名|compare estimate|ranking mixed_effects bootstrap|按项目和年代校准竞技环境，以原始胜率为对照。重抽赛季给出名次区间，另写体育报道。
+2014C|学术网络影响力|network compare|network ranking hypothesis|确定引用边方向和时间窗口，比较直接计数与网络中心性。用未来引用留出检验。
+2015A|应急物资配送|optimize network|flow milp robust|聚焦有限运力、库存与交付延迟，按需求情景比较未满足量。核对逐期流量守恒。
+2015B|失联飞机搜索|estimate optimize|bayesian spatial route|用最后位置和观测误差形成网格概率。对未发现区域更新概率，再比较单位时间覆盖收益。
+2015C|员工流失与组织结构|predict simulate|survival markov network|分离流失风险和岗位补充，按部门追踪人数与关键节点。用历史区间回放检验稳态假设。
+2015D|可持续发展评价|compare policy|topsis system_dynamics robust|把目标、观测指标和约束按地区分层。检查短期得分上升是否掩盖长期资源透支。
+2016A|热水浴缸保温|simulate optimize|ode pde nonlinear|先用均匀水温能量收支，再分析空间温差。对比加水策略的舒适度与耗水，检查热量闭合。
+2016B|空间碎片清理|simulate policy|system_dynamics monte_carlo multiobjective|按碎片规模和清除速度平衡库存，叠加成本。改变碰撞风险与收益假设检验经济可行性。
+2016C|教育资助决策|optimize compare|milp robust regression|先定义资助带来的边际收益，再按预算配置。区分历史表现和新增资助效果，做缺失值压力测试。
+2016D|信息传播演变|network predict|network system_dynamics time_series|把不同年代媒介映射到可比的传播时延和覆盖范围，留出一个时代检验外推。
+2016E|区域缺水问题|predict policy|system_dynamics time_series robust|区分自然供水不足和基础设施不足，分解供需变化。用极端枯水情景检查措施时效。
+2016F|跨境迁移方案|network policy|flow route robust|将通道容量、途中风险和接收能力写入分期流量模型。检查局部关闭和需求激增后的缺口。
+2017A|赞比西河水坝方案|compare optimize|flow multiobjective dynamic_programming|先简评维修、重建与多坝三案，再详算多坝组合。用旧坝服务能力作约束检验极端来水。
+2017B|收费后车道汇流|simulate optimize|agent_based queue heuristic|把通行能力、碰撞代理量和造价分开评估。对不同车道组合进行相同需求下的仿真。
+2017C|自动驾驶与高速公路|simulate compare|agent_based regression sensitivity|用路段流量校准基线，逐步提高自动驾驶比例，再检查专用道启用的临界条件。
+2017D|机场安检瓶颈|simulate optimize|queue simulation_optimization bootstrap|按工序估计服务时长分布，输出吞吐、平均和高分位等待。用峰时数据检查瓶颈转移。
+2017E|城市智慧增长|compare policy|spatial topsis robust|把增长原则映射到城市级指标，用两城作对照。检查人口增加情景下的资源与用地约束。
+2017F|火星城市人力规划|predict optimize|markov milp system_dynamics|从岗位需求反推分期人员结构。加入培训滞后与流失，检查每个阶段的关键岗位缺口。
+2018A|多跳短波传播|simulate predict|nonlinear monte_carlo spatial|逐跳核算损耗与反射几何，改变表面粗糙度与船位，报告可用路径时长区间。
+2018B|全球语言分布与办公选址|predict optimize|markov time_series facility|区分母语与使用者，跟踪地区语言份额。把语言覆盖转成选址收益，并对迁移趋势做情景比较。
+2018C|四州能源结构|predict compare|time_series pca multiobjective|同时对比总量、人均与来源份额，检查单位转换。回测预测后明确哪条指标改变政策排序。
+2018D|电动汽车补能网络|network optimize|facility shortest_path robust|把覆盖人口和公路连通分开，按续航和充电间隔布点。用不同地区和 adoption 情景复核。
+2018E|气候与区域脆弱性|estimate policy|regression causal sensitivity|区分暴露、脆弱性与响应能力。对比两地情景，明确混杂因素和无法作因果解释的指标。
+2018F|隐私价值与信息政策|policy compare|game_theory multiobjective robust|按个人、组织和公共利益分列成本及权益，比较不同信息类别下的激励与争议边界。
+2019A|虚构生物的生态需求|simulate estimate|ode nonlinear sensitivity|按体量、能耗、食物供给和栖息地作量纲估计。用上下界区分可支持和不可支持情景。
+2019B|无人机救灾运输|optimize network|milp route facility|从药品需求与载荷限制推导架次，联合分配设备、航线和道路勘查。逐航次核验续航与装箱。
+2019C|区域药物事件趋势|predict spatial|spatial glm time_series|区分案件记录数和总体发生率，统一地区与人口口径。滚动留出晚年和留县验证扩散预测。
+2019D|卢浮宫疏散|network simulate|flow queue agent_based|把展区、门与楼梯做成容量图。先求最大流界，再模拟瓶颈封闭和游客行为偏差。
+2019E|环境退化的经济代价|estimate policy|sensitivity multiobjective robust|按生态服务变化量和单位价值记账，避免重复计价。改变折现率，检查开发建议的翻转点。
+2019F|数字货币制度可行性|policy compare|game_theory system_dynamics robust|按参与者激励、成本和准入构造采纳情景，分清可行性、接受度及资源约束。
+2020A|海水升温与渔业迁移|predict spatial|spatial time_series monte_carlo|将温度情景映射到鱼群位置，再转为港口航程与可经营年限。比较迁港、保鲜和原地经营。
+2020B|沙堡侵蚀与几何设计|simulate optimize|pde nonlinear sensitivity|同体积比较不同形状的侵蚀时间。分离波浪、含水量和降雨影响，把可操作建议写入公众文章。
+2020C|产品评论与星级|classify predict|glm time_series hypothesis|分开评论文本、星级和有用票，按时间留出。检验描述词是否在产品类型之外提供额外信息。
+2020D|球队协作网络|network compare|network clustering regression|把传球和团队表现按比赛与时段对齐，用保留节点度数的随机图作参照，再讨论跨行业迁移。
+2020E|一次性塑料政策|policy simulate|system_dynamics multiobjective robust|按地区记录生产、使用、回收和废弃流量，比较替代方案与减排时点。核算对弱势部门的影响。
+2020F|海平面上升与社区迁移|policy predict|spatial multiobjective robust|按暴露规模预测迁移需求，把文化延续、意愿和权益列为独立维度，明确无法量化的条件。
+2021A|木材分解的生态模型|simulate estimate|ode regression sensitivity|区分个体特征与群落层输出，比较不同环境情景下模型预测的稳健性，留出观测检验外推。
+2021B|山火救援与中继布点|optimize spatial|facility milp monte_carlo|先测通讯覆盖，再按任务需求配机队。把地形与未来火情放入压力测试，报告断联点。
+2021C|昆虫目击报告筛查|classify spatial|logistic spatial bootstrap|区分误报与漏报，按时间和地区留出，校准概率后在调查预算下排优先级。参数估计配区间。
+2021D|音乐影响网络|network estimate|network pca clustering|分清影响边方向与作品特征距离，按年代构造可比子图。用置换检验区分年代效应和网络关联。
+2021E|重构食物系统|policy optimize|multiobjective flow robust|先复现效率导向基线，加入可持续与公平目标后给出权衡曲线。跨地区检查成本和供给可行性。
+2021F|高等教育系统健康|compare policy|topsis pca sensitivity|用多国指标作外部检查，定位单一国家的瓶颈。用可达到的预算和期限反推政策目标。
+2022A|自行车功率分配|optimize simulate|ode dynamic_programming nonlinear|将路线切成坡度与风况区段，记录可恢复能量并优化分段功率。与恒功率对照，模拟执行误差。
+2022B|分水与水电调度|optimize simulate|flow lp robust|把流量、高程和水电需求统一到时间步。模拟枯水和部门需求变化，检查何时不能同时满足。
+2022C|金价与比特币回测|predict optimize|time_series dynamic_programming robust|按可交易日逐日决策，训练只用当日可见信息。单列手续费、不可交易日和现金基准，杜绝未来数据。
+2022D|企业数据能力评估|compare policy|ahp fuzzy sensitivity|把成熟度定义成可核验的流程和证据，缺少企业实测值时只用标明的模拟案例验证评分机制。
+2022E|林业与碳储存|simulate policy|system_dynamics ode multiobjective|分别核算林木、木制品与排放的碳收支，避免重复记账。用采伐周期与产品寿命检验长期转折。
+2022F|小行星采矿与分配公平|policy compare|game_theory multiobjective robust|明确定义公平基准，再模拟收益分配、进入成本和参与差异，找可实施的政策触发条件。
+2023A|干旱与植物群落|simulate predict|ode monte_carlo sensitivity|分开长期干旱和随机降水，比较不同物种组合的稳定与恢复指标。重复试验检验阈值是否稳健。
+2023B|马赛马拉保护区管理|policy optimize|system_dynamics multiobjective robust|联合衡量居民生计、游客收入与生态负荷，分时段实施。用极端旅游季节和气候变化验证。
+2023C|Wordle 参与和难度|predict classify|time_series glm clustering|分开报告量、各尝试次数占比和难度标签。按日期回测区间覆盖，保证预测比例和为一。
+2023Y|二手帆船定价|estimate predict|regression mixed_effects bootstrap|统一货币、船龄与船型，比较地区溢价。按同型号分组验证，检查香港外推与样本范围。
+2023D|可持续发展目标网络|network policy|network multiobjective sensitivity|建立方向明确、允许冲突的目标关系图，用干预模拟比较优先级。改变连边和预算重算排序。
+2023E|光污染风险|compare policy|spatial topsis sensitivity|定义可比的夜间暴露与受体指标，跨四类地点校验。对选定地点逐项模拟干预后的指标变化。
+2023F|绿色 GDP|estimate policy|regression system_dynamics sensitivity|先说明环境成本包含哪些项目和量纲，再对指定国家估算调整前后的差异，检验价格假设。
+2023Z|奥运举办制度|compare policy|multiobjective robust ranking|以多方视角比较举办模式，显式呈现成本、设施再用和满意度。扰动权重找利益冲突点。
+2024A|资源与七鳃鳗性别比例|simulate estimate|ode system_dynamics sensitivity|对照固定与可变性别比例下的系统轨迹。分别报告种群和生态系统层面的稳定性。
+2024B|深潜器失联搜救|predict optimize|state_space monte_carlo bayesian route|先给随时间变化的位置概率分布，再比较设备与搜索路径。未发现时更新分布，输出累计发现概率。
+2024C|网球比赛势头|estimate predict|state_space hypothesis logistic|先控制发球和对手，再用时间序列刻画偏离。和保持发球顺序的随机基线比，按整场留出。
+2024D|五大湖水位调控|network optimize|flow state_space robust|用湖泊收支与闸坝联动重建水位，分解利益相关方损失。留出异常水文年检验调控效果。
+2024E|气候风险与财产保险|estimate policy|glm monte_carlo robust|分开事件频率、严重度与暴露，计算损失尾部。比较承保与预防情景，另议文化资产保护。
+2024F|野生动物保护项目|policy estimate|causal network sensitivity|先指定有执行能力的客户，定义五年可测目标。用无项目对照评估成效，并解释监测力度偏差。
+2025A|楼梯磨损反演|estimate|inverse spatial bayesian|从磨损截面反推行走方向、频次与使用年限。检验多组参数能否产生相同观测，列出补测方案。
+2025B|朱诺旅游承载力|optimize policy|multiobjective nonlinear system_dynamics|将游客量、税费和再投资联动，分开居民与环境约束。报告可接受区间，换城市检验可迁移性。
+2025C|奥运奖牌预测|predict estimate|glm mixed_effects bootstrap causal|限定题给数据，按届滚动回测金牌和总牌。单列首次获奖概率、项目结构与教练效应的不确定性。
+2025D|巴尔的摩交通网络|network policy|network shortest_path flow spatial|按出行方式和社区构网，比较桥梁中断及改造前后可达性。分群展示受益与受损地区。
+2025E|森林转农田生态变迁|simulate policy|ode system_dynamics sensitivity|随生态阶段调整状态和干预时点，比较自然回归与管理情景。用长期稳定性和经营结果共同检验。
+2025F|网络安全公共政策|policy estimate|causal regression mixed_effects|按国家和年份对齐政策实施、报告覆盖与事件指标，检查政策前趋势及收入等混杂因素。
+2026A|手机电量与续航|simulate predict|ode inverse sensitivity monte_carlo|连续时间电量收支是硬条件。拟合各负载耗电后用留出场景验证耗尽时间，分离温度与老化影响。
+2026B|月球基地物流|optimize simulate|milp flow monte_carlo multiobjective|先比电梯、火箭和混合方案的成本工期，再加入失效、水补给和环境影响。逐年校核运力与库存。
+2026C|舞蹈比赛投票反演|estimate compare|inverse ranking milp bootstrap|从淘汰结果约束观众票份额，报告可行区间。对相同输入重放名次制和比例制，再做争议个案分析。
+2026D|职业球队经营决策|optimize policy|dynamic_programming milp robust|把战绩、收入与负债放进分期经营决策，比较人员变动与市场扩张情景，测试伤病冲击。
+2026E|校园建筑被动遮阳|simulate optimize|nonlinear multiobjective sensitivity|从逐时太阳几何和窗面辐照估算冷热负荷及采光。对照无遮阳，跨气候和未来天气验证。
+2026F|生成式 AI 与教育规划|predict policy|time_series regression multiobjective|各选一项理工、技工和艺术职业，匹配具体学校与项目。用任务暴露和就业情景分别提出课程建议。

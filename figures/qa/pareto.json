@@ -1,0 +1,93 @@
+{
+  "file": "pareto.csv",
+  "sha256": "548a5c4d4048c9878f2d9f7f8b9ed1758feacfa9ef9f9627f1adebb26336046e",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 280,
+  "mapping": {
+    "x": "cost",
+    "y": "delay"
+  },
+  "columns": [
+    "cost",
+    "delay"
+  ],
+  "ranges": {
+    "x": [
+      301.0197396,
+      1299.285389
+    ],
+    "y": [
+      8.967725159,
+      49.20831202
+    ]
+  },
+  "chart": "pareto",
+  "style": "engineering",
+  "title": "Trade-off between cost and delivery time",
+  "xlabel": "Operating cost (USD per shift)",
+  "ylabel": "Mean delay (min)",
+  "note": "Simulated feasible plans • Both objectives minimized • Sample frontier only",
+  "dpi": 160,
+  "source_type": "模拟实验",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "pareto": {
+    "minimize": [
+      "x",
+      "y"
+    ],
+    "frontier_unique": 31,
+    "non_dominated_rows": 31,
+    "zero_based_rows": [
+      1,
+      4,
+      7,
+      19,
+      38,
+      41,
+      49,
+      86,
+      89,
+      93,
+      98,
+      99,
+      105,
+      109,
+      113,
+      119,
+      133,
+      150,
+      158,
+      166,
+      183,
+      185,
+      188,
+      212,
+      234,
+      235,
+      250,
+      255,
+      257,
+      258,
+      270
+    ]
+  },
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.67952,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "f2fac6ceb64ad9439cce322175ca10986541bf66c19df1729be25b22688cf7fc",
+    "svg": "973e8ace9dc6ba5300ccfbce1d77bce25d3295d05a236e5db48cf049d1387a5b",
+    "pdf": "91cda89df96dd188694254c4e3c615ce7d4872deee7725efef477ab148b33958"
+  }
+}

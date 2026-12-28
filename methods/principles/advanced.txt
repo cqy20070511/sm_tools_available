@@ -1,0 +1,58 @@
+@nsga2
+? 多个目标无法同时最优时，怎样保留一批有代表性的折中方案？
+> NSGA-II 用一组候选方案同时搜索多个相互制约的目标。它先判断某个方案能否在不牺牲任何目标的条件下被另一方案改进，再比较同一层方案在目标空间中分布得是否过于密集。前者使搜索逐步靠近不可同时改进的边界，后者有助于保留不同取舍。方法适合目标之间缺乏公认换算比例、能够计算每个候选方案的目标值与可行性，并且有条件反复评价一批方案的任务。
+: 设决策向量 $x\in\Omega$，可行域 $\Omega$ 由变量边界及约束确定。将全部 $m$ 个目标统一为最小化，目标向量记为 $F(x)=(f_1(x),\ldots,f_m(x))$。$P_t,Q_t$ 分别为第 $t$ 代父种群和子种群，规模均为 $N$。不同目标可保留各自量纲，拥挤距离按目标分别规范。
+# 用支配关系表达无需权重的优劣判断
+对两个可行方案，只有当一个方案在所有目标上都不差，且至少在一项目标上严格更好时，才判定它支配另一个方案。
+= x\prec y\iff\bigl[\forall j,\ f_j(x)\le f_j(y)\bigr]\ \land\ \bigl[\exists k,\ f_k(x)<f_k(y)\bigr]
+若各有优劣，则两个方案互不支配。相同目标向量也不构成严格支配。初始种群应覆盖可行域，若搜索允许暂时不可行的个体，需要先规定可行者优先以及违反程度的比较办法。
+# 按支配关系逐层剥离
+给定一批候选个体 $R$，逐对检查支配关系。对每个个体 $x$ 记录它能支配的对象集合 $S_x$ 和支配它的对象数量 $n_x$。没有受到支配的个体组成第一层。
+= S_x=\{y\in R:x\prec y\},\quad n_x=|\{y\in R:y\prec x\}|,\quad\mathcal F_1=\{x\in R:n_x=0\}
+依次移去当前层中的个体 $x$，将每个 $y\in S_x$ 的计数减一。当前层移完后，新降到零的对象组成下一层。重复直到全部分层，将所在层编号记为 $r(x)$，数值越小越优。
+# 在同一层内估计局部拥挤程度
+分别按每项目标值对当前层排序，记 $x_j^-,x_j^+$ 为个体 $x$ 在该排序中的相邻个体。计算两邻居在该目标上的间距，再除以本层该目标的极差。
+= D(x)=\sum_{j:f_j^{\max}>f_j^{\min}}\frac{f_j(x_j^+)-f_j(x_j^-)}{f_j^{\max}-f_j^{\min}}
+极差为零的目标跳过。对有变化的目标按约定将两端个体的距离设为正无穷，以保留边界。内点距离越大，通常意味着该处可替代的邻近方案越少。
+# 选择亲代并产生新的候选点
+在初始种群或上一轮保留的种群中随机抽取两个个体，先比较所在层，层号相同时优先选择拥挤距离较大的个体。完全并列时随机打破平局。
+= x\succ_{\rm sel}y\iff r(x)<r(y)\ \lor\ \bigl[r(x)=r(y)\land D(x)>D(y)\bigr]
+重复选择亲代，按决策变量的编码方式执行交叉和变异，处理越界与约束后重新计算目标值。交叉组合已有特征，变异为未探索区域提供新的搜索机会。
+# 让父代与子代共同竞争有限名额
+合并父代和子代并保留个体身份，重新分层并计算各层拥挤距离。先完整接纳排名靠前的层，直到下一层无法全部放入。
+= R_t=P_t\uplus Q_t,\qquad k=\max\left\{h:\sum_{\ell=1}^h|\mathcal F_\ell|\le N\right\}
+若第一层已超过容量，取 $k=0$。将剩余名额按下一层拥挤距离降序填满，得到 $P_{t+1}$。这样优良亲代也有机会直接保留。达到评价预算后，输出最终可行非支配集及相应决策变量。
+! 用不同随机种子重复搜索，检查可行性、支配关系、边界覆盖和固定参考点下的超体积变化。有限种群可能丢弃部分互不支配的解，应区分最终种群与另存的历史档案。搜索结果是近似前沿，最终推荐仍需给出决策偏好。
++ 本文统一目标优化方向，采用 NSGA-II 在约束域内搜索非支配解集。根据非支配层级及层内拥挤距离进行锦标赛选择，经交叉与变异生成子代。在父子合并种群中实行分层保留及末层截取，并通过独立重复运行评估可行前沿的稳定性与覆盖范围。
+~ We expressed all objectives in minimization form and applied NSGA-II to approximate the feasible Pareto front. Binary tournaments favored lower nondomination ranks and, within a rank, larger crowding distances. After crossover and mutation, we ranked the combined parent and offspring population and truncated the last admitted front by crowding distance. Independent runs assessed the stability and coverage of the feasible front.
+% 目标方向、变量编码、可行性判定与约束修复规则如何确定？ | 种群规模、交叉变异设置、停止预算和最终非支配解表能否提供？ | 不同种子的可行率、前沿覆盖与统一参考点下的超体积如何，最终方案按什么偏好选择？
+
+@bayes_opt
+? 目标函数每次计算都很昂贵，下一次应当选在哪里？
+> 贝叶斯优化把有限的真实评价次数分配给最有价值的候选位置。先用已有输入和观测拟合一个便于反复计算的概率模型，再根据它对各处目标值和不确定性的预测选择下一处评价位置。预测表现好的区域值得深入搜索，观测稀少但可能出现更优值的区域也值得尝试。采集函数将这两种考虑放在同一决策准则下，真实评价返回以后再更新模型。
+: 设需在可行域 $\Omega\subseteq\mathbb R^d$ 中最小化未知函数 $f(x)$。已完成 $t$ 次评价，数据为 $\mathcal D_t=\{(x_i,y_i)\}_{i=1}^t$，$y_i=f(x_i)+\varepsilon_i$。先以无噪声评价说明期望改进准则，再区分噪声处理。$m(x)$、$k(x,x')$ 为高斯过程的均值与协方差核，输出单位与目标函数一致。
+# 先用少量真实评价确定初始信息
+规定各维的可行范围和变量类型，在整个可行域内选取分散的初始点，记录实际输出。用这些观测拟合高斯过程，给每个候选点一组条件预测。
+= \begin{aligned}C_t&=K_t+\sigma_n^2I,\quad (K_t)_{ij}=k(x_i,x_j)\\ \mu_t(x)&=m(x)+k_t(x)^\top C_t^{-1}(y-m_X)\\ s_t^2(x)&=k(x,x)-k_t(x)^\top C_t^{-1}k_t(x)\end{aligned}
+$k_t(x)$ 由候选点与各观测点的协方差组成，$m_X$ 是训练点均值向量。$\sigma_n^2$ 表示独立观测噪声方差，无噪声时取零。实际计算用矩阵分解求解方程。$s_t(x)$ 描述潜在目标值的不确定性。
+# 给一次新评价定义改进量
+在无噪声条件下取已评估点的最小目标值为当前最好值 $b_t$。候选点只有低于这个值时才带来改进。若希望优先寻找超过一定幅度的改善，可以加入同单位的非负门槛 $\xi$。
+= b_t=\min_{i\le t}y_i,\qquad I_t(x)=\max\{b_t-\xi-f(x),0\}
+评价前尚不知道 $f(x)$，但可以对当前预测分布求平均。令 $a=b_t-\xi$，将所有低于该门槛的可能取值按预测密度加权，就得到期望改进。
+= \operatorname{EI}_t(x)=\int_{-\infty}^{a}(a-u)\,p_t(u\mid x)\,du
+# 从正态分布得到可直接计算的表达式
+当 $s_t(x)>0$ 时，令 $u=\mu_t(x)+s_t(x)z$，积分上限转换为标准化差距 $Z$。记 $\phi,\Phi$ 为标准正态密度和分布函数，利用 $\phi'(z)=-z\phi(z)$ 计算含 $z$ 的积分。
+= \begin{aligned}Z&=\frac{a-\mu_t(x)}{s_t(x)}\\ \operatorname{EI}_t(x)&=(a-\mu_t(x))\Phi(Z)+s_t(x)\phi(Z)\end{aligned}
+在其余量相同时，较低的预测均值或较大的预测标准差都会提高期望改进。若标准差为零，预测退化为确定值，直接使用 $\max\{a-\mu_t(x),0\}$，避免除零。
+# 在便宜的采集函数上寻找最优位置
+先在可行域内搜索期望改进较大的位置，再从多个起点优化采集函数。只有选中的位置需要调用真实目标函数。
+= x_{t+1}\in\arg\max_{x\in\Omega}\operatorname{EI}_t(x)
+采集函数求最大值与原目标求最小值并不矛盾，前者衡量的是有望减少多少损失。对离散变量应直接在允许值上搜索，约束应在提交真实评价前再次核实。
+# 更新观测并决定何时停止
+获得新结果后，将其加入训练资料，重新计算后验分布及当前最好值。无噪声时，真实评价过的最好值只会保持或改善。
+= \mathcal D_{t+1}=\mathcal D_t\cup\{(x_{t+1},y_{t+1})\},\qquad b_{t+1}=\min\{b_t,y_{t+1}\}
+预算耗尽或持续缺乏有意义的改进时停止。报告最终经真实评价确认的输入及输出，并将尚未评价的模型预测最优点单独列示。
+! 有噪声时最小观测容易受到偶然误差影响，可对潜在最优值积分或采用带噪声的期望改进，并对推荐点重复验证。核假设失配和高维稀疏采样会降低搜索效率。用相同真实评价预算与随机或空间填充设计比较。
++ 本文基于初始可行点的真实观测拟合高斯过程，获得候选位置的条件均值和方差。在无噪声评价设定下，以已观测最优值为参照构造期望改进采集函数。每轮最大化采集函数以选择下一评价点，更新后验分布，并在统一预算下比较实际达到的最优目标值。
+~ We fitted a Gaussian process to evaluations at an initial set of feasible points and obtained the posterior mean and variance at candidate locations. For deterministic evaluations, we defined expected improvement relative to the best observed objective value. At each iteration, we maximized the acquisition function, evaluated the selected point, and updated the posterior. We compared the best verified objective values under a common evaluation budget.
+% 可行域、初始设计、核函数、观测噪声和改进门槛怎样确定？ | 能给出每轮选点、预测均值与标准差、采集函数值及真实返回值吗？ | 最终推荐点是否经过独立复核，在相同真实评价预算下与基准方法相比如何？

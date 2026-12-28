@@ -1,0 +1,55 @@
+{
+  "file": "scatter.csv",
+  "sha256": "60b8db4a707844db57039272faafc935a18d1f1729d875feb480f0384752ee49",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "rows": 142,
+  "mapping": {
+    "x": "log10_GDPpc",
+    "y": "lifeExp",
+    "group": "continent"
+  },
+  "columns": [
+    "country",
+    "continent",
+    "log10_GDPpc",
+    "lifeExp"
+  ],
+  "ranges": {
+    "x": [
+      2.44334414,
+      4.693350428
+    ],
+    "y": [
+      39.613,
+      82.603
+    ]
+  },
+  "chart": "scatter",
+  "style": "accessible",
+  "title": "Income and life expectancy in 2007",
+  "xlabel": "Log₁₀ GDP per capita (inflation-adjusted USD)",
+  "ylabel": "Life expectancy at birth (years)",
+  "note": "Each marker represents a country • 142 observations • Gapminder",
+  "dpi": 160,
+  "source_type": "历史观测",
+  "warnings": [
+    "按 SVG 宽度估算，插入宽度至少 155.0 mm。请在最终排版的 PDF 中复核实际字号与文字间距。"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2"
+  },
+  "source_notes": "figures/sources/attribution.md",
+  "paper": {
+    "minimum_source_font_pt": 12.5,
+    "width_pt": 457.679404,
+    "min_width_mm_for_12pt": 155.0
+  },
+  "artifacts": {
+    "png": "741bc5d33fd4831c662f20e89b55806b216dfae7798b06371c139037f88c5cf7",
+    "svg": "7421fee90133e7d06012d57fc70f5554ca17d4759497aac4f67de614aa4aba21",
+    "pdf": "d38d55f8754c0b6f4ad89c10d43d73bf9e273ecce34f26d0e7268aa897e45ebe"
+  }
+}

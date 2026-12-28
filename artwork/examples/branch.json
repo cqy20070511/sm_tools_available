@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "kind": "branch",
+  "style": "ember",
+  "title": "如何划分验证集？",
+  "subtitle": "",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "观测是否有时间顺序？",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n2",
+      "label": "按时间切分",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n3",
+      "label": "滚动验证",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n4",
+      "label": "同一对象重复出现？",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n5",
+      "label": "按对象分组",
+      "detail": "",
+      "icon": "auto"
+    },
+    {
+      "id": "n6",
+      "label": "随机分层抽样",
+      "detail": "",
+      "icon": "auto"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n2",
+      "label": "有"
+    },
+    {
+      "source": "n2",
+      "target": "n3",
+      "label": ""
+    },
+    {
+      "source": "n1",
+      "target": "n4",
+      "label": "无"
+    },
+    {
+      "source": "n4",
+      "target": "n5",
+      "label": "是"
+    },
+    {
+      "source": "n4",
+      "target": "n6",
+      "label": "否"
+    }
+  ]
+}

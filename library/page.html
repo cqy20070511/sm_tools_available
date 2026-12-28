@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>美赛论文阅览室 · MCM / ICM</title>
+<style>
+:root{--ink:#142e36;--sub:#49616a;--leaf:#007564;--line:#d2ded9;--fog:#edf5f1;--page:#f8f9f6;--deep:#0b4643;--warm:#a15b21}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--page)}
+main,header>div{width:min(1180px,94vw);margin:auto}
+header{background:var(--deep);color:#f2f9f2}
+header>div{display:flex;justify-content:space-between;gap:32px;align-items:end;padding:36px 0}
+header span{font-size:12px;letter-spacing:.19em;color:#b3e0d3}h1{font-size:34px;font-weight:650;margin:.15em 0 0}
+header p{max-width:580px;margin:0;color:#d9eee6;line-height:1.85}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:white;padding:7px 12px;border-radius:5px}
+button,select,summary{cursor:pointer}
+a{color:var(--leaf);text-decoration-thickness:.08em;text-underline-offset:.17em}
+a:hover,button:hover{color:#00403b;background:#e6f2ed}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d89347}
+nav{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding:20px 0 0}
+nav button{font-weight:650;background:transparent;border:none;border-bottom:3px solid transparent;padding:10px 14px;border-radius:0}
+nav button[aria-selected=true]{border-color:var(--leaf);color:var(--leaf)}
+#bar{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0 12px}input{flex:1;min-width:250px}
+#desc,#msg,footer,small{font-size:13px;color:var(--sub)}#desc{margin:0}
+#msg{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0}
+#pair{display:none;border:1px solid #85b5a7;background:#f2faf6;padding:13px 18px 18px;margin-bottom:15px;border-radius:7px}
+#pair.active{display:block}
+#list{background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+article{display:grid;grid-template-columns:105px minmax(0,1fr) max-content;gap:20px;align-items:start;padding:18px}
+article+article{border-top:1px solid var(--line)}article:hover{background:#fcfdfb}
+.year{font-size:18px;font-weight:650;letter-spacing:.04em}.year small{font-size:11px;display:block;font-weight:500;letter-spacing:.05em}
+h2{font:600 17px/1.45 "Segoe UI","Microsoft YaHei",sans-serif;margin:0 0 5px;overflow-wrap:anywhere}
+.meta,.links,.labels{display:flex;gap:5px 12px;align-items:center;flex-wrap:wrap}
+.meta{font-size:13px;color:var(--sub)}
+.labels{gap:5px;margin:8px 0 0}.labels span,.award{font-size:12px;color:#19584c;background:var(--fog);padding:1px 7px;border-radius:3px}
+.award{background:#faf0e5;color:var(--warm);font-weight:650;white-space:nowrap;display:inline-block;margin-top:6px}
+.links{font-size:13px;margin-top:8px}.links a:first-child{font-weight:650}
+.prompt{font-size:14px;margin:6px 0 0}.prompt:before{content:"对读  ";color:var(--leaf);font-weight:650}
+.sig{font-size:12px;color:var(--sub);padding:1px 0}
+details{font-size:13px;margin:8px 0 0}summary{color:var(--leaf)}
+.detail{padding:6px 0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:16px 0}
+button:disabled{opacity:.45;cursor:auto}button.chosen{color:white;background:var(--deep)}
+#pair h2{margin:4px 0 9px}#pair table{width:100%;text-align:left;border-collapse:collapse;background:white;font-size:14px;table-layout:fixed}#pair th,#pair td{vertical-align:top;border:1px solid var(--line);padding:7px 10px;overflow-wrap:anywhere}
+#pair th:first-child,#pair td:first-child{width:92px}
+footer{border-top:1px solid var(--line);margin-top:25px;padding:12px 0 26px}
+@media(max-width:760px){header>div{display:block;padding:20px 0}header p{margin-top:8px;font-size:13px}h1{font-size:27px}
+article{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:13px}article>div:nth-child(2){grid-row:2;grid-column:1/-1}
+.year,.year small{display:inline-block}.year small{margin:0 8px}.award{margin:0}
+#bar>*{flex:auto}input{width:100%}nav{gap:2px}nav button{font-size:14px;padding:8px}#pair{overflow:auto;padding:10px}#pair table{min-width:510px}}
+</style>
+</head>
+<body>
+<header><div><div><span>COMAP　/　MCM &amp; ICM</span><h1>美赛论文阅览室</h1></div>
+<p id="intro"></p></div></header>
+<main>
+<nav aria-label="资源分类" role="tablist">
+<button data-mode="sample">英文对读</button><button data-mode="all">获奖索引</button><button data-mode="topic">逐题查论文与点评</button><button data-mode="archive">早年题名与合辑</button>
+</nav>
+<div id="bar">
+<input id="q" type="search" aria-label="关键词" placeholder="查找题名、队号、学校、关键词或方法">
+<select aria-label="年份" id="y"></select>
+<select aria-label="题号" id="p"></select>
+<select aria-label="奖项" id="a"></select>
+<select aria-label="筛选资源" id="f"></select>
+<button id="reset">清空筛选</button>
+</div>
+<p id="desc"></p>
+<div id="msg" aria-live="polite"></div>
+<div id="pair"></div>
+<div id="list"></div>
+<div class="pager"></div>
+<footer>
+<p>优先按题意和任务找可比论文。2015 年及以前 C 题属于 ICM，2023 年另有 Y、Z。旧稿页数包含当年的附加材料，不代表本届页限。标题与方法均由启发式规则提取，建议点击页码核对，目录命中不提供伪精确页码。</p>
+<p>赛果核验只确认年份、题号、队号和奖项。作者公开版本可能经过删改。第三方文件仅匹配文件名，未验证内容和授权。请勿转发本地阅读副本或照搬论文、数据和图形。</p>
+<p><a href="https://contest.comap.com/undergraduate/contests/matrix/index.html">COMAP 赛题与成绩</a>　<a href="https://www.comap.org/?id=67&amp;view=article">Mathmodels 原文与点评</a>　<a href="https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php">现行比赛说明</a>　<a href="https://www.contest.comap.com/undergraduate/contests/resources/index.html">官方备赛文章</a></p>
+</footer>
+</main>
+<script>
+"use strict";
+const data=/*DATA*/null, $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const awards={"Outstanding Winner":"O · Outstanding","Finalist":"F · Finalist","Meritorious Winner":"M · Meritorious"};
+const sections={summary:"摘要",introduction:"研究问题",assumptions:"假设",notation:"符号",model:"模型",validation:"验证",sensitivity:"敏感性",limitations:"优缺点",conclusion:"结论",references:"参考文献",appendix:"附录",memo:"信件或备忘录",ai_report:"AI 报告"};
+let mode="sample",page=0,chosen=[],size=16;
+const pdfPath=r=>r.local_path?r.local_path.replace(/^library\//,""):"";
+function link(h,t){return h&&(/^(https:\/\/|output\/pdf\/)/.test(h))?'<a target="_blank" rel="noopener noreferrer" href="'+esc(h)+'">'+esc(t)+'</a>':''}
+function pages(r){
+const b=r.features,open=pdfPath(r)||r.pdf_url;
+const jump=(n,label)=>n&&pdfPath(r)?link(open+"#page="+n,label+" · "+n):esc(label)+(n?" · "+n:"（目录）");
+return '<div class="detail">'+b.sections.map(k=>jump(b.section_pages[k],sections[k])).join(" ")+'</div>';
+}
+function listLinks(r){
+return '<div class="links">'+[link(pdfPath(r),"本地 PDF"),link(r.pdf_url,"作者公开稿"),link(r.author_url,"团队仓库"),link(r.source_url,"官方赛果"),link(r.portal_url,"官方题目页"),link(r.archive_url,"第三方文件名线索")].filter(Boolean).join(" ")+'</div>'
+}
+function labels(xs){return xs.length?'<div class="labels">'+xs.map(a=>'<span>'+esc(a)+'</span>').join("")+'</div>':""}
+function display(r){
+let label=mode==="archive"?r.kind:(r.award?awards[r.award]:r.contest);
+let title=r.title||r.filename_title||r.problem_title;
+let body='<h2>'+esc(title)+'</h2>';
+let right='';
+if(mode==="archive"){
+body+='<div class="meta">'+esc(r.topic_zh)+"　"+esc(r.note)+'</div><div class="links">'+link(r.source_url,"查看目录条目")+link(r.portal_url,r.kind==="高校目录"?"高校备赛入口":"对照官方题目")+'</div>';
+}else if(mode==="topic"){
+body+='<div class="meta">'+esc(r.topic_zh)+"　官方目录列有 "+(r.paper_count??"—")+" 份学生论文和 "+(r.commentaries??"—")+" 份点评。学生论文和点评通常需要会员权限。</div>";
+body+='<div class="links">'+link(r.portal_url,"官方题目与点评入口")+'</div>';
+if(data.papers.some(v=>v.year===r.year&&v.problem===r.problem))right='<button data-query="'+r.year+r.problem+'">查赛果</button>';
+}else{
+const f=r.features,meta=[r.team,r.topic_zh,r.institution,r.honor,r.has_code?"含代码文件":"",r.has_tex?"含 TeX":"",r.filename_title&&!r.title?"题名来自文件名":""].filter(Boolean);
+body+='<div class="meta">'+meta.map(s=>'<span>'+esc(s)+'</span>').join("")+'</div>';
+if(r.focus)body+='<p class="prompt">'+esc(r.focus)+'</p>';
+if(f){
+body+=labels(f.methods.slice(0,7));
+body+='<details><summary>页码与结构　'+f.pages+' 页　摘要约 '+(f.summary_words??"—")+' 词　图 '+(f.figures??"—")+'　表 '+(f.tables??"—")+'</summary>'+pages(r);
+body+='<div class="detail">'+Object.entries(f.method_pages).map(([k,v])=>pdfPath(r)?link(pdfPath(r)+"#page="+v[0],k+" · "+v[0]):esc(k)).join(" ")+'</div><small>仅列标题位置或方法首次命中页，可能来自摘要或目录。图表为编号估计。</small></details>';
+right='<button data-select="'+r.id+'" class="'+(chosen.includes(r.id)?"chosen":"")+'">'+(chosen.includes(r.id)?"移出对读":"加入对读")+'</button>';
+}
+if(r.tags.length)body+='<details><summary>第三方分类 '+r.tags.length+' 项</summary>'+labels(r.tags)+link(r.tag_source,"查看分类依据")+' <small>按目录名配对，未核实正文。</small></details>';
+body+=listLinks(r);
+if(r.identity_note)body+='<div class="sig">'+esc(r.identity_note)+'</div>';
+if(r.access==="official_index")body+='<div class="sig">仅有赛果与题目入口，未核实该队论文是否收录在官方门户。</div>';
+}
+return '<article><div><div class="year">'+r.year+' '+r.problem+'<small>'+(r.contest&&r.award?r.contest:'')+'</small></div><div class="award">'+esc(label)+'</div></div><div>'+body+'</div><div>'+right+'</div></article>';
+}
+function pair(){
+const items=chosen.map(id=>data.papers.find(r=>r.id===id));
+$("#pair").className=items.length?"active":"";
+if(!items.length)return;
+const line=(title,fn)=>'<tr><th>'+title+'</th>'+items.map(v=>'<td>'+fn(v)+'</td>').join("")+'</tr>';
+$("#pair").innerHTML='<h2>并排对读 · 最多三篇　<button id="removeAll">清空对读</button></h2><table>'+line("题目",r=>r.id+' <button data-select="'+r.id+'">移出</button>')+
+line("英文稿",r=>link(pdfPath(r)||r.pdf_url,r.title||r.problem_title))+
+line("从这里读",r=>esc(r.focus))+
+line("结构定位",pages)+line("方法词",r=>esc(r.features.methods.join(" · ")))+
+line("长度估计",r=>r.features.pages+" 页，摘要 "+(r.features.summary_words??"—")+" 词，图 "+(r.features.figures??"—")+"，表 "+(r.features.tables??"—"))+'</table>';
+}
+function options(el,name,values){
+el.innerHTML='<option value="">'+name+'</option>'+values.map(v=>'<option value="'+esc(v[0])+'">'+esc(v[1])+'</option>').join("");
+}
+function rows(){
+return mode==="sample"?data.papers.filter(r=>r.features):mode==="all"?data.papers:mode==="topic"?data.topics:data.reading;
+}
+function refresh(){
+const terms=$("#q").value.toLowerCase().trim().split(/\s+/), year=$("#y").value, prob=$("#p").value, award=$("#a").value, f=$("#f").value;
+const items=rows().filter(r=>{
+if(year&&String(r.year)!==year||prob&&r.problem!==prob||award&&award!==r.award)return false;
+if(f==="local"&&!r.local_path||f==="code"&&!r.has_code||f==="tex"&&!r.has_tex||f==="archive"&&!r.archive_url||f==="comment"&&!r.commentaries)return false;
+if(mode==="archive"&&f&&r.kind!==f)return false;
+const txt=[r.year+r.problem,r.team,r.topic_zh,r.title,r.filename_title,r.problem_title,r.institution,r.honor,r.features?.methods,r.tags,r.focus,r.author_url,r.contest,r.kind].join(" ").toLowerCase();
+return terms.every(t=>txt.includes(t));
+}).sort((a,b)=>b.year-a.year||a.problem.localeCompare(b.problem));
+const n=items.length,last=Math.max(0,Math.ceil(n/size)-1);
+page=Math.min(last,page);const first=page*size;
+$("#msg").innerHTML='<span>匹配 '+n+' 条　'+(n?(first+1)+"–"+Math.min(first+size,n):"")+'</span><span>已选 '+chosen.length+' / 3</span>';
+$("#list").innerHTML=items.slice(first,first+size).map(display).join("")||'<article>没有匹配项。可清空筛选或切换到获奖索引。</article>';
+$(".pager").innerHTML=last?'<button id="prev" '+(page===0?"disabled":"")+'>上一页</button>　'+(page+1)+' / '+(last+1)+'　<button id="next" '+(page===last?"disabled":"")+'>下一页</button>':"";
+pair();
+}
+function change(m){
+mode=m;page=0;
+document.querySelectorAll("nav button").forEach(b=>{b.setAttribute("role","tab");b.setAttribute("aria-selected",b.dataset.mode===mode)});
+$("#q").value="";
+options($("#y"),"全部年份",[...new Set(rows().map(r=>r.year))].sort((a,b)=>b-a).map(v=>[v,v]));
+options($("#p"),"全部题号",[...new Set(rows().map(r=>r.problem).filter(Boolean))].sort().map(v=>[v,v+" 题"]));
+options($("#a"),"全部奖项",Object.entries(awards));$("#a").hidden=!["sample","all"].includes(m);
+options($("#f"),"全部资源",m==="topic"?[["comment","官方有点评"]]:m==="archive"?["高校目录","历史题名","点评线索"].map(k=>[k,k]):[["local","本地 PDF"],["code","含代码文件"],["tex","含 TeX 源文件"],["archive","有第三方目录线索"]]);
+$("#desc").textContent={sample:"选最多三篇并排阅读。点击标题位置或方法词旁的页码，跳到本地 PDF 对应页。",all:"按题号、队号和奖项匹配官方成绩单。只有部分记录有公开全文，未识别的标题以赛题名代替。",topic:"官方目录按题目列出处和份数，论文与点评通常需会员权限。份数可能包含特邀稿，与 O 奖队数不一一对应。",archive:"本页收录高校备赛入口及第三方历史文件名线索。题名可能截断，未将其计为独立核实的获奖队。"}[m];
+refresh();
+}
+document.addEventListener("click",e=>{
+let b=e.target.closest("button");if(!b)return;
+if(b.dataset.mode){change(b.dataset.mode);return}
+if(b.id==="reset"){change(mode);return}
+if(b.dataset.query){change("all");$("#y").value=b.dataset.query.slice(0,4);$("#p").value=b.dataset.query.slice(-1)}
+if(b.dataset.select){
+let id=b.dataset.select;
+if(chosen.includes(id))chosen=chosen.filter(x=>x!==id);
+else if(chosen.length<3)chosen.push(id);
+else{$("#msg").textContent="已选满三篇。请先移出一篇再添加。";$("#msg").scrollIntoView();return}
+}
+if(b.id==="removeAll")chosen=[];
+if(b.id==="prev")page--;if(b.id==="next")page++;
+refresh();
+if(["prev","next"].includes(b.id)||b.dataset.query)$("#bar").scrollIntoView();
+});
+$("#bar").addEventListener("input",()=>{page=0;refresh()});
+$("#intro").textContent=data.papers.length+" 条经官方赛果核实的队伍记录 · "+data.papers.filter(r=>r.local_path).length+" 份本地公开稿 · "+data.papers.filter(r=>r.features).length+" 份英文稿结构对照。可查历年题目、点评入口和作者仓库。";
+change("sample");
+</script>
+</body>
+</html>
