@@ -2,6 +2,7 @@
 const taskKit=(()=>{
  const enc=new TextEncoder(),dec=new TextDecoder(),local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
  const team=()=>!!window.teamRequest;
+ const available=k=>D.installs?.[k]!==false;
  const root='library/output/figure-study/',storeKey='mcm-task-kit-1';
  const base=()=>({ids:[],goal:'',deliver:'',checks:'',notes:{},clips:{}});
  let state=base(),uploads=[],catalog=new Map(),group='',query='',category='算法解析',term='',limit=24,loaded,winLoaded=false,building=false;
@@ -39,10 +40,10 @@ const taskKit=(()=>{
   });
   D.methods.forEach(m=>item('method:'+m.id,'算法解析',m.title,m.template?'原理、公式与 Python 模板':'原理、公式与边界',{data:m,href:'methods/'+m.id}));
   D.types.forEach(t=>item('type:'+t.id,'题型指南',t.id+' · '+t.title,t.plain,{data:t,href:'types/'+t.id}));
-  D.cases.forEach(c=>item('case:'+c.id,'历年真题',c.id+' · '+(c.name||c.title),team()?'题面文本与导读 · PDF 和附件请另附':'题面、导读与 '+c.attachments.length+' 个附件',{data:c,href:'read/'+c.id}));
+  D.cases.forEach(c=>item('case:'+c.id,'历年真题',c.id+' · '+(c.name||c.title),!available('corpus/text')?'导读与来源 · 请附题面和数据':team()?'题面文本与导读 · PDF 和附件请另附':'题面、导读与 '+c.attachments.length+' 个附件',{data:c,href:'read/'+c.id}));
   D.resources.forEach(x=>item('url:'+x.id,'外部资源',x.title,x.purpose,{data:x,external:x.url}));
   D.papers.forEach(p=>{
-   const path=p.local_path||(local&&p.access==='filename_index'?root+'papers/'+p.id+'.pdf':'');
+   const path=p.local_path||(local&&available(root+'papers')&&p.access==='filename_index'?root+'papers/'+p.id+'.pdf':'');
    item('paper:'+p.id,'优秀论文',p.id+' · '+(p.title||p.topic_zh),p.award+' · '+(path?'附 PDF':'仅索引与来源'),{path,data:p,href:'papers/'+p.id});
   });
   D.reading.forEach(x=>item('reading:'+x.id,'论文精读',x.id+' · '+x.title,x.takeaway,{data:x}));
@@ -118,7 +119,7 @@ const taskKit=(()=>{
  }
 
 function kit(){
-  const cats=[...new Set([...catalog.values()].map(x=>x.cat).concat(local?['获奖插图']:[]))];
+  const cats=[...new Set([...catalog.values()].map(x=>x.cat).concat(local&&available(root+'index.json')?['获奖插图']:[]))];
   if(!cats.includes(category))category='算法解析';
   return heading('任务组装器','自己写需求，按执行顺序选工具和资料。草稿保存在当前浏览器。',go('skills','浏览 Skill →','btn'))+
   `<div class="kitLayout"><section class="stack"><div class="card stack">
@@ -226,13 +227,14 @@ function kit(){
      put(dir+'调用说明.md',`从本目录按包导入 templates.${d.template.split('/').pop().replace('.py','')}，入口 ${d.function}。检查模块依赖与参数，按题面调整，勿直接沿用示例。原理与推导见 record.json 的 theory 字段。`);
     }
     if(x.cat==='历年真题'){
-     if(team()){
+     if(!available('corpus/text'))put(dir+'另附原件.md','本地未安装题库，请另附题面与数据。\n'+d.url);
+     else if(team()){
       const q=await get('/api/question/'+encodeURIComponent(d.id));
       if(q.text)put(dir+'题面.txt',q.text);else missing.push(d.id+' 题面文本');
       put(dir+'另附原件.md','团队版不分发原题 PDF 和附件，请核对原文并按需另附。\n'+d.url+'\n'+d.attachments.join('\n'));
      }else await attach(dir+'题面.txt',url('corpus/text/'+d.id+'.txt'));
      put(dir+'导读.json',JSON.stringify(D.guides[d.id]||{},null,2));
-     if(!team())for(const f of [...(/\.pdf$/i.test(d.file)?[d.file]:[]),...d.attachments])await attach(dir+safe(f),url('corpus/raw/'+f));
+     if(!team()&&available('corpus/text'))for(const f of [...(/\.pdf$/i.test(d.file)?[d.file]:[]),...d.attachments])await attach(dir+safe(f),url('corpus/raw/'+f));
     }
     if(x.style){
      put(dir+'SKILL.md',atlas.skill(x.c,x.style));put(dir+'SOURCE.txt',atlas.sourceNote(x.style)||x.title);

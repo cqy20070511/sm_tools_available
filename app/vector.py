@@ -7,6 +7,8 @@ def norm(x):
     return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-9)
 @lru_cache(maxsize=1)
 def encoder():
+    if not all((BASE/n).is_file() for n in ('model_int8.onnx','tokenizer.json')):
+        raise FileNotFoundError('Optional encoder missing. Run tools/fetch_encoder.py to install it.')
     import onnxruntime as ort
     from tokenizers import Tokenizer
     cfg=ort.SessionOptions()

@@ -180,6 +180,9 @@ def expression_interpret():
 def catalog():
     from app.ranking import cases
     d=load('library/catalog.json',[])
+    for paper in d:
+        if paper.get('local_path') and not (ROOT/paper['local_path']).is_file():
+            paper['local_path']=''
     docs=load('docs/desk.json',[])
     for i in docs:i['exists']=(ROOT/i['path']).exists()
     all_methods=load('methods/catalog.json')+load('methods/extended.json',[])
@@ -193,7 +196,7 @@ def catalog():
         figures=load('figures/catalog.json'),artwork=load('artwork/catalog.json',{}),resources=load('docs/resources.json'),
         phrases=load('writing/phrases.json',[]),papers=d,reading=load('library/close_reading.json',[]),
         docs=docs,observations=load('corpus/roles_evaluation.json',{}).get('scores'),scores=load('corpus/evaluation.json')['holdout'],
-        other=load('library/reading.json',[]),installs={k:(ROOT/k).exists() for k in ['app/e5/model_int8.onnx','corpus/ranker.npz','library/english_index.json']})
+        other=load('library/reading.json',[]),installs={k:(ROOT/k).exists() for k in ['app/e5/model_int8.onnx','corpus/ranker.npz','library/english_index.json','library/output/figure-study/index.json','library/output/figure-study/papers','corpus/text']})
 @app.get('/api/question/<key>')
 def question(key):
     from app.ranking import read_case

@@ -2801,7 +2801,7 @@ const chips=(srcs,active,actName)=>srcs.map(([v,n])=>btn(n,actName,v,'pill '+(v=
 function list(){
  const all=items(),n=all.reduce((a,c)=>a+c.styles.length,0),count=all.reduce((a,c)=>a+variants(c).length,0);
  const filters=[['','按图型'],['全部','全部画法'],['期刊','期刊原图'],['美赛','美赛论文重绘'],['GitHub','GitHub 原图']];
- return heading('科研生图',`${all.length} 种图型 · ${count} 个构图示例 · 含配色共 ${n} 张图。每张图配有独立的外观 Skill。`,(typeof location!=='undefined'&&['127.0.0.1','localhost','[::1]'].includes(location.hostname)?go('figures/winners','美赛获奖论文插图 →','primary'):'')+go('figures/resources','GitHub 工具索引 ↗','btn'))+
+ return heading('科研生图',`${all.length} 种图型 · ${count} 个构图示例 · 含配色共 ${n} 张图。每张图配有独立的外观 Skill。`,(typeof location!=='undefined'&&['127.0.0.1','localhost','[::1]'].includes(location.hostname)&&D.installs?.['library/output/figure-study/index.json']!==false?go('figures/winners','美赛获奖论文插图 →','primary'):'')+go('figures/resources','GitHub 工具索引 ↗','btn'))+
  `<section class="at-tools"><div class="chips at-sources">${chips(filters,source,'atSource')}</div><input type="search" id="at-search" aria-label="搜索图型、画法或出处" placeholder="搜索画法、数据或来源，例如 边缘、覆盖、Nature、2025" value="${esc(query)}"><div class="chips at-groups">${chips(['',...new Set(all.map(c=>c.cat))].map(t=>[t,t||'全部题型']),group,'atGroup')}</div></section><div id="at-list"></div>`;
 }
 function cards(){
