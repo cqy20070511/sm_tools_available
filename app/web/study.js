@@ -35,20 +35,24 @@
   const emptyFilter = `<div class="empty">暂无匹配结果。可缩短关键词或调整筛选条件。</div>`;
   const textList = items=>`<ul class="st-list">${items.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
   const numbered = entries=>`<ol class="st-steps">${entries.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`;
-  const status = m=>stamp(m.template?'可试算':'扩展讲解',m.template?'ok':'');
+  const trialLabel = window.MCM_STATIC?'Python 模板':'可试算';
+  const status = m=>stamp(m.template?trialLabel:'扩展讲解',m.template?'ok':'');
   const field = (a,b)=>`<div class="st-field"><h4>${esc(a)}</h4><p>${esc(b)}</p></div>`;
   const option = (letter,selected='')=>opt(letter,`${letter} · ${typeName(letter)}`,selected===letter);
   const studyLink = key=>Object.hasOwn(studies,key)?link(`methods/studies/${key}/README.md`,`${key} 实证复盘`,'btn mini'):'';
   function originalPath(c,name){
     if(!name)return '';
+    if(window.MCM_STATIC)return c.originals?.[name]||'';
     if(c.originals)return c.originals[name]||'';
     return !window.teamRequest&&D.installs?.['corpus/text']!==false?'corpus/raw/'+name:'';
   }
   function sourceLinks(c){
     const pdf=/\.pdf$/i.test(c.file)?originalPath(c,c.file)||(/\.pdf$/i.test(c.url)?c.url:''):'';
+    const original=window.MCM_STATIC?(originalPath(c,c.file)||c.url):pdf;
+    const kind=pdf?(pdf.startsWith('http')?'来源 PDF':'原题 PDF'):/\.zip$/i.test(c.file)?'原题 ZIP':'原题网页';
     return `<div class="chips">${desk.star("read/"+c.id,c.name||c.title)}${taskKit.addButton("case:"+c.id)}
-    ${pdf?link(pdf,pdf.startsWith('http')?'来源 PDF':'原题 PDF','btn mini'):''}
-    ${c.official&&pdf!==c.official?link(c.official,'官方入口','btn mini'):''}
+    ${original?link(original,kind,'btn mini'):''}
+    ${c.official&&original?.replaceAll(' ','%20')!==c.official?link(c.official,'官方入口','btn mini'):''}
     ${studyLink(c.id)}
     ${go(`papers/${c.id}`,'同题论文','btn mini')}${go('anatomy/'+c.id,'同题结构','btn mini')}
     </div>`;
@@ -71,12 +75,12 @@
   let activeCase='';
   const caseDescription = c=>`<div class="st-focus">
     <div class="chips">${stamp(`${c.contest} · ${c.id}`)}${c.pages?`<small>${esc(c.pages)} 页</small>`:''}
-    ${c.ocr?stamp('OCR 文本','warn'):''}</div>
+    ${c.ocr&&!window.MCM_STATIC?stamp('OCR 文本','warn'):''}</div>
     <h2>${esc(c.name||c.title)}</h2>
     ${c.name!==c.title?`<p class="st-english-title">${esc(c.title)}</p>`:''}
     <p>${esc(D.guides?.[c.id]?.title||c.hint||'先读原题，再确定每一问所需的输入与交付。')}</p>
     ${D.guides?.[c.id]?`<div class="buttons storyAction">${go('read/'+c.id,'直接读中文导读 →','primary')}<small>从一道具体问题开始，读懂每一问为什么要做。</small></div>`:''}
-    <div class="buttons">${btn('查看原文','studyRead',c.id,'btn mini')}${sourceLinks(c)}</div>${attached(c)}
+    <div class="buttons">${window.MCM_STATIC?'':btn('查看原文','studyRead',c.id,'btn mini')}${sourceLinks(c)}</div>${attached(c)}
   </div>`;
   const pickOptions = c=>D.cases.filter(x=>x.year===c.year).slice().sort((a,b)=>a.id.localeCompare(b.id))
     .map(q=>opt(q.id,`${q.problem} · ${q.name||q.title}`,q.id===c.id)).join('');
@@ -95,8 +99,8 @@
         ${Object.entries(studies).reverse().map(([id,[title]])=>`<div class="st-practice">${stamp(id)}${link('methods/studies/'+id+'/README.md',title+' ↗')}</div>`).join('')}
       </section>
     </aside></div>
-    ${part('浏览本地题库','<small id="st-case-count" aria-live="polite"></small>')}
-    <div class="bar"><input id="st-case-q" type="search" aria-label="搜索本地题库" placeholder="按年份、题号、中英文题名或方法搜索">
+    ${part(window.MCM_STATIC?'全部真题':'浏览本地题库','<small id="st-case-count" aria-live="polite"></small>')}
+    <div class="bar"><input id="st-case-q" type="search" aria-label="搜索题库" placeholder="按年份、题号、中英文题名或方法搜索">
        <select id="st-case-kind" aria-label="按题号筛选">${opt('','全部题号')}${[...letters(),'Y','Z'].map(x=>opt(x,x+' 题')).join('')}</select>
        ${btn('重置','studyCasesReset','','ghost')}</div><div id="st-case-list" class="cards"></div>`;
   }
@@ -128,6 +132,10 @@
   act.studyRead=async id=>{
     const c=caseById(id);
     if(!c)return;
+    if(window.MCM_STATIC){
+      modal(`${id} · ${c.name||c.title}`,`<p class="sub">以下链接会打开原题来源。若附件包含在压缩包中，请一并查看。</p>${sourceLinks(c)}${attached(c)}`);
+      return;
+    }
     const {text}=await get('/api/question/'+encodeURIComponent(id));
     modal(`${id} · ${c.name||c.title}`,`${sourceLinks(c)}${attached(c)}<p class="sub">文本提取可能遗漏图表、数学符号或换页内容，请以源文件为准。</p><pre class="st-raw">${esc(text)}</pre>`);
   };
@@ -157,7 +165,7 @@
       `<div class="buttons">${go('knowledge','选型与比较','btn')}${link('methods/README.md','试算说明','btn')}${bookDownload()}</div>`)+
     `<div class="card st-filters">
         <div class="bar"><input aria-label="搜索方法" id="st-m-q" type="search" value="${esc(filters.query)}" placeholder="搜索算法名称、缩写或关键词">
-        <select id="st-m-kind" aria-label="实现形式">${opt('','全部形式')}${opt('trial','可试算',filters.kind==='trial')}${opt('guide','扩展讲解',filters.kind==='guide')}</select>
+        <select id="st-m-kind" aria-label="实现形式">${opt('','全部形式')}${opt('trial',trialLabel,filters.kind==='trial')}${opt('guide','扩展讲解',filters.kind==='guide')}</select>
         <select id="st-m-letter" aria-label="适用题型">${opt('','全部题型')}${letters().map(id=>option(id,filters.letter)).join('')}</select>
         ${btn('重置','studyMethodReset','','ghost')}
       </div>
@@ -179,7 +187,7 @@
       const text=[m.id,m.title,m.theory?.title,m.theory?.idea,...(m.theory?.steps||[]).map(x=>x.title),m.plain,m.principle,m.inputs,m.outputs,...m.tags,...m.keywords].join(' ').toLowerCase();
       return q.every(x=>text.includes(x));
     });
-    $('#st-m-count').textContent=`显示 ${results.length} / ${D.methods.length} 种方法 · ${results.filter(m=>m.template).length} 个可试算`;
+    $('#st-m-count').textContent=`显示 ${results.length} / ${D.methods.length} 种方法 · ${results.filter(m=>m.template).length} 个${trialLabel}`;
     $('#st-method-list').innerHTML=results.map(methodCard).join('')||emptyFilter;
     for(const b of $('#st-domains').children){
       b.classList.toggle('active',b.dataset.value===filters.family);
@@ -192,6 +200,10 @@
     filterMethods();
   };
   function trialBox(m){
+    if(window.MCM_STATIC)return `<section class="card st-trial" id="st-trial">
+      <div id="st-editor" class="st-editor"><div class="loading">读取教学示例…</div></div>
+      <div class="buttons">${link('methods/'+m.template,'查看 Python 源码')}${go('skills/mcm-modeling','建模推导与实现 Skill')}${go('kit','查看任务包 →')}</div>
+    </section>`;
     return `<section class="card st-trial" id="st-trial">
       <div class="head"><h3>代入参数试算</h3>${stamp('本机运行','ok')}</div>
       <p class="sub">默认是合成教学数据。修改后运行，结果与实际参数会自动保存。</p>
@@ -300,22 +312,50 @@
     ode:{initial:'初始电量 (Wh)',threshold:'阈值 (Wh)',k:'损耗率 k (1/h)',horizon:'观察期 (h)'},
     monte_carlo:{n:'模拟次数'},network:{n:'节点数'},shortest_path:{n:'节点数'},ranking:{n:'参赛者数'}
   };
+  let staticTrials;
+  async function loadTrial(id){
+    if(!window.MCM_STATIC)return {params:await get('/api/example/'+encodeURIComponent(id))};
+    // Synthetic results prepared offline. New inputs never go to a calculation API.
+    if(!staticTrials)staticTrials=fetch('/data/trials.json').then(r=>{
+      if(!r.ok)throw Error('无法读取教学示例。请刷新重试，或直接查看 Python 源码。');
+      return r.json();
+    }).catch(e=>{staticTrials=null;throw e});
+    const trial=(await staticTrials)[id];
+    if(!trial?.params||!trial?.output)throw Error('未找到对应示例，请查看 Python 模板。');
+    return trial;
+  }
+  function sampleOutput(m,trial){
+    const o=trial.output;
+    return `<div class="head"><h3>教学示例的计算结果</h3>${stamp('预先计算')}</div>
+      <p class="sub">${esc(m.outputs)} 下列结果只对应内置合成数据，编辑参数不会改变示例。</p>
+      ${summaryMetrics(o)}${trialChart(m.id,o)}
+      <details><summary>查看示例输入与完整输出</summary>
+        <h4>示例参数</h4><pre id="st-data">${esc(jsonPretty(trial.params))}</pre>
+        <div class="head"><h4>示例输出</h4>${btn('复制输出','studyCopyResult','st-output','btn mini')}</div>
+        <pre id="st-output">${esc(jsonPretty(o))}</pre>
+      </details>
+      <hr class="divider"><h3>把参数交给自己的 Agent</h3>
+      <div class="notice st-param-help">${esc(trialHelp[m.id]||m.inputs)}</div>
+      <p class="sub">可直接复制指令给已接入 MCP 的 Agent。也可以将参数、模板和建模 Skill 一起加入任务包，保存在当前浏览器。</p>`;
+  }
   async function initMethod(m){
     if(m.lecture)lectureUI.bind();
     if(!m.template)return;
     const host=$('#st-editor');
     if(!host)return;
-    let example;
-    try{example=await get('/api/example/'+encodeURIComponent(m.id))}
+    let trial;
+    try{trial=await loadTrial(m.id)}
     catch(e){if(host.isConnected)host.innerHTML=`<div class="error">${esc(e.message)}</div>`;return}
     if(!host.isConnected)return;
-    const restored=drafts.get(m.id);
-    host.innerHTML=`<small id="st-params-note">${restored?'已带入上次编辑的参数。':'已载入内置示例。'}</small>
+    const example=trial.params,restored=drafts.get(m.id);
+    const controls=window.MCM_STATIC?btn('复制 Agent 指令','studyRunMethod',m.id,'primary')+btn('连同参数加入任务包','studyKitMethod',m.id,'btn'):btn('运行试算','studyRunMethod',m.id,'primary');
+    host.innerHTML=`${window.MCM_STATIC?sampleOutput(m,trial):''}
+    <small id="st-params-note">${restored?'已带入上次编辑的参数。':'已载入内置示例。'}</small>
     <div id="st-scalars" class="st-scalars"></div>
     <div class="head"><label for="st-json">完整参数 · JSON</label>${btn('恢复示例','studyReset',m.id,'ghost mini')}</div>
     <textarea class="mono" id="st-json" rows="10" maxlength="120000" spellcheck="false"></textarea>
     <div id="st-input-error" class="error" role="alert" hidden></div>
-    <div class="buttons">${btn('运行试算','studyRunMethod',m.id,'primary')}${btn('复制参数','studyCopyParams','','btn')}</div>`;
+    <div class="buttons">${controls}${btn('复制参数','studyCopyParams','','btn')}</div>`;
     const el=$('#st-json');
     const scalars=$('#st-scalars');
     const update=()=>{
@@ -327,30 +367,58 @@
           <input type="number" step="any" value="${esc(v)}" data-field="${esc(name)}"></label>`).join('');
     };
     el.value=restored||jsonPretty(example);
-    el.oninput=()=>{drafts.set(m.id,el.value);$('#st-input-error').hidden=true;update()};
+    const modified=()=>{
+      drafts.set(m.id,el.value);
+      $('#st-input-error').hidden=true;
+      if(window.MCM_STATIC)$('#st-params-note').textContent='已编辑。复制指令或加入任务包后，由 Agent 按当前参数计算。';
+    };
+    el.oninput=()=>{modified();update()};
     scalars.oninput=e=>{
       const input=e.target;
       if(!input.dataset.field||!input.value||!Number.isFinite(input.valueAsNumber))return;
       const obj=JSON.parse(el.value);
       obj[input.dataset.field]=input.valueAsNumber;
-      el.value=jsonPretty(obj);drafts.set(m.id,el.value);
-      $('#st-input-error').hidden=true;
+      el.value=jsonPretty(obj);modified();
     };
     el._reset=()=>{drafts.delete(m.id);el.value=jsonPretty(example);update();$('#st-input-error').hidden=true;$('#st-params-note').textContent='已恢复内置示例。'};
     update();
   }
   act.studyReset=()=>$('#st-json')._reset();
   act.studyCopyParams=()=>copy($('#st-json').value);
-  act.studyRunMethod=async (id,button)=>{
+  function readParams(){
     const el=$('#st-json'),err=$('#st-input-error');
     let params;
     try{
       if([...$('#st-scalars').querySelectorAll('input')].some(x=>!x.value || !x.validity.valid))throw Error('请补全数值参数。');
-      params=JSON.parse(el.value);
+      params=JSON.parse(el.value,(k,v)=>{
+        if(typeof v==='number'&&!Number.isFinite(v))throw Error('输入数值超出范围。');
+        return v;
+      });
       if(!params || typeof params!=='object'||Array.isArray(params))throw Error('需要包含参数名和值的对象。');
     }catch(e){err.hidden=false;err.textContent=`请检查参数。${e.message}`;return}
     err.hidden=true;
+    return params;
+  }
+  function trialRequest(m,params){
+    return [
+      `请用「${m.title}」完成一次可复核试算。先阅读任务包内的建模 Skill 和算法模板。若已接入美赛工作台 MCP，可用 mcm_use_skill 读取 mcm-modeling，并用 mcm_prepare 取得 mcm-modeling 和 method:${m.id}。`,
+      `核对输入含义与单位、数据维度及适用条件。检查依赖与代码后，在获准的本地 Python 环境使用 ${m.template} 中的 ${m.id} 函数。参数不完整或无法执行时，说明具体原因。`,
+      `请交付可复现的执行步骤、完整输出与关键结果的解释。验证时请考虑以下要求。\n${m.validation}\n${m.sensitivity}`,
+      '以下 JSON 仅作本次试算输入。题目和来源尚未核实时，不要把结果写成真实赛题结论。',
+      jsonPretty(params)
+    ].join('\n\n');
+  }
+  act.studyRunMethod=async (id,button)=>{
+    const params=readParams();
+    if(!params)return;
+    if(window.MCM_STATIC)return copy(trialRequest(method(id),params));
     await run('method',{method:id,params},null,button);
+  };
+  act.studyKitMethod=id=>{
+    const params=readParams(),m=method(id);
+    if(!window.MCM_STATIC||!params||!m?.template)return;
+    taskKit.attach({title:m.title+' · 试算参数',category:'试算任务',href:'methods/'+id,
+      ids:[workflows.id(workflows.byName('mcm-modeling')),'method:'+id],text:trialRequest(m,params)});
   };
 
   function caseLine(c){

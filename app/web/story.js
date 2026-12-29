@@ -8,7 +8,7 @@ function sourceDetail(refs,rows){
 }
 document.addEventListener('toggle',async e=>{
  const row=e.target;
- if(!row.matches?.('details[data-row-key]')||!row.open||row.dataset.ready)return;
+ if(window.MCM_STATIC||!row.matches?.('details[data-row-key]')||!row.open||row.dataset.ready)return;
  const key=row.dataset.rowKey,body=row.querySelector('div');
  try{
   body.textContent='正在定位原题…';
@@ -34,10 +34,11 @@ function readingGuide(g,key,rows=null,offline=false){
 function directStory(id){
  const key=id.toUpperCase(),c=D.cases.find(q=>q.id===key),g=D.guides?.[key];
  if(!g||!c)return blank('没有找到这道题的导读。')+go('archive','返回题库');
- const menu=`<div class="buttons">${btn('查看原题','studyRead',key)}${btn('打印 / PDF','lessonPrint','','ghost')}</div>`;
+ const menu=`<div class="buttons">${btn(window.MCM_STATIC?'原题与附件':'查看原题','studyRead',key)}${btn('打印 / PDF','lessonPrint','','ghost')}</div>`;
+ const hint=window.MCM_STATIC?'中文导读　·　请对照原题与附件，演示数字以文中假设为准。':'中文导读　·　按段展开原文，数字演示以文中假设为准。';
  return `<div class="storyPage"><div class="st-breadcrumb">${go('archive/'+key,'← 历年真题')} / ${esc(c.contest)}　${esc(key)}</div>
- ${heading(c.name||c.title,'中文导读　·　按段展开原文，数字演示以文中假设为准。',menu)}
- ${readingGuide(g,key)}<div class="buttons storyAfter">${go('archive/'+key,'选择其他题','btn')}${go('papers/'+key,'查同题论文','btn')}${bookDownload()}</div></div>`;
+ ${heading(c.name||c.title,hint,menu)}
+ ${readingGuide(g,key,null,!!window.MCM_STATIC)}<div class="buttons storyAfter">${go('archive/'+key,'选择其他题','btn')}${go('papers/'+key,'查同题论文','btn')}${bookDownload()}</div></div>`;
 }
 
 

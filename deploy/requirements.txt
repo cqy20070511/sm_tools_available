@@ -1,0 +1,2 @@
+# Build-time Markdown rendering only. The published site needs no Python server.
+markdown-it-py>=3.0,<5

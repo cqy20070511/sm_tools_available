@@ -1,0 +1,18 @@
+:root{color-scheme:light;font:16px/1.82 system-ui,"Microsoft YaHei",sans-serif;color:#202632;background:#fff}
+body{margin:0 auto;max-width:54rem;padding:0 clamp(16px,5vw,50px) 70px;overflow-wrap:anywhere}
+nav{display:flex;justify-content:space-between;gap:18px;font-size:.9rem;border-bottom:1px solid #e4e7ef;padding:1.25rem 0;margin-bottom:2rem}
+a{color:#2855bd;text-underline-offset:.2em}
+nav a{text-decoration:none}
+h1,h2,h3{line-height:1.42;letter-spacing:-.025em;margin:1.55em 0 .65em}
+h1{font-size:clamp(1.6rem,5vw,2.1rem)}
+h2{font-size:1.34rem}
+li+li{margin-top:.4rem}
+code,pre{font:14px/1.65 "Cascadia Code",Consolas,monospace;border-radius:4px;background:#f3f5fa}
+code{padding:.1em .25em}
+pre{padding:1rem;white-space:pre-wrap;tab-size:4;overflow:auto}
+pre code{padding:0}
+blockquote{margin:1.4rem 0;border-left:3px solid #4271c6;padding:.25rem 1rem;color:#39496c;background:#f5f8fd}
+img{max-width:100%;height:auto}
+table{display:block;border-collapse:collapse;overflow-x:auto;font-size:14px}
+th{background:#f3f5fa;text-align:left}
+th,td{padding:8px 12px;border:1px solid #d9deea}

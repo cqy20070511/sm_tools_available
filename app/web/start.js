@@ -1,6 +1,7 @@
 'use strict';
 const groups={archive:'建模与实验',papers:'论文与交付',resources:'资料中心'};
 function historyLines(arr){
+ if(window.MCM_STATIC)return staticDesk.lines(arr);
  return arr.map(j=>`<a class="line" href="#job/${esc(j.id)}"><span class="iconbox">${ico(parentArea(j.type))}</span><div class="fill"><h3>${esc(j.label)}</h3><p>${esc(j.title)}</p></div><small>${esc(j.time.slice(5,16))}</small></a>`).join('');
 }
 function skillResources(){
@@ -8,15 +9,15 @@ function skillResources(){
 }
 function resourcePage(){
  const groups=[...new Set(skillResources().map(r=>r.group))];
- return heading('资料与技能','本机文档、可复用技能、官方资料与开源项目。外部链接在新标签页打开。',link('docs/resources.tsv','下载来源表','btn'))+
- `<div class="bar"><input type="search" id="rQuery" placeholder="输入模板、配色、数据源、GitHub 或 skill"><select id="rGroup" aria-label="分类">${opt('','全部分类')+groups.map(t=>opt(t)).join('')}</select><select id="rPlace" aria-label="范围">${opt('','全部来源')+opt('local','仅本机')+opt('external','外部资源')}</select></div><div id="resourceList"></div>`;
+ return heading('资料与技能','工作台文档、可复用技能、官方资料与开源项目。外部链接在新标签页打开。',link('docs/resources.tsv','下载来源表','btn'))+
+ `<div class="bar"><input type="search" id="rQuery" placeholder="输入模板、配色、数据源、GitHub 或 skill"><select id="rGroup" aria-label="分类">${opt('','全部分类')+groups.map(t=>opt(t)).join('')}</select><select id="rPlace" aria-label="范围">${opt('','全部来源')+opt('local',window.MCM_STATIC?'站内资料':'仅本机')+opt('external','外部资源')}</select></div><div id="resourceList"></div>`;
 }
 function listResources(){
  const q=$('#rQuery').value.trim().toLowerCase().split(/\s+/),category=$('#rGroup').value,place=$('#rPlace').value;
  const rows=skillResources().filter(r=>(!category||r.group===category)&&(!place||(r.path?'local':'external')===place)&&q.every(w=>JSON.stringify(r).toLowerCase().includes(w)));
- $('#resourceList').innerHTML=(!rows.length?blank():'')+[...new Set(rows.map(r=>r.group))].map(g=>part(g)+'<div class="cards">'+rows.filter(r=>r.group===g).map(r=>`<div class="card stack"><div class="chips">${stamp(r.path?'本机':new URL(r.url).hostname,r.path?'ok':'tag')}${r.status&&r.status>=400?stamp('自动访问受限','warn'):''}</div>
+ $('#resourceList').innerHTML=(!rows.length?blank():'')+[...new Set(rows.map(r=>r.group))].map(g=>part(g)+'<div class="cards">'+rows.filter(r=>r.group===g).map(r=>`<div class="card stack"><div class="chips">${stamp(r.path?(window.MCM_STATIC?'站内':'本机'):new URL(r.url).hostname,r.path?'ok':'tag')}${r.status&&r.status>=400?stamp('自动访问受限','warn'):''}</div>
  <h3>${esc(r.title)}</h3><p class="muted fill">${esc([r.purpose,r.note].filter(Boolean).join(' · '))}</p>
- <div class="buttons">${taskKit.addButton(r.path?'doc:'+r.path:'url:'+r.id)}${r.skill?go(workflows.route(r.skill),'查看 Skill','btn mini')+btn('下载完整包','skZip',workflows.id(r.skill),'btn mini'):link(r.path||r.url,r.path?(/\.(docx|csv|tsv|zip|xlsx)$/i.test(r.path)?'下载':'打开 ↗'):'访问来源','btn mini')}${!r.skill&&r.path&&/\.(md|tex|py|json)$/i.test(r.path)?'<a class="ghost mini" href="'+url(r.path)+'?download=1">下载原件</a>':''}${r.checked?'<small>'+esc(r.checked)+' 核查</small>':''}</div></div>`).join('')+'</div>').join('');
+ <div class="buttons">${taskKit.addButton(r.path?'doc:'+r.path:'url:'+r.id)}${r.skill?go(workflows.route(r.skill),'查看 Skill','btn mini')+btn('下载完整包','skZip',workflows.id(r.skill),'btn mini'):link(r.path||r.url,r.path?(/\.(docx|csv|tsv|zip|xlsx)$/i.test(r.path)?'下载':'打开 ↗'):'访问来源','btn mini')}${!r.skill&&r.path&&/\.(md|tex|py|json)$/i.test(r.path)?'<a class="ghost mini" download href="'+url(r.path)+'?download=1">下载原件</a>':''}${r.checked?'<small>'+esc(r.checked)+' 核查</small>':''}</div></div>`).join('')+'</div>').join('');
 }
 function disclosePage(){
  const logged=historyList.filter(j=>j.files.some(f=>f.name==='ai-record.json'));
@@ -130,6 +131,11 @@ async function route(){
  if(key==='problem'){location.replace(arg?'#archive/'+encodeURIComponent(arg):'#home');return}
  const main=$('#main');window.scrollTo(0,0);navHighlight(key);
  try{
+  if(window.MCM_STATIC&&staticTasks.handles(key)){
+   await staticTasks.show(key,arg,main,token);
+   if(token===pageToken)staticDesk.record(key,arg);
+   return;
+  }
   if(key==='job'){
    if(activeJob?.id!==arg){
     main.innerHTML='<div class="loading">正在打开记录…</div>';
@@ -150,6 +156,7 @@ async function route(){
   else if(key==='read'){navHighlight('archive');html=directStory(arg)}
   else if(['methods','archive','types'].includes(key))html=studyPage(key,arg);
   else if(key==='figures'&&arg.startsWith('winners')){
+   if(window.MCM_STATIC){location.replace('#figures');return}
    main.innerHTML='<div class="loading">正在读取论文插图索引…</div>';
    html=await paperFigures.page(arg);if(token!==pageToken)return;
   }else if(key==='figures')html=atlas.page(arg);
@@ -190,6 +197,7 @@ async function route(){
   if(['papers','review','layout','edit'].includes(key))paperInit(key,arg);
   if(key==='expressions')phraseUI.bind();
   if(key==='resources'){$$('#rQuery,#rPlace,#rGroup').forEach(f=>f.oninput=listResources);listResources()}
+  if(window.MCM_STATIC&&token===pageToken)staticDesk.record(key,arg);
  }catch(e){console.error(e);if(token===pageToken)main.innerHTML='<div class="error">'+esc(e.message)+'</div>'+go('home','返回首页','btn')}
 }
 document.addEventListener('click',async e=>{
@@ -207,8 +215,13 @@ async function boot(){
  $('#searchOpen').insertAdjacentHTML('afterbegin',ico('search'));$('#historyLink').innerHTML=ico('history')+'<span>工作记录</span>';
  $('#searchOpen').setAttribute('aria-label','搜索');$('#historyLink').setAttribute('aria-label','工作记录');
  try{
-  [D,historyList]=await Promise.all([get('/api/catalog'),get('/api/history')]);
-  get('/api/models').then(list=>{modelNames=list;$$('select[name=model]').forEach(el=>{if(!el.value){const wrap=document.createElement('div');wrap.innerHTML=models();el.innerHTML=wrap.firstChild.innerHTML}})}).catch(()=>{});
+  if(window.MCM_STATIC){
+   D=await staticDesk.catalog();
+   historyList=staticDesk.list();
+  }else{
+   [D,historyList]=await Promise.all([get('/api/catalog'),get('/api/history')]);
+   get('/api/models').then(list=>{modelNames=list;$$('select[name=model]').forEach(el=>{if(!el.value){const wrap=document.createElement('div');wrap.innerHTML=models();el.innerHTML=wrap.firstChild.innerHTML}})}).catch(()=>{});
+  }
   taskKit.init();indexItems=buildSearch();$('#q').oninput=searchNow;$('#searchOpen').onclick=openSearch;
   document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch()}if(e.key==='Escape')$('#rail').classList.remove('open');if(e.target.id==='q'&&!e.isComposing){
    if(e.key==='Enter')$('#hits .picked a')?.click();

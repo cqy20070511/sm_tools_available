@@ -1,6 +1,8 @@
 'use strict';
 const phraseUI=(()=>{
  const kinds={frame:'全库推荐',transfer:'提炼句式',original:'论文原句',method:'算法段落'};
+ const browser=!!window.MCM_STATIC;
+ let localSearch;
  let uses=[],engine='',job=0;
  const demo='我们采用多元线性回归预测用电量。我们使用五折交叉验证评估模型性能。与基准模型相比，均方根误差降低了12%。';
  const slots=/\[([^\[\]\n]+)\]/g,cacheKey='mcm.phrase.draft.v1';
@@ -42,7 +44,7 @@ const phraseUI=(()=>{
  }
  async function page(arg){
   if(!pack){
-   pack=await get('/api/expressions');
+   pack=await get(browser?'/data/expressions.json':'/api/expressions');
    if(pack.publicEdition)kinds.original='短语与出处';
    lookup=new Map(pack.pairs.map(x=>[x.id,x]));paper=new Map(pack.papers.filter(p=>p.count).map(p=>[p.id,p]));
    originals=arr('original');
@@ -50,8 +52,8 @@ const phraseUI=(()=>{
    for(const p of originals)if(p.frame)uses.push({p,en:p.frame.en,structure:true,key:p.frame.en.toLowerCase()});
    uses.forEach((r,i)=>r.position=i);
    if(uses.length!==pack.usageCount)throw Error('请重启工作台以更新表达索引。');
-   if(!modelNames.length)modelNames=await get('/api/models').catch(()=>[]);
-   engine=modelNames.find(m=>m.startsWith('qwen3:4b'))||modelNames.find(m=>!m.startsWith('远程 API'))||'';
+   if(!browser&&!modelNames.length)modelNames=await get('/api/models').catch(()=>[]);
+   if(!browser)engine=modelNames.find(m=>m.startsWith('qwen3:4b'))||modelNames.find(m=>!m.startsWith('远程 API'))||'';
    originals.forEach((p,i)=>{for(const [s] of p.bits){
     const key=s.toLowerCase();if(!phrases.has(key))phrases.set(key,[]);
     const list=phrases.get(key);if(list.at(-1)!==i)list.push(i);
@@ -64,8 +66,8 @@ const phraseUI=(()=>{
    resetFilters();mode='method';only=['m'+arg];part=0;parts=[];question='';
   }
   return `<div class="px">
-   ${heading('中英表达库',pack.publicEdition?'仓库版保留短语、提炼句式和出处。完整原句请按队号和页码查阅论文。':`用平时说话的方式写下想法，选一句合适的英文，再组装成段。`,
-   `<div class="buttons">${actions('论文风格分析','Style','','btn')}<a class="btn" href="${url('writing/中英表达对照.csv')}?download=1" download>下载中英句对</a></div>`)}
+   ${heading('中英表达库',browser?'用自己的话描述想法，挑选英文写法并组装成段。检索和编辑都在浏览器内完成。':pack.publicEdition?'仓库版保留短语、提炼句式和出处。完整原句请按队号和页码查阅论文。':`用平时说话的方式写下想法，选一句合适的英文，再组装成段。`,
+   `<div class="buttons">${actions('论文风格分析','Style','','btn')}${browser?actions('下载公开句式','Export','','btn'):`<a class="btn" href="${url('writing/中英表达对照.csv')}?download=1" download>下载中英句对</a>`}</div>`)}
    <div class="pxLayout">
     <div class="pxLeft">
      <div class="card pxQuery">
@@ -74,7 +76,7 @@ const phraseUI=(()=>{
       <div class="head"><div class="buttons">${actions('试一段中文','Demo','','ghost mini')+actions('清空检索','Reset','','ghost mini')}</div>${actions('匹配英文表达','Search','','primary')}</div>
       <div class="pxSamples">${['怎么调参数排名都没变','算出来跟实际差不多','数据太少不敢说死','接着上一问往下算'].map(l=>actions(l,'Example',l,'pill')).join('')}</div>
       <div id="pxInfo" role="status"></div>
-      <label class="pxEngine">理解方式<select id="pxEngine">${opt('','仅全库语义检索',!engine)+modelNames.map(m=>opt(m,m.startsWith('远程 API')?'发送当前句和参考搭配至 '+m:'语义检索 + 本地改写 · '+m,m===engine)).join('')}</select></label>
+      ${browser?'':`<label class="pxEngine">理解方式<select id="pxEngine">${opt('','仅全库语义检索',!engine)+modelNames.map(m=>opt(m,m.startsWith('远程 API')?'发送当前句和参考搭配至 '+m:'语义检索 + 本地改写 · '+m,m===engine)).join('')}</select></label>`}
      </div>
      <div id="pxParts"></div>
      <div id="pxFilters"></div>
@@ -86,7 +88,7 @@ const phraseUI=(()=>{
   </div>`;
  }
  function bind(){
-  $('#pxEngine').onchange=e=>{engine=e.target.value;job++;if(parts.length)search()};
+  if(!browser)$('#pxEngine').onchange=e=>{engine=e.target.value;job++;if(parts.length)search()};
   $('#pxText').onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();search()}};
   $('#pxText').oninput=()=>{
    question=$('#pxText').value;op++;
@@ -101,7 +103,8 @@ const phraseUI=(()=>{
   if(!text){act.pxReset();return}
   question=text;note('正在本机逐句检索…');
   try{
-   const ans=await get('/api/expressions/search',{method:'POST',headers:{'X-MCM':'local','Content-Type':'application/json'},body:JSON.stringify({text})});
+   if(browser&&!localSearch)localSearch=window.staticExpressions.create(pack,uses,originals);
+   const ans=browser?localSearch(text):await get('/api/expressions/search',{method:'POST',headers:{'X-MCM':'local','Content-Type':'application/json'},body:JSON.stringify({text})});
    if(!$('#pxText')||id!==op||$('#pxText').value.trim()!==text)return;
    if(pack.version!==ans.version){note('句库已更新，请刷新后重新检索。');return}
    parts=ans.parts;part=0;only=[];focus='';pool=[];shown=7;mode='frame';resetFilters();draw();
@@ -109,6 +112,7 @@ const phraseUI=(()=>{
   }catch(e){if(op===id)note(e.message)}
  }
  async function deepen(q){
+  if(browser)return;
   const token=++job;
   q.waiting=token;
   try{
@@ -167,11 +171,11 @@ const phraseUI=(()=>{
     ${mode!=='method'?`<select aria-label="按写作功能筛选" id="pxGroup">${opt('','全部写作功能')+pack.groups.map(g=>opt(g,g,g===group)).join('')}</select>`:''}
     ${['original','transfer'].includes(mode)?`<select aria-label="按奖项筛选" id="pxAward">${opt('','全部奖项')+['O','F','M'].map(k=>opt(k,k+' 奖',k===award)).join('')}</select>
     <select aria-label="按论文筛选" id="pxPaper">${opt('','全部论文')+[...paper.values()].filter(p=>!award||p.award[0]===award).map(p=>opt(p.id,paperLabel(p)+' · '+p.count+' 句',p.id===pid)).join('')}</select>
-    <select aria-label="按提取内容筛选" id="pxKind">${Object.entries(mode==='transfer'?{'':'全部提炼句式',edited:'含校译句式'}:{'':'全部内容',bits:'含可借短语',frame:'含可替换句式',edited:'含校译句式',checked:'原句精读',review:'需复核初译',context:'仅供语境'}).map(([k,v])=>opt(k,v,k===quality)).join('')}</select>`:''}
+    <select aria-label="按提取内容筛选" id="pxKind">${Object.entries(mode==='transfer'?{'':'全部提炼句式',edited:'含校译句式'}:{'':'全部内容',bits:'含可借短语',frame:'含可替换句式',edited:'含校译句式',...(browser?{context:'仅有出处'}:{checked:'原句精读',review:'需复核初译',context:'仅供语境'})}).map(([k,v])=>opt(k,v,k===quality)).join('')}</select>`:''}
     ${group||pid||award||only.length||quality||focus?actions('取消筛选','Unfilter','','ghost mini'):''}
    </div>
    ${focus?`<div class="pxFocus">原文用法 · ${esc(focus)}</div>`:''}
-   <div class="pxHelp">${mode==='transfer'?'把原句里的研究对象换成 X、Y 等可替换项。查看原词再试填，自动提取的句式需核对语义和语法。':mode==='original'?(activePart&&!focus?'按相关度排列全部原句。':'')+'点击短语可查相同用法。自动初译可能误解术语、符号或否定，请核对原文。':mode==='method'?'来自工作台算法讲义的自编中英文方法段，使用前请核对实际算法版本。':only.length?'根据原句推荐的相关写法，请核对具体含义是否适用。':'全库按出处计数，重复搭配靠后展示。原文搭配可借用局部措辞，未必支持整句结论。'}</div>`;
+   <div class="pxHelp">${browser&&mode==='transfer'?'将 X、Y 等替换为本队研究对象。按队号和页码查阅原稿，核实句法与语义。':browser&&mode==='original'?'公开库保留短语、可替换句式和出处。点击短语可查相同搭配。':mode==='transfer'?'把原句里的研究对象换成 X、Y 等可替换项。查看原词再试填，自动提取的句式需核对语义和语法。':mode==='original'?(activePart&&!focus?'按相关度排列全部原句。':'')+'点击短语可查相同用法。自动初译可能误解术语、符号或否定，请核对原文。':mode==='method'?'来自工作台算法讲义的自编中英文方法段，使用前请核对实际算法版本。':only.length?'根据原句推荐的相关写法，请核对具体含义是否适用。':'全库按出处计数，重复搭配靠后展示。原文搭配可借用局部措辞，未必支持整句结论。'}</div>`;
   for(const [id,set] of [['#pxGroup',v=>group=v],['#pxAward',v=>{award=v;pid=''}],['#pxPaper',v=>pid=v],['#pxKind',v=>quality=v]]){
    if($(id))$(id).onchange=e=>{set(e.target.value);shown=7;draw()};
   }
@@ -197,42 +201,49 @@ const phraseUI=(()=>{
     (active.slice(0,shown).map(card).join('')||blank('这个筛选条件下没有句对。试试取消筛选。'))+
     (active.length>shown?actions('再看 '+Math.min(10,active.length-shown)+' 条','More','','btn'):'');
  }
+ function pageRef(source,page,label=''){
+  return browser?go('papers/'+source.id,label||'出处 · 第 '+page+' 页'):pdfJump(source.path,page,label);
+ }
+ function names(frame){
+  if(browser)return '填入本队的研究对象，核对单复数、时态和语义。';
+  return '原句中'+frame.names.map((v,n)=>'XYZMN'[n]+' = '+esc(v)).join('　·　')+'。替换后请核对语法和语义。';
+ }
  function card(r,i){
   const p=r.p,orig=p.kind==='original',met=p.kind==='method',source=paper.get(p.paper);
   const label=orig?source.award[0]+' 奖 · '+p.paper:met?p.title:p.group;
   const frame=p.frame?asPhrase(p.frame):null;
   if(r.key&&!r.structure)return `<article class="card pxOption">
-   <div class="head"><div class="chips">${stamp('原文搭配','tag')}${stamp(p.group)}</div>${pdfJump(source.path,p.page,p.paper+' · 第 '+p.page+' 页')}${go('anatomy/'+p.paper,'结构拆解')}${paperPeek.button(p.paper,p.page,r.en)}</div>
+   <div class="head"><div class="chips">${stamp('原文搭配','tag')}${stamp(p.group)}</div>${pageRef(source,p.page,p.paper+' · 第 '+p.page+' 页')}${go('anatomy/'+p.paper,'结构拆解')}${paperPeek.button(p.paper,p.page,r.en)}</div>
    <p class="en pxEn">${esc(r.en)}</p><div class="pxReason">${esc(r.zh)}</div>
-   <details class="pxContext"><summary>对照原句和释义</summary>${citation({...p,match:[r.en]})}</details>
+   <details class="pxContext"><summary>${browser?'查看出处和相关搭配':'对照原句和释义'}</summary>${citation({...p,match:[r.en]})}</details>
    <div class="buttons pxFoot">${engine&&mp()?actions('参考它改写我的话','Chosen',i,'btn mini pxAdd'):''}${actions('试写','Piece',i)}${actions('查看同一搭配 · '+phrases.get(r.key).length+' 句','Refs',i,'ghost mini')}</div></article>`;
   if(mode==='transfer'||r.structure)return `<article class="card pxOption">
-    <div class="head"><div class="chips">${stamp(p.group,'tag')}${stamp(p.frame.edited?'句式校译':'自动提取 · 试写')}</div>${pdfJump(source.path,p.page,p.paper+' · 第 '+p.page+' 页')}${go('anatomy/'+p.paper,'结构拆解')}${paperPeek.button(p.paper,p.page)}</div>
+    <div class="head"><div class="chips">${stamp(p.group,'tag')}${stamp(p.frame.edited?'句式校译':'自动提取 · 试写')}</div>${pageRef(source,p.page,p.paper+' · 第 '+p.page+' 页')}${go('anatomy/'+p.paper,'结构拆解')}${paperPeek.button(p.paper,p.page)}</div>
     <p class="pxZh">${mark(frame.zh)}</p><p class="en pxEn" lang="en">${mark(frame.en)}</p>
-    <div class="pxReason">${p.frame.names.map((v,n)=>'XYZMN'[n]+' = '+esc(v)).join('　·　')}</div>
-    <details class="pxContext"><summary>对照原句和释义</summary>${citation(p)}</details>
+    <div class="pxReason">${names(p.frame)}</div>
+    <details class="pxContext"><summary>${browser?'查看出处和相关搭配':'对照原句和释义'}</summary>${citation(p)}</details>
     <div class="buttons pxFoot">${engine&&mp()&&r.structure?actions('参考它改写我的话','Chosen',i,'btn mini pxAdd'):''}${actions('试填这句','Try',i,'btn mini pxAdd')}${actions('找相近写法','Similar',i,'ghost mini')}</div></article>`;
-  const badge=orig?stamp(p.checked?'原句精读':p.caution?'机器初译 · 核对'+p.caution:'机器初译'):'';
+  const badge=browser&&orig?stamp(p.frame?'提炼句式':p.bits.length?'短语释义':'出处定位'):orig?stamp(p.checked?'原句精读':p.caution?'机器初译 · 核对'+p.caution:'机器初译'):'';
   const lesson=orig?`<div class="pxBits">${p.bits.map(([s,z],j)=>{
    const count=phrases.get(s.toLowerCase()).length;
    return `<div>${actions(s+(count>1?'  ·  '+count+' 句':''),'Usage',i+'.'+j,'pxWord')}<span>${esc(z)}</span></div>`
   }).join('')}</div>${frame?`<div class="pxFrame"><div class="head"><strong>${p.frame.edited?'可替换句式 · 校译':'可替换句式 · 自动提取'}</strong>${actions('试填这句','Try',i)}</div>
     <p>${mark(frame.zh)}</p><p class="en" lang="en">${mark(frame.en)}</p>
-    <small>原句中${p.frame.names.map((v,n)=>'XYZMN'[n]+' = '+esc(v)).join('　·　')}。替换后请核对语法和语义。</small></div>`:''}`:'';
-  const options=p.kind==='frame'?`<div class="pxChoices">${forms(p).map((v,j)=>{
+    <small>${names(p.frame)}</small></div>`:''}`:'';
+  const options=browser&&orig&&p.en==='See source'?'':p.kind==='frame'?`<div class="pxChoices">${forms(p).map((v,j)=>{
     const fields=setForm({fields:JSON.parse(JSON.stringify(r.fields||{}))},v.en).fields;
     return `<div class="pxChoice"><div><span>${esc(v.label)}</span><p class="en pxEn" lang="en">${mark(numeric(v.en,fields),fields)}</p></div>${actions('选这句','Add',i+'.'+j,'btn mini pxAdd')}</div>`
   }).join('')}</div>`:`<p class="en pxEn" lang="en">${esc(p.en)}</p>`;
   return `<article class="card pxOption">
    <div class="head"><div class="chips">${stamp(label,'tag')}${orig?stamp(p.group)+badge:''}
     ${r.reason?`<small>${esc(cut(r.reason,20))}</small>`:r.level==='weak'?'<small>仅供参照</small>':r.level==='related'?'<small>相近用法 · 请核对含义</small>':''}</div>
-    ${orig?pdfJump(source.path,p.page):met?go('methods/'+p.method,'算法原理 ↗'):p.examples?.length?actions('看依据','Evidence',i,'ghost mini'):stamp('自编句式')}</div>
+    ${orig?pageRef(source,p.page):met?go('methods/'+p.method,'算法原理 ↗'):p.examples?.length?actions('看依据','Evidence',i,'ghost mini'):stamp('自编句式')}</div>
    <p class="pxZh">${orig||met?esc(p.zh):mark(p.zh,r.fields,'zh')}</p>
    ${options}${lesson}
    ${!orig||p.checked||(!p.bits.length&&!frame)?`<div class="pxReason">${esc(p.note)}</div>`:''}
    <div class="head pxFoot">
     ${orig?go('papers/'+p.paper,'查论文信息')+go('anatomy/'+p.paper,'结构拆解'):`<small>${Object.keys(r.fields||{}).length?'已识别 '+Object.values(r.fields).filter(x=>x.en).length+' / '+rawFields(p).length+' 项':met?'讲义自编':rawFields(p).length+' 处可填'}</small>`}
-    <div class="buttons">${orig?actions('找相近写法','Similar',i,'btn mini'):met?actions('加入段落','Add',i,'btn mini pxAdd'):actions('看口语问法','Queries',i,'ghost mini')}</div>
+    <div class="buttons">${orig?(!browser||p.frame||p.bits.length?actions('找相近写法','Similar',i,'btn mini'):''):met?actions('加入段落','Add',i,'btn mini pxAdd'):actions('看口语问法','Queries',i,'ghost mini')}</div>
    </div></article>`;
  }
  act.pxQueries=i=>{
@@ -398,6 +409,10 @@ const phraseUI=(()=>{
  function citation(r){
   const p=paper.get(r.paper);if(!p)return '';
   const pair=lookup.get('p'+[r.paper,r.page,r.n].join('-'));
+  if(browser){
+   const bits=(pair?.bits||[]).slice(0,3).map(([en,zh])=>`<p><span class="en">${esc(en)}</span>　${esc(zh)}</p>`).join('');
+   return `<div class="pxCite"><div class="head"><b>${esc(paperLabel(p))}</b>${pageRef(p,r.page)}</div>${bits||'<small>该条仅保留页码，请查阅对应原稿。</small>'}</div>`;
+  }
   let quote=esc(r.en);
   for(const a of (r.match||[]).slice(0,1)){
    const loc=r.en.toLowerCase().indexOf(a.toLowerCase());
@@ -408,19 +423,30 @@ const phraseUI=(()=>{
  }
  act.pxEvidence=i=>{
   const p=active[i].p;
-  modal('原文中的相近表达',`<div class="pxEvidence">
+  modal(browser?'写法依据与论文出处':'原文中的相近表达',`<div class="pxEvidence">
     <h3>${esc(p.zh)}</h3><p class="en">${esc(p.en)}</p>
-    <p>上方为改写句式。以下按英文词组查找上下文，数字为命中该词组的论文篇数，同一篇只计一次。</p>
+    <p>上方为改写句式。以下按英文词组定位论文，数字为命中该词组的论文篇数，同一篇只计一次。</p>
     <div class="chips">${p.signals.map(x=>stamp(x.text+' · '+x.papers+' 篇')).join('')}</div>
-    <p>${actions('查看全部 '+p.refs.length+' 条相关原句','All',i,'btn mini pxAdd')}</p>
+    <p>${actions('查看全部 '+p.refs.length+' 条相关记录','All',i,'btn mini pxAdd')}</p>
     ${p.examples.map(citation).join('')}
     <small>原文只供学习措辞。请核对页内上下文和本题实际使用的方法。</small></div>`);
+ };
+ act.pxExport=()=>{
+  const rows=[['写作功能','中文释义','英文表达','用法提示']];
+  for(const p of pack.pairs){
+   if(p.kind==='frame')for(const form of forms(p))rows.push([p.group,p.zh,form.en,p.note]);
+   if(p.kind==='method')rows.push([p.title,p.zh,p.en,p.note]);
+  }
+  const field=s=>'"'+String(s||'').replace(/^([=+\-@\t\r])/,"'$1").replaceAll('"','""')+'"';
+  const text=rows.map(row=>row.map(field).join(',')).join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',text],{type:'text/csv;charset=utf-8'}));a.download='公开中英句式与方法段.csv';
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
  };
  act.pxStyle=()=>{
   const dist=['O','F','M'].map(k=>k+' 奖 '+[...paper.values()].filter(p=>p.award[0]===k).length+' 篇').join(' · ');
   modal('获奖稿中的英文用法',`<div class="pxEvidence">
-   <p>目录有 ${pack.records} 条奖项记录，本地有 ${pack.papers.length} 份 PDF。${paper.size} 篇英文稿中共 ${pack.count.toLocaleString()} 个候选句，全部配有中文释义。其中 ${pack.unique.toLocaleString()} 句英文不重复，重复的句子按原位置保留。</p>
-   <p>从 ${pack.extracted.toLocaleString()} 条原句中标出 ${pack.bitCount.toLocaleString()} 处短语用法及 ${pack.frameCount.toLocaleString()} 处替换示意，重复用法也计入。剩余 ${(pack.count-pack.extracted).toLocaleString()} 条保留为语境。${pack.checked} 条有精读注解，其余以本地机器初译为基础。自动归类、标注和初译都可能有误。</p>
+   ${browser?`<p>从 ${paper.size} 篇英文稿中的 ${pack.count.toLocaleString()} 个候选句中提取 ${pack.bitCount.toLocaleString()} 处短语用法与 ${pack.frameCount.toLocaleString()} 处可替换句式，重复用法按出处计数。请按队号和页码核对原稿。</p>`:`<p>目录有 ${pack.records} 条奖项记录，本地有 ${pack.papers.length} 份 PDF。${paper.size} 篇英文稿中共 ${pack.count.toLocaleString()} 个候选句，全部配有中文释义。其中 ${pack.unique.toLocaleString()} 句英文不重复，重复的句子按原位置保留。</p>
+   <p>从 ${pack.extracted.toLocaleString()} 条原句中标出 ${pack.bitCount.toLocaleString()} 处短语用法及 ${pack.frameCount.toLocaleString()} 处替换示意，重复用法也计入。剩余 ${(pack.count-pack.extracted).toLocaleString()} 条保留为语境。${pack.checked} 条有精读注解，其余以本地机器初译为基础。自动归类、标注和初译都可能有误。</p>`}
    <div class="chips">${stamp(dist)}${stamp('归纳 '+arr('frame').length+' 组 · '+arr('frame').length*3+' 种写法')+stamp('算法讲义 '+arr('method').length+' 对')}</div>
    <p class="pxHelp">统计按候选句中的词组匹配，分母为全部英文原稿。频次反映这批公开样本的用词，无法据此推断获奖原因。PDF 分句和格式清理也可能漏计。</p>
    <div class="buttons">${link('writing/表达库指南.md','风格分析与使用说明','btn mini')}</div>
@@ -432,7 +458,7 @@ const phraseUI=(()=>{
    <div class="pxPapers">${[...paper.values()].map(p=>`<details><summary>${esc(paperLabel(p))} <small>${p.count} 句 · 中位 ${p.median} 词</small></summary>
     <p class="en">${esc(p.title)}</p>
     <div class="chips">${pack.styles.map(s=>s.hits[p.id]?stamp(s.name+' '+s.hits[p.id]+' 句'):'').join('')}</div>
-    <div class="buttons">${actions('查看全部 '+p.count+' 句','Read',p.id)}${pdfJump(p.path,1,'阅读原稿')}</div></details>`).join('')}</div>
+    <div class="buttons">${actions('查看全部 '+p.count+' 句','Read',p.id)}${browser?go('papers/'+p.id,'查看论文与来源'):pdfJump(p.path,1,'阅读原稿')}</div></details>`).join('')}</div>
    ${pack.papers.filter(p=>p.reason).map(p=>`<p class="pxHelp">${esc(p.id+' · '+p.reason)}</p>`).join('')}
    </div>`);
  };

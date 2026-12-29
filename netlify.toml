@@ -1,4 +1,7 @@
 [build]
   base = "deploy"
-  command = "python ../tools/build_team.py"
-  publish = "../dist"
+  command = "python ../tools/build_static.py"
+  publish = "site"
+
+[build.environment]
+  PYTHONUTF8 = "1"

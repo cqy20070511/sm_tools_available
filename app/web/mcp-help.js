@@ -43,7 +43,32 @@
    </details>`;
  }
 
+ function hostedSetup(os='win'){
+  const win=os==='win', py=win?'.venv\\Scripts\\python.exe':'.venv/bin/python';
+  const setup=[win?'py -3.12 -m venv .venv':'python3 -m venv .venv',py+' -m pip install -r requirements-mcp.txt'].join('\n');
+  return `<div class="mcpOS" role="group" aria-label="操作系统">
+    <button data-act="mcpOS" data-value="win" class="btn mini" aria-pressed="${win}">Windows</button>
+    <button data-act="mcpOS" data-value="unix" class="btn mini" aria-pressed="${!win}">macOS / Linux</button>
+   </div><div class="mcpSteps">
+    <section><div class="head"><strong>1　获取工作台</strong>${copyButton('复制命令')}</div>
+    <p>已下载仓库时直接进入项目目录。首次使用请安装 Git 和 Python 3.11 或 3.12。</p>
+    <pre data-mcp-text>git clone ${repo}.git
+cd sm_tools_available</pre></section>
+    <section><div class="head"><strong>2　安装本机 MCP</strong>${copyButton('复制命令')}</div>
+    <pre data-mcp-text>${esc(setup)}</pre></section>
+    <section><div class="head"><strong>3　生成客户端配置</strong>${copyButton('复制命令')}</div>
+    <p>把输出的 TOML 合并到 Codex 项目配置，或将 JSON 合并到 Claude Code 等客户端的 MCP 配置。只需选择一种。</p>
+    <pre data-mcp-text>${esc(py)} -X utf8 mcp_server.py --config toml
+${esc(py)} -X utf8 mcp_server.py --config json</pre></section>
+    <p>重开 Agent 会话后，在任务组装器点「复制 MCP 任务」。网页不会连接你的电脑，附件仍需在 Agent 中指定。</p></div>`;
+ }
+ act.mcpOS=key=>{$('#mcpHosted').innerHTML=hostedSetup(key)};
  act.mcpHelp=async()=>{
+  if(window.MCM_STATIC){
+   modal('接入本地 MCP',`<div class="mcpHelp"><p>${intro}</p><div id="mcpHosted">${hostedSetup()}</div>
+    ${taskExample()}<div class="mcpFooter"><p>${privacy}</p>${links}</div></div>`);
+   return;
+  }
   const team=window.teamRequest||!['127.0.0.1','localhost','[::1]'].includes(location.hostname);
   modal('接入 MCP',`<div class="mcpHelp">
    ${team?'<p>请从 GitHub 下载美赛工作台，在自己的电脑上打开「Skill 中心 → 接入 MCP」获取配置。团队版不提供远程 MCP 地址。</p>':''}

@@ -105,7 +105,7 @@ const sketches={
   const source=m.sources.map((a,i)=>link(a,(i+1)+'　'+new URL(a).hostname,'lessonSource')).join('');
   return `<div class="lessonFrame">
    <div class="st-breadcrumb">${go('methods','← 算法目录')}<span> / </span>${esc(category)}</div>
-   <div class="title"><h1>${esc(m.title)}</h1><div class="buttons">${btn('论文写法','lessonJump','write','primary')+btn('复制全部公式','lessonCopy','all')+btn('导出讲义','lessonSave')+btn('打印 / PDF','lessonPrint','','ghost')+(trial?btn('运行模板','lessonJump','trial','btn'):'')}</div></div>
+   <div class="title"><h1>${esc(m.title)}</h1><div class="buttons">${btn('论文写法','lessonJump','write','primary')+btn('复制全部公式','lessonCopy','all')+btn('导出讲义','lessonSave')+btn('打印 / PDF','lessonPrint','','ghost')+(trial?btn(window.MCM_STATIC?'Python 模板':'运行模板','lessonJump','trial','btn'):'')}</div></div>
    <div class="lessonGrid">
     <article class="card lessonBody">
      <div id="ls-intro"><div class="eyebrow">算法原理　/　${q.steps.length} 节推导　/　${count} 组公式</div>
@@ -129,9 +129,9 @@ const sketches={
      ${nearby?'<div class="chips lessonShortcuts">'+nearby+'</div>':''}
      ${related?'<details class="lessonShortcuts"><summary>相关真题</summary>'+related+'</details>':''}</section>
     </article>
-    <aside class="card lessonNav"><b>本讲目录</b>${nav('intro','核心原理')+nav('symbols','变量与记号')+links+nav('check','验证与适用边界')+nav('write','中英文论文写法')+nav('answer','选读算例')+nav('ref','参考来源')+(trial?nav('trial','动手试算'):'')}</aside>
+    <aside class="card lessonNav"><b>本讲目录</b>${nav('intro','核心原理')+nav('symbols','变量与记号')+links+nav('check','验证与适用边界')+nav('write','中英文论文写法')+nav('answer','选读算例')+nav('ref','参考来源')+(trial?nav('trial',window.MCM_STATIC?'模板与参数':'动手试算'):'')}</aside>
    </div>
-   ${trial?'<details id="ls-trial" class="card"><summary>动手试算　·　展开运行模板</summary><p class="sub">模板附独立的输入参数，请先核对单位与约束。</p>'+trial+'</details>':''}
+   ${trial?'<details id="ls-trial" class="card"><summary>'+(window.MCM_STATIC?'Python 模板　·　查看示例结果或把参数交给 Agent':'动手试算　·　展开运行模板')+'</summary><p class="sub">模板附独立的输入参数，请先核对单位与约束。</p>'+trial+'</details>':''}
   </div>`;
  }
  act.lessonJump=id=>{

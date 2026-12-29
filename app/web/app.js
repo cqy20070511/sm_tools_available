@@ -7,7 +7,7 @@ const url=path=>'/files/'+String(path).split('/').map(encodeURIComponent).join('
 const link=(path,label,cls='')=>{
  if(!path)return '';
  const http=/^https?:\/\//i.test(path), read=/\.(?:md|py|json|txt|tex)$/i.test(path);
- const dest=http?path:(read?url(path).replace('/files/','/read/'):url(path));
+ const dest=http?path:(read?url(path).replace('/files/','/read/')+(window.MCM_STATIC?'.html':''):url(path));
  return `<a class="${esc(cls)}" href="${esc(dest)}" target="_blank" rel="noopener noreferrer">${esc(label||path)}${http?' ↗':''}</a>`;
 };
 const btn=(label,action,value='',cls='btn')=>`<button type="button" class="${esc(cls)}" data-act="${esc(action)}" data-value="${esc(value)}">${esc(label)}</button>`;
@@ -30,6 +30,7 @@ act.close=closeModal;act.closeSearch=()=>$('#search').close();
 function toast(s){const v=$('#toast');v.textContent=s;v.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>v.style.display='none',3200)}
 async function copy(s){try{await navigator.clipboard.writeText(s);toast('已复制到剪贴板')}catch{modal('请选中后复制','<textarea readonly rows="9">'+esc(s)+'</textarea>');$('#modBody textarea').select()}}
 async function get(path,init){
+ if(window.MCM_STATIC && (path.startsWith('/api/')||init?.method==='POST'))throw Error('请用本机 Agent 运行此任务。');
  const r=await (window.teamRequest||fetch)(path,init);
  let value;
  try{value=await r.json()}catch{throw Error('服务响应异常，请检查本机工作台是否已启动。')}

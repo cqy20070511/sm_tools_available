@@ -1,0 +1,23 @@
+.staGrid{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:18px;margin-bottom:20px;align-items:start}
+.staGrid .wfMain{margin:0;padding:19px}
+.staPanel h2{font-size:16px}
+.staPanel small,.staPanel [role=status]{font-size:12px;color:var(--muted);line-height:1.65}
+.staPanel label small{display:inline}
+.staPanel textarea{min-height:92px}
+.staPanel .twocol{gap:12px}
+.staPanel .twocol>*{min-width:0}
+.staPanel .buttons{gap:6px}
+.staPanel .buttons .ghost{padding-inline:0;margin-right:10px}
+.staPanel #staAISelect{max-width:calc(100% - 100px)}
+.staPanel #stPeers,.staScroll{max-height:152px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.staPanel .staScroll{max-height:410px;margin:8px 0}
+.staPanel .staScroll th,.staPanel .staScroll td{white-space:normal;overflow-wrap:anywhere}
+.stPeer{display:flex;align-items:center;gap:8px;justify-content:space-between;border-block-end:1px solid var(--line);padding:6px 3px;font-size:13px;line-height:1.5}
+.stPeer:first-child{padding-top:0}
+.stPeer span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-width:0}
+.stPeer button{flex-shrink:0}
+#staStats:empty,#staLabStatus:empty,#staPdfStatus:empty{display:none}
+#staStats .buttons{margin-top:12px}
+#main[data-page=history] .line .fill{min-width:0;overflow-wrap:anywhere}
+@media(max-width:1090px){.staGrid{grid-template-columns:1fr}.staGrid .wfMain{padding:16px}}
+@media(max-width:605px){.staGrid .wfMain{padding:14px}.staPanel .buttons .btn,.staPanel .buttons .primary{font-size:12px;padding:8px 10px}.staGrid .twocol{grid-template-columns:1fr}}

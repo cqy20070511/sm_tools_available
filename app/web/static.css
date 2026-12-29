@@ -1,0 +1,10 @@
+/* Only the public, static edition loads this stylesheet. */
+.mcpInstall pre,.mcpHelp pre{max-height:18rem;overflow:auto}
+.mcpHelp .mcpOS{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.mcpHelp .mcpOS button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.mcpHelp .mcpSteps{display:grid;gap:14px;margin:16px 0}
+.mcpSteps section{min-width:0}
+.mcpSteps p{margin:.3em 0}
+.kitOrder .buttons .mcpAction{color:var(--blue)}
+.kitOrder .mcpFeedback{line-height:1.6}
+#railFoot .state{flex-shrink:0}

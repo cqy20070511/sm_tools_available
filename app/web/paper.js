@@ -5,12 +5,12 @@ const peerList=()=>D.papers.filter(p=>p.features);
 const paperName=p=>p.title||p.topic_zh||p.problem_title||p.id;
 const readingOf=id=>D.reading.find(p=>p.id===id);
 const paperActions=p=>[go('anatomy/'+p.id,'结构拆解','btn mini'),paperPeek.button(p.id),link(p.local_path,'本机 PDF','btn mini'),p.features?go('expressions/'+p.id,'读中英句对','btn mini')+go('review/'+p.id,'选作参照','btn mini'):'',link(p.source_url,'核验奖项'),link(p.pdf_url,'公开稿来源'),link(p.author_url,'作者仓库'),link(p.portal_url,'官方入口'),link(p.archive_url,'存档')].join('');
-const pdfJump=(path,page,label)=>path?`<a target="_blank" rel="noopener" href="${url(path)}#page=${Number(page)||1}">${esc(label||'第 '+page+' 页')} ↗</a>`:'';
+const pdfJump=(path,page,label)=>path?`<a target="_blank" rel="noopener" href="${esc(/^https?:/.test(path)?path:url(path))}#page=${Number(page)||1}">${esc(label||'第 '+page+' 页')} ↗</a>`:'';
 function readNote(x){
  if(!x)return '';
  const p=byPaper(x.id);
  return `<div class="summary"><h3>${esc(x.title)}</h3><p>${esc(x.takeaway)}</p><div class="quote">${esc(x.evidence)}</div>
- <div class="chips">${x.pages.map(n=>pdfJump(p?.local_path,n)).join('')}</div><h3>这一步的局限</h3><p>${esc(x.limit)}</p><h3>如何写得具体</h3>
+ <div class="chips">${x.pages.map(n=>pdfJump(p?.local_path||(window.MCM_STATIC?p?.pdf_url:''),n)).join('')}</div><h3>这一步的局限</h3><p>${esc(x.limit)}</p><h3>如何写得具体</h3>
  <div class="quote en">${esc(x.english)}</div><p>${esc(x.question)}</p><p>${esc(x.exercise)}</p></div>`;
 }
 act.paperInfo=id=>{
@@ -19,15 +19,15 @@ act.paperInfo=id=>{
  modal(p.id,`<div class="stack"><h2>${esc(paperName(p))}</h2><div class="chips">论文 ${taskKit.addButton("paper:"+p.id)}${readingOf(p.id)?"精读 "+taskKit.addButton("reading:"+p.id):""}${stamp(p.award,'ok')}${stamp(p.topic_zh)}${go('archive/'+p.year+p.problem,'查看原题 →')}</div>
  <p>${esc(p.focus)}</p><div class="buttons">${paperActions(p)}</div>
  <p class="muted">${esc(p.identity_note||'可核对奖项与题目。未取得公开全文的记录不参与正文比对。')}</p>
- ${f?'<div class="card soft stack">'+metricRow([[f.pages,'文档页数'],[f.summary_words??'—','首页摘要词数估计'],[f.figures??'—','图数估计'],[f.tables??'—','表数估计']])+'<div class="chips">'+Object.entries(f.section_pages).map(([k,v])=>pdfJump(p.local_path,v,(sectionNames[k]||k)+' p.'+v)).join(' ' )+'</div><small>方法词线索　'+esc(f.methods.join(' / ')||'未识别')+'</small></div>':''}
+ ${f?'<div class="card soft stack">'+metricRow([[f.pages,'文档页数'],[f.summary_words??'—','首页摘要词数估计'],[f.figures??'—','图数估计'],[f.tables??'—','表数估计']])+'<div class="chips">'+Object.entries(f.section_pages).map(([k,v])=>pdfJump(p.local_path||(window.MCM_STATIC?p.pdf_url:''),v,(sectionNames[k]||k)+' p.'+v)).join(' ' )+'</div><small>方法词线索　'+esc(f.methods.join(' / ')||'未识别')+'</small></div>':''}
  ${readNote(r)}</div>`);
 };
 const letters=(selected='',label='自动识别题型')=>opt('',label)+[...'ABCDE F'.replace(' ','')].map(t=>opt(t,t+' 题',selected===t)).join('');
 function paperPage(arg){
  const pid=byPaper(arg),key=pid?pid.year+pid.problem:arg;
  const years=[...new Set(D.papers.map(p=>p.year))].sort((a,b)=>b-a);
- return heading('优秀论文库','从官方赛果追溯队号，从公开原稿核对写法。点击论文标题查看章节定位。','<div class="buttons">'+go('anatomy','论文结构拆解','btn')+go('expressions','中英表达库','btn')+go('review','分析我的草稿 →','primary')+'</div>')+
- metricRow([[D.papers.length,'奖项记录'],[D.papers.filter(p=>p.local_path).length,'本机公开稿'],[peerList().length,'可比对英文稿'],[D.reading.length,'带页码精读'],[D.other.length,'早年阅读线索']])+
+ return heading('优秀论文库','从官方赛果追溯队号，从公开原稿核对写法。点击论文标题查看章节定位。','<div class="buttons">'+go('anatomy','论文结构拆解','btn')+go('expressions','中英表达库','btn')+go('review',window.MCM_STATIC?'组装比对任务 →':'分析我的草稿 →','primary')+'</div>')+
+ metricRow([[D.papers.length,'奖项记录'],[D.papers.filter(p=>window.MCM_STATIC?p.pdf_url:p.local_path).length,window.MCM_STATIC?'公开稿链接':'本机公开稿'],[peerList().length,'可比对英文稿'],[D.reading.length,'带页码精读'],[D.other.length,'早年阅读线索']])+
  part('按题目和写法检索',link('library/index.html','打开完整索引与来源说明 ↗'))+
  `<div class="bar"><input id="pq" type="search" placeholder="题号、主题、队号、方法或论文标题" value="${esc(key)}">
  <select id="ps" aria-label="访问范围">${opt('','全部记录')+opt('peer','可比对')+opt('read','有精读')+opt('code','有代码')+opt('extra','早期线索与点评')}</select>

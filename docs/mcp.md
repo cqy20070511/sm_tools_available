@@ -6,6 +6,12 @@
 
 客户端会在本机按需启动 `mcp_server.py`，通过标准输入输出（stdio）通讯。服务使用 [MCP Python SDK](https://py.sdk.modelcontextprotocol.io/fastmcp/)。无需打开网页、启动 HTTP 服务、设置端口或另配模型密钥。阅读、决策、写作和交付由你选择的 Agent 完成。工作台提供可检索的资料、脚本和可复核的计算结果。
 
+## 从纯静态网页交接任务
+
+网页无需连接本机即可选取资源。在「任务组装器」写下目标、勾选关注点并补充要求，点 **复制 MCP 任务**。把这段指令粘贴给已接入的 Agent，它会按资源编号读取匹配的 Skill、配套文件及公开资料。没有连接 MCP 的队友仍可导出 ZIP。
+
+指令会包含手写笔记、自定义 Skill 正文、验收记录和附件名称，请先核对内容。浏览器不会自动传送源文件。需要分析稿件时，请在 Agent 里指定对应文件。若 Agent 找不到新加入的资料，请先更新本机工作台，再重启 Agent。网站地址只用于浏览，无法用作 MCP 服务地址。
+
 ## 首次接入或换电脑
 
 1. 在本机保存完整工作台目录。建议使用 Python 3.11 或 3.12 和项目的虚拟环境。以下是 Windows PowerShell 命令，已有 `.venv` 时跳过第一行。如果还要运行网页，按 [README](../README.md) 安装网页依赖。
@@ -15,7 +21,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements-mcp.txt
 ```
 
-2. 在本机工作台的「Skill 中心 → 接入 MCP」复制所需配置。也可以在终端运行下面的一条命令获取同样的绝对路径。其他系统把 Python 改为 `.venv/bin/python`。这些命令只打印配置，不会修改客户端。
+2. 在本机工作台的「Skill 中心 → 接入 MCP」复制所需配置。静态网页版在同一位置提供本地安装和生成配置的命令。也可以在终端运行下面的一条命令获取同样的绝对路径。其他系统把 Python 改为 `.venv/bin/python`。这些命令只打印配置，不会修改客户端。
 
 ```powershell
 .venv\Scripts\python.exe -X utf8 mcp_server.py --config toml

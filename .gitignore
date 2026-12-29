@@ -4,6 +4,9 @@
 /.mcp.json
 /.team/
 /dist/
+/deploy/site/
+/deploy/.static-*/
+/MCM-Netlify-static.zip
 /.env*
 /.netlify/
 /tmp/

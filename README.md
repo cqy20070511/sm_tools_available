@@ -1,6 +1,12 @@
 # 美赛工作台
 
-## 从 GitHub 安装
+## 部署到 Netlify
+
+将本仓库的 `main` 分支导入 Netlify 即可。根目录 `netlify.toml` 已指定构建和发布目录，无需登录系统、后端地址或模型密钥。详见[静态网站部署与手动发布](团队版使用与部署.md)。
+
+网页版在浏览器中检索公开资料、组装任务、导出 ZIP 和做基础复核。任务组装器的 **复制 MCP 任务** 会带上你选的资料编号、任务要求与笔记，交给接入了 [本地 MCP](docs/mcp.md) 的 Agent 即可直接取用。文件内容需另行提供。只浏览网页或下载任务包无需安装 Python。
+
+## 从 GitHub 安装本机版
 
 建议使用 Python 3.11 或 3.12。首次下载后，在项目根目录执行以下命令。
 
@@ -61,7 +67,7 @@ py -3.11 -m venv .venv
 | 实验数据 | CSV、TSV、XLSX，核查缺失、异常、分组、时间、预测与基线。导出整理表、残差和中英文报告 | [数据指南](lab/README.md) · [示例报告](lab/example/results/report.md) |
 | 科研生图 | 按题型或关键词筛选 56 种图型、211 个构图示例（含配色共 414 张样图）。点击样图查看适用数据、应用举例、外观 Skill 和 GitHub 资源，支持下载参考图与 SKILL.md 压缩包 | [画廊](figures/gallery/index.html) · [图型指南](figures/guide.md) · [文字示意图语法](artwork/README.md) |
 | 优秀论文库 | 713 条奖项记录、45 本机公开稿、44 英文分析稿、12 篇精读、222 条早年阅读线索 | [全文与索引](library/index.html) · [样本说明](library/README.md) · [精读](library/close_reading.md) |
-| 中英表达库 | 自由输入中文，直接检索 17,599 处搭配、1,953 条提炼句式与 413 组整理写法。可由本地模型结合原意拟写英文、指定搭配改写。含 8,448 条双语原句与 85 组算法段落 | [风格分析与用法](writing/表达库指南.md) · [中英句对 CSV](writing/中英表达对照.csv) |
+| 中英表达库 | 输入中文，在 1,953 条提炼句式、413 组改写与 85 个算法段落中选用英文表达。静态版可检索 17,096 处搭配，本机完整语料版有 17,599 处搭配和 8,448 条双语原句 | [风格分析与用法](writing/表达库指南.md) · 本地语料导出文件 `writing/中英表达对照.csv` |
 | 论文比对 | 英文 PDF、DOCX、TeX、MD、TXT 或粘贴。默认同题型匹配，也可只选 O 奖或指定原稿。关联历史题后逐问定位 | [比对技能](skills/mcm-review/SKILL.md) |
 | 格式与排版 | 在最终 PDF 查页数、文件名、身份、页眉、字号、叠字、图像、留白等。纯文本不能判定实际分页 | [官方 Word 首页](writing/official/MCM-ICM_Summary.docx) · [LaTeX 骨架](writing/starter.tex) |
 | 英文修改 | 逐段标注空话、过强断言、冗余表达。可选本机生成模型改写，检查数字和引文变化 | [英文练习](writing/english.md) · [备忘录](writing/memo.md) |
@@ -94,7 +100,7 @@ py -3.11 -m venv .venv
 
 其他任务可选 [读题与分工](skills/mcm-problem/SKILL.md)、[算法选择与组合](skills/mcm-selection/SKILL.md)、[建模推导与实现](methods/mcm-modeling/SKILL.md)、[实验复核](skills/mcm-results/SKILL.md)、[图表与外观迁移](figures/mcm-figures/SKILL.md)、[资料与引用](skills/mcm-sources/SKILL.md)、[论文结构拆解](skills/mcm-anatomy/SKILL.md)、[中英表达](skills/mcm-expressions/SKILL.md)、[AI 使用记录](skills/mcm-disclosure/SKILL.md)、[项目交接](skills/mcm-handoff/SKILL.md)。
 
-维护者修改内置 Skill 时需核对 [配套文件清单](skills/catalog.json)。在仓库根目录运行 `python tools/build_workflows.py` 更新桌面版静态资源，`python tools/build_team.py` 同步生成团队版。可用 `python tools/build_workflows.py --check` 检查目录与资源版本。启动预览和 Playwright 后，运行 `python tests/workflow_e2e.py 8766 8788` 检查整包内容、回读、移动布局和自定义正文。
+维护者修改内置 Skill 时需核对 [配套文件清单](skills/catalog.json)。在仓库根目录运行 `python tools/build_workflows.py` 更新桌面版静态资源，`python tools/build_static.py` 生成纯静态网页版。可用 `python tools/build_workflows.py --check` 检查目录与资源版本。启动预览和 Playwright 后，运行 `python tests/workflow_e2e.py 8766 8788` 检查整包内容、回读、移动布局和自定义正文。
 
 ## 本机命令与迁移
 
