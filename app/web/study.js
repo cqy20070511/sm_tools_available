@@ -39,13 +39,21 @@
   const field = (a,b)=>`<div class="st-field"><h4>${esc(a)}</h4><p>${esc(b)}</p></div>`;
   const option = (letter,selected='')=>opt(letter,`${letter} · ${typeName(letter)}`,selected===letter);
   const studyLink = key=>Object.hasOwn(studies,key)?link(`methods/studies/${key}/README.md`,`${key} 实证复盘`,'btn mini'):'';
-  const sourceLinks = c=>`<div class="chips">${taskKit.addButton("case:"+c.id)}
-    ${c.file && /\.pdf$/i.test(c.file)?link(`corpus/raw/${c.file}`,'原题 PDF','btn mini'):''}
-    ${c.official?link(c.official,'官方入口','btn mini'):''}
+  function originalPath(c,name){
+    if(!name)return '';
+    if(c.originals)return c.originals[name]||'';
+    return !window.teamRequest&&D.installs?.['corpus/text']!==false?'corpus/raw/'+name:'';
+  }
+  function sourceLinks(c){
+    const pdf=/\.pdf$/i.test(c.file)?originalPath(c,c.file)||(/\.pdf$/i.test(c.url)?c.url:''):'';
+    return `<div class="chips">${desk.star("read/"+c.id,c.name||c.title)}${taskKit.addButton("case:"+c.id)}
+    ${pdf?link(pdf,pdf.startsWith('http')?'来源 PDF':'原题 PDF','btn mini'):''}
+    ${c.official&&pdf!==c.official?link(c.official,'官方入口','btn mini'):''}
     ${studyLink(c.id)}
     ${go(`papers/${c.id}`,'同题论文','btn mini')}
-  </div>`;
-  const attached = c=>(c.attachments||[]).length?`<div class="st-files"><small>题给附件</small>${c.attachments.map(name=>link('corpus/raw/'+name,name)).join('')}</div>`:'';
+    </div>`;
+  }
+  const attached = c=>(c.attachments||[]).length?`<div class="st-files"><small>题给附件</small>${c.attachments.map(name=>originalPath(c,name)?link(originalPath(c,name),name):esc(name)+'（请从原题来源获取）').join(' ')}</div>`:'';
   const tabSet = (rows,first=rows[0][0])=>`<div class="st-tabs" data-st-tabs>
       <div class="tabs">${rows.map(([id,title])=>btn(title,'studyTab',id,first===id?'active':'st-tab')).join('')}</div>
       ${rows.map(([id,title,body])=>`<div class="st-pane" data-st-panel="${esc(id)}"${id===first?'':' hidden'}>${body}</div>`).join('')}
@@ -105,10 +113,9 @@
     const rows=D.cases.filter(c=>(!kind||c.problem===kind)&&[c.id,c.contest,c.name,c.title,c.hint,D.guides?.[c.id]?.title,
       ...(c.methods||[]).map(id=>method(id)?.title)].join(' ').toLowerCase().includes(q));
     $('#st-case-count').textContent=`${rows.length} / ${D.cases.length} 道`;
-    $('#st-case-list').innerHTML=rows.map(c=>`<button class="card pick st-case-item" data-act="studyPick" data-value="${esc(c.id)}">
-      <div class="head">${stamp(c.id)}<small>${esc(c.contest)}${c.attachments?.length?' · 有附件':''}</small></div>
-      <h3>${esc(c.name||c.title)}</h3><small>${esc(D.guides?.[c.id]?.title||c.title)}</small>
-      <div class="end">查看本题 →</div></button>`).join('')||emptyFilter;
+    $('#st-case-list').innerHTML=rows.map(c=>`<div class="caseRow"><button class="st-case-item" data-act="studyPick" data-value="${esc(c.id)}">
+      <span class="caseCode">${esc(c.id)}</span><span><strong>${esc(c.name||c.title)}</strong><small>${esc(D.guides?.[c.id]?.title||c.title)}</small></span>
+      <small>${esc(c.contest)}${c.attachments?.length?' · 有附件':''}</small></button>${desk.star('read/'+c.id,c.name||c.title)}</div>`).join('')||emptyFilter;
   }
   act.studyCasesReset=()=>{$('#st-case-q').value='';$('#st-case-kind').value='';filterCases()};
   act.studyPick=id=>{
@@ -138,10 +145,10 @@
   // Method catalogue and experiment form
   const filters = {query:'',family:'',kind:'',letter:''};
   const drafts = new Map();
-  const methodCard = m=>`<a class="card click st-method" href="#methods/${esc(m.id)}">
-    <div class="head">${status(m)}<small>${esc(domain(m.id))}</small></div>
-    <h3>${esc(m.title)}</h3><p class="muted">${esc(m.theory?.title||m.plain)}</p>
-    <div class="end head"><span class="chips">${m.theory?esc(m.theory.steps.length+' 节原理推导 · 中英写法'):plainTags(m.tags.slice(0,2))}</span><span>看解析 →</span></div></a>`;
+  const methodCard = m=>`<div class="methodRow"><a class="st-method" href="#methods/${esc(m.id)}">
+    <span><strong>${esc(m.title)}</strong><small>${esc(m.theory?.title||m.plain)}</small></span>
+    <small>${esc(domain(m.id))}</small><span>${status(m)}</span></a>
+    ${desk.star('methods/'+m.id,m.title)}</div>`;
   function methodsPage(arg){
     const m=method(arg);
     if(m)return detail(m);
@@ -149,7 +156,7 @@
     return heading('算法解析',`${D.methods.length} 种方法，从变量定义、公式推导读到论文写法。另有 ${count} 个试算模板。`,
       `<div class="buttons">${link('methods/README.md','试算说明','btn')}${bookDownload()}</div>`)+
     `<div class="card st-filters">
-        <div class="bar"><input aria-label="搜索方法" id="st-m-q" type="search" value="${esc(filters.query)}" placeholder="输入队友给的算法名，例如多元线性回归、退火、TOPSIS">
+        <div class="bar"><input aria-label="搜索方法" id="st-m-q" type="search" value="${esc(filters.query)}" placeholder="搜索算法名称、缩写或关键词">
         <select id="st-m-kind" aria-label="实现形式">${opt('','全部形式')}${opt('trial','可试算',filters.kind==='trial')}${opt('guide','扩展讲解',filters.kind==='guide')}</select>
         <select id="st-m-letter" aria-label="适用题型">${opt('','全部题型')}${letters().map(id=>option(id,filters.letter)).join('')}</select>
         ${btn('重置','studyMethodReset','','ghost')}
@@ -172,7 +179,7 @@
       const text=[m.id,m.title,m.theory?.title,m.theory?.idea,...(m.theory?.steps||[]).map(x=>x.title),m.plain,m.principle,m.inputs,m.outputs,...m.tags,...m.keywords].join(' ').toLowerCase();
       return q.every(x=>text.includes(x));
     });
-    $('#st-m-count').textContent=`显示 ${results.length} / ${D.methods.length} 张卡 · ${results.filter(m=>m.template).length} 个可试算`;
+    $('#st-m-count').textContent=`显示 ${results.length} / ${D.methods.length} 种方法 · ${results.filter(m=>m.template).length} 个可试算`;
     $('#st-method-list').innerHTML=results.map(methodCard).join('')||emptyFilter;
     for(const b of $('#st-domains').children){
       b.classList.toggle('active',b.dataset.value===filters.family);

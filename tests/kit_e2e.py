@@ -50,7 +50,7 @@ with sync_playwright() as driver,tempfile.TemporaryDirectory() as td:
     print(len(names),'entries',page.inner_text('#kitFeedback'))
    if port==8766:
     go('skills')
-    click('.skShort summary')
+    click('[data-act=skToggle]')
     click('[data-act=skBundle]')
     page.evaluate("()=>gitSkills.forEach(s=>act.kitAdd('git:'+s.id))")
     go('kit')

@@ -33,7 +33,9 @@ def protect_team():
     g.job_root=DATA/'visitors'/visitor
     if request.endpoint in ('files','article') and request.view_args:
         name=request.view_args['name']
-        if name.lower().startswith(('library/cache/','corpus/data/','corpus/raw/','corpus/text/')):abort(404)
+        if name.lower().startswith(('library/cache/','corpus/data/','corpus/text/')):abort(404)
+        if name.lower().startswith('corpus/raw/'):
+            if request.endpoint!='files' or name[11:] not in preview_files():abort(404)
     if request.method=='POST' and request.endpoint in ('run','expression_interpret'):
         return enqueue()
 
@@ -65,7 +67,15 @@ def enqueue():
         pending[key]=(g.job_root,time.time(),workers.submit(execute,app,request.path,request.content_type,body,g.user,g.job_root))
     return jsonify(ticket=key),202
 
+def preview_files():
+    if not current_app.config.get('LOCAL_PREVIEW') or request.remote_addr not in ('127.0.0.1','::1'):
+        return set()
+    from app.ranking import cases
+    return {f for c in cases() for f in [c.get('file'),*c.get('attachments',[])]
+            if f and Path(f).name==f and Path(f).suffix.lower() in ('.pdf','.zip','.xlsx','.csv','.tsv')}
+
 def configure(app,origin,preview=False):
+    app.config['LOCAL_PREVIEW']=preview
     host=urlsplit(origin)
     if not preview and (host.scheme!='https' or host.path or not host.hostname):raise ValueError('TEAM_ORIGIN 需要填写前端 HTTPS 站点地址，不带末尾斜线')
     DATA.mkdir(exist_ok=True)

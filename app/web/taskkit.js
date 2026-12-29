@@ -9,7 +9,8 @@ const taskKit=(()=>{
  try{Object.assign(state,JSON.parse(localStorage.getItem(storeKey)||'{}'))}catch{}
  function save(){
   try{localStorage.setItem(storeKey,JSON.stringify(state))}catch{toast('浏览器未保存草稿，请及时导出。')}
-  const link=$('#nav a[href="#kit"]');if(link)link.textContent='任务组装器 · '+(state.ids.length+uploads.length);
+  const qty=state.ids.length+uploads.length;
+  if($('#parcelQty'))$('#parcelQty').textContent=qty;
   $$('[data-act="kitAdd"]').forEach(b=>{b.textContent=state.ids.includes(b.dataset.value)?'已加入 ✓':'＋ 加入任务包'});
  }
  const addButton=id=>btn(state.ids.includes(id)?'已加入 ✓':'＋ 加入任务包','kitAdd',id,'btn mini');
@@ -88,20 +89,31 @@ const taskKit=(()=>{
   toast('已追加到任务包，重复项保留原位置');
  };
  function shortcuts(){
-  return '<details class="card skShort"><summary>按任务组合选取 · 6 套常用流程</summary><div class="at-grid">'+bundles.map(([name,ids,note],i)=>
+  return '<details class="card skShort"><summary>6 套常用组合 · 点击收起</summary><div class="at-grid">'+bundles.map(([name,ids,note],i)=>
    '<article class="card stack"><b>'+name+'</b><small>'+note+'</small><p>'+ids.split(' ').map(k=>go('skills/git:'+k,catalog.get('git:'+k).title)).join(' · ')+'</p>'+btn('追加 '+ids.split(' ').length+' 个 Skill','skBundle',i,'btn mini')+'</article>').join('')+'</div></details>';
  }
+ let origin='',pane='brief';
  function hub(){
-  return heading('Skill 中心',`${gitSkills.length} 个 GitHub Skill · ${new Set(gitSkills.map(s=>s.repo)).size} 个仓库 · ${skills().length-gitSkills.length} 个内置 Skill`,go('kit','打开任务组装器 →','primary'))+
-  shortcuts()+`<section class="at-tools"><input type="search" id="skQuery" placeholder="搜任务、工具或方法，如 残差、NSGA、摘要" value="${esc(query)}"><div id="skTabs" class="chips"></div></section><div id="skGrid"></div>`;
+  const all=skills();
+  return heading('Skill 中心',`${all.length} 个技能，来自 ${new Set(gitSkills.map(s=>s.repo)).size} 个 GitHub 仓库和本地工作台。`,
+    `<button class="btn" data-act="skToggle">${ico('types')} 常用组合</button>`)+
+    shortcuts()+`<div class="skFind"><label>${ico('search')}<input aria-label="搜索技能" type="search" id="skQuery" placeholder="搜索任务、方法或工具名" value="${esc(query)}"></label>
+    <select aria-label="来源" id="skOrigin">${opt('','全部来源')+[...new Set(all.map(x=>x.s.repo))].map(g=>opt(g,g,origin===g)).join('')}</select>
+    ${btn('重置','skReset','','ghost mini')}</div><div id="skTabs" class="skTabs"></div><div id="skGrid"></div>`;
  }
+ act.skToggle=()=>{const d=$('.skShort');d.open=!d.open};
+ act.skReset=()=>{query=group=origin='';$('#skQuery').value=$('#skOrigin').value='';showSkills()};
  function showSkills(){
-  const all=skills(),words=query.toLowerCase().trim().split(/\s+/);
-  $('#skTabs').innerHTML=['',...new Set(all.map(x=>x.s.group)),'工作台内置'].map(g=>btn(g||'全部','skFilter',g,g===group?'primary mini':'btn mini')).join('');
-  const shown=all.filter(({s})=>(!group||group===s.group||group===s.repo)&&words.every(w=>[s.id,s.title,s.desc,s.group,s.repo].join(' ').toLowerCase().includes(w)));
-  $('#skGrid').innerHTML=`<div class="at-count"><b>${shown.length} 项</b><small>点标题预览原文、配套文件和验收建议</small></div><div class="at-grid">${shown.map(({id,s})=>`<article class="card skCard"><div class="at-meta"><small>${s.group}</small><small>${s.count} 文件</small></div>
-  <h3><a href="#skills/${id}">${esc(s.title)} ↗</a></h3><code>${s.id}</code><p>${esc(s.desc)}</p><small>${esc(s.repo)}</small>
-  <div class="buttons">${addButton(id)}${btn('下载','skZip',id,'btn mini')}</div></article>`).join('')}</div>`;
+  const all=skills(),words=query.toLowerCase().trim().split(/\s+/),cats=[...new Set(all.map(x=>x.s.group))];
+  const shown=all.filter(({s})=>(!group||group===s.group)&&(!origin||origin===s.repo)&&words.every(w=>[s.id,s.title,s.desc,s.group,s.repo].join(' ').toLowerCase().includes(w)));
+  $('#skTabs').innerHTML=['',...cats].map(g=>`<button aria-pressed="${g===group}" data-act="skFilter" data-value="${g}">${g||'全部'}</button>`).join('');
+  $('#skGrid').innerHTML=`<div class="skHead"><span>技能 · ${shown.length}</span><span>适用任务</span><span>来源</span><span>操作</span></div>`+shown.map(({id,s})=>{
+    const i=cats.indexOf(s.group);
+    return `<article class="skCard"><div class="skName"><span class="skIcon type${i}">${ico(['methods','archive','lab','figures','kit','types','edit','review'][i]||'skills')}</span>
+    <div><h3><a href="#skills/${id}">${esc(s.title)}</a></h3><small>${esc(s.id)}</small></div></div>
+    <p>${esc(s.desc)}</p><div class="skOrigin"><span title="${esc(s.repo)}">${esc(s.repo.split('/')[0])}</span><small>${s.count} 个文件</small></div>
+    <div class="buttons">${addButton(id)}<button class="zipIcon" data-act="skZip" data-value="${id}" title="下载完整包" aria-label="下载 ${esc(s.title)}"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></article>`;
+  }).join('')+(shown.length?'':'<div class="emptyShelf">没有符合条件的技能。 '+btn('清除筛选','skReset')+'</div>');
  }
  act.skFilter=g=>{group=g;showSkills()};
  async function skillFiles(x){return x.path?[[x.s.id+'/SKILL.md',await read(url(x.path))]]:gitFiles(x.s.id)}
@@ -121,26 +133,33 @@ const taskKit=(()=>{
 function kit(){
   const cats=[...new Set([...catalog.values()].map(x=>x.cat).concat(local&&available(root+'index.json')?['获奖插图']:[]))];
   if(!cats.includes(category))category='算法解析';
-  return heading('任务组装器','自己写需求，按执行顺序选工具和资料。草稿保存在当前浏览器。',go('skills','浏览 Skill →','btn'))+
-  `<div class="kitLayout"><section class="stack"><div class="card stack">
+  return heading('任务组装器','按执行顺序整理材料，导出给 Agent。草稿自动保存在当前浏览器。',go('skills','浏览 Skill →','btn'))+
+  `<div class="kitLayout composer"><section class="editorPane"><div class="shelfTabs"><button data-act="kitPane" data-value="brief">任务说明</button><button data-act="kitPane" data-value="pick">添加材料</button></div><div id="briefPane" class="stack">
   <label>任务要求<textarea id="kit-goal" rows="5" placeholder="这次想解决什么？哪些条件、数据或方法必须保留？">${esc(state.goal)}</textarea></label>
   <label>交付物<textarea id="kit-deliver" rows="2" placeholder="指定文件、语言、图幅或输出格式">${esc(state.deliver)}</textarea></label>
   <label>额外验收要求<textarea id="kit-checks" rows="2" placeholder="例如误差指标、对照组、复现条件">${esc(state.checks)}</textarea></label>
   <label>附上自己的题面、数据或稿件<input type="file" multiple id="kitUpload"></label><small>附件只在当前页面会话中保留，刷新后须重新选择。导出在浏览器内完成。</small><div id="kitFiles"></div></div>
-  <div class="card"><div class="at-meta"><h3>从资料库添加</h3><select aria-label="资源类型" id="kitCat">${cats.map(c=>opt(c,c,c===category)).join('')}</select></div>
+  <div id="pickPane"><div class="at-meta"><h3>选择资料库</h3><select aria-label="资源类型" id="kitCat">${cats.map(c=>opt(c,c,c===category)).join('')}</select></div>
   <input type="search" id="kitFind" value="${esc(term)}" placeholder="搜索当前分类"><div id="kitPick"></div></div></section>
-  <section class="card stack kitOrder"><div class="at-meta"><h3>任务包</h3>${btn('清空','kitClear','','ghost mini')}</div><div id="kitList"></div>
+  <section class="card stack kitOrder"><div class="at-meta"><h3>任务包 <small id="kitQty"></small></h3>${btn('清空','kitClear','','ghost mini')}</div><div id="kitList"></div>
   <div class="buttons">${btn('预览指令','kitPreview')+btn('导出 ZIP','kitExport','','primary')}</div><p id="kitFeedback" role="status"></p>
   <small>来源链接不会自动联网下载。包含原论文或插图的任务包仅供个人学习，交给外部 Agent 前请核对授权和隐私。</small></section></div>`;
  }
+ act.kitPane=v=>{
+  pane=v;
+  if(v==='pick'&&window.innerWidth<=940)$('.editorPane').scrollIntoView({block:'start'});
+  $('#briefPane').hidden=v!=='brief';$('#pickPane').hidden=v!=='pick';
+  $$('.editorPane .shelfTabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.value===v));
+ };
  function renderList(){
+  $('#kitQty').textContent=(state.ids.length+uploads.length)+' 项';
   $('#kitFiles').innerHTML=uploads.map((f,i)=>`<div class="at-count">${esc(f.name)} · ${Math.ceil(f.size/1024)} KB ${btn('移除','kitFile',i,'btn mini')}</div>`).join('');
   $('#kitList').innerHTML=(state.ids.length?state.ids.map((id,i)=>{
    const x=catalog.get(id);
    return `<div class="kitRow"><small>${i+1} / ${esc(x?.cat||'当前不可用')}</small><b>${esc(x?.title||id)}</b>
    <div class="buttons">${i?btn('上移','kitUp',i,'btn mini'):''}${i+1<state.ids.length?btn('下移','kitDown',i,'btn mini'):''}${btn('移除','kitRemove',i,'ghost mini')}</div>
    <input aria-label="使用说明" placeholder="这项怎么用？可选" data-note="${i}" value="${esc(state.notes[id]||'')}"></div>`;
-  }).join(''):'<p class="muted">还没选资源。可在下方资料库或各详情页添加。</p>');
+  }).join(''):`<div class="emptyKit">${ico('kit')}<b>还没有添加材料</b><p>选择 Skill、算法、参考图或论文，按执行顺序放进任务包。</p>${btn('添加材料','kitPane','pick','btn mini')}</div>`);
   $$('[data-note]').forEach(el=>el.oninput=()=>{state.notes[state.ids[+el.dataset.note]]=el.value;save()});
  }
  async function pick(){
@@ -262,13 +281,16 @@ function kit(){
   refreshJobs();await ensure();return kit();
  }
  function bind(){
-  if($('#skGrid')){$('#skQuery').oninput=e=>{query=e.target.value;showSkills()};showSkills()}
+  if($('#skGrid')){$('#skOrigin').onchange=e=>{origin=e.target.value;showSkills()};$('#skQuery').oninput=e=>{query=e.target.value;showSkills()};showSkills()}
   if(!$('#kitList'))return;
   for(const field of ['goal','deliver','checks'])$('#kit-'+field).oninput=e=>{state[field]=e.target.value;save()};
   $('#kitUpload').onchange=e=>{uploads.push(...e.target.files);e.target.value='';save();renderList()};
   $('#kitCat').onchange=e=>{category=e.target.value;term=$('#kitFind').value='';limit=24;pick()};
   $('#kitFind').oninput=e=>{term=e.target.value;limit=24;pick()};
-  renderList();pick();
+  renderList();pick();act.kitPane(pane);
  }
- return {init,page,bind,addButton,clip};
+ function summary(){
+  return {count:state.ids.length+uploads.length,names:[...state.ids.map(id=>catalog.get(id)?.title||id),...uploads.map(f=>f.name)]};
+ }
+ return {init,page,bind,addButton,clip,summary};
 })();

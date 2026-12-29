@@ -67,6 +67,9 @@ def fail(e):
     return jsonify(error='这次处理未完成。'+str(e)[:250]),500
 def resolve(path):
     p=asset_path(path).resolve()
+    if app.config.get('TEAM_MODE') and p.is_relative_to((ROOT/'corpus/raw').resolve()):
+        from app.team import preview_files
+        if request.endpoint!='files' or p.name not in preview_files() or p.parent!=(ROOT/'corpus/raw').resolve():abort(404)
     if p.is_relative_to((ROOT/'library/output/figure-study').resolve()):
         if request.remote_addr not in ('127.0.0.1','::1') or urlsplit(request.host_url).hostname not in ('127.0.0.1','localhost','::1'):abort(404)
     if not p.is_file():abort(404)
@@ -179,6 +182,20 @@ def expression_interpret():
 @app.get('/api/catalog')
 def catalog():
     from app.ranking import cases
+    questions=[dict(c) for c in cases()[::-1]]
+    allowed=None
+    if app.config.get('TEAM_MODE'):
+        from app.team import preview_files
+        allowed=preview_files()
+    sources={r['file']:r.get('source') for r in load('corpus/downloads.json',[])}
+    for c in questions:
+        c['originals']={}
+        for f in [c.get('file'),*c.get('attachments',[])]:
+            if not f:continue
+            if (allowed is None or f in allowed) and (ROOT/'corpus/raw'/f).is_file():
+                c['originals'][f]='corpus/raw/'+f
+            elif str(sources.get(f)).startswith(('https://','http://')):
+                c['originals'][f]=sources[f]
     d=load('library/catalog.json',[])
     for paper in d:
         if paper.get('local_path') and not (ROOT/paper['local_path']).is_file():
@@ -192,7 +209,7 @@ def catalog():
     for m in all_methods:
         m['lecture']=lessons[m['id']]
         m['theory']=theory[m['id']]
-    return jsonify(cases=cases()[::-1],guides=collections('corpus/guides'),methods=all_methods,types=load('methods/types.json'),
+    return jsonify(cases=questions,guides=collections('corpus/guides'),methods=all_methods,types=load('methods/types.json'),
         figures=load('figures/catalog.json'),artwork=load('artwork/catalog.json',{}),resources=load('docs/resources.json'),
         phrases=load('writing/phrases.json',[]),papers=d,reading=load('library/close_reading.json',[]),
         docs=docs,observations=load('corpus/roles_evaluation.json',{}).get('scores'),scores=load('corpus/evaluation.json')['holdout'],

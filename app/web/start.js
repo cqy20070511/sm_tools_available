@@ -1,37 +1,7 @@
 'use strict';
 const groups={archive:'建模与实验',papers:'论文与交付',resources:'资料中心'};
-function meshSurface(){
- let paths='',dots='';
- function xy(a,b){
-  const x=4*a,y=4*b,z=113*Math.exp(-.36*((x-1)**2+(y-.6)**2))-50*Math.exp(-.4*((x+1.6)**2+(y-1.5)**2))+10*Math.cos(1.4*y+x);
-  return [(277+145*(a-b)).toFixed(1),(156+57*(a+b)-z).toFixed(1)];
- }
- for(let h=0;h<2;h++){
-  for(let i=0;i<=32;i++){
-   const v=(i-16)/16,pts=[];
-   for(let j=0;j<=64;j++){
-    const u=(j-32)/32,[x,y]=h?xy(u,v):xy(v,u);pts.push(x+','+y);
-    if(!h&&i%8===0&&j%16===0)dots+=`<circle cx="${x}" cy="${y}" r="2" fill="#bceaf1"/>`;
-   }
-   paths+=`<polyline points="${pts.join(' ')}" stroke-width="${i%4?'.72':'1.15'}" opacity="${i%4?'.62':'.92'}"/>`;
-  }
- }
- return `<svg class="mesh" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 245" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="contour" x1="0%" x2="100%"><stop stop-color="#234776"/><stop offset=".48" stop-color="#76e5e1"/><stop offset="1" stop-color="#558bf7"/></linearGradient></defs><g stroke="url(#contour)" fill="none">${paths}</g>${dots}</svg>`;
-}
 function historyLines(arr){
  return arr.map(j=>`<a class="line" href="#job/${esc(j.id)}"><span class="iconbox">${ico(parentArea(j.type))}</span><div class="fill"><h3>${esc(j.label)}</h3><p>${esc(j.title)}</p></div><small>${esc(j.time.slice(5,16))}</small></a>`).join('');
-}
-function homePage(){
- const actions=[['methods','算法解析',D.methods.length+' 种算法的公式推导与双语论文写法'],['lab','实验数据','清洗检查、误差比较与结果整理'],['figures','科研生图',atlas.items().length+' 种图型、参考图与 Agent Skill'],['papers','优秀论文库',peerList().length+' 篇可比对原稿与 '+D.reading.length+' 份精读'],['review','论文比对','定位结构缺口与英文修改建议'],['layout','格式与排版','逐页核验字号、版心和提交要求']];
- return `<section class="hero">${meshSurface()}<div><div class="over">MCM / ICM　·　2027</div><h1>从读懂赛题到交出论文</h1><p>检索 ${D.cases.length} 道历年题，规划建模步骤，逐条复核英文稿。</p>
- <div class="buttons"><a href="#skills" class="primary">浏览 Skill 中心 ${ico('arrow')}</a><a href="#kit" class="btn">组装任务包</a></div></div></section>
- ${part('常用工具',go('resources','全部资料与技能 →'))}
- <div class="three">${actions.map(([key,title,hint],i)=>`<a class="card pick portal" href="#${key}"><div class="row"><span class="iconbox t${i%4}">${ico(key)}</span><h3>${title}</h3></div><p class="muted">${hint}</p></a>`).join('')}</div>
- <div class="twocol"><section>${part('用真题练习',go('types','A–F 题型指南 →'))}<div class="card compact">
- ${[['2025C','奥运奖牌榜预测','如何给未来奖牌数配上预测区间？'],['2024C','网球比赛的势头','随机波动能否解释连胜？'],['2026A','手机电池续航','如何用连续时间模型预测耗尽时刻？']].map(([key,t,h])=>`<a class="line" href="#read/${key}">${stamp(key)}<div class="fill"><h3>${t}</h3><p>${h}</p></div><span class="arr">${ico('arrow')}</span></a>`).join('')}</div></section>
- <section>${part(historyList.length?'最近记录':'先看一份诊断',go('history','工作记录 →'))}<div class="card compact">
- ${historyList.length?historyLines(historyList.slice(0,3)):`<button class="line" data-act="demoPaper" data-value="review"><span class="iconbox t1">${ico('review')}</span><div class="fill"><h3>自动比对 · 英文短稿</h3><p>对照 C 题原稿，检查证据、语气和逐问覆盖。</p></div>${ico('arrow')}</button><button class="line" data-act="demoPaper" data-value="layout"><span class="iconbox t2">${ico('layout')}</span><div class="fill"><h3>逐页检查 · 三页问题样稿</h3><p>查找页眉、字号和跨页排版问题。</p></div>${ico('arrow')}</button>
- <div class="line">${link('writing/format.md','2027 提交清单 ↗')+link('writing/official/MCM-ICM_Summary.docx','Word 摘要页')+link('writing/starter.tex','LaTeX 模板')}</div>`}</div></section></div>`;
 }
 function resourcePage(){
  const groups=[...new Set([...D.docs,...D.resources].map(r=>r.group))];
@@ -94,10 +64,19 @@ function buildSearch(){
  return entries;
 }
 let indexItems=[];
+let searchCursor=0;
+function selectHit(i){
+ const rows=$$('#hits .line');
+ if(!rows.length)return;
+ searchCursor=(i+rows.length)%rows.length;
+ rows.forEach((row,n)=>row.classList.toggle('picked',n===searchCursor));
+ rows[searchCursor].scrollIntoView({block:'nearest'});
+}
 function searchNow(){
  const raw=$('#q').value.trim().toLowerCase(),words=raw.split(/\s+/);
  const arr=indexItems.filter(x=>words.every(w=>x.text.includes(w))).sort((a,b)=>Number(b.t.toLowerCase().includes(raw))-Number(a.t.toLowerCase().includes(raw)));
  $('#hits').innerHTML=(arr.length?'<small>'+(raw?'共 '+arr.length+' 条，最多显示前 60 条':'前往功能')+'</small>':blank())+arr.slice(0,raw?60:13).map(x=>'<div class="line">'+stamp(x.kind,'tag')+'<div class="fill">'+(x.path?link(x.path,x.t):go(x.route,x.t))+'</div></div>').join('');
+ searchCursor=0;$('#hits .line')?.classList.add('picked');$('#hits').scrollTop=0;
 }
 function openSearch(){closeModal();$('#q').value='';searchNow();$('#search').showModal();$('#q').focus()}
 function navHighlight(key){
@@ -117,7 +96,7 @@ async function route(){
     const item=await get('/api/history/'+encodeURIComponent(arg));if(token!==pageToken)return;activeJob=item;
    }
    navHighlight(parentArea(activeJob.type));html=resultsPage(activeJob);
-  }else if(key==='home')html=homePage();
+  }else if(key==='home')html=desk.home();
   else if(key==='skills'||key==='kit'){
    main.innerHTML='<div class="loading">正在读取工具和材料…</div>';
    html=await taskKit.page(key,arg);if(token!==pageToken)return;
@@ -142,8 +121,14 @@ async function route(){
    html=key==='disclosure'?disclosePage():heading('工作记录','最近 80 次处理，点击记录可重新打开报告与下载文件。',go('disclosure','整理 AI 使用报告','btn'))+
     (jobs.length?'<div class="card compact">'+historyLines(jobs)+'</div>':blank('还没有记录。检查论文或处理数据后会在这里看到完整输出。'));
   }else{location.hash='home';return}
-  if(arg&&['methods','types','job'].includes(key))html='<div class="buttons">'+taskKit.addButton(({methods:'method:',types:'type:',job:'job:'})[key]+arg)+go('kit','查看任务包 →')+'</div>'+html;
-  main.innerHTML=html;
+  if(arg&&['types','job'].includes(key))html='<div class="buttons deskAction">'+taskKit.addButton(({methods:'method:',types:'type:',job:'job:'})[key]+arg)+go('kit','查看任务包 →')+'</div>'+html;
+  main.dataset.page=key;main.innerHTML=html;
+  if(key==='home')desk.shelf();
+  if(key==='methods'&&arg&&D.methods.some(x=>x.id===arg)){
+   const bar=main.querySelector('.title .buttons')||main.querySelector('.buttons');
+   const actions=desk.star('methods/'+arg,main.querySelector('h1')?.textContent||arg)+taskKit.addButton('method:'+arg);
+   if(bar)bar.insertAdjacentHTML('afterbegin',actions);else main.insertAdjacentHTML('afterbegin','<div class="buttons deskAction">'+actions+'</div>');
+  }
   if(key==='skills'||key==='kit')taskKit.bind();
   if(['methods','archive','types'].includes(key))await studyInit(key,arg);
   if(key==='figures')arg.startsWith('winners')?paperFigures.bind():atlas.bind();
@@ -163,6 +148,7 @@ document.addEventListener('click',async e=>{
 });
 async function boot(){
  $('#nav').innerHTML=Object.entries(areas).filter(([k])=>k!=='history').map(([k,v])=>(groups[k]?'<div class="sec">'+groups[k]+'</div>':'')+'<a href="#'+k+'">'+ico(k)+v+'</a>').join('');
+ desk.init();
  $('#menu').onclick=()=>$('#rail').classList.toggle('open');
  $('#searchOpen').insertAdjacentHTML('afterbegin',ico('search'));$('#historyLink').innerHTML=ico('history')+'<span>工作记录</span>';
  $('#searchOpen').setAttribute('aria-label','搜索');$('#historyLink').setAttribute('aria-label','工作记录');
@@ -170,7 +156,10 @@ async function boot(){
   [D,historyList]=await Promise.all([get('/api/catalog'),get('/api/history')]);
   get('/api/models').then(list=>{modelNames=list;$$('select[name=model]').forEach(el=>{if(!el.value){const wrap=document.createElement('div');wrap.innerHTML=models();el.innerHTML=wrap.firstChild.innerHTML}})}).catch(()=>{});
   taskKit.init();indexItems=buildSearch();$('#q').oninput=searchNow;$('#searchOpen').onclick=openSearch;
-  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch()}if(e.key==='Escape')$('#rail').classList.remove('open');if(e.target.id==='q'&&e.key==='Enter')$('#hits a')?.click()});
+  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch()}if(e.key==='Escape')$('#rail').classList.remove('open');if(e.target.id==='q'&&!e.isComposing){
+   if(e.key==='Enter')$('#hits .picked a')?.click();
+   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();selectHit(searchCursor+(e.key==='ArrowDown'?1:-1))}
+  }});
   window.addEventListener('hashchange',route);await route();
  }catch(e){$('#main').innerHTML='<div class="error">资料库打开失败。'+esc(e.message)+'</div>';console.error(e)}
 }

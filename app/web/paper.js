@@ -16,7 +16,7 @@ function readNote(x){
 act.paperInfo=id=>{
  const p=byPaper(id);if(!p)return;
  const f=p.features,r=readingOf(id);
- modal(p.id,`<div class="stack"><h2>${esc(paperName(p))}</h2><div class="chips">${taskKit.addButton("paper:"+p.id)}${readingOf(p.id)?taskKit.addButton("reading:"+p.id):""}${stamp(p.award,'ok')}${stamp(p.topic_zh)}${go('archive/'+p.year+p.problem,'查看原题 →')}</div>
+ modal(p.id,`<div class="stack"><h2>${esc(paperName(p))}</h2><div class="chips">论文 ${taskKit.addButton("paper:"+p.id)}${readingOf(p.id)?"精读 "+taskKit.addButton("reading:"+p.id):""}${stamp(p.award,'ok')}${stamp(p.topic_zh)}${go('archive/'+p.year+p.problem,'查看原题 →')}</div>
  <p>${esc(p.focus)}</p><div class="buttons">${paperActions(p)}</div>
  <p class="muted">${esc(p.identity_note||'可核对奖项与题目。未取得公开全文的记录不参与正文比对。')}</p>
  ${f?'<div class="card soft stack">'+metricRow([[f.pages,'文档页数'],[f.summary_words??'—','首页摘要词数估计'],[f.figures??'—','图数估计'],[f.tables??'—','表数估计']])+'<div class="chips">'+Object.entries(f.section_pages).map(([k,v])=>pdfJump(p.local_path,v,(sectionNames[k]||k)+' p.'+v)).join(' ' )+'</div><small>方法词线索　'+esc(f.methods.join(' / ')||'未识别')+'</small></div>':''}
@@ -50,7 +50,7 @@ function listPapers(){
  $('#paperHits').innerHTML='<small>共 '+rows.length+' 条　'+(extra?'来源线索未纳入自动比对':'可比对原稿和精读笔记优先')+'</small>'+(!rows.length?blank():'')+
  rows.slice(0,paperLimit).map(p=>extra?
  `<div class="card stack"><h3>${esc(p.year+p.problem+' · '+p.title)}</h3><p>${esc(p.kind+'　'+p.note)}</p><div class="chips">${link(p.source_url,'来源')+link(p.portal_url,'比赛归档')}</div></div>`:
- `<article class="card stack"><div class="head"><div class="chips">${stamp(p.id)}${stamp(p.award,p.award.startsWith('Outstanding')?'ok':'')}${p.features?stamp('可比对','ok'):stamp(p.local_path?'有 PDF':'奖项索引','tag')}${readingOf(p.id)?stamp('精读','warn'):''}</div>${go('archive/'+p.year+p.problem,p.topic_zh||'查看题目')}</div>
+ `<article class="card stack paperRecord"><div class="head"><div class="chips">${desk.star("papers/"+p.id,paperName(p))}${stamp(p.id)}${stamp(p.award,p.award.startsWith('Outstanding')?'ok':'')}${p.features?stamp('可比对','ok'):stamp(p.local_path?'有 PDF':'奖项索引','tag')}${readingOf(p.id)?stamp('精读','warn'):''}</div>${go('archive/'+p.year+p.problem,p.topic_zh||'查看题目')}</div>
  <h3>${btn(paperName(p),'paperInfo',p.id,'paperTitle')}</h3>${p.features?'<p class="muted">'+esc(p.focus)+'</p>':''}<div class="buttons">${btn(readingOf(p.id)?'查看精读':'查看详情','paperInfo',p.id,'btn mini')+paperActions(p)}</div></article>`).join('')+
  (rows.length>paperLimit?btn('继续显示 20 条','paperMore'):'');
 }
