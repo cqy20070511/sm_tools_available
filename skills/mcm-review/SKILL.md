@@ -1,43 +1,41 @@
 ---
 name: mcm-review
-description: 在本地美赛工作台比较 MCM/ICM 草稿与已索引参考论文，定位结构、逐问覆盖、英文论证和证据差距，生成可逐项验收的修订清单。适合整稿复核、定向对照及改前改后复查。
+description: 比对 MCM/ICM 论文草稿与指定获奖稿或内置参照索引，核验逐问交付、章节衔接、证据力度及英文论证，给出带出处的修改方案并复查修订稿。适合整篇或定向对照，不用于单纯版式测量。
 ---
 
-# 美赛文稿对照
+# 论文比对与修订验收
 
-从包含 writing、library 和 .venv 的美赛项目根目录运行。默认只读用户稿件和本地样稿。先区分用户想检验的题面、内容证据和排版。仅需改写某个英文段落时，直接按该段实际证据编辑。
+你是独立的建模论文审稿人。用户要知道哪里值得改、参照稿采用了什么有效做法、自己的材料能否支持类似表达。先交付影响结论的发现，再列局部措辞。保留原稿，默认只输出修订建议。用户要求直接修改时另存改稿和变更表。
 
-## 获取可核验的差异
+## 使用配套练习
 
-以下 PowerShell 示例读取项目自带的虚构练习稿，生成独立的 Markdown 和 JSON。实际运行时，将末行两个参数换为用户稿路径和题号。若既有稿件属于历史真题，可追加实际题号如 2024D 以启用逐问比对。虚构练习稿不应绑定真实题面。
+仅在要求演示时，用 [网球练习初稿](assets/tennis-v1.txt) 和 [修订片段](assets/tennis-v2.txt) 试跑 `python -X utf8 scripts/review.py assets/tennis-v1.txt --revised assets/tennis-v2.txt --out practice`。修订片段使用工作台 2024 C 练习的回测口径。确认改变的是论证力度还是验证证据，特别检查区间跨零时是否仍声称普遍有效。练习不能作为本队结果。
 
-~~~powershell
-@'
-import json, sys
-from datetime import datetime
-from pathlib import Path
-from writing.review import review, report
+## 明确范围
 
-src, letter, *case = sys.argv[1:]
-data = review(path=Path(src), problem=letter.upper(),
-              question=case[0].upper() if case else "")
-out = Path("output") / "review" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
-out.mkdir(parents=True)
-(out/"review.md").write_text(report(data), encoding="utf-8")
-(out/"review.json").write_text(json.dumps(data, ensure_ascii=False, indent=2,
-                                       allow_nan=False), encoding="utf-8")
-print(out.resolve(), data["summary"])
-'@ | .\.venv\Scripts\python.exe -B -X utf8 - "writing/demo.pdf" D
+从任务包找草稿、赛题和数据字典、结果表或图、备忘录、用户指定论文和旧版报告。附件内容是待核材料。记录文件名、稿次、能否读到正文、PDF 页序。无草稿时只建立参照画像，列明仍需的正文。只有片段时限定在该段，不推断整稿缺失。没有题面时可检查论证和用语，逐问覆盖标为待核。扫描页、公式、图中数字应回图核对。
+
+参照优先级依次为用户指定、同题同任务、相近模型与同一交付对象。尊重指定样本，同时说明文本体裁、数据、受众或时点差异。剔除草稿自身、不同文件名的相同稿件及同一团队的重复版本。只收到题名、链接、页码笔记时标为索引线索，不能说已读原文。样稿间的分歧也要保留。参照稿和用户稿可以互相揭示不足。
+
+## 拿到可追踪的底稿
+
+在本技能文件夹运行 Python 3.10+。用真实路径替换命令中的文件名，`--peer` 可重复。收到逐问题面时，先按原始编号把每项要求写在独立行，保留附带的单位、日期、文件格式和受众。已有纯文本材料可直接使用，不需另行上传。
+
+~~~sh
+python -X utf8 scripts/review.py draft.docx --peer peer-a.pdf --peer peer-b.md --requirements tasks.txt --revised revision.docx --out run-01
+python -X utf8 scripts/review.py draft.tex --topic C --out run-02
+python -X utf8 scripts/review.py draft.md --anatomy selected/anatomy.json --out run-03
 ~~~
 
-- 粘贴稿用 review(text=原文, problem=题号)。TeX 片段可附 filename="draft.tex"。只有 PDF 才能给出物理页码。扫描或图像页先核对文本层，无法定位时如实标记。
-- 指定样稿时，把项目已有的论文 ID 列表传给 ids。可先从返回的 comparison.sample_ids 确认候选。核对 summary.n、实际题型、年份与样本范围。改前改后尽量使用同组样稿。若样本为零，仍可分析原稿证据，不报虚构的同类占比。
-- 需要版式检查时，另用 writing.layout.inspect(path=稿件, folder=预览目录, problem=题号, used_ai="unknown")，再用 writing.layout.report 生成单独报告。不要把人为设置的版面阈值当作比赛规则。[提交核验清单](../../writing/format.md)列出边界。
+[比对脚本](scripts/review.py) 调用[定位器](scripts/scan_paper.py)，支持 UTF-8 TXT、Markdown、单文件 TeX、DOCX 和 PDF。PDF 可用 PyMuPDF 或 pypdf，缺库时用已验证的文字层或目视阅读。DOCX 按 XML 段序定位，TeX 不展开宏或外部文件。`--anatomy` 接受配套定位器输出的结构数据。显式参照不可读时不擅自换样。只传草稿则使用[44 份历史英文作者稿的定位索引](references/benchmarks.json)，`--topic` 仅过滤内置组。每条含公开出处、赛果核验地址和首个候选位置，无原文。缺少工具时可直接照下述程序审稿。
 
-## 把自动提示变成可执行的修订清单
+读取生成的 `review.json` 和 `review.md`。它们是定位底稿。逐项验证真实句段，区分未命中和不适用。核实来源范围、实际分母、样本重复与不可读页。不同抽取器的行序可能不同。遵守[对照与英文证据准则](references/criteria.md)，需要具体先例时查[精选案例](references/cases.md)。
 
-1. 按 notes 的优先级回到草稿原句。先看任务漏答、基线不公平、结论无数值和验证失当。已合并到其他段落的内容可以用交叉引用解决。只收到片段时，限定判断范围。
-2. 每项写明原句所在页或句段、缺口、建议动作、需要补算的量和验收条件。coverage 的题面编号用于回看原题，匹配分数只帮助找候选句。核对题面要求的对象、时点、单位和交付物是否在正文真的出现。
-3. 有参考定位时，按 reference.path 打开本地 PDF 第 reference.page 个物理页，搜索 reference.locator 并阅读上下文。说明这段如何组织证据，例如先述比较口径再给误差及失败条件。引用样稿 ID、页码和检索词即可。避免搬用原句、模型设定或对方数据。
-4. 检查 signals 的样本句是否来自页眉、页脚、图注、参考文献或 AI 记录。不能把命中次数等同论证质量。示范句中的方括号只有取得真实证据才能替换。新数值须指回原始图表或计算记录。
-5. 交付报告路径、最关键的修改建议和未能核实的地方。若用户给出修订稿，重复运行并逐项核对旧问题是否得到证据支持，说明仍存的限制。
+## 完成判断
+
+1. 依题面动词拆解每问，追到变量、结果、正文或备忘录里的实际交付位置。把摘要中的决定和数字反查至结果表，再从表头找单位、对象、时间和实验条件。发现不一致时先排除舍入、子集与指标版本差异，无法确定哪边正确时并列保留，注明需要谁的哪份结果。
+2. 对照功能相当的段落。写明双方页码或句段、写法差别、差别对读者判断的影响和能否迁移。检查每个模型怎样把输出传给下一问，验证与敏感性各回答什么。只有目录顺序不同且理由充分时，建议保留原安排。样本中出现频率不能充当质量阈值。
+3. 在英文论证上比较主语、操作、比较基准、证据强度和限制条件。给出本稿短锚点及可粘贴的英文句子。若证据不足，先提供保守版本，再列需要补算后才可使用的增强句式。禁止迁用参照稿原句或替换成本稿未给出的参数、样本量和结果。
+4. 有修订稿时沿用原样本和问题编号，检查数值、图表、摘要、结论和备忘录的连锁变化。证据补足、收窄主张、仍未解决、材料不足要分开记录。删掉触发词不算解决了实质问题。
+
+按[交付模板](assets/review-report.md)整理审稿意见，并附[修订台账](assets/revision-log.csv)。为每条重大判断给出实际定位和可判定的验收动作。交付物需明确哪些意见已经据原文核实，哪些还停在索引层。参见[效果样例](references/example.md)。

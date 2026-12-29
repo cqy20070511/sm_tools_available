@@ -1,0 +1,11 @@
+Summary
+We examined whether recent performance improves predictions of the next point in a tennis match. In 15 held-out matches, adding recent performance to the baseline reduced the mean Brier score from 0.219112 to 0.218705. The change was small, and a 95% bootstrap interval for the difference included zero.
+
+1 Model
+We used only information available before the next point. We compared predictions with and without the recent-performance term on the same matches.
+
+2 Validation
+The model with recent performance improved the Brier score in 9 of the 15 held-out matches. We resampled matches, not individual points. The 95% interval for the difference in Brier scores was [−0.001177, 0.000275].
+
+3 Limitations
+The comparison does not establish that momentum causes a player to win a point. The size and direction of the observed change may not generalize to other tournaments.

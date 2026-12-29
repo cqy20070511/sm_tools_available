@@ -1052,7 +1052,7 @@
   },
   {
     "id": "tree",
-    "title": "随机森林与非线性预测",
+    "title": "决策树与森林集成",
     "types": [
       "C",
       "D",
@@ -1069,6 +1069,8 @@
       "预测性能",
       "因素重要性",
       "交互作用",
+      "决策树",
+      "decision tree",
       "random forest",
       "predictive performance",
       "feature importance",
@@ -1082,7 +1084,7 @@
       "https://scikit-learn.org/stable/modules/ensemble.html",
       "https://scikit-learn.org/stable/common_pitfalls.html"
     ],
-    "plain": "大量树在不同样本和特征上学习分叉规则，再对结果取平均，适合存在阈值和交互的预测。",
+    "plain": "讲义从单棵决策树的切分与剪枝入手。配套试算用多棵回归树组成随机森林，取平均得到预测值。",
     "principle": "随机森林对重复抽样训练的树求平均。置换重要性衡量打乱单一特征后评估误差增加多少。",
     "inputs": "数值特征、连续目标、独立评估样本和随机种子。分类任务换用分类器与概率指标。",
     "outputs": "预测、MAE、基线误差以及评估集上的置换重要性。",

@@ -1,0 +1,348 @@
+[
+  {
+    "path": "skills/mcm-review",
+    "title": "论文比对",
+    "group": "验证与审稿",
+    "routes": [
+      "review"
+    ],
+    "desc": "按同类任务对照获奖论文，逐条解释证据缺口、可借鉴的写法和修改顺序。",
+    "need": "本队草稿、希望对照的论文或结构笔记。题面、旧版可选。",
+    "check": "每项建议定位双方证据。分清未检出与确实缺失，改写不补造结果。",
+    "deliver": "对照报告、逐条改法和修订跟踪表",
+    "focus": [
+      "结构与论证",
+      "标准英文",
+      "模型验证",
+      "版本复查"
+    ],
+    "files": [
+      "SKILL.md",
+      "assets/review-report.md",
+      "assets/revision-log.csv",
+      "assets/tennis-v1.txt",
+      "assets/tennis-v2.txt",
+      "references/benchmarks.json",
+      "references/cases.md",
+      "references/criteria.md",
+      "references/example.md",
+      "scripts/review.py",
+      "scripts/scan_paper.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-edit",
+    "title": "英文修改",
+    "group": "论文与英文",
+    "routes": [
+      "edit"
+    ],
+    "desc": "按段落功能精修学术英文，核对数字、比较对象、因果强度和引文。",
+    "need": "待改英文及所属章节。可附术语表、图表和期望语气。",
+    "check": "逐句保留事实和限定条件，标出证据漂移与作者待确认项。",
+    "deliver": "英文净稿、修改理由与保真核对表",
+    "focus": [
+      "逻辑与衔接",
+      "语气与用词",
+      "数字与公式",
+      "引用与图号"
+    ],
+    "files": [
+      "SKILL.md",
+      "assets/activity.md",
+      "assets/review.md",
+      "references/after.txt",
+      "references/before.txt",
+      "references/evidence.md",
+      "references/example.md",
+      "references/sections.md",
+      "references/style.md",
+      "scripts/check_edit.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-layout",
+    "title": "格式与排版",
+    "group": "验证与审稿",
+    "routes": [
+      "layout"
+    ],
+    "desc": "逐页检查最终 PDF，定位匿名、页眉、字号、图表、裁切及附报边界。",
+    "need": "最终 PDF、适用规则与题号。源文件、队号和前版可选。",
+    "check": "区分官方要求、机器提示和视觉确认，给出物理页码及重导复查办法。",
+    "deliver": "逐页清单、修复顺序与重导复核报告",
+    "focus": [
+      "提交与匿名",
+      "页眉和页数",
+      "图表及字号",
+      "跨页与附报"
+    ],
+    "files": [
+      "SKILL.md",
+      "assets/demo.pdf",
+      "assets/pages.csv",
+      "assets/report.md",
+      "assets/starter.tex",
+      "references/checks.md",
+      "references/example.md",
+      "scripts/audit_pdf.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-acceptance",
+    "title": "Agent 成果验收",
+    "group": "验证与审稿",
+    "routes": [
+      "acceptance"
+    ],
+    "desc": "独立复算交付结果，核查实验设计、约束与结论，给出可验收的返工要求。",
+    "need": "原任务与验收要求、交付报告。可追加原始数据、预测表、代码或回执。",
+    "check": "逐项说明可复现证据、反例和未验证范围。无原始材料时不签发通过结论。",
+    "deliver": "独立复核报告、复算差异和整改回执",
+    "focus": [
+      "数据与泄漏",
+      "数值复算",
+      "约束和反例",
+      "结论与返工"
+    ],
+    "files": [
+      "SKILL.md",
+      "assets/constraints.csv",
+      "assets/predictions.csv",
+      "assets/receipt.json",
+      "assets/review.md",
+      "references/example.md",
+      "references/methods.json",
+      "references/protocol.md",
+      "references/tables.md",
+      "scripts/recheck.py",
+      "scripts/review.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-anatomy",
+    "title": "获奖论文结构拆解",
+    "group": "论文与英文",
+    "routes": [
+      "anatomy",
+      "papers"
+    ],
+    "desc": "沿着论证顺序追踪各问衔接、验证与图表位置，提炼可迁移的组织方式。",
+    "need": "一至多篇参考稿，或工作台的页码笔记。",
+    "check": "核实所在章节及上下文，说明可迁移条件与不可照搬的细节。",
+    "deliver": "页级结构图、章节职责和写作提纲",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/anatomy-note.md",
+      "assets/evidence.csv",
+      "references/example.md",
+      "references/protocol.md",
+      "references/reading-cards.md",
+      "scripts/scan_paper.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-expressions",
+    "title": "中英表达迁移",
+    "group": "论文与英文",
+    "routes": [
+      "expressions"
+    ],
+    "desc": "把口语中文拆成写作意图，检索短搭配、句式和方法段并给出可选英文。",
+    "need": "中文意图、段落功能、待保留的术语和证据。",
+    "check": "区分表达差异，回译核对方向、主语和主张强度。",
+    "deliver": "多种英文候选、中文释义和选用理由",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/choices.md",
+      "assets/glossary.tsv",
+      "references/assembly.md",
+      "references/example.md",
+      "references/frames.jsonl",
+      "references/index.md",
+      "references/intent.md",
+      "references/terms.txt",
+      "references/usage.json",
+      "scripts/find.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-problem",
+    "title": "题面拆解与分工",
+    "group": "赛题与建模",
+    "routes": [
+      "archive",
+      "read",
+      "types"
+    ],
+    "desc": "从真实题面和附件理清每一问的输入、约束、输出及上下游依赖。",
+    "need": "题面原文和数据字典，缺附件时可先列待核项。",
+    "check": "每项交付跟踪到原文，数据未见不得代填。",
+    "deliver": "逐问解读、任务依赖和分工表",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/tasks.csv",
+      "references/example.md",
+      "references/guide.md",
+      "references/types.json",
+      "scripts/order.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-selection",
+    "title": "算法选择与组合",
+    "group": "赛题与建模",
+    "routes": [
+      "knowledge"
+    ],
+    "desc": "比较 85 种方法的前提、替代路线与失败条件，设计公平的对照实验。",
+    "need": "任务目标、数据结构、现有候选和计算预算。",
+    "check": "给出可证伪的升级理由及不适用条件，核对跨方法接口。",
+    "deliver": "基线与候选选型表、验证方案",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/decision.md",
+      "references/example.md",
+      "references/guide.md",
+      "references/methods.json",
+      "scripts/lookup.py"
+    ]
+  },
+  {
+    "path": "methods/mcm-modeling",
+    "title": "建模推导与实现",
+    "group": "赛题与建模",
+    "routes": [
+      "methods"
+    ],
+    "desc": "从算法假设推导计算过程，按实际字段适配代码，并形成论文方法段。",
+    "need": "方法名、变量定义和数据，可附已选讲义与模板。",
+    "check": "检查量纲、参数来源、计算边界和独立验证。",
+    "deliver": "符号表、推导、复现步骤与中英文说明",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/method.md",
+      "references/example.md",
+      "references/guide.md",
+      "scripts/read_method.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-results",
+    "title": "实验数据与结果复核",
+    "group": "数据与空间",
+    "routes": [
+      "lab"
+    ],
+    "desc": "检查数据粒度、配对样本与分组误差，复核实验对照和敏感性。",
+    "need": "CSV、TSV 或 XLSX、字段字典、分组和切分口径。",
+    "check": "不覆盖原始记录，列出剔除依据、基线及不确定性。",
+    "deliver": "数据问题清单、配对结果与实验报告",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/findings.md",
+      "assets/observations.csv",
+      "references/decisions.md",
+      "references/example.md",
+      "references/files.md",
+      "scripts/lab/__init__.py",
+      "scripts/lab/__main__.py",
+      "scripts/lab/_read.py",
+      "scripts/lab/_report.py",
+      "scripts/lab/_stats.py",
+      "scripts/paired.py",
+      "scripts/requirements.txt",
+      "scripts/results.py"
+    ]
+  },
+  {
+    "path": "figures/mcm-figures",
+    "title": "科研图表与外观迁移",
+    "group": "图表与呈现",
+    "routes": [
+      "figures"
+    ],
+    "desc": "借用样图的布局与绘制手法，按用户另给的数据生成可复现图和图注。",
+    "need": "所选外观 Skill 与参考图、真实变量和另给的制图目的。",
+    "check": "检查图例、单位、真实值和缩印效果，样例仅作为视觉参考。",
+    "deliver": "可编辑绘图源码、成稿、图注与复核表",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/figure.md",
+      "references/example.md",
+      "references/guide.md",
+      "scripts/series.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-sources",
+    "title": "资料检索与引用核对",
+    "group": "论文与英文",
+    "routes": [
+      "resources"
+    ],
+    "desc": "追溯参数、文献和数据口径的出处，区分实际读到的材料与来源线索。",
+    "need": "待核实的主张、资料链接或已有文献。",
+    "check": "核对版本与定位，不将检索线索当成已读文献。",
+    "deliver": "引用台账、证据缺口与改写建议",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/sources.csv",
+      "references/example.md",
+      "references/guide.md",
+      "references/resources.tsv",
+      "scripts/coverage.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-disclosure",
+    "title": "AI 使用记录与披露",
+    "group": "论文与英文",
+    "routes": [
+      "disclosure"
+    ],
+    "desc": "按真实工具记录对齐文内标注、参考文献与英文 AI 附报。",
+    "need": "实际使用记录、采用范围、核验过程和当届要求。",
+    "check": "缺失记录明确标注，核对版本和验证行为。",
+    "deliver": "AI 使用台账、附报与正文定位",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/log.csv",
+      "assets/report.md",
+      "references/example.md",
+      "references/guide.md",
+      "scripts/trace.py"
+    ]
+  },
+  {
+    "path": "skills/mcm-handoff",
+    "title": "项目交接与版本核对",
+    "group": "代码与复现",
+    "routes": [
+      "history"
+    ],
+    "desc": "核对研究档案与任务包，梳理输入版本、已核实结论和下一轮分工。",
+    "need": "解压的任务包或研究档案，成果与变更说明可选。",
+    "check": "记录来源、版本冲突、缺失文件及受影响的下游步骤。",
+    "deliver": "交接记录、可并行任务和缺件清单",
+    "focus": [],
+    "files": [
+      "SKILL.md",
+      "assets/handoff.md",
+      "references/example.md",
+      "references/guide.md",
+      "scripts/inventory.py"
+    ]
+  }
+]

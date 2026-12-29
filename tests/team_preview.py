@@ -52,7 +52,10 @@ class Team(unittest.TestCase):
             if api=='search':
                 result=c.post('/api/expressions/search',json={'text':'怎么调参数排名都没变'},headers=H)
                 self.assertEqual(result.status_code,200)
-                self.assertEqual(len(result.json['parts'][0]['usage']['order']),19552)
+                # The public edition omits excerpts that require the local corpus.
+                expected = 19552 if (team.ROOT / 'writing/phrasebook.json').is_file() else 19049
+                order = result.json['parts'][0]['usage']['order']
+                self.assertEqual(sorted(order), list(range(expected)))
                 continue
             r=c.post('/api/run/'+api,headers=H,data={'options':'{"problem":"D"}','file':(io.BytesIO((team.ROOT/'writing/demo.pdf').read_bytes()),'sample.pdf')})
             self.assertEqual(r.status_code,202)

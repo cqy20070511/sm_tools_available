@@ -60,6 +60,8 @@ const desk=(()=>{
    <aside class="utilities"><div class="parcel"><div class="parcelTitle">${icon('box')}<strong>任务包</strong><span>${kit.count} 项</span></div>
    ${chosen||'<p>从 Skill、算法或样图中选取材料，写下需求，打包交给 Agent。</p>'}
    <a class="parcelOpen" href="#kit">${kit.count?'继续组装':'组装任务包'}${icon('arrow')}</a></div>
+   <h3>研究工具</h3>${['knowledge','anatomy','acceptance'].map(k=>`<a class="utilityLink" href="#${k}">${ico(k)}${areas[k]}${icon('next')}</a>`).join('')}
+   <a class="utilityLink" href="#kit/archive">${ico('archive')}研究档案${icon('next')}</a>
    <h3>论文工具</h3>${links.map(k=>`<a class="utilityLink" href="#${k}">${ico(k)}${areas[k]}${icon('next')}</a>`).join('')}
    ${historyList.length?`<h3>最近记录</h3>${historyLines(historyList.slice(0,3))}`:''}
    </aside></div>`;
@@ -72,11 +74,12 @@ const desk=(()=>{
   const cases=D.cases.map(c=>({id:'read/'+c.id,label:c.id,t:c.name||c.title,key:'archive',year:String(c.year),desc:c.contest}));
   const methods=D.methods.map(m=>({id:'methods/'+m.id,t:m.title,desc:m.template?'Python 模板':'原理讲义',key:'methods'}));
   const papers=D.papers.map(p=>({id:'papers/'+p.id,label:p.year+p.problem,t:p.title||p.topic_zh,desc:p.team,key:'papers'}));
-  const list=tab==='cases'?cases.filter(c=>c.year===year).reverse():tab==='methods'?methods.slice(0,7):tab==='papers'?papers.filter((p,i)=>D.papers[i].features).slice(0,7):[...cases,...methods,...papers].filter(x=>favorites.has(x.id));
+  const skills=taskKit.items().filter(x=>x.s).map(x=>({id:x.href||'skills/'+x.id,t:x.title,desc:'Skill',key:'skills'}));
+ const list=tab==='cases'?cases.filter(c=>c.year===year).reverse():tab==='methods'?methods.slice(0,7):tab==='papers'?papers.filter((p,i)=>D.papers[i].features).slice(0,7):[...cases,...methods,...papers,...skills].filter(x=>favorites.has(x.id));
   $('#shelfList').innerHTML=list.map(x=>`<div class="shelfItem">
    <a href="#${x.id}">${x.label?`<span class="caseCode">${esc(x.label)}</span>`:ico(x.key)}<strong>${esc(x.t)}</strong><span class="shelfMeta">${esc(x.desc)}</span></a>
    <button aria-label="收藏 ${esc(x.t)}" data-act="deskStar" data-value="${x.id}" aria-pressed="${favorites.has(x.id)}">${icon('star')}</button></div>`).join('')+
-   (list.length?'':'<p class="emptyShelf">点击条目旁的星标，收藏真题、算法或论文。</p>')+
+   (list.length?'':'<p class="emptyShelf">点击条目旁的星标，收藏真题、算法、论文或 Skill。</p>')+
    (tab==='star'?'':`<a class="seeAll" href="#${tab==='cases'?'archive/'+(list[0]?.label||''):tab}">查看全部${tab==='cases'?'真题':categories[tab]}${icon('arrow')}</a>`);
  }
  act.deskStar=(id,b)=>{

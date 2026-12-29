@@ -4,7 +4,7 @@ const byPaper=id=>D.papers.find(p=>p.id===id);
 const peerList=()=>D.papers.filter(p=>p.features);
 const paperName=p=>p.title||p.topic_zh||p.problem_title||p.id;
 const readingOf=id=>D.reading.find(p=>p.id===id);
-const paperActions=p=>[link(p.local_path,'本机 PDF','btn mini'),p.features?go('expressions/'+p.id,'读中英句对','btn mini')+go('review/'+p.id,'选作参照','btn mini'):'',link(p.source_url,'核验奖项'),link(p.pdf_url,'公开稿来源'),link(p.author_url,'作者仓库'),link(p.portal_url,'官方入口'),link(p.archive_url,'存档')].join('');
+const paperActions=p=>[go('anatomy/'+p.id,'结构拆解','btn mini'),paperPeek.button(p.id),link(p.local_path,'本机 PDF','btn mini'),p.features?go('expressions/'+p.id,'读中英句对','btn mini')+go('review/'+p.id,'选作参照','btn mini'):'',link(p.source_url,'核验奖项'),link(p.pdf_url,'公开稿来源'),link(p.author_url,'作者仓库'),link(p.portal_url,'官方入口'),link(p.archive_url,'存档')].join('');
 const pdfJump=(path,page,label)=>path?`<a target="_blank" rel="noopener" href="${url(path)}#page=${Number(page)||1}">${esc(label||'第 '+page+' 页')} ↗</a>`:'';
 function readNote(x){
  if(!x)return '';
@@ -26,7 +26,7 @@ const letters=(selected='',label='自动识别题型')=>opt('',label)+[...'ABCDE
 function paperPage(arg){
  const pid=byPaper(arg),key=pid?pid.year+pid.problem:arg;
  const years=[...new Set(D.papers.map(p=>p.year))].sort((a,b)=>b-a);
- return heading('优秀论文库','从官方赛果追溯队号，从公开原稿核对写法。点击论文标题查看章节定位。','<div class="buttons">'+go('expressions','中英表达库','btn')+go('review','分析我的草稿 →','primary')+'</div>')+
+ return heading('优秀论文库','从官方赛果追溯队号，从公开原稿核对写法。点击论文标题查看章节定位。','<div class="buttons">'+go('anatomy','论文结构拆解','btn')+go('expressions','中英表达库','btn')+go('review','分析我的草稿 →','primary')+'</div>')+
  metricRow([[D.papers.length,'奖项记录'],[D.papers.filter(p=>p.local_path).length,'本机公开稿'],[peerList().length,'可比对英文稿'],[D.reading.length,'带页码精读'],[D.other.length,'早年阅读线索']])+
  part('按题目和写法检索',link('library/index.html','打开完整索引与来源说明 ↗'))+
  `<div class="bar"><input id="pq" type="search" placeholder="题号、主题、队号、方法或论文标题" value="${esc(key)}">
@@ -60,7 +60,7 @@ const editDemo='It is important to note that we utilized a very accurate model. 
 let carryFile=null,carryText='',editSeed='';
 function intake(key,arg){
  const comp=key==='review',p=byPaper(arg);
- return heading(comp?'论文比对':'格式与排版',comp?'上传阶段稿，自动查找论证缺口、表达问题与可借鉴的写法。':'逐页检查 PDF 的提交要求、页眉、字号、裁切、图像与留白。',go(comp?'layout':'review',comp?'检查格式与排版 →':'对照结构与英文 →','btn'))+
+ return heading(comp?'论文比对':'格式与排版',comp?'对照优秀论文，检查论证是否完整、英文表述是否符合证据。':'逐页检查 PDF 的提交要求、页眉、字号、裁切、图像与留白。',go(comp?'layout':'review',comp?'检查格式与排版 →':'对照结构与英文 →','btn'))+
  `<div class="grid"><div class="card stack">
  <div class="tabs"><button class="active" data-act="paperMode" data-value="file">上传草稿</button><button data-act="paperMode" data-value="text">粘贴原文</button></div>
  <label class="drop" id="pf">选择文件<input id="docFile" type="file" accept=".pdf,.docx,.txt,.md,.tex"><small>PDF、DOCX、TeX、Markdown 或 TXT，最大 65 MiB。${comp?'请选择带文字层的英文稿。':'只有 PDF 能检查实际版面。'}</small></label>

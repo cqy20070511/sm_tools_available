@@ -1,0 +1,8 @@
+{
+  "schema": "mcm.receipt/1",
+  "id": "example-batch",
+  "items": [
+    {"id": "V001", "verdict": "fix", "evidence": "constraints.csv 第 3 行，峰值情景总成本 108，超过给定上限 100。", "suggestion": "调整方案并用未舍入变量重新计算全部情景。"},
+    {"id": "V002", "verdict": "unknown", "evidence": "仅收到约束汇总，缺少明细变量和单位成本。", "suggestion": "补交价格表、决策向量与情景编号对照。"}
+  ]
+}

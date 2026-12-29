@@ -130,6 +130,17 @@ dialog::backdrop{background:#16192355}
 #briefPane label{font-weight:560;font-size:14px}
 #briefPane textarea{font-weight:400;line-height:1.8;padding:12px 14px}
 #kitUpload{padding:16px;border:1px dashed #c7ceda;background:#fafbfc}
+#archivePane label{font-size:14px;font-weight:560}
+#archivePane input,#archivePane textarea{line-height:1.65;padding:10px 12px;font-weight:400}
+#archivePane small,#archivePane .sub{font-size:13px;line-height:1.7}
+#archivePane h3,#kitReview{border-top:1px solid var(--line);padding-top:14px}
+#arcList .kitRow:first-child{border-top:none;padding-top:0}
+#kitReview small{display:block;margin-bottom:8px}
+.composer .kitOrder{overflow-wrap:anywhere}
+.composer .kitOrder #kitList{max-height:42vh}
+.composer .kitOrder .kitRow input{min-width:0}
+.composer .kitOrder .kitRow{grid-template-columns:minmax(0,1fr)}
+#main[data-page=kit] .title,#main[data-page=papers] .title,.lessonFrame>.title{flex-wrap:wrap}
 .kitOrder .at-meta{margin:0}
 .emptyKit{text-align:center;padding:24px 12px 34px;color:#626b76;font-size:13px}
 .emptyKit svg{width:32px;height:32px;display:block;margin:0 auto 15px;color:#7d899b}
@@ -219,4 +230,11 @@ dialog::backdrop{background:#16192355}
  .skName .skIcon{width:30px;height:30px}
 }
 @media(max-width:380px){.skOrigin{display:none}.skName{grid-column:1/-1}.shelfTabs{gap:9px}.shelfTabs button{font-size:12px}}
+.peekBar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#peekBody{font:16px/1.7 Georgia,serif;white-space:pre-wrap;overflow:auto;max-height:39vh;padding:15px 20px;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere}
+#peekBody mark{background:#ffeb9d}
+#peekHits{max-height:95px;overflow:auto}
+#peekHits:empty{display:none}
+#peekHits [aria-pressed=true]{background:#e6ecfb;color:var(--blue)}
+#peekNote{min-height:66px}
 @media print{#top,#rail,.deskStar,[data-act=kitAdd],.deskAction{display:none!important}#shell{display:block}}

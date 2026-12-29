@@ -110,6 +110,7 @@ const sketches={
     <article class="card lessonBody">
      <div id="ls-intro"><div class="eyebrow">算法原理　/　${q.steps.length} 节推导　/　${count} 组公式</div>
       <h2>${inline(q.title)}</h2><div class="lessonStart">${prose(q.idea)}</div>
+      ${m.id==='tree'?'<p>本篇推导单棵决策树怎样选择分界和剪枝。算例与试算模板进一步把多棵回归树组成随机森林。森林的抽样和误差推导见「随机森林」专篇。</p>':''}
       ${intuition(m.id)}
       <details class="lessonSetup" id="ls-symbols"><summary>公式中的符号与适用条件</summary>${prose(q.symbols)}</details>
       <details class="compactNav"><summary>本讲目录</summary>${links+nav('check','验证与适用边界')+nav('write','论文写法')+nav('answer','选读算例')}</details>

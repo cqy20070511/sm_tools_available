@@ -1,0 +1,6 @@
+site,date,split,actual,predicted,baseline
+A,2026-01-01,train,2,2,2
+A,2026-01-02,test,3,3,1
+B,2026-01-02,test,2,3,1
+B,2026-01-03,test,0,2,1
+B,2026-01-04,test,3,4,

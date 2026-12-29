@@ -19,7 +19,7 @@ with sync_playwright() as driver,tempfile.TemporaryDirectory() as td:
    go('skills')
    page.wait_for_selector('.skCard')
    print(port,page.locator('.skCard').count())
-   assert page.locator('.skCard').count()==56
+   assert page.locator('.skCard').count()==page.evaluate('gitSkills.length+workSkills.length')
    page.fill('#skQuery','NSGA')
    click('.skCard h3 a')
    page.wait_for_selector('#skRaw')

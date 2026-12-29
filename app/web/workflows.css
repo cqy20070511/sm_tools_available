@@ -1,0 +1,48 @@
+.wfMain,.wfDetail,.wfStrip,.wfFiles,.wfPre{overflow-wrap:anywhere;min-width:0}
+.wfMain{border:1px solid var(--line);border-radius:12px;padding:20px 23px;margin:0 0 28px;background:white}
+.wfHead,.wfStrip,.wfStrip>div,.wfLinks,.wfLine{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.wfHead,.wfStrip{justify-content:space-between}
+.wfHead>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.wfHead b,.wfGroup{font-size:14px;font-weight:600}
+.wfMain .wfHead b{font-size:12px;color:var(--muted);font-weight:500}
+.wfTag{display:inline-flex;align-items:center;gap:10px;font-weight:650;font-size:16px}
+.wfTag:before{content:'';width:8px;height:8px;background:#3462df;border-radius:50%}
+.wfMain p,.wfDetail p{font-size:14px;line-height:1.75;margin:13px 0 18px}
+.wfMain dl,.wfDetail dl{margin:0 0 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;line-height:1.75;font-size:13px}
+.wfMain dt,.wfDetail dt,.wfStrip small,.wfMain>small,.wfDetail small,.wfFocus small,.wfFiles small{color:var(--muted);font-weight:400}
+.wfMain dd,.wfDetail dd{margin:0}
+.wfFocus{margin:18px 0 9px;padding:0;display:flex;gap:8px;flex-wrap:wrap;min-width:0;border:0}
+.wfFocus legend{padding:0;font-weight:600;margin-bottom:8px;font-size:13px}
+.wfFocus legend small{font-size:12px;margin-left:7px}
+.wfFocus label{display:inline-flex;align-items:center;gap:7px;color:#454e60;font-size:13px;border:1px solid var(--line);border-radius:7px;padding:7px 11px;font-weight:450;cursor:pointer;margin:0;line-height:1.45}
+.wfFocus input{margin:0;width:14px;height:14px;accent-color:var(--blue)}
+.wfFocus label:has(:checked){color:#2049bd;background:#f2f6ff;border-color:#b5caff}
+.wfLinks{gap:8px 20px;margin:7px 0 11px}
+.wfLinks .ghost{font-weight:500;color:var(--blue);padding:4px 0;white-space:normal;text-align:left}
+.wfButtons{padding:16px 0 10px;border-top:1px solid var(--line);gap:10px}
+.wfButtons a{font-size:13px;margin-left:4px}
+.wfMain>small,.wfDetail small,.wfStrip small,.wfFiles small{font-size:12px;line-height:1.6}
+.wfLine{font-size:15px;font-weight:600;margin-bottom:14px}
+.wfLine span{font-size:12px;color:#565f70;background:#eff1f5;padding:3px 7px;border-radius:5px}
+.wfStrip{border:1px solid var(--line);background:#fafbfe;border-radius:8px;margin:0 0 16px;padding:8px 14px;font-size:13px}
+.wfStrip>div{gap:10px}
+.wfStrip .ico{width:17px;color:#536280}
+.wfStrip a{font-weight:600}
+.wfDetail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:start;margin-top:20px}
+.wfDetail>section{min-width:0}
+.wfDetail .wfEditor{position:sticky;top:80px;display:grid;gap:10px}
+.wfEditor #skRaw{height:clamp(340px,65vh,880px);width:100%;padding:16px;font:13px/1.85 ui-monospace,Consolas,monospace;background:#fbfcfe;color:#26354a;white-space:pre-wrap}
+.wfDetail .wfGroup{display:flex;gap:10px;align-items:center;margin:22px 0 8px}
+.wfFiles{display:grid;gap:12px}
+.wfFiles>div{border:1px solid var(--line);border-radius:8px;overflow:hidden;min-width:0}
+.wfFiles strong,.wfFiles button{font-size:13px;padding:9px 13px}
+.wfFiles strong{display:block;background:#f7f8fb;font-weight:550}
+.wfFiles button{width:100%;display:flex;gap:10px;align-items:center;justify-content:space-between;border:0;border-radius:0;border-top:1px solid var(--line);background:white;color:#29384c;cursor:pointer;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.wfFiles button:hover{background:#f1f5ff;color:#2345c4}
+.wfFiles button small{flex-shrink:0}
+.wfExample{border-block:1px solid var(--line);padding:13px 0;margin-top:10px}
+.wfExample summary{padding-left:12px;font-weight:550;color:var(--blue);font-size:13px;cursor:pointer}
+.wfPre,.wfExample pre{white-space:pre-wrap;font-size:13px;line-height:1.8;max-height:58vh;overflow:auto;word-break:break-word}
+.wfDetail .wfFocus{margin-bottom:16px}.wfExample pre{font:13px/1.8 system-ui,sans-serif}
+@media(max-width:1100px){.wfDetail{grid-template-columns:1fr;gap:20px}.wfDetail .wfEditor{position:static}.wfMain{padding:16px}.wfStrip{gap:5px}}
+@media(max-width:600px){.wfMain dl,.wfDetail dl{gap:5px 11px}.wfMain .wfHead{gap:7px}.wfMain{padding:14px}.wfFocus{display:grid;grid-template-columns:1fr 1fr}.wfFocus label{padding:7px;font-size:12px}.wfFocus legend small{display:block;margin-left:0}.wfButtons .btn{font-size:12px;padding:8px}.wfButtons a{margin:0}.wfStrip{padding:8px 10px}.wfStrip small{display:none}.wfLinks{gap:0 9px}}

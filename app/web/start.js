@@ -3,17 +3,20 @@ const groups={archive:'建模与实验',papers:'论文与交付',resources:'资�
 function historyLines(arr){
  return arr.map(j=>`<a class="line" href="#job/${esc(j.id)}"><span class="iconbox">${ico(parentArea(j.type))}</span><div class="fill"><h3>${esc(j.label)}</h3><p>${esc(j.title)}</p></div><small>${esc(j.time.slice(5,16))}</small></a>`).join('');
 }
+function skillResources(){
+ return [...D.docs.filter(r=>!r.path?.endsWith('/SKILL.md')),...workSkills.map(s=>({group:'项目技能 Skill',title:s.title,path:s.folder+'/SKILL.md',note:s.desc,skill:s})),...D.resources];
+}
 function resourcePage(){
- const groups=[...new Set([...D.docs,...D.resources].map(r=>r.group))];
+ const groups=[...new Set(skillResources().map(r=>r.group))];
  return heading('资料与技能','本机文档、可复用技能、官方资料与开源项目。外部链接在新标签页打开。',link('docs/resources.tsv','下载来源表','btn'))+
  `<div class="bar"><input type="search" id="rQuery" placeholder="输入模板、配色、数据源、GitHub 或 skill"><select id="rGroup" aria-label="分类">${opt('','全部分类')+groups.map(t=>opt(t)).join('')}</select><select id="rPlace" aria-label="范围">${opt('','全部来源')+opt('local','仅本机')+opt('external','外部资源')}</select></div><div id="resourceList"></div>`;
 }
 function listResources(){
  const q=$('#rQuery').value.trim().toLowerCase().split(/\s+/),category=$('#rGroup').value,place=$('#rPlace').value;
- const rows=[...D.docs,...D.resources].filter(r=>(!category||r.group===category)&&(!place||(r.path?'local':'external')===place)&&q.every(w=>JSON.stringify(r).toLowerCase().includes(w)));
+ const rows=skillResources().filter(r=>(!category||r.group===category)&&(!place||(r.path?'local':'external')===place)&&q.every(w=>JSON.stringify(r).toLowerCase().includes(w)));
  $('#resourceList').innerHTML=(!rows.length?blank():'')+[...new Set(rows.map(r=>r.group))].map(g=>part(g)+'<div class="cards">'+rows.filter(r=>r.group===g).map(r=>`<div class="card stack"><div class="chips">${stamp(r.path?'本机':new URL(r.url).hostname,r.path?'ok':'tag')}${r.status&&r.status>=400?stamp('自动访问受限','warn'):''}</div>
  <h3>${esc(r.title)}</h3><p class="muted fill">${esc([r.purpose,r.note].filter(Boolean).join(' · '))}</p>
- <div class="buttons">${taskKit.addButton(r.path?'doc:'+r.path:'url:'+r.id)}${link(r.path||r.url,r.path?(/\.(docx|csv|tsv|zip|xlsx)$/i.test(r.path)?'下载':'打开 ↗'):'访问来源','btn mini')}${r.path&&/\.(md|tex|py|json)$/i.test(r.path)?'<a class="ghost mini" href="'+url(r.path)+'?download=1">下载原件</a>':''}${r.checked?'<small>'+esc(r.checked)+' 核查</small>':''}</div></div>`).join('')+'</div>').join('');
+ <div class="buttons">${taskKit.addButton(r.path?'doc:'+r.path:'url:'+r.id)}${r.skill?go(workflows.route(r.skill),'查看 Skill','btn mini')+btn('下载完整包','skZip',workflows.id(r.skill),'btn mini'):link(r.path||r.url,r.path?(/\.(docx|csv|tsv|zip|xlsx)$/i.test(r.path)?'下载':'打开 ↗'):'访问来源','btn mini')}${!r.skill&&r.path&&/\.(md|tex|py|json)$/i.test(r.path)?'<a class="ghost mini" href="'+url(r.path)+'?download=1">下载原件</a>':''}${r.checked?'<small>'+esc(r.checked)+' 核查</small>':''}</div></div>`).join('')+'</div>').join('');
 }
 function disclosePage(){
  const logged=historyList.filter(j=>j.files.some(f=>f.name==='ai-record.json'));
@@ -29,6 +32,36 @@ act.disclose=(_,b)=>{
  const jobs=$$('.aiItem:checked').map(x=>x.value),manual=Object.fromEntries($$('#manualAI [name]').filter(x=>x.value.trim()).map(x=>[x.name,x.value.trim()]));
  if(Object.keys(manual).length&&!manual.model)return toast('请补充实际工具和版本。');
  return run('disclosure',{jobs,manual:manual.model?manual:null},null,b);
+};
+// Move chosen outputs into the local checker without persisting another copy.
+let pendingReview=null;
+act.prepareReview=()=>{
+ const job=activeJob;
+ if(!job)return;
+ const files=job.files.filter(f=>/^(report\.md|results_en\.md|metrics\.csv|residuals\.csv|inputs\.json|outputs\.json|tidy\.csv|flags\.csv|groups\.csv|profile\.csv)$/.test(f.name));
+ const algorithm=D.methods.find(m=>m.id===job.data.method);
+ modal('送去成果验收',`<div class="stack"><label>选择本次采用的算法<select id="reviewMethod">${algorithm?'':opt('','选择对应的算法') }${D.methods.map(m=>opt(m.id,m.title,m===algorithm)).join('')}</select></label>
+  <small>选取已生成的文件。复算预测指标时优先选择 residuals.csv，留意原始划分是否保留。试算输入与输出 JSON 需要按算法含义人工核验。</small>
+  ${files.map((f,i)=>`<label class="row"><input style="width:auto" type="checkbox" class="handoff-file" value="${i}" ${/^(report.md|residuals.csv|inputs.json|outputs.json)$/.test(f.name)?'checked':''}>${esc(f.name)} · ${Math.ceil(f.bytes/1024)} KB</label>`).join('')}
+  ${btn('添加到验收材料','sendReview',job.id,'primary')}</div>`);
+ const modalBody=$('#modBody');
+ act.sendReview=async(id,b)=>{
+  const method=$('#reviewMethod').value;
+  const selected=$$('.handoff-file:checked').map(el=>files[+el.value]);
+  if(!method||!selected.length)return toast('请选择算法和至少一个文件。');
+  if(selected.some(f=>f.bytes>10*1048576)||selected.reduce((t,f)=>t+f.bytes,0)>48*1048576)return toast('请分批选择或拆分文件。单文件限 10 MB，合计 48 MB。');
+  b.disabled=true;
+  try{
+   const batch=await Promise.all(selected.map(async f=>{
+    const r=await fetch(url(f.path));
+    if(!r.ok)throw Error('无法读取 '+f.name);
+    return new File([await r.blob()],id+'-'+f.name);
+   }));
+   if(!modalBody.contains(b)||!$('#modal').open)return;
+   pendingReview={method,batch};
+   location.hash='acceptance/'+method;
+  }finally{b.disabled=false}
+ };
 };
 function resultsPage(job){
  const d=job.data,k=job.type,back=parentArea(k);
@@ -54,12 +87,19 @@ function buildSearch(){
  const entries=[];
  function add(kind,t,route,desc='',path=''){entries.push({kind,t,route,path,desc,text:[t,kind,desc,path].join(' ').toLowerCase()})}
  Object.entries(areas).forEach(([k,t])=>add('功能',t,k));
+ D.methods.forEach(m=>{
+  add('知识网络',m.title+' · 关联与比较','knowledge/'+m.id,[m.id,...m.keywords,'对比 选型'].join(' '));
+  add('成果验收',m.title+' · 验收','acceptance/'+m.id,[m.id,'Agent 审查 核验'].join(' '));
+ });
+ D.papers.forEach(p=>add('结构拆解',p.id+' · 结构与证据','anatomy/'+p.id,[p.team,p.title,p.topic_zh,p.year+p.problem,'获奖论文'].join(' ')));
+ add('功能','研究档案','kit/archive','任务快照 团队交接 恢复任务 归档');
+ workSkills.forEach(s=>add('工作台 Skill',s.title+' · Skill',workflows.route(s),[s.group,s.desc,s.id,s.deliver,...s.focus].join(' ')));
  gitSkills.forEach(s=>add('Skill',s.title,'skills/git:'+s.id,[s.group,s.desc,s.id,s.repo].join(' ')));
  D.methods.forEach(m=>add('算法',m.title,'methods/'+m.id,[m.tags,m.keywords,m.plain,m.id,m.theory?.title].join(' ')));
  D.cases.forEach(c=>add('赛题',c.id+' · '+(c.name||c.title),'read/'+c.id,[c.title,c.tags,c.hint,D.guides?.[c.id]?.title].join(' ')));
  atlas.items().forEach(c=>add('图表',c.name,'figures/'+c.id,c.use));
  add('图表','GitHub 绘图资源','figures/resources','科研绘图技能与开源工具');
- [...D.docs,...D.resources].forEach(r=>add(r.group,r.title,'',[r.note,r.tags,r.purpose].join(' '),r.path||r.url));
+ [...D.docs,...D.resources].filter(r=>!r.path?.endsWith('/SKILL.md')).forEach(r=>add(r.group,r.title,'',[r.note,r.tags,r.purpose].join(' '),r.path||r.url));
  [...D.papers].sort((a,b)=>Number(!!b.features)-Number(!!a.features)).forEach(p=>add(p.features?'原稿':'奖项',p.id+' · '+paperName(p),'papers/'+p.id,[p.year+p.problem,p.team,p.award,p.topic_zh,p.features?.methods].join(' ')));
  return entries;
 }
@@ -75,7 +115,7 @@ function selectHit(i){
 function searchNow(){
  const raw=$('#q').value.trim().toLowerCase(),words=raw.split(/\s+/);
  const arr=indexItems.filter(x=>words.every(w=>x.text.includes(w))).sort((a,b)=>Number(b.t.toLowerCase().includes(raw))-Number(a.t.toLowerCase().includes(raw)));
- $('#hits').innerHTML=(arr.length?'<small>'+(raw?'共 '+arr.length+' 条，最多显示前 60 条':'前往功能')+'</small>':blank())+arr.slice(0,raw?60:13).map(x=>'<div class="line">'+stamp(x.kind,'tag')+'<div class="fill">'+(x.path?link(x.path,x.t):go(x.route,x.t))+'</div></div>').join('');
+ $('#hits').innerHTML=(arr.length?'<small>'+(raw?'共 '+arr.length+' 条，最多显示前 60 条':'前往功能')+'</small>':blank())+arr.slice(0,raw?60:Object.keys(areas).length).map(x=>'<div class="line">'+stamp(x.kind,'tag')+'<div class="fill">'+(x.path?link(x.path,x.t):go(x.route,x.t))+'</div></div>').join('');
  searchCursor=0;$('#hits .line')?.classList.add('picked');$('#hits').scrollTop=0;
 }
 function openSearch(){closeModal();$('#q').value='';searchNow();$('#search').showModal();$('#q').focus()}
@@ -101,6 +141,12 @@ async function route(){
    main.innerHTML='<div class="loading">正在读取工具和材料…</div>';
    html=await taskKit.page(key,arg);if(token!==pageToken)return;
   }
+  else if(key==='knowledge')html=knowledge.page(arg);
+  else if(key==='acceptance')html=acceptance.page(arg);
+  else if(key==='anatomy'){
+   main.innerHTML='<div class="loading">正在读取论文结构索引…</div>';
+   html=await anatomyPage(arg);if(token!==pageToken)return;
+  }
   else if(key==='read'){navHighlight('archive');html=directStory(arg)}
   else if(['methods','archive','types'].includes(key))html=studyPage(key,arg);
   else if(key==='figures'&&arg.startsWith('winners')){
@@ -121,12 +167,20 @@ async function route(){
    html=key==='disclosure'?disclosePage():heading('工作记录','最近 80 次处理，点击记录可重新打开报告与下载文件。',go('disclosure','整理 AI 使用报告','btn'))+
     (jobs.length?'<div class="card compact">'+historyLines(jobs)+'</div>':blank('还没有记录。检查论文或处理数据后会在这里看到完整输出。'));
   }else{location.hash='home';return}
-  if(arg&&['types','job'].includes(key))html='<div class="buttons deskAction">'+taskKit.addButton(({methods:'method:',types:'type:',job:'job:'})[key]+arg)+go('kit','查看任务包 →')+'</div>'+html;
+  if(arg&&['types','job'].includes(key))html='<div class="buttons deskAction">'+(key==='job'&&['method','lab'].includes(activeJob.type)?btn('送去成果验收','prepareReview','','btn mini'):'')+taskKit.addButton(({methods:'method:',types:'type:',job:'job:'})[key]+arg)+go('kit','查看任务包 →')+'</div>'+html;
   main.dataset.page=key;main.innerHTML=html;
+  workflows.mount(key,arg);
   if(key==='home')desk.shelf();
+  if(key==='knowledge')await knowledge.bind(arg);
+  if(key==='anatomy')await mountAnatomy(arg);
+  if(key==='acceptance'){
+   acceptance.bind(arg);
+   if(pendingReview?.method===arg)acceptance.addFiles(pendingReview.batch);
+  }
+  pendingReview=null;
   if(key==='methods'&&arg&&D.methods.some(x=>x.id===arg)){
    const bar=main.querySelector('.title .buttons')||main.querySelector('.buttons');
-   const actions=desk.star('methods/'+arg,main.querySelector('h1')?.textContent||arg)+taskKit.addButton('method:'+arg);
+   const actions=desk.star('methods/'+arg,main.querySelector('h1')?.textContent||arg)+taskKit.addButton('method:'+arg)+go('knowledge/'+arg,'关联与比较','btn mini')+go('acceptance/'+arg,'验收成果','btn mini');
    if(bar)bar.insertAdjacentHTML('afterbegin',actions);else main.insertAdjacentHTML('afterbegin','<div class="buttons deskAction">'+actions+'</div>');
   }
   if(key==='skills'||key==='kit')taskKit.bind();

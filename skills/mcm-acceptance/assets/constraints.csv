@@ -1,0 +1,5 @@
+case,constraint,lhs,op,rhs
+normal,total-cost,94,<=,100
+peak,total-cost,108,<=,100
+peak,min-service,33,>=,30
+peak,in-out,12,=,12

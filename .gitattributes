@@ -1,0 +1,2 @@
+# Preserve PDF byte offsets even for files that contain only ASCII streams.
+*.pdf binary

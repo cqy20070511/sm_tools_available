@@ -202,12 +202,12 @@ const phraseUI=(()=>{
   const label=orig?source.award[0]+' 奖 · '+p.paper:met?p.title:p.group;
   const frame=p.frame?asPhrase(p.frame):null;
   if(r.key&&!r.structure)return `<article class="card pxOption">
-   <div class="head"><div class="chips">${stamp('原文搭配','tag')}${stamp(p.group)}</div>${pdfJump(source.path,p.page,p.paper+' · 第 '+p.page+' 页')}</div>
+   <div class="head"><div class="chips">${stamp('原文搭配','tag')}${stamp(p.group)}</div>${pdfJump(source.path,p.page,p.paper+' · 第 '+p.page+' 页')}${go('anatomy/'+p.paper,'结构拆解')}${paperPeek.button(p.paper,p.page,r.en)}</div>
    <p class="en pxEn">${esc(r.en)}</p><div class="pxReason">${esc(r.zh)}</div>
    <details class="pxContext"><summary>对照原句和释义</summary>${citation({...p,match:[r.en]})}</details>
    <div class="buttons pxFoot">${engine&&mp()?actions('参考它改写我的话','Chosen',i,'btn mini pxAdd'):''}${actions('试写','Piece',i)}${actions('查看同一搭配 · '+phrases.get(r.key).length+' 句','Refs',i,'ghost mini')}</div></article>`;
   if(mode==='transfer'||r.structure)return `<article class="card pxOption">
-    <div class="head"><div class="chips">${stamp(p.group,'tag')}${stamp(p.frame.edited?'句式校译':'自动提取 · 试写')}</div>${pdfJump(source.path,p.page,p.paper+' · 第 '+p.page+' 页')}</div>
+    <div class="head"><div class="chips">${stamp(p.group,'tag')}${stamp(p.frame.edited?'句式校译':'自动提取 · 试写')}</div>${pdfJump(source.path,p.page,p.paper+' · 第 '+p.page+' 页')}${go('anatomy/'+p.paper,'结构拆解')}${paperPeek.button(p.paper,p.page)}</div>
     <p class="pxZh">${mark(frame.zh)}</p><p class="en pxEn" lang="en">${mark(frame.en)}</p>
     <div class="pxReason">${p.frame.names.map((v,n)=>'XYZMN'[n]+' = '+esc(v)).join('　·　')}</div>
     <details class="pxContext"><summary>对照原句和释义</summary>${citation(p)}</details>
@@ -231,7 +231,7 @@ const phraseUI=(()=>{
    ${options}${lesson}
    ${!orig||p.checked||(!p.bits.length&&!frame)?`<div class="pxReason">${esc(p.note)}</div>`:''}
    <div class="head pxFoot">
-    ${orig?go('papers/'+p.paper,'查论文信息'):`<small>${Object.keys(r.fields||{}).length?'已识别 '+Object.values(r.fields).filter(x=>x.en).length+' / '+rawFields(p).length+' 项':met?'讲义自编':rawFields(p).length+' 处可填'}</small>`}
+    ${orig?go('papers/'+p.paper,'查论文信息')+go('anatomy/'+p.paper,'结构拆解'):`<small>${Object.keys(r.fields||{}).length?'已识别 '+Object.values(r.fields).filter(x=>x.en).length+' / '+rawFields(p).length+' 项':met?'讲义自编':rawFields(p).length+' 处可填'}</small>`}
     <div class="buttons">${orig?actions('找相近写法','Similar',i,'btn mini'):met?actions('加入段落','Add',i,'btn mini pxAdd'):actions('看口语问法','Queries',i,'ghost mini')}</div>
    </div></article>`;
  }

@@ -1,0 +1,80 @@
+% Practice scaffold. Verify the current COMAP instructions before submission.
+% Change the team number, problem, year and EVERY bracketed prompt. Keep no identifying details.
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=1in,headheight=16pt,headsep=18pt]{geometry}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,fancyhdr}
+\newcommand{\Team}{1111111}
+\newcommand{\Problem}{C}
+\newcommand{\ContestYear}{2027}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Team \# \Team}
+\fancyhead[R]{Page \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\raggedbottom
+\begin{document}
+\begin{center}
+\begin{minipage}[t]{.29\linewidth}\centering\textbf{Problem Chosen}\\[4pt]{\Large\bfseries \Problem}\end{minipage}%
+\begin{minipage}[t]{.39\linewidth}\centering\textbf{\ContestYear\\MCM/ICM\\Summary Sheet}\end{minipage}%
+\begin{minipage}[t]{.30\linewidth}\centering\textbf{Team Control Number}\\[4pt]{\Large\bfseries \Team}\end{minipage}
+\end{center}
+\hrule
+\begin{center}
+{\Large\bfseries [State the decision or the main finding in a short title]}\\[8pt]
+{\large\bfseries Summary}
+\end{center}
+[Name the decision maker, the decision and the measurable objective. Define the data window and the most important restriction.]
+
+[State the simplest comparison and the mechanism that justifies the proposed model. Explain the one assumption most likely to change your decision.]
+
+[For each requested output, state a number with its unit and uncertainty, the comparison it supports, and its practical implication. Use computed values only.]
+
+[Explain how you tested the prediction or decision. Quantify the change under the most consequential stress test.]
+
+[Recommend an action, its limits, and the observation that would cause you to change it.]
+
+\textbf{Keywords}\quad [choose specific concepts, if useful]
+\clearpage
+% Optional. Check the problem statement. The contents page counts toward the limit.
+\tableofcontents
+\clearpage
+\section{Decision and scope}
+[Turn each task into an observable output. Assign a subsection and a verification test. State the scope of any additional data.]
+\section{Assumptions and notation}
+[For each consequential assumption, give a reason and a relaxation test. List symbols, units and feasible ranges.]
+\section{Data and model}
+\subsection{Inputs and baseline}
+[Record provenance, units, missingness and the data available at prediction time. Define a feasible comparison.]
+\subsection{Mechanism and computation}
+[Write the equations, initial or boundary conditions, constraints, objective, estimation procedure and stopping rule.]
+\subsection{Evidence for each decision}
+[Answer each task with a table or figure. Define the denominator and distinguish fitted values from out-of-sample outcomes.]
+\section{Validation and sensitivity}
+[Compare with the baseline under identical conditions. Report uncertainty, failures and the thresholds that reverse the recommendation.]
+\section{Strengths and limitations}
+[Name the most influential source of uncertainty, the likely direction of error and the setting in which the model fails.]
+\section{Conclusions}
+[Connect each action to a specific result. Include the cost, trigger and review date when relevant.]
+% If the problem asks for a memo, letter or other deliverable, use the stated audience and page limit.
+% \clearpage
+% \section*{Memorandum}
+% \textbf{To}\quad [Decision maker]\\
+% \textbf{From}\quad Team \# \Team\\
+% \textbf{Subject}\quad [Action requested]
+% [Lead with the recommendation. Give the cost, trade-off, uncertainty and next check.]
+\begin{thebibliography}{9}
+\bibitem{data} [Institution. Dataset title. Release date. Persistent identifier or URL. Access date.]
+% Cite each AI tool inline and in the references if used. Check the current instructions.
+% \bibitem{tool} [Provider, tool and exact version. Date used. Purpose.]
+\end{thebibliography}
+% Ordinary appendices, code, references and special deliverables count toward 25 pages.
+% When applicable, append the AI report after ALL ordinary materials and keep the page header.
+% \clearpage
+% \section*{Report on Use of AI}
+% [Provide actual tools, versions, dates, purposes, queries, outputs and verification details
+% using the official examples for the type of assistance. Omit the section only if it does not apply.]
+\end{document}

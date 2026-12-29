@@ -1,0 +1,6 @@
+Summary
+It is important to note that we utilized a very accurate model. We obtained excellent results. This proves that momentum causes a win.
+
+1 Model
+We used regression in order to rank players.
+We recommend changing tactics.

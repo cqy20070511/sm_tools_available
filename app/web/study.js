@@ -50,7 +50,7 @@
     ${pdf?link(pdf,pdf.startsWith('http')?'来源 PDF':'原题 PDF','btn mini'):''}
     ${c.official&&pdf!==c.official?link(c.official,'官方入口','btn mini'):''}
     ${studyLink(c.id)}
-    ${go(`papers/${c.id}`,'同题论文','btn mini')}
+    ${go(`papers/${c.id}`,'同题论文','btn mini')}${go('anatomy/'+c.id,'同题结构','btn mini')}
     </div>`;
   }
   const attached = c=>(c.attachments||[]).length?`<div class="st-files"><small>题给附件</small>${c.attachments.map(name=>originalPath(c,name)?link(originalPath(c,name),name):esc(name)+'（请从原题来源获取）').join(' ')}</div>`:'';
@@ -154,7 +154,7 @@
     if(m)return detail(m);
     const count=D.methods.filter(row=>row.template).length;
     return heading('算法解析',`${D.methods.length} 种方法，从变量定义、公式推导读到论文写法。另有 ${count} 个试算模板。`,
-      `<div class="buttons">${link('methods/README.md','试算说明','btn')}${bookDownload()}</div>`)+
+      `<div class="buttons">${go('knowledge','选型与比较','btn')}${link('methods/README.md','试算说明','btn')}${bookDownload()}</div>`)+
     `<div class="card st-filters">
         <div class="bar"><input aria-label="搜索方法" id="st-m-q" type="search" value="${esc(filters.query)}" placeholder="搜索算法名称、缩写或关键词">
         <select id="st-m-kind" aria-label="实现形式">${opt('','全部形式')}${opt('trial','可试算',filters.kind==='trial')}${opt('guide','扩展讲解',filters.kind==='guide')}</select>

@@ -55,6 +55,9 @@ async function run(op,data={},file,button){
  finally{if(button)button.disabled=false}
 }
 const pict={
+ knowledge:'M14 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M7 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M22 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0 M10 7l-4 8 M13 7l5 8 M7 17h10',
+ anatomy:'M3 3h18v18H3z M3 9h18 M10 9v12 M13 13h5 M13 17h3',
+ acceptance:'M9 4H5v17h14V4h-4 M9 2h6v5H9z M8 14l3 3 5-6',
  skills:'M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M17 14v6 M14 17h6',
  kit:'M3 7l9-4 9 4v10l-9 4-9-4z M3 7l9 4 9-4 M12 11v10',
  home:'M3 3h7v10H3z M14 3h7v6h-7z M14 13h7v8h-7z M3 17h7v4H3z',
@@ -75,5 +78,5 @@ const pict={
  arrow:'M4 12h16 M14 6l6 6-6 6'
 };
 const ico=id=>'<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="'+pict[id]+'"/></svg>';
-const areas={home:'工作台',skills:'Skill 中心',kit:'任务组装器',archive:'历年真题',types:'题型指南',methods:'算法解析',lab:'实验数据',figures:'科研生图',papers:'优秀论文库',expressions:'中英表达库',review:'论文比对',layout:'格式与排版',edit:'英文修改',resources:'资料与技能',disclosure:'AI 使用报告',history:'工作记录'};
+const areas={home:'工作台',skills:'Skill 中心',kit:'任务组装器',acceptance:'成果验收',archive:'历年真题',types:'题型指南',methods:'算法解析',knowledge:'算法知识网络',lab:'实验数据',figures:'科研生图',papers:'优秀论文库',anatomy:'论文结构拆解',expressions:'中英表达库',review:'论文比对',layout:'格式与排版',edit:'英文修改',resources:'资料与技能',disclosure:'AI 使用报告',history:'工作记录'};
 const parentArea=t=>({problem:'archive',illustrate:'figures',chart:'figures',method:'methods'}[t]||t);

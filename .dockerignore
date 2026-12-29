@@ -5,6 +5,7 @@
 !tools/
 tools/*
 !tools/build_team.py
+!tools/build_workflows.py
 !app/
 !app/**
 !artwork/

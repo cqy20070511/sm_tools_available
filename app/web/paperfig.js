@@ -54,7 +54,7 @@ const paperFigures=(()=>{
   }
   const p=papers[r.id],k=kinds[r.kind],md=await (await getFile(path(r,'SKILL.md'))).text();
   const src=path(r,'reference.png'),siblings=items.filter(x=>x.id===r.id&&x!==r).sort((a,b)=>a.page-b.page);
-  return `<div class="at-nav">${go(base,'← 返回筛选结果','btn')}${esc(info(r))}</div>
+  return `<div class="at-nav">${go(base,'← 返回筛选结果','btn')}${go('anatomy/'+r.id,'看论文结构','btn')}${paperPeek.button(r.id,r.page)}${esc(info(r))}</div>
    <div class="at-detail"><div>${r.linkOnly?'':`<a class="at-full" target="_blank" rel="noopener" href="${src}"><img alt="${k.name}" src="${src}"></a>`}
    <div class="at-panel"><small>${esc(p.award)} · ${p.access==='filename_index'?'汇编稿，按队号匹配':'作者仓库'}</small><h4>${esc(p.title||p.topic_zh)}</h4><p>${esc(r.title||'')}</p>
    <a target="_blank" rel="noopener" href="${esc(p.link)}#page=${r.page}">查看原文 · PDF 第 ${r.page} 页 ↗</a>

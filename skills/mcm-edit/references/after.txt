@@ -1,0 +1,1 @@
+We used 12 held-out sites. Model A had a lower MAE than Model B (7.2 km vs. 7.8 km) [4].
