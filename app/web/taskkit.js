@@ -151,7 +151,8 @@ const taskKit=(()=>{
  function hub(){
   const all=skills();
   return heading('Skill 中心',`${workSkills.length} 套工作台 Skill · ${gitSkills.length} 个 GitHub Skill。加入任务包会保留脚本、参考资料和模板。`,
-    `<button class="btn" data-act="skToggle">${ico('types')} 常用组合</button>`)+
+    `<div class="buttons"><button class="btn" data-act="skToggle">${ico('types')} 常用组合</button>
+    <button class="btn" data-act="mcpHelp" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5m6-5v5M5 8h14m-2 0v4a5 5 0 0 1-10 0V8m5 9v4"/></svg>接入 MCP</button></div>`)+
     shortcuts()+`<div class="skFind"><label>${ico('search')}<input aria-label="搜索技能" type="search" id="skQuery" placeholder="搜索任务、方法或工具名" value="${esc(query)}"></label>
     <select aria-label="来源" id="skOrigin">${opt('','全部来源')+[...new Set(all.map(x=>x.s.repo))].map(g=>opt(g,g,origin===g)).join('')}</select>
     ${btn('重置','skReset','','ghost mini')}</div><div id="skTabs" class="skTabs"></div><div id="skGrid"></div>`;

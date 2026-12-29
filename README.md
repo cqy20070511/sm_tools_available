@@ -10,7 +10,9 @@ py -3.11 -m venv .venv
 .venv\Scripts\python.exe -X utf8 workbench.py
 ```
 
-在 **Skill 中心** 按任务选择工具，到 **任务组装器** 调整顺序、补充要求并导出 ZIP。把解压目录交给自己的 Agent，让它先读 AGENTS.md。可以先选工具，之后再把题面、稿件和数据直接交给 Agent。第三方 Skill 的版本、来源和许可见详情及各自下载包，执行前请核对依赖。
+**让自己的 Agent 直接使用工作台**　用项目 Python 执行 `python -m pip install -r requirements-mcp.txt`，在 **Skill 中心 → 接入 MCP** 获取项目配置。新建会话后可以说“用美赛工作台调用论文比对 Skill，拿练习稿演示，指出原文和修订稿的差别”。Agent 能直接查阅 Skill、样图和配套材料，运行内置复核或在本机准备整套目录，省去手动下载和转交。详见 [MCP 接入与使用](docs/mcp.md)。
+
+**手动分享任务包**　在 **Skill 中心** 按任务选择工具，到 **任务组装器** 调整顺序、补充要求并导出 ZIP。把解压目录交给自己的 Agent，让它先读 AGENTS.md。可以先选工具，之后再把题面、稿件和数据直接交给 Agent。第三方 Skill 的版本、来源和许可见详情及各自下载包，执行前请核对依赖。
 
 仓库提供自制导读、算法讲义、论文索引、可迁移英文表达和科研绘图样例。以下使用说明也涵盖本地完整版。论文全文、获奖论文原图、逐句英汉语料、真题原件与官方附件、模型权重和私人记录未随仓库分发。可按 [论文库说明](library/README.md) 获取公开稿。可选语义编码器用 `python tools/fetch_encoder.py` 安装。真题采集与文本整理工具为 `tools/collect_problems.py` 和 `tools/build_corpus.py`，运行会更新本地索引，请先备份。团队版详见 [部署说明](团队版使用与部署.md)。
 

@@ -159,6 +159,19 @@ def history_item(key):
         updated=guide_for(item['data']['key'])
         if updated:item['data']['guide']=updated
     return jsonify(item)
+@app.get('/api/mcp/info')
+def mcp_info():
+    # Local launcher settings should never leak via a team deployment or remote proxy.
+    if app.config.get('TEAM_MODE') or request.remote_addr not in ('127.0.0.1','::1'):
+        abort(404)
+    from importlib.metadata import PackageNotFoundError, version
+    try:
+        installed=version('mcp').startswith('2.') and (ROOT/'mcp_server.py').is_file()
+    except PackageNotFoundError:
+        installed=False
+    return jsonify(local=True,root=str(ROOT),installed=installed,command=sys.executable,
+                   args=['-B','-X','utf8',str(ROOT/'mcp_server.py')])
+
 @app.get('/api/ping')
 def ping():return jsonify(app='MCM-lab',version=1,root=hashlib.sha256(str(ROOT).encode()).hexdigest()[:10])
 @app.get('/api/models')

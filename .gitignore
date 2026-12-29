@@ -1,4 +1,7 @@
 /.venv/
+/.mcp-local/
+/.codex/config.toml
+/.mcp.json
 /.team/
 /dist/
 /.env*

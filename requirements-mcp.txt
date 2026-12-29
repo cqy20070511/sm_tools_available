@@ -1,0 +1,4 @@
+# Local, optional stdio integration. The website and Netlify build need no MCP runtime.
+mcp==2.4.1
+pymupdf>=1.25
+pypdf>=5
